@@ -16,8 +16,7 @@ Claude suit la recette du skill du client (dans `.claude/skills/`) et utilise le
 ## Installation
 
 ```bash
-gh auth login                                  # avec ton compte GitHub (celui qui a été invité sur le repo)
-gh repo clone rayandrissi06-rgb/pub-montage
+git clone https://github.com/rayandrissi06-rgb/pub-montage.git
 cd pub-montage
 ./installer.sh                                 # ffmpeg, Python 3.14, Node 24, environnement Python, modèle Whisper
 ./telecharger_medias.sh                        # optionnel : B-roll (5,7 Go) et vidéos de référence (0,9 Go)
