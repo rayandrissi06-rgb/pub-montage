@@ -1,0 +1,41 @@
+{
+ "micro_cale.wav|FIN|1094.883": {
+  "nature": "voix",
+  "crete_db": 1.0,
+  "ecart": 0.27,
+  "elan": [
+   1095.12,
+   1095.68
+  ],
+  "garde": "de chantier signé en un mois.",
+  "retire_seul": "Steve ?",
+  "contexte": "de chantier signé en un mois. Steve chez Toiture 4",
+  "verdict": "ok"
+ },
+ "micro_cale.wav|FIN|1003.497": {
+  "nature": "voix",
+  "crete_db": 1.7,
+  "ecart": 0.24,
+  "elan": [
+   1003.71,
+   1005.27
+  ],
+  "garde": "Je ne promets pas de miracle.",
+  "retire_seul": "Si vous êtes encore au stade de la création,",
+  "contexte": "Je ne promets pas de miracle. Si vous êtes encore au stade de la création, je vous invite à faire un petit déjeuner.",
+  "verdict": "ok"
+ },
+ "micro_cale.wav|DÉBUT|1038.039": {
+  "nature": "voix",
+  "crete_db": 3.9,
+  "ecart": 0.18,
+  "elan": [
+   1036.77,
+   1037.89
+  ],
+  "garde": "Si vous vous reconnaissez, remportez-vous.",
+  "retire_seul": "Si vous vous reconnaissez,",
+  "contexte": "Si vous vous reconnaissez, si vous vous reconnaissez, remportez la vidéo.",
+  "verdict": "ok"
+ }
+}

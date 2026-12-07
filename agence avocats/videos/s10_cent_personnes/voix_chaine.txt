@@ -1,0 +1,9 @@
+# Pub s10_cent_personnes : chaîne commune (../../voix_chaine.txt, v3 du 2026-11-14) + correction du micro à ce moment de la session
+# (timbre brut des VOYELLES — trames fortes sans sifflante — comparé à la zone de calage, scripts 5 et 7 : grave -0.2 bas-méd -0.3 médium +0.0 présence -0.8 aigus -1.0 air -0.7 dB ;
+# correction = 75 % de l'écart au-delà de 1 dB, plafonnée : +3 dB (+2 au-dessus de 10 kHz : souffle du micro), -3,5 dB dans le grave, -4,5 dB dans les aigus). Recopier les changements de la chaîne commune ici.
+highpass=f=55,
+firequalizer=gain_entry='entry(0,0);entry(55,0);entry(100,2.0);entry(160,0.5);entry(200,-2.0);entry(250,-1.4);entry(400,-0.3);entry(630,-1.1);entry(1000,0);entry(1600,0.7);entry(2500,2.2);entry(4000,1.4);entry(6300,1.7);entry(10000,2.0);entry(14000,1.4);entry(20000,0)',
+deesser=i=0.6:m=0.6:f=0.5,
+acompressor=threshold=-45dB:ratio=5:attack=8:release=450:knee=6:makeup=4dB,
+loudnorm=I=-15.5:TP=-1.5:LRA=5:linear=true,
+alimiter=limit=0.84:attack=3:release=60:level=disabled

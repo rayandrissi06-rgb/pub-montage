@@ -1,0 +1,8 @@
+[
+ {
+  "rush": "0028",
+  "cote": "FIN",
+  "t": 227.38,
+  "note": "fin tenue (+0,7 s après « agence. », fin_tenue) : rush 0028 226,22-228,6 = fond de pièce seul (-41 à -45 dB, 16 kHz), voix montée 52,6-53,73 = -37 à -42 dB ; « agence. » finit à 226,20. Fenêtre presque sans voix -> seuil P95-40 jamais atteint (fausse alerte) ; garde_coupes : aucune coupe bloquante"
+ }
+]

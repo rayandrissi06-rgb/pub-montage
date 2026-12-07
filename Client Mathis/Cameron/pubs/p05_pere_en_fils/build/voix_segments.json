@@ -1,0 +1,270 @@
+{
+ "dur": 43.995,
+ "decoupe": "exacte",
+ "segments": [
+  {
+   "k": 198,
+   "text": "Dans cette famille,",
+   "t0": 0.25,
+   "t1": 1.578,
+   "raw": [
+    362.86,
+    364.19
+   ],
+   "gain": -0.9,
+   "gap": 0.25
+  },
+  {
+   "k": 199,
+   "text": "on monte sur les toits de père en fils depuis 20 ans.",
+   "t0": 1.638,
+   "t1": 4.012,
+   "raw": [
+    364.19,
+    366.57
+   ],
+   "gain": 0.3,
+   "gap": 0.06
+  },
+  {
+   "k": 200,
+   "text": "Ce n'est pas un métier qu'on choisit par hasard.",
+   "t0": 4.192,
+   "t1": 6.238,
+   "raw": [
+    366.57,
+    368.62
+   ],
+   "gain": -0.1,
+   "gap": 0.18
+  },
+  {
+   "k": 201,
+   "text": "Chez PRO&TOIT, Cameron a appris sur les toits, avec son père,",
+   "t0": 6.418,
+   "t1": 9.826,
+   "raw": [
+    368.62,
+    372.03
+   ],
+   "gain": -0.5,
+   "gap": 0.18
+  },
+  {
+   "k": 204,
+   "text": "en comprenant qu'une toiture bien faite se voit des années plus tard,",
+   "t0": 9.966,
+   "t1": 13.31,
+   "raw": [
+    376.62,
+    379.97
+   ],
+   "gain": 1.8,
+   "gap": 0.14
+  },
+  {
+   "k": 205,
+   "text": "pas le jour de la livraison.",
+   "t0": 13.37,
+   "t1": 14.632,
+   "raw": [
+    379.97,
+    381.24
+   ],
+   "gain": 0.8,
+   "gap": 0.06
+  },
+  {
+   "k": 208,
+   "text": "C'est pour ça qu'il explique tout",
+   "t0": 14.912,
+   "t1": 16.364,
+   "raw": [
+    384.88,
+    386.34
+   ],
+   "gain": 0.8,
+   "gap": 0.28
+  },
+  {
+   "k": 209,
+   "text": "avant de commencer :",
+   "t0": 16.424,
+   "t1": 17.267,
+   "raw": [
+    386.34,
+    387.19
+   ],
+   "gain": -0.6,
+   "gap": 0.06
+  },
+  {
+   "k": 210,
+   "text": "un devis détaillé étape par étape,",
+   "t0": 17.387,
+   "t1": 19.454,
+   "raw": [
+    387.19,
+    389.26
+   ],
+   "gain": -0.7,
+   "gap": 0.12
+  },
+  {
+   "k": 211,
+   "text": "une mise en place de chantier claire,",
+   "t0": 19.514,
+   "t1": 21.602,
+   "raw": [
+    389.26,
+    391.35
+   ],
+   "gain": -0.3,
+   "gap": 0.06
+  },
+  {
+   "k": 212,
+   "text": "des garanties écrites, et une assurance décennale.",
+   "t0": 21.662,
+   "t1": 24.023,
+   "raw": [
+    391.35,
+    393.72
+   ],
+   "gain": 1.6,
+   "gap": 0.06
+  },
+  {
+   "k": 213,
+   "text": "Couverture,",
+   "t0": 24.383,
+   "t1": 25.578,
+   "raw": [
+    393.72,
+    394.92
+   ],
+   "gain": 1.4,
+   "gap": 0.36
+  },
+  {
+   "k": 214,
+   "text": "zinguerie,",
+   "t0": 25.638,
+   "t1": 26.532,
+   "raw": [
+    394.92,
+    395.82
+   ],
+   "gain": 2.0,
+   "gap": 0.06
+  },
+  {
+   "k": 215,
+   "text": "démoussage,",
+   "t0": 26.592,
+   "t1": 27.774,
+   "raw": [
+    395.82,
+    397.01
+   ],
+   "gain": -1.1,
+   "gap": 0.06
+  },
+  {
+   "k": 216,
+   "text": "réparation après tempête,",
+   "t0": 27.834,
+   "t1": 29.763,
+   "raw": [
+    397.01,
+    398.94
+   ],
+   "gain": 0.1,
+   "gap": 0.06
+  },
+  {
+   "k": 217,
+   "text": "peinture :",
+   "t0": 29.823,
+   "t1": 30.848,
+   "raw": [
+    398.94,
+    399.97
+   ],
+   "gain": 3.3,
+   "gap": 0.06
+  },
+  {
+   "k": 221,
+   "text": "un seul interlocuteur du début à la fin.",
+   "t0": 31.068,
+   "t1": 33.471,
+   "raw": [
+    404.13,
+    406.54
+   ],
+   "gain": -0.4,
+   "gap": 0.22
+  },
+  {
+   "k": 222,
+   "text": "Il se déplace gratuitement autour de Saint-Lô,",
+   "t0": 33.891,
+   "t1": 36.589,
+   "raw": [
+    406.56,
+    409.26
+   ],
+   "gain": 0.5,
+   "gap": 0.42
+  },
+  {
+   "k": 223,
+   "text": "Granville,",
+   "t0": 36.649,
+   "t1": 37.633,
+   "raw": [
+    409.26,
+    410.25
+   ],
+   "gain": -0.9,
+   "gap": 0.06
+  },
+  {
+   "k": 224,
+   "text": "Cherbourg et Isigny-sur-Mer.",
+   "t0": 37.693,
+   "t1": 39.416,
+   "raw": [
+    410.25,
+    411.98
+   ],
+   "gain": -0.2,
+   "gap": 0.06
+  },
+  {
+   "k": 225,
+   "text": "Remplissez le formulaire ci-dessous,",
+   "t0": 39.596,
+   "t1": 41.495,
+   "raw": [
+    411.98,
+    413.88
+   ],
+   "gain": -0.1,
+   "gap": 0.18
+  },
+  {
+   "k": 227,
+   "text": "et c'est lui qui vous rappelle.",
+   "t0": 41.635,
+   "t1": 43.22,
+   "raw": [
+    415.21,
+    416.8
+   ],
+   "gain": 1.7,
+   "gap": 0.14
+  }
+ ]
+}

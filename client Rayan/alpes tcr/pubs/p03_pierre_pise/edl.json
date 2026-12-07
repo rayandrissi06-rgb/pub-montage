@@ -1,0 +1,358 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "frames": 1257
+  }
+ ],
+ "shots": [
+  {
+   "f": [
+    0,
+    53
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251209_112945.mp4",
+   "look": "chantier",
+   "in": 1.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.48,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    53,
+    102
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251023_163650.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.08
+   ]
+  },
+  {
+   "f": [
+    102,
+    155
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/stock_alpes/mixkit_4701.mp4",
+   "look": "stock",
+   "in": 6.5,
+   "c0": [
+    0.73,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.75,
+    0.45,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    155,
+    206
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20250925_084911.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    206,
+    243
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/stock_alpes/mixkit_39692.mp4",
+   "look": "stock",
+   "xf": 4,
+   "in": 1.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    243,
+    317
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/stock_alpes/mixkit_2459.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.45,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    317,
+    388
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/stock_alpes/mixkit_4714.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.66,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.66,
+    0.45,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    388,
+    457
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    457,
+    508
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251203_085754.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.45,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    508,
+    535
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251023_163701.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    535,
+    614
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251212_083557.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    614,
+    676
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251212_120723.jpg",
+   "look": "photo",
+   "xf": 6,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    676,
+    805
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251120_155023.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.45,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    805,
+    840
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251001_110042.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    840,
+    865
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251029_153910.jpg",
+   "look": "photo",
+   "xf": 4,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    865,
+    910
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251023_163643.jpg",
+   "look": "photo",
+   "xf": 4,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.55,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    910,
+    969
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251212_124035.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    969,
+    1065
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/VID-20260130-WA0015.mp4",
+   "look": "chantier",
+   "in": 8.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    1065,
+    1165
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251212_132219.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    1165,
+    1257
+   ],
+   "src": "blank"
+  }
+ ]
+}

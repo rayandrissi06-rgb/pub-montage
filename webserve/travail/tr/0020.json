@@ -1,0 +1,1795 @@
+{
+ "text": " Te préparer à faire la tâche, ce n'est pas faire la tâche. Te préparer à faire la tâche, ce n'est pas faire la tâche. Te bloquer du temps pour faire le truc, ce n'est pas faire le truc. Te faire une to-do list pour faire le truc, ce n'est pas faire le truc. Dire à tout le monde que tu vas faire la tâche, ce n'est pas faire la tâche. Te détester parce que t'as pas fait le truc, c'est pas faire le truc. Te détester parce que t'as pas fait le truc, c'est pas faire le truc. Détester ceux qui ont fait le truc, c'est pas faire le truc. Lire comment faire la tâche, c'est pas faire la tâche. Lire comment les autres ont fait la tâche, c'est toujours pas fait la tâche. Lire comment faire la tâche c'est Lire comment faire la tâche c'est pas faire la tâche Lire comment faire la tâche c'est pas faire la tâche Lire comment les autres ont fait la tâche c'est toujours pas faire la tâche La seule façon de faire cette tâche C'est de faire cette tâche",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 12.499999999999996,
+   "end": 15.5,
+   "text": " Te préparer à faire la tâche, ce n'est pas faire la tâche.",
+   "tokens": [
+    50365,
+    1989,
+    38286,
+    260,
+    1531,
+    4865,
+    635,
+    256,
+    3201,
+    1876,
+    11,
+    1769,
+    297,
+    6,
+    377,
+    1736,
+    4865,
+    635,
+    256,
+    3201,
+    1876,
+    13,
+    51147
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.09619250540005958,
+   "compression_ratio": 2.574626865671642,
+   "no_speech_prob": 0.013010537251830101,
+   "words": [
+    {
+     "word": " Te",
+     "start": 12.499999999999996,
+     "end": 12.739999999999998,
+     "probability": 0.51513671875
+    },
+    {
+     "word": " préparer",
+     "start": 12.739999999999998,
+     "end": 12.98,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " à",
+     "start": 12.98,
+     "end": 14.24,
+     "probability": 0.947265625
+    },
+    {
+     "word": " faire",
+     "start": 14.24,
+     "end": 14.42,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " la",
+     "start": 14.42,
+     "end": 14.54,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " tâche,",
+     "start": 14.54,
+     "end": 14.78,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " ce",
+     "start": 14.84,
+     "end": 14.9,
+     "probability": 0.8623046875
+    },
+    {
+     "word": " n",
+     "start": 14.9,
+     "end": 14.96,
+     "probability": 1.0
+    },
+    {
+     "word": "'est",
+     "start": 14.96,
+     "end": 14.96,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 14.96,
+     "end": 15.04,
+     "probability": 1.0
+    },
+    {
+     "word": " faire",
+     "start": 15.04,
+     "end": 15.16,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " la",
+     "start": 15.16,
+     "end": 15.3,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " tâche.",
+     "start": 15.3,
+     "end": 15.5,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 18.559999999999995,
+   "end": 20.22,
+   "text": " Te préparer à faire la tâche, ce n'est pas faire la tâche.",
+   "tokens": [
+    51283,
+    1989,
+    38286,
+    260,
+    1531,
+    4865,
+    635,
+    256,
+    3201,
+    1876,
+    11,
+    1769,
+    297,
+    6,
+    377,
+    1736,
+    4865,
+    635,
+    256,
+    3201,
+    1876,
+    13,
+    51379
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.09619250540005958,
+   "compression_ratio": 2.574626865671642,
+   "no_speech_prob": 0.013010537251830101,
+   "words": [
+    {
+     "word": " Te",
+     "start": 18.559999999999995,
+     "end": 18.799999999999997,
+     "probability": 0.984375
+    },
+    {
+     "word": " préparer",
+     "start": 18.799999999999997,
+     "end": 19.04,
+     "probability": 0.92626953125
+    },
+    {
+     "word": " à",
+     "start": 19.04,
+     "end": 19.1,
+     "probability": 1.0
+    },
+    {
+     "word": " faire",
+     "start": 19.1,
+     "end": 19.22,
+     "probability": 1.0
+    },
+    {
+     "word": " la",
+     "start": 19.22,
+     "end": 19.34,
+     "probability": 1.0
+    },
+    {
+     "word": " tâche,",
+     "start": 19.34,
+     "end": 19.56,
+     "probability": 1.0
+    },
+    {
+     "word": " ce",
+     "start": 19.56,
+     "end": 19.66,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " n",
+     "start": 19.66,
+     "end": 19.72,
+     "probability": 1.0
+    },
+    {
+     "word": "'est",
+     "start": 19.72,
+     "end": 19.72,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 19.72,
+     "end": 19.8,
+     "probability": 1.0
+    },
+    {
+     "word": " faire",
+     "start": 19.8,
+     "end": 19.94,
+     "probability": 1.0
+    },
+    {
+     "word": " la",
+     "start": 19.94,
+     "end": 20.06,
+     "probability": 1.0
+    },
+    {
+     "word": " tâche.",
+     "start": 20.06,
+     "end": 20.22,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 20.28,
+   "end": 22.26,
+   "text": " Te bloquer du temps pour faire le truc, ce n'est pas faire le truc.",
+   "tokens": [
+    51382,
+    1989,
+    1749,
+    8035,
+    1581,
+    8827,
+    2016,
+    4865,
+    476,
+    14805,
+    11,
+    1769,
+    297,
+    6,
+    377,
+    1736,
+    4865,
+    476,
+    14805,
+    13,
+    51481
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.09619250540005958,
+   "compression_ratio": 2.574626865671642,
+   "no_speech_prob": 0.013010537251830101,
+   "words": [
+    {
+     "word": " Te",
+     "start": 20.28,
+     "end": 20.38,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " bloquer",
+     "start": 20.38,
+     "end": 20.7,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " du",
+     "start": 20.7,
+     "end": 20.82,
+     "probability": 1.0
+    },
+    {
+     "word": " temps",
+     "start": 20.82,
+     "end": 20.98,
+     "probability": 1.0
+    },
+    {
+     "word": " pour",
+     "start": 20.98,
+     "end": 21.1,
+     "probability": 1.0
+    },
+    {
+     "word": " faire",
+     "start": 21.1,
+     "end": 21.24,
+     "probability": 1.0
+    },
+    {
+     "word": " le",
+     "start": 21.24,
+     "end": 21.34,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " truc,",
+     "start": 21.34,
+     "end": 21.56,
+     "probability": 1.0
+    },
+    {
+     "word": " ce",
+     "start": 21.62,
+     "end": 21.7,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " n",
+     "start": 21.7,
+     "end": 21.72,
+     "probability": 1.0
+    },
+    {
+     "word": "'est",
+     "start": 21.72,
+     "end": 21.74,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 21.74,
+     "end": 21.84,
+     "probability": 1.0
+    },
+    {
+     "word": " faire",
+     "start": 21.84,
+     "end": 22.0,
+     "probability": 1.0
+    },
+    {
+     "word": " le",
+     "start": 22.0,
+     "end": 22.12,
+     "probability": 1.0
+    },
+    {
+     "word": " truc.",
+     "start": 22.12,
+     "end": 22.26,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 22.34,
+   "end": 24.66,
+   "text": " Te faire une to-do list pour faire le truc, ce n'est pas faire le truc.",
+   "tokens": [
+    51486,
+    1989,
+    4865,
+    2251,
+    281,
+    12,
+    2595,
+    1329,
+    2016,
+    4865,
+    476,
+    14805,
+    11,
+    1769,
+    297,
+    6,
+    377,
+    1736,
+    4865,
+    476,
+    14805,
+    13,
+    51602
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.09619250540005958,
+   "compression_ratio": 2.574626865671642,
+   "no_speech_prob": 0.013010537251830101,
+   "words": [
+    {
+     "word": " Te",
+     "start": 22.34,
+     "end": 22.46,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " faire",
+     "start": 22.46,
+     "end": 22.66,
+     "probability": 1.0
+    },
+    {
+     "word": " une",
+     "start": 22.66,
+     "end": 22.82,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " to",
+     "start": 22.82,
+     "end": 23.0,
+     "probability": 0.9794921875
+    },
+    {
+     "word": "-do",
+     "start": 23.0,
+     "end": 23.1,
+     "probability": 0.98681640625
+    },
+    {
+     "word": " list",
+     "start": 23.1,
+     "end": 23.26,
+     "probability": 0.982421875
+    },
+    {
+     "word": " pour",
+     "start": 23.26,
+     "end": 23.44,
+     "probability": 0.740234375
+    },
+    {
+     "word": " faire",
+     "start": 23.44,
+     "end": 23.62,
+     "probability": 1.0
+    },
+    {
+     "word": " le",
+     "start": 23.62,
+     "end": 23.74,
+     "probability": 1.0
+    },
+    {
+     "word": " truc,",
+     "start": 23.74,
+     "end": 23.9,
+     "probability": 1.0
+    },
+    {
+     "word": " ce",
+     "start": 23.96,
+     "end": 24.04,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " n",
+     "start": 24.04,
+     "end": 24.1,
+     "probability": 1.0
+    },
+    {
+     "word": "'est",
+     "start": 24.1,
+     "end": 24.12,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 24.12,
+     "end": 24.24,
+     "probability": 1.0
+    },
+    {
+     "word": " faire",
+     "start": 24.24,
+     "end": 24.4,
+     "probability": 1.0
+    },
+    {
+     "word": " le",
+     "start": 24.4,
+     "end": 24.52,
+     "probability": 1.0
+    },
+    {
+     "word": " truc.",
+     "start": 24.52,
+     "end": 24.66,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 24.84,
+   "end": 27.08,
+   "text": " Dire à tout le monde que tu vas faire la tâche, ce n'est pas faire la tâche.",
+   "tokens": [
+    51616,
+    5822,
+    1531,
+    3486,
+    476,
+    10431,
+    631,
+    2604,
+    11481,
+    4865,
+    635,
+    256,
+    3201,
+    1876,
+    11,
+    1769,
+    297,
+    6,
+    377,
+    1736,
+    4865,
+    635,
+    256,
+    3201,
+    1876,
+    13,
+    51723
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.09619250540005958,
+   "compression_ratio": 2.574626865671642,
+   "no_speech_prob": 0.013010537251830101,
+   "words": [
+    {
+     "word": " Dire",
+     "start": 24.84,
+     "end": 25.08,
+     "probability": 0.9716796875
+    },
+    {
+     "word": " à",
+     "start": 25.08,
+     "end": 25.22,
+     "probability": 1.0
+    },
+    {
+     "word": " tout",
+     "start": 25.22,
+     "end": 25.34,
+     "probability": 1.0
+    },
+    {
+     "word": " le",
+     "start": 25.34,
+     "end": 25.42,
+     "probability": 1.0
+    },
+    {
+     "word": " monde",
+     "start": 25.42,
+     "end": 25.52,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 25.52,
+     "end": 25.62,
+     "probability": 1.0
+    },
+    {
+     "word": " tu",
+     "start": 25.62,
+     "end": 25.68,
+     "probability": 1.0
+    },
+    {
+     "word": " vas",
+     "start": 25.68,
+     "end": 25.76,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " faire",
+     "start": 25.76,
+     "end": 25.9,
+     "probability": 1.0
+    },
+    {
+     "word": " la",
+     "start": 25.9,
+     "end": 26.02,
+     "probability": 1.0
+    },
+    {
+     "word": " tâche,",
+     "start": 26.02,
+     "end": 26.24,
+     "probability": 1.0
+    },
+    {
+     "word": " ce",
+     "start": 26.24,
+     "end": 26.34,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " n",
+     "start": 26.34,
+     "end": 26.42,
+     "probability": 1.0
+    },
+    {
+     "word": "'est",
+     "start": 26.42,
+     "end": 26.48,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 26.48,
+     "end": 26.62,
+     "probability": 1.0
+    },
+    {
+     "word": " faire",
+     "start": 26.62,
+     "end": 26.74,
+     "probability": 1.0
+    },
+    {
+     "word": " la",
+     "start": 26.74,
+     "end": 26.88,
+     "probability": 1.0
+    },
+    {
+     "word": " tâche.",
+     "start": 26.88,
+     "end": 27.08,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 3000,
+   "start": 34.879999999999995,
+   "end": 37.12,
+   "text": " Te détester parce que t'as pas fait le truc, c'est pas faire le truc.",
+   "tokens": [
+    50365,
+    1989,
+    22312,
+    3011,
+    6992,
+    631,
+    256,
+    6,
+    296,
+    1736,
+    3887,
+    476,
+    14805,
+    11,
+    269,
+    6,
+    377,
+    1736,
+    4865,
+    476,
+    14805,
+    13,
+    50725
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.14009701045213546,
+   "compression_ratio": 2.529850746268657,
+   "no_speech_prob": 0.01449120044708252,
+   "words": [
+    {
+     "word": " Te",
+     "start": 34.879999999999995,
+     "end": 35.16,
+     "probability": 0.625
+    },
+    {
+     "word": " détester",
+     "start": 35.16,
+     "end": 35.44,
+     "probability": 1.0
+    },
+    {
+     "word": " parce",
+     "start": 35.44,
+     "end": 35.58,
+     "probability": 0.994140625
+    },
+    {
+     "word": " que",
+     "start": 35.58,
+     "end": 35.72,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " t",
+     "start": 35.72,
+     "end": 35.84,
+     "probability": 0.3369140625
+    },
+    {
+     "word": "'as",
+     "start": 35.84,
+     "end": 35.88,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 35.88,
+     "end": 36.0,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " fait",
+     "start": 36.0,
+     "end": 36.14,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " le",
+     "start": 36.14,
+     "end": 36.24,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " truc,",
+     "start": 36.24,
+     "end": 36.4,
+     "probability": 1.0
+    },
+    {
+     "word": " c",
+     "start": 36.46,
+     "end": 36.54,
+     "probability": 0.9873046875
+    },
+    {
+     "word": "'est",
+     "start": 36.54,
+     "end": 36.6,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 36.6,
+     "end": 36.7,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " faire",
+     "start": 36.7,
+     "end": 36.84,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " le",
+     "start": 36.84,
+     "end": 36.96,
+     "probability": 1.0
+    },
+    {
+     "word": " truc.",
+     "start": 36.96,
+     "end": 37.12,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 3000,
+   "start": 39.76,
+   "end": 44.96,
+   "text": " Te détester parce que t'as pas fait le truc, c'est pas faire le truc.",
+   "tokens": [
+    50848,
+    1989,
+    22312,
+    3011,
+    6992,
+    631,
+    256,
+    6,
+    296,
+    1736,
+    3887,
+    476,
+    14805,
+    11,
+    269,
+    6,
+    377,
+    1736,
+    4865,
+    476,
+    14805,
+    13,
+    51117
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.14009701045213546,
+   "compression_ratio": 2.529850746268657,
+   "no_speech_prob": 0.01449120044708252,
+   "words": [
+    {
+     "word": " Te",
+     "start": 39.76,
+     "end": 40.04,
+     "probability": 0.7568359375
+    },
+    {
+     "word": " détester",
+     "start": 40.04,
+     "end": 40.32,
+     "probability": 1.0
+    },
+    {
+     "word": " parce",
+     "start": 40.32,
+     "end": 40.46,
+     "probability": 0.998046875
+    },
+    {
+     "word": " que",
+     "start": 40.46,
+     "end": 40.62,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " t",
+     "start": 40.62,
+     "end": 41.36,
+     "probability": 0.80908203125
+    },
+    {
+     "word": "'as",
+     "start": 41.36,
+     "end": 42.18,
+     "probability": 0.998046875
+    },
+    {
+     "word": " pas",
+     "start": 42.18,
+     "end": 42.28,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " fait",
+     "start": 42.28,
+     "end": 42.42,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " le",
+     "start": 42.42,
+     "end": 44.02,
+     "probability": 0.80322265625
+    },
+    {
+     "word": " truc,",
+     "start": 44.02,
+     "end": 44.24,
+     "probability": 1.0
+    },
+    {
+     "word": " c",
+     "start": 44.32,
+     "end": 44.38,
+     "probability": 0.9951171875
+    },
+    {
+     "word": "'est",
+     "start": 44.38,
+     "end": 44.44,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 44.44,
+     "end": 44.54,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " faire",
+     "start": 44.54,
+     "end": 44.68,
+     "probability": 1.0
+    },
+    {
+     "word": " le",
+     "start": 44.68,
+     "end": 44.8,
+     "probability": 1.0
+    },
+    {
+     "word": " truc.",
+     "start": 44.8,
+     "end": 44.96,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 3000,
+   "start": 45.36,
+   "end": 47.2,
+   "text": " Détester ceux qui ont fait le truc, c'est pas faire le truc.",
+   "tokens": [
+    51137,
+    413,
+    4051,
+    3011,
+    21314,
+    1956,
+    6592,
+    3887,
+    476,
+    14805,
+    11,
+    269,
+    6,
+    377,
+    1736,
+    4865,
+    476,
+    14805,
+    13,
+    51230
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.14009701045213546,
+   "compression_ratio": 2.529850746268657,
+   "no_speech_prob": 0.01449120044708252,
+   "words": [
+    {
+     "word": " Détester",
+     "start": 45.36,
+     "end": 45.64,
+     "probability": 0.9404296875
+    },
+    {
+     "word": " ceux",
+     "start": 45.64,
+     "end": 45.82,
+     "probability": 0.99609375
+    },
+    {
+     "word": " qui",
+     "start": 45.82,
+     "end": 45.94,
+     "probability": 1.0
+    },
+    {
+     "word": " ont",
+     "start": 45.94,
+     "end": 46.02,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " fait",
+     "start": 46.02,
+     "end": 46.16,
+     "probability": 1.0
+    },
+    {
+     "word": " le",
+     "start": 46.16,
+     "end": 46.26,
+     "probability": 1.0
+    },
+    {
+     "word": " truc,",
+     "start": 46.26,
+     "end": 46.46,
+     "probability": 1.0
+    },
+    {
+     "word": " c",
+     "start": 46.52,
+     "end": 46.62,
+     "probability": 1.0
+    },
+    {
+     "word": "'est",
+     "start": 46.62,
+     "end": 46.66,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 46.66,
+     "end": 46.78,
+     "probability": 1.0
+    },
+    {
+     "word": " faire",
+     "start": 46.78,
+     "end": 46.92,
+     "probability": 1.0
+    },
+    {
+     "word": " le",
+     "start": 46.92,
+     "end": 47.04,
+     "probability": 1.0
+    },
+    {
+     "word": " truc.",
+     "start": 47.04,
+     "end": 47.2,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "seek": 3000,
+   "start": 54.02,
+   "end": 57.24,
+   "text": " Lire comment faire la tâche, c'est pas faire la tâche.",
+   "tokens": [
+    51567,
+    441,
+    621,
+    2871,
+    4865,
+    635,
+    256,
+    3201,
+    1876,
+    11,
+    269,
+    6,
+    377,
+    1736,
+    4865,
+    635,
+    256,
+    3201,
+    1876,
+    13,
+    51731
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.14009701045213546,
+   "compression_ratio": 2.529850746268657,
+   "no_speech_prob": 0.01449120044708252,
+   "words": [
+    {
+     "word": " Lire",
+     "start": 54.02,
+     "end": 54.3,
+     "probability": 0.98828125
+    },
+    {
+     "word": " comment",
+     "start": 54.3,
+     "end": 54.48,
+     "probability": 0.998046875
+    },
+    {
+     "word": " faire",
+     "start": 54.48,
+     "end": 54.66,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " la",
+     "start": 54.66,
+     "end": 54.8,
+     "probability": 0.98291015625
+    },
+    {
+     "word": " tâche,",
+     "start": 54.8,
+     "end": 55.02,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " c",
+     "start": 55.12,
+     "end": 55.14,
+     "probability": 0.99267578125
+    },
+    {
+     "word": "'est",
+     "start": 55.14,
+     "end": 55.22,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 55.22,
+     "end": 56.02,
+     "probability": 0.8642578125
+    },
+    {
+     "word": " faire",
+     "start": 56.02,
+     "end": 56.88,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " la",
+     "start": 56.88,
+     "end": 57.06,
+     "probability": 1.0
+    },
+    {
+     "word": " tâche.",
+     "start": 57.06,
+     "end": 57.24,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "seek": 3000,
+   "start": 57.3,
+   "end": 59.72,
+   "text": " Lire comment les autres ont fait la tâche, c'est toujours pas fait la tâche.",
+   "tokens": [
+    51736,
+    441,
+    621,
+    2871,
+    1512,
+    17093,
+    6592,
+    3887,
+    635,
+    256,
+    3201,
+    1876,
+    11,
+    269,
+    6,
+    377,
+    11936,
+    1736,
+    3887,
+    635,
+    256,
+    3201,
+    1876,
+    13,
+    51864
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.14009701045213546,
+   "compression_ratio": 2.529850746268657,
+   "no_speech_prob": 0.01449120044708252,
+   "words": [
+    {
+     "word": " Lire",
+     "start": 57.3,
+     "end": 57.5,
+     "probability": 0.998046875
+    },
+    {
+     "word": " comment",
+     "start": 57.5,
+     "end": 57.66,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " les",
+     "start": 57.66,
+     "end": 57.82,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " autres",
+     "start": 57.82,
+     "end": 58.1,
+     "probability": 1.0
+    },
+    {
+     "word": " ont",
+     "start": 58.1,
+     "end": 58.24,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " fait",
+     "start": 58.24,
+     "end": 58.38,
+     "probability": 1.0
+    },
+    {
+     "word": " la",
+     "start": 58.38,
+     "end": 58.48,
+     "probability": 1.0
+    },
+    {
+     "word": " tâche,",
+     "start": 58.48,
+     "end": 58.64,
+     "probability": 1.0
+    },
+    {
+     "word": " c",
+     "start": 58.76,
+     "end": 58.8,
+     "probability": 1.0
+    },
+    {
+     "word": "'est",
+     "start": 58.8,
+     "end": 58.86,
+     "probability": 1.0
+    },
+    {
+     "word": " toujours",
+     "start": 58.86,
+     "end": 59.08,
+     "probability": 0.99609375
+    },
+    {
+     "word": " pas",
+     "start": 59.08,
+     "end": 59.3,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " fait",
+     "start": 59.3,
+     "end": 59.46,
+     "probability": 0.87109375
+    },
+    {
+     "word": " la",
+     "start": 59.46,
+     "end": 59.56,
+     "probability": 0.736328125
+    },
+    {
+     "word": " tâche.",
+     "start": 59.56,
+     "end": 59.72,
+     "probability": 0.84716796875
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "seek": 6000,
+   "start": 62.3,
+   "end": 63.52,
+   "text": " Lire comment faire la tâche c'est",
+   "tokens": [
+    50365,
+    441,
+    621,
+    2871,
+    4865,
+    635,
+    256,
+    3201,
+    1876,
+    269,
+    6,
+    377,
+    50542
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13730272312754208,
+   "compression_ratio": 2.742857142857143,
+   "no_speech_prob": 0.03941299393773079,
+   "words": [
+    {
+     "word": " Lire",
+     "start": 62.3,
+     "end": 62.66,
+     "probability": 0.90087890625
+    },
+    {
+     "word": " comment",
+     "start": 62.66,
+     "end": 62.84,
+     "probability": 0.99072265625
+    },
+    {
+     "word": " faire",
+     "start": 62.84,
+     "end": 63.0,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " la",
+     "start": 63.0,
+     "end": 63.14,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " tâche",
+     "start": 63.14,
+     "end": 63.32,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " c",
+     "start": 63.32,
+     "end": 63.42,
+     "probability": 0.323974609375
+    },
+    {
+     "word": "'est",
+     "start": 63.42,
+     "end": 63.52,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "seek": 6000,
+   "start": 64.02,
+   "end": 65.84,
+   "text": " Lire comment faire la tâche c'est pas faire la tâche",
+   "tokens": [
+    50542,
+    441,
+    621,
+    2871,
+    4865,
+    635,
+    256,
+    3201,
+    1876,
+    269,
+    6,
+    377,
+    1736,
+    4865,
+    635,
+    256,
+    3201,
+    1876,
+    50660
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13730272312754208,
+   "compression_ratio": 2.742857142857143,
+   "no_speech_prob": 0.03941299393773079,
+   "words": [
+    {
+     "word": " Lire",
+     "start": 64.02,
+     "end": 64.38,
+     "probability": 0.58935546875
+    },
+    {
+     "word": " comment",
+     "start": 64.38,
+     "end": 64.58,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " faire",
+     "start": 64.58,
+     "end": 64.76,
+     "probability": 0.994140625
+    },
+    {
+     "word": " la",
+     "start": 64.76,
+     "end": 64.88,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " tâche",
+     "start": 64.88,
+     "end": 65.08,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " c",
+     "start": 65.08,
+     "end": 65.16,
+     "probability": 0.97119140625
+    },
+    {
+     "word": "'est",
+     "start": 65.16,
+     "end": 65.24,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 65.24,
+     "end": 65.32,
+     "probability": 0.97900390625
+    },
+    {
+     "word": " faire",
+     "start": 65.32,
+     "end": 65.46,
+     "probability": 0.998046875
+    },
+    {
+     "word": " la",
+     "start": 65.46,
+     "end": 65.6,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " tâche",
+     "start": 65.6,
+     "end": 65.84,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "seek": 6000,
+   "start": 66.46,
+   "end": 68.14,
+   "text": " Lire comment faire la tâche c'est pas faire la tâche",
+   "tokens": [
+    50660,
+    441,
+    621,
+    2871,
+    4865,
+    635,
+    256,
+    3201,
+    1876,
+    269,
+    6,
+    377,
+    1736,
+    4865,
+    635,
+    256,
+    3201,
+    1876,
+    50776
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13730272312754208,
+   "compression_ratio": 2.742857142857143,
+   "no_speech_prob": 0.03941299393773079,
+   "words": [
+    {
+     "word": " Lire",
+     "start": 66.46,
+     "end": 66.82,
+     "probability": 0.9365234375
+    },
+    {
+     "word": " comment",
+     "start": 66.82,
+     "end": 67.0,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " faire",
+     "start": 67.0,
+     "end": 67.16,
+     "probability": 0.81396484375
+    },
+    {
+     "word": " la",
+     "start": 67.16,
+     "end": 67.32,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " tâche",
+     "start": 67.32,
+     "end": 67.46,
+     "probability": 1.0
+    },
+    {
+     "word": " c",
+     "start": 67.46,
+     "end": 67.6,
+     "probability": 0.990234375
+    },
+    {
+     "word": "'est",
+     "start": 67.6,
+     "end": 67.64,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 67.64,
+     "end": 67.74,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " faire",
+     "start": 67.74,
+     "end": 67.86,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " la",
+     "start": 67.86,
+     "end": 67.98,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " tâche",
+     "start": 67.98,
+     "end": 68.14,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "seek": 6000,
+   "start": 68.14,
+   "end": 70.8,
+   "text": " Lire comment les autres ont fait la tâche c'est toujours pas faire la tâche",
+   "tokens": [
+    50776,
+    441,
+    621,
+    2871,
+    1512,
+    17093,
+    6592,
+    3887,
+    635,
+    256,
+    3201,
+    1876,
+    269,
+    6,
+    377,
+    11936,
+    1736,
+    4865,
+    635,
+    256,
+    3201,
+    1876,
+    50906
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13730272312754208,
+   "compression_ratio": 2.742857142857143,
+   "no_speech_prob": 0.03941299393773079,
+   "words": [
+    {
+     "word": " Lire",
+     "start": 68.14,
+     "end": 68.36,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " comment",
+     "start": 68.36,
+     "end": 68.54,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " les",
+     "start": 68.54,
+     "end": 68.72,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " autres",
+     "start": 68.72,
+     "end": 69.0,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " ont",
+     "start": 69.0,
+     "end": 69.26,
+     "probability": 0.91943359375
+    },
+    {
+     "word": " fait",
+     "start": 69.26,
+     "end": 69.42,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " la",
+     "start": 69.42,
+     "end": 69.52,
+     "probability": 1.0
+    },
+    {
+     "word": " tâche",
+     "start": 69.52,
+     "end": 69.7,
+     "probability": 1.0
+    },
+    {
+     "word": " c",
+     "start": 69.7,
+     "end": 69.84,
+     "probability": 0.93115234375
+    },
+    {
+     "word": "'est",
+     "start": 69.84,
+     "end": 69.92,
+     "probability": 1.0
+    },
+    {
+     "word": " toujours",
+     "start": 69.92,
+     "end": 70.1,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " pas",
+     "start": 70.1,
+     "end": 70.28,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " faire",
+     "start": 70.28,
+     "end": 70.42,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " la",
+     "start": 70.42,
+     "end": 70.54,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " tâche",
+     "start": 70.54,
+     "end": 70.8,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "seek": 6000,
+   "start": 79.52,
+   "end": 83.7,
+   "text": " La seule façon de faire cette tâche",
+   "tokens": [
+    50906,
+    2369,
+    18800,
+    20725,
+    368,
+    4865,
+    5550,
+    256,
+    3201,
+    1876,
+    51555
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13730272312754208,
+   "compression_ratio": 2.742857142857143,
+   "no_speech_prob": 0.03941299393773079,
+   "words": [
+    {
+     "word": " La",
+     "start": 79.52,
+     "end": 79.88,
+     "probability": 0.89892578125
+    },
+    {
+     "word": " seule",
+     "start": 79.88,
+     "end": 80.24,
+     "probability": 0.990234375
+    },
+    {
+     "word": " façon",
+     "start": 80.24,
+     "end": 81.94,
+     "probability": 0.541015625
+    },
+    {
+     "word": " de",
+     "start": 81.94,
+     "end": 83.02,
+     "probability": 0.81005859375
+    },
+    {
+     "word": " faire",
+     "start": 83.02,
+     "end": 83.22,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " cette",
+     "start": 83.22,
+     "end": 83.38,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " tâche",
+     "start": 83.38,
+     "end": 83.7,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "seek": 6000,
+   "start": 83.7,
+   "end": 84.88,
+   "text": " C'est de faire cette tâche",
+   "tokens": [
+    51555,
+    383,
+    6,
+    377,
+    368,
+    4865,
+    5550,
+    256,
+    3201,
+    1876,
+    51613
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13730272312754208,
+   "compression_ratio": 2.742857142857143,
+   "no_speech_prob": 0.03941299393773079,
+   "words": [
+    {
+     "word": " C",
+     "start": 83.7,
+     "end": 83.9,
+     "probability": 0.208251953125
+    },
+    {
+     "word": "'est",
+     "start": 83.9,
+     "end": 84.04,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 84.04,
+     "end": 84.1,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " faire",
+     "start": 84.1,
+     "end": 84.38,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " cette",
+     "start": 84.38,
+     "end": 84.56,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " tâche",
+     "start": 84.56,
+     "end": 84.88,
+     "probability": 1.0
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

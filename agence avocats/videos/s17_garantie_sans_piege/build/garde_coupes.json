@@ -1,0 +1,34 @@
+{
+ "micro_cale.wav|FIN|3284.387": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -1.4,
+  "ecart": 0.29,
+  "elan": [
+   3284.65,
+   3285.52
+  ],
+  "pause": 0.407,
+  "garde": "Dessous pour voir si vous êtes éligible.",
+  "retire_seul": "Nous accompagnons.",
+  "contexte": "... pour voir si vous êtes éligible. Nous accompagnons...",
+  "verdict": "ok"
+ },
+ "micro_cale.wav|DÉBUT|3285.700": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -1.4,
+  "ecart": 0.22,
+  "elan": [
+   3284.63,
+   3285.51
+  ],
+  "pause": 0.28,
+  "garde": "Nous accompagnons que 5 avocats pour la réunion.",
+  "retire_seul": "Nous accompagnons.",
+  "contexte": "Nous accompagnons que cinq avocats.",
+  "verdict": "ok"
+ }
+}

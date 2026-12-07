@@ -1,0 +1,4 @@
+Relecture de la voix (kit/reprises_fines.py, 2026-10-20) — 1 alerte, fausse :
+ « ne se signe pas | pas tout seul »  extrait isolé 0-3,4 : « Un dossier CEE ne se signe pas tout seul, il faut d'abord un client. » (un seul « pas »)
+La prise commence au 2e départ (le 1er « Un dossier CEE… » est suivi d'un aparté chuchoté et d'un juron : retirés).
+Fin prolongée (outils/fin_respire.py, 2026-10-20) : silence ajouté après la dernière syllabe, aucune coupe dans la parole -> relecture inchangée.

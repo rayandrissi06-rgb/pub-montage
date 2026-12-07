@@ -1,0 +1,17 @@
+c06_leads_revendus (script cee, accroche c06)
+client jordan webserve/videos/c06_leads_revendus : 23.67 s -> 22.13 s (1.53 s de blanc en moins, 6 morceaux)
+  pause de 0.55 s dans la prise S1 (micro_cale 3696.19) ramenée à 0.24 s
+  pause de 0.44 s dans la prise S1 (micro_cale 3698.67) ramenée à 0.24 s
+  pause de 0.48 s dans la prise S1 (micro_cale 3705.85) ramenée à 0.24 s
+  pause de 0.58 s dans la prise S1 (micro_cale 3708.35) ramenée à 0.24 s
+  pause de 0.62 s dans la prise S1 (micro_cale 3711.27) ramenée à 0.24 s
+  S1 (micro_cale) : 0.06 s de blanc retirées aux bords
+
+MOTS :
+0:Des@0.07 1:leads@0.20 2:CEE@0.43 3:qui@0.83 4:ne@1.07 5:décrochent@1.20 6:jamais,@1.63 7:déjà@2.23 8:revendus@2.43 9:à@3.00 10:trois@3.13 11:autres@3.37 12:entreprises,@3.63 13:arrêtés.@4.23 14:Thomas@5.23 15:a@5.47 16:mis@5.87 17:en@6.00 18:place@6.10 19:un@6.30 20:système@6.43 21:à@6.70 22:lui.@6.93 23:48@7.53 24:heures@7.73 25:pour@8.10 26:son@8.30 27:premier@8.70 28:devis@8.93 29:signé.@9.37 30:Julien,@10.23 31:lui,@10.70 32:reçoit@10.87 33:des@11.37 34:rendez-vous@11.47 35:qualifiés,@11.97 36:pas@12.53 37:des@12.90 38:contacts@13.07 39:sans@13.33 40:intérêt.@13.73 41:Sofiane@14.63 42:démarre@15.27 43:tout@15.63 44:juste@15.80 45:avec@16.03 46:nous.@16.27 47:On@16.63 48:ne@16.77 49:vous@16.87 50:vend@16.97 51:pas@17.17 52:des@17.33 53:leads,@17.47 54:on@17.83 55:remplit@18.03 56:votre@18.43 57:agenda.@18.53 58:4@19.20 59:places@19.40 60:ce@19.80 61:mois-ci,@19.93 62:cliquez@20.67 63:sur@20.87 64:en@21.00 65:savoir@21.17 66:plus.@21.30
+
+ATTENTION mots faibles (voix de l'équipe ?) : [('son', 8.82)]
+contrôle rushes : chaque morceau est au niveau de Rayan 
+
+REPRISES :
+-> client jordan webserve/videos/c06_leads_revendus/assets/voice.reprises.txt (0 signalés)

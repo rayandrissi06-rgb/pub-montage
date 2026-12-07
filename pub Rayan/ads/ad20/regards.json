@@ -1,0 +1,26 @@
+{
+ "fins": [
+  {
+   "morceau": "S6",
+   "rush_in": 85.04,
+   "src": "DJI_20261118003343_0035_D.MP4",
+   "gel": 1,
+   "t": 27.933,
+   "coupe": 27.967,
+   "dernier_mot": "d'euros.",
+   "pendant_mot": false
+  }
+ ],
+ "debuts": [
+  {
+   "morceau": "S2",
+   "rush_in": 16.54,
+   "src": "DJI_20261118003343_0035_D.MP4",
+   "gel_debut": 3,
+   "t": 6.167,
+   "premier_mot": "Je",
+   "pendant_mot": true
+  }
+ ],
+ "milieux": []
+}

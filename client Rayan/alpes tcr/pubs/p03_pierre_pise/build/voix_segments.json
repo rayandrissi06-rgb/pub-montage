@@ -1,0 +1,197 @@
+{
+ "dur": 41.908,
+ "segments": [
+  {
+   "k": 72,
+   "text": "Vous avez une maison en pierre ou en pisé et vous voulez ouvrir un mur ?",
+   "t0": 0.25,
+   "t1": 3.194,
+   "raw": [
+    161.79,
+    164.76
+   ],
+   "gain": -1.1,
+   "gap": 0.25
+  },
+  {
+   "k": 73,
+   "text": "Ne confiez pas ça à n'importe qui.",
+   "t0": 3.474,
+   "t1": 4.808,
+   "raw": [
+    165.06,
+    166.44
+   ],
+   "gain": 2.2,
+   "gap": 0.28
+  },
+  {
+   "k": 74,
+   "text": "Un mur en pierre ou en pisé ne se perce pas comme une cloison classique.",
+   "t0": 5.228,
+   "t1": 7.872,
+   "raw": [
+    166.9,
+    169.58
+   ],
+   "gain": -0.2,
+   "gap": 0.42
+  },
+  {
+   "k": 75,
+   "text": "Une mauvaise ouverture, un mauvais renfort,",
+   "t0": 8.152,
+   "t1": 10.49,
+   "raw": [
+    169.99,
+    172.37
+   ],
+   "gain": -1.1,
+   "gap": 0.28
+  },
+  {
+   "k": 79,
+   "text": "et c'est toute la structure qui peut être fragilisée.",
+   "t0": 10.63,
+   "t1": 12.581,
+   "raw": [
+    177.29,
+    179.28
+   ],
+   "gain": 1.2,
+   "gap": 0.14
+  },
+  {
+   "k": 80,
+   "text": "Chez Alpes TCR, c'est l'une des spécialités.",
+   "t0": 13.001,
+   "t1": 14.996,
+   "raw": [
+    179.69,
+    181.73
+   ],
+   "gain": 0.0,
+   "gap": 0.42
+  },
+  {
+   "k": 92,
+   "text": "L'équipe sait étudier la structure,",
+   "t0": 15.276,
+   "t1": 16.839,
+   "raw": [
+    207.96,
+    209.57
+   ],
+   "gain": -0.8,
+   "gap": 0.28
+  },
+  {
+   "k": 93,
+   "text": "poser les bons renforts, et réaliser l'ouverture proprement, avec des finitions soignées qui respectent le caractère de votre maison.",
+   "t0": 16.979,
+   "t1": 22.149,
+   "raw": [
+    209.78,
+    214.99
+   ],
+   "gain": -0.1,
+   "gap": 0.14
+  },
+  {
+   "k": 94,
+   "text": "Alpes TCR intervient autour de Grenoble, Chambéry,",
+   "t0": 22.569,
+   "t1": 25.427,
+   "raw": [
+    216.9,
+    219.8
+   ],
+   "gain": -1.4,
+   "gap": 0.42
+  },
+  {
+   "k": 95,
+   "text": "Annecy et Lyon,",
+   "t0": 25.567,
+   "t1": 26.754,
+   "raw": [
+    219.97,
+    221.2
+   ],
+   "gain": 0.3,
+   "gap": 0.14
+  },
+  {
+   "k": 98,
+   "text": "pour des extensions,",
+   "t0": 26.894,
+   "t1": 27.883,
+   "raw": [
+    227.5,
+    228.53
+   ],
+   "gain": 1.7,
+   "gap": 0.14
+  },
+  {
+   "k": 99,
+   "text": "des rénovations et des ouvertures de murs porteurs.",
+   "t0": 27.943,
+   "t1": 30.116,
+   "raw": [
+    228.57,
+    230.79
+   ],
+   "gain": 0.6,
+   "gap": 0.06
+  },
+  {
+   "k": 100,
+   "text": "L'entreprise est assurée en décennale,",
+   "t0": 30.396,
+   "t1": 32.197,
+   "raw": [
+    231.34,
+    233.19
+   ],
+   "gain": -0.0,
+   "gap": 0.28
+  },
+  {
+   "k": 104,
+   "text": "et vous êtes suivi par un interlocuteur du début à la fin.",
+   "t0": 32.337,
+   "t1": 35.114,
+   "raw": [
+    239.81,
+    242.63
+   ],
+   "gain": 2.0,
+   "gap": 0.14
+  },
+  {
+   "k": 105,
+   "text": "Vous avez un projet de rénovation ou d'extension ?",
+   "t0": 35.534,
+   "t1": 37.358,
+   "raw": [
+    243.07,
+    244.92
+   ],
+   "gain": -1.8,
+   "gap": 0.42
+  },
+  {
+   "k": 107,
+   "text": "Remplissez le formulaire ci-dessous, et vous recevez votre devis sous 48 heures.",
+   "t0": 37.638,
+   "t1": 40.802,
+   "raw": [
+    248.96,
+    252.17
+   ],
+   "gain": 1.1,
+   "gap": 0.28
+  }
+ ]
+}

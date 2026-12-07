@@ -1,0 +1,31 @@
+{
+ "nom": "M.Y Rénovation",
+ "couleurs": {
+  "nuit": "#121212",
+  "nuit2": "#242424",
+  "or": "#ffe100",
+  "orf": "#7a6600",
+  "orpale": "#fff5b8",
+  "toile": "#f4f3ef",
+  "alerte": "#e0461f"
+ },
+ "transition": "chevron",
+ "zone": "toiture · verneuil-sur-seine",
+ "logos": {
+  "coin_clair": "logo_coin_light.png",
+  "coin_sombre": "logo_mark_dark.png",
+  "grand_clair": "logo_full_light.png",
+  "grand_sombre": "logo_full_dark.png",
+  "marque_clair": "logo_mark_light.png",
+  "marque_sombre": "logo_mark_dark.png"
+ },
+ "coin": {
+  "w": 170,
+  "left": 70,
+  "top": 306
+ },
+ "grand_w": 420,
+ "fin_w": 300,
+ "fin_zdy": 395,
+ "css": "style.css"
+}

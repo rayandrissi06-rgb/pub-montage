@@ -1,0 +1,22 @@
+[
+ {
+  "t": 57.0,
+  "verdict": "faux",
+  "note": "DOUBLON « comment » : vraie tournure « comment on fonctionne et comment est-ce qu'on pourrait vous apporter des chantiers » (écoute 55,9-58,7 et 57,2-59,8)"
+ },
+ {
+  "t": 1.3,
+  "verdict": "faux",
+  "note": "MANQUANT « donc » (texte_attendu) : présent — choix forcé large +10,1 / medium +11,2 au-dessus de l'a priori, comme le témoin sûr « du coup » (+11,5)"
+ },
+ {
+  "t": 26.3,
+  "verdict": "faux",
+  "note": "MANQUANT « du coup » (« générer du coup pour Benjamin ») : présent — choix forcé +9,8 / +11,0 au-dessus de l'a priori"
+ },
+ {
+  "t": 6.7,
+  "verdict": "faux",
+  "note": "07/11, DOUBLON « très intéressant » (reprises_fines) : écoute isolée du rush 0011 33,55-35,98 = « Et il m'a dit quelque chose de très intéressant. » (une fois) ; 34,60-35,98 = « Chose de très intéressant. » ; 35,05-35,98 = « Très intéressant. » -> aucune répétition"
+ }
+]

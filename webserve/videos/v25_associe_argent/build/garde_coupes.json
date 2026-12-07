@@ -1,0 +1,133 @@
+{
+ "DJI_20261102165155_0070_D.MP4|FIN|32.793": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.8,
+  "ecart": 0.08,
+  "elan": [
+   32.84,
+   33.42
+  ],
+  "pause": 0.173,
+  "garde": "pour l'heure, alors c'est de la merde.",
+  "retire_seul": "C'est de la merde, de la merde.",
+  "contexte": "Pour l'eau, c'est de la merde.",
+  "verdict": "ok"
+ },
+ "DJI_20261102165155_0070_D.MP4|FIN|136.627": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.8,
+  "ecart": 0.1,
+  "elan": [
+   136.7,
+   137.04
+  ],
+  "pause": 0.417,
+  "garde": "dans les miens restants du Monaco.",
+  "retire_seul": "J'vois, j'vois.",
+  "contexte": "dans les miens de ce qu'on a coupé. | 2e : Non, il n'y a rien de super monaco, tu vois.",
+  "verdict": "ok"
+ },
+ "DJI_20261102165155_0070_D.MP4|DÉBUT|130.360": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.1,
+  "ecart": 0.15,
+  "elan": [
+   129.72,
+   130.24
+  ],
+  "pause": 0.2,
+  "garde": "à parler de tout et de rien.",
+  "retire_seul": "À parler, parler.",
+  "contexte": "à parler, parler, parler, parler de rien.",
+  "verdict": "ok"
+ },
+ "DJI_20261102165155_0070_D.MP4|DÉBUT|132.627": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.3,
+  "ecart": 0.08,
+  "elan": [
+   131.97,
+   132.58
+  ],
+  "pause": 0.093,
+  "garde": "tout seul ou avec des filles.",
+  "retire_seul": "Good.",
+  "contexte": "plutôt que tout seul ou avec des filles.",
+  "verdict": "coupé",
+  "cheval": "seul"
+ },
+ "DJI_20261102165155_0070_D.MP4|DÉBUT|132.593": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.6,
+  "ecart": 0.02,
+  "elan": [
+   131.97,
+   132.6
+  ],
+  "pause": 0.067,
+  "garde": "tout seul ou avec des filles.",
+  "retire_seul": "Good.",
+  "contexte": "plutôt que tout seul ou avec des filles.",
+  "verdict": "coupé",
+  "cheval": "seul"
+ },
+ "DJI_20261102165155_0070_D.MP4|FIN|46.633": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.0,
+  "ecart": 0.02,
+  "elan": [
+   46.62,
+   48.18
+  ],
+  "pause": 0.183,
+  "garde": "J'ai 21 ans et j'ai conduit...",
+  "retire_seul": "Toutes les grosses voitures.",
+  "contexte": "J'ai 21 ans et j'ai conduit toutes les grosses voitures.",
+  "verdict": "ok"
+ },
+ "DJI_20261102165155_0070_D.MP4|DÉBUT|48.433": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.8,
+  "ecart": 0.04,
+  "elan": [
+   46.86,
+   48.42
+  ],
+  "pause": 0.057,
+  "garde": "Toutes les 3 autres choses.",
+  "retire_seul": "Les petites, les grosses voitures.",
+  "contexte": "On dit toutes les roses roses roses Toutes les roses roses roses",
+  "verdict": "coupé"
+ },
+ "DJI_20261102165155_0070_D.MP4|DÉBUT|83.850": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.7,
+  "ecart": 0.06,
+  "elan": [
+   83.18,
+   83.82
+  ],
+  "pause": 0.1,
+  "garde": "Donc je sais ce que je vous dis.",
+  "retire_seul": "Donc je sais...",
+  "contexte": "Donc je sais ce que je vous dis.",
+  "verdict": "coupé",
+  "cheval": "ce"
+ }
+}

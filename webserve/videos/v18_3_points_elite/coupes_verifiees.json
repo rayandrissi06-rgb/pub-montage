@@ -1,0 +1,58 @@
+[
+ {
+  "rush": "0063",
+  "cote": "DÉBUT",
+  "t": 94.55,
+  "note": "écoute auto : « Parce que 94% du temps, tu sais exactement... » / avec le bout voisin « dans... dans... parce que 90% du temps tu sais exactement... »"
+ },
+ {
+  "rush": "0063",
+  "cote": "FIN",
+  "t": 140.5,
+  "note": "écoute auto : « Concentrez-vous sur l'output, sur le résultat. » / avec le bout voisin « sur l'autre pour le résultat »"
+ },
+ {
+  "rush": "0063",
+  "cote": "DÉBUT",
+  "t": 173.22,
+  "note": "écoute auto : « Au contraire, tout le temps, très bien sur les intérêts. » / avec le bout voisin « Au contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, contraire, »"
+ },
+ {
+  "rush": "0063",
+  "cote": "FIN",
+  "t": 218.257,
+  "note": "écoute auto : « à moins de le faire 2 heures » / avec le bout voisin « à moins de le faire 2 heures et à... »"
+ },
+ {
+  "rush": "0063",
+  "cote": "DÉBUT",
+  "t": 239.79,
+  "note": "écoute auto : « Abonne-toi à mon site, c'est une agence. » / avec le bout voisin « Abonne-toi, abonne-toi, abonne-toi, abonne-toi. C'est une agence. »"
+ },
+ {
+  "rush": "0063",
+  "cote": "DÉBUT",
+  "t": 48.77,
+  "note": "« Et je vais t'expliquer exactement les trois points » : le faux départ « Et je vais t'expliquer… » finit à 48,68 (exclu), la reprise commence à 48,86 ; écoute avec/sans : la phrase gardée est entière (04/11)"
+ },
+ {
+  "rush": "0063",
+  "cote": "FIN",
+  "t": 98.45,
+  "note": "« objectif, » : son « f » éteint à 98,40 ; le « s » du faux départ « Sauf que… » monte à 98,48 -> coupe entre les deux (spectre 4-10 kHz, 04/11)"
+ },
+ {
+  "rush": "0063",
+  "cote": "FIN",
+  "t": 213.647,
+  "note": "« sur une tâche » : « ch » éteint à 213,60 ; le « k » du faux départ « que tu trouveras… » à 213,70 -> coupe entre les deux (spectre, 04/11)"
+ },
+ {
+  "rush": "0063",
+  "cote": "FIN",
+  "t": 213.647,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "vrai silence 213,65-213,665 (-49 dB débruité, creux indiqué par fins_de_mots) ; voix en 2 fenêtres : « …20 heures sur une tâche que tu trouveras toujours un moyen » (un seul « que ») ; texte logique"
+ }
+]

@@ -1,0 +1,3 @@
+Relecture de la voix (kit/reprises_fines.py, 2026-10-20) : 0 alerte.
+Morceaux vérifiés à l'écoute isolée (bords avant / après) ; phrase « Nous générons les prospects… votre agenda » = 1re prise (la 2e s'arrête sur « votre… », la 3e finit sur un raté et un juron marmonné).
+Fin prolongée (outils/fin_respire.py, 2026-10-20) : silence ajouté après la dernière syllabe, aucune coupe dans la parole -> relecture inchangée.

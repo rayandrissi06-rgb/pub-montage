@@ -1,0 +1,8 @@
+dérush : « Et nous… / nous nous engageons » -> « Et nous » retiré (trois « nous » de suite) ; reprises_fines sur la voix finale : 0 signalé
+sous-titres : « Et étape » -> « Étape » (word_fixes.json), « Avocats indépendants » -> « Avocat indépendant »
+passe coupes : ressauts 7,07 et 22,27 recollés ; 8 bornes rendues ; écoute auto 6 coupes bonnes
+reprises (voix finale) : « une fois que vous avez fait ceci… » = phrase inventée par Whisper sur un bout ; texte complet : rien en plus hors le « et » (faux, vérifié)
+
+2026-11-05 : nouvelle chaîne de voix (agence avocats/voix_chaine.txt), montage inchangé ; reprises_fines relancé : 0 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json).
+
+2026-11-14 : voix v3 (videos/s09_comment_ca_marche/voix_chaine.txt : compresseur doux et continu calé sur la voix isolée de la réf), montage inchangé ; reprises_fines relancé : 0 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json) ; masquage par la musique : aucun.

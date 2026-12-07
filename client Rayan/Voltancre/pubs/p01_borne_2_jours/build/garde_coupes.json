@@ -1,0 +1,82 @@
+{
+ "voltancre_voix.m4a|FIN|77.940": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.3,
+  "ecart": 0.05,
+  "elan": [
+   77.96,
+   79.52
+  ],
+  "pause": 0.36,
+  "garde": "Vous avez un véhicule électrique ?",
+  "retire_seul": "Cliquez sur en savoir plus et reçoivez nos vidéos.",
+  "contexte": "Vous avez un véhicule électrique ? Cliquez sur En savoir plus et recevez votre...",
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|FIN|93.980": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.0,
+  "ecart": 0.06,
+  "elan": [
+   94.01,
+   95.5
+  ],
+  "pause": 0.32,
+  "garde": "Et quand le tableau n'est pas aux normes,",
+  "retire_seul": "C'est le surcoût qui arrive.",
+  "contexte": "Et quand le tableau n'est pas aux normes, c'est le surcoût qui arrive.",
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|FIN|162.130": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.0,
+  "ecart": 0.04,
+  "elan": [
+   162.14,
+   162.72
+  ],
+  "pause": 0.62,
+  "garde": "J'ai installé une banque chez eux.",
+  "retire_seul": "Tchic !",
+  "contexte": "J'ai installé une banque chez eux. Cliquez sur « Passez ». | 2e : Pour installer une banque chez eux, cliquez sur « En savoir plus ».",
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|DÉBUT|162.700": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.2,
+  "ecart": 0.26,
+  "elan": [
+   162.11,
+   162.47
+  ],
+  "pause": 0.4,
+  "garde": "Cliquez sur en savoir plus, déclin.",
+  "retire_seul": "Tic",
+  "contexte": "cliquez sur en savoir plus | 2e : Vous pouvez installer une banque chez eux. Cliquez sur En savoir plus.",
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|FIN|174.050": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.9,
+  "ecart": 0.06,
+  "elan": [
+   174.08,
+   175.64
+  ],
+  "pause": 0.74,
+  "garde": "C'est ça.",
+  "retire_seul": "Ok, script 2.",
+  "contexte": "Les heures. Ok. Script 2. | pause de 0.74 s",
+  "verdict": "ok"
+ }
+}

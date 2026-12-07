@@ -1,0 +1,287 @@
+[
+ {
+  "morceau": "S1",
+  "t0": 0.0,
+  "t1": 9.07,
+  "rush": "0033",
+  "rush_in": 44.21,
+  "part": 0.03,
+  "plus_longue": 0.3,
+  "t_plus_longue": 4.4,
+  "instants": [
+   "4.4",
+   "4.5",
+   "4.6"
+  ],
+  "texte": "Si tu es dans le BTP, ça te concerne. Moi c'est Rayan je dirige l'agence Signé et après ce samedi, beaucoup de gens de mon secteur ne m'adresseront même plus la parole."
+ },
+ {
+  "morceau": "S2",
+  "t0": 9.07,
+  "t1": 12.2,
+  "rush": "0033",
+  "rush_in": 67.95,
+  "part": 0.0,
+  "plus_longue": 0.0,
+  "t_plus_longue": null,
+  "instants": [],
+  "texte": "Je vais te dire ce que personne dans mon métier ne veut que tu saches."
+ },
+ {
+  "morceau": "S3",
+  "t0": 12.2,
+  "t1": 18.4,
+  "rush": "0033",
+  "rush_in": 90.67,
+  "part": 0.02,
+  "plus_longue": 0.1,
+  "t_plus_longue": 14.6,
+  "instants": [
+   "14.6"
+  ],
+  "texte": "Aujourd'hui, un artisan, un patron de boîte de construction ou de rénovation reçoit des appels toutes les semaines."
+ },
+ {
+  "morceau": "S4",
+  "t0": 18.4,
+  "t1": 20.97,
+  "rush": "0033",
+  "rush_in": 100.85,
+  "part": 0.15,
+  "plus_longue": 0.3,
+  "t_plus_longue": 19.6,
+  "instants": [
+   "18.6",
+   "19.6",
+   "19.7",
+   "19.8"
+  ],
+  "texte": "On vous garantit des chantiers, on vous envoie des leads."
+ },
+ {
+  "morceau": "S5",
+  "t0": 20.97,
+  "t1": 22.93,
+  "rush": "0033",
+  "rush_in": 113.6,
+  "part": 0.05,
+  "plus_longue": 0.1,
+  "t_plus_longue": 22.2,
+  "instants": [
+   "22.2"
+  ],
+  "texte": "Et qu'est-ce qui se passe ? Tu paies."
+ },
+ {
+  "morceau": "S7",
+  "t0": 28.77,
+  "t1": 32.27,
+  "rush": "0033",
+  "rush_in": 150.99,
+  "part": 0.06,
+  "plus_longue": 0.1,
+  "t_plus_longue": 28.9,
+  "instants": [
+   "28.9",
+   "30.2"
+  ],
+  "texte": "Et pendant ce temps, ces agences gardent leur méthode secrète."
+ },
+ {
+  "morceau": "S8",
+  "t0": 32.27,
+  "t1": 35.33,
+  "rush": "0033",
+  "rush_in": 156.9,
+  "part": 0.03,
+  "plus_longue": 0.1,
+  "t_plus_longue": 32.8,
+  "instants": [
+   "32.8"
+  ],
+  "texte": "Parce que si tu la comprenais, tu n'aurais plus besoin d'elles."
+ },
+ {
+  "morceau": "S9",
+  "t0": 35.33,
+  "t1": 38.63,
+  "rush": "0033",
+  "rush_in": 198.92,
+  "part": 0.15,
+  "plus_longue": 0.3,
+  "t_plus_longue": 38.3,
+  "instants": [
+   "35.8",
+   "36.0",
+   "38.3",
+   "38.4",
+   "38.5"
+  ],
+  "texte": "Samedi à 18h, je fais l'inverse, j'ouvre tout."
+ },
+ {
+  "morceau": "S10",
+  "t0": 38.63,
+  "t1": 45.07,
+  "rush": "0033",
+  "rush_in": 235.12,
+  "part": 0.02,
+  "plus_longue": 0.1,
+  "t_plus_longue": 42.2,
+  "instants": [
+   "42.2"
+  ],
+  "texte": "Le système complet que je vends à partir de 3 000 euros à mes clients et qui génère en moyenne 3 chantiers signés par mois."
+ },
+ {
+  "morceau": "S12",
+  "t0": 52.07,
+  "t1": 54.93,
+  "rush": "0033",
+  "rush_in": 333.13,
+  "part": 0.0,
+  "plus_longue": 0.0,
+  "t_plus_longue": null,
+  "instants": [],
+  "texte": "Étape par étape, en direct, sans rien cacher."
+ },
+ {
+  "morceau": "S13",
+  "t0": 54.93,
+  "t1": 62.5,
+  "rush": "0033",
+  "rush_in": 350.52,
+  "part": 0.06,
+  "plus_longue": 0.1,
+  "t_plus_longue": 56.0,
+  "instants": [
+   "56.0"
+  ],
+  "texte": "Et je ne te demande pas de me croire sur parole. Des chefs d'entreprise du BTP qui ont ce système et qui l'utilisent seront présents pendant le live."
+ },
+ {
+  "morceau": "S15",
+  "t0": 67.83,
+  "t1": 72.5,
+  "rush": "0033",
+  "rush_in": 397.41,
+  "part": 0.13,
+  "plus_longue": 0.5,
+  "t_plus_longue": 70.8,
+  "instants": [
+   "70.8",
+   "70.9",
+   "71.0",
+   "71.1",
+   "71.2",
+   "71.6"
+  ],
+  "texte": "Et je sais exactement ce que cela va me coûter. Des agences vont m'en vouloir."
+ },
+ {
+  "morceau": "S16",
+  "t0": 72.5,
+  "t1": 75.87,
+  "rush": "0033",
+  "rush_in": 405.37,
+  "part": 0.12,
+  "plus_longue": 0.2,
+  "t_plus_longue": 75.7,
+  "instants": [
+   "72.5",
+   "73.1",
+   "75.7",
+   "75.8"
+  ],
+  "texte": "On va me dire que je casse le marché et puis c'est vrai, je le casse."
+ },
+ {
+  "morceau": "S17",
+  "t0": 75.87,
+  "t1": 80.77,
+  "rush": "0033",
+  "rush_in": 413.31,
+  "part": 0.06,
+  "plus_longue": 0.1,
+  "t_plus_longue": 76.2,
+  "instants": [
+   "76.2",
+   "76.9",
+   "80.0"
+  ],
+  "texte": "Parce qu'un marché qui repose sur l'ignorance de ses clients mérite d'être cassé."
+ },
+ {
+  "morceau": "S18",
+  "t0": 80.77,
+  "t1": 85.3,
+  "rush": "0033",
+  "rush_in": 442.15,
+  "part": 0.24,
+  "plus_longue": 0.9,
+  "t_plus_longue": 84.4,
+  "instants": [
+   "81.4",
+   "81.5",
+   "84.4",
+   "84.5",
+   "84.6",
+   "84.7",
+   "84.8",
+   "84.9",
+   "85.0",
+   "85.1",
+   "85.2"
+  ],
+  "texte": "Et écoute bien, c'est gratuit parce que c'est la première fois et ça ne se reproduira pas."
+ },
+ {
+  "morceau": "S19",
+  "t0": 85.3,
+  "t1": 87.4,
+  "rush": "0033",
+  "rush_in": 450.78,
+  "part": 0.05,
+  "plus_longue": 0.1,
+  "t_plus_longue": 85.5,
+  "instants": [
+   "85.5"
+  ],
+  "texte": "Une seule session, pas de deuxième chance."
+ },
+ {
+  "morceau": "S20",
+  "t0": 87.4,
+  "t1": 91.1,
+  "rush": "0033",
+  "rush_in": 455.63,
+  "part": 0.0,
+  "plus_longue": 0.0,
+  "t_plus_longue": null,
+  "instants": [],
+  "texte": "Je prends 10 entreprises du BTP, pas une de plus."
+ },
+ {
+  "morceau": "S23",
+  "t0": 94.07,
+  "t1": 99.93,
+  "rush": "0033",
+  "rush_in": 477.36,
+  "part": 0.31,
+  "plus_longue": 1.0,
+  "t_plus_longue": 97.8,
+  "instants": [
+   "97.8",
+   "97.9",
+   "98.0",
+   "98.1",
+   "98.2",
+   "98.3",
+   "98.4",
+   "98.5",
+   "98.6",
+   "98.7"
+  ],
+  "texte": "Je valide les profils ce week-end, si tu lis ça, il reste peut-être encore une place."
+ }
+]

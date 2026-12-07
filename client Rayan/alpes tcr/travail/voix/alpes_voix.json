@@ -1,0 +1,866 @@
+[
+{
+"a": 0.22,
+"b": 3.3,
+"t": "Vous avez peur de verser un acompte et de ne plus jamais revoir votre artisan ?",
+"peak": -6.8
+},
+{
+"a": 4.46,
+"b": 4.57,
+"t": "Merci.",
+"peak": -23.4
+},
+{
+"a": 5.15,
+"b": 8.22,
+"t": "Vous avez peur de verser un incompte et de ne plus jamais revoir votre artisan ?",
+"peak": -5.9
+},
+{
+"a": 8.46,
+"b": 8.56,
+"t": "Merci.",
+"peak": -32.5
+},
+{
+"a": 8.75,
+"b": 11.49,
+"t": "C'est la crainte numéro 1 de tous ceux qui lancent des travaux.",
+"peak": -12.1
+},
+{
+"a": 12.14,
+"b": 14.5,
+"t": "C'est la crainte numéro 1 de tous ceux qui lancent des travaux.",
+"peak": -9.6
+},
+{
+"a": 15.07,
+"b": 15.72,
+"t": "Vous signez ?",
+"peak": -9.6
+},
+{
+"a": 16.01,
+"b": 17.81,
+"t": "Vous payez et ensuite plus de nouvelles.",
+"peak": -8.7
+},
+{
+"a": 18.43,
+"b": 18.94,
+"t": "Ou pire.",
+"peak": -7.2
+},
+{
+"a": 19.22,
+"b": 20.09,
+"t": "Le chantier commence.",
+"peak": -9.0
+},
+{
+"a": 20.34,
+"b": 22.16,
+"t": "Mal et s'arrête au bout de deux semaines.",
+"peak": -10.7
+},
+{
+"a": 22.89,
+"b": 24.63,
+"t": "Alpe TCR construit et rénove",
+"peak": -5.9
+},
+{
+"a": 25.36,
+"b": 26.18,
+"t": "smelling",
+"peak": -7.2
+},
+{
+"a": 27.93,
+"b": 28.95,
+"t": "Alpteser",
+"peak": -7.0
+},
+{
+"a": 30.17,
+"b": 31.03,
+"t": "Alpthésère",
+"peak": -7.3
+},
+{
+"a": 33.35,
+"b": 35.7,
+"t": "Alpe TCR, construit et rénové autour de Grenoble.",
+"peak": -6.4
+},
+{
+"a": 35.91,
+"b": 36.53,
+"t": "Chambéry",
+"peak": -8.3
+},
+{
+"a": 36.81,
+"b": 37.33,
+"t": "Annecy",
+"peak": -11.2
+},
+{
+"a": 37.65,
+"b": 38.04,
+"t": "Et Lyon.",
+"peak": -9.5
+},
+{
+"a": 38.67,
+"b": 39.61,
+"t": "Construction neuve.",
+"peak": -8.1
+},
+{
+"a": 40.05,
+"b": 40.64,
+"t": "Extension",
+"peak": -12.1
+},
+{
+"a": 41.33,
+"b": 41.98,
+"t": "Terrassement",
+"peak": -9.9
+},
+{
+"a": 42.64,
+"b": 43.21,
+"t": "Façade",
+"peak": -10.0
+},
+{
+"a": 43.71,
+"b": 44.12,
+"t": "Et piscine.",
+"peak": -16.3
+},
+{
+"a": 45.63,
+"b": 46.13,
+"t": "Et piscine.",
+"peak": -13.5
+},
+{
+"a": 47.21,
+"b": 48.29,
+"t": "Chez Alp TCR",
+"peak": -6.8
+},
+{
+"a": 48.72,
+"b": 49.61,
+"t": "Ça se passe simplement.",
+"peak": -12.7
+},
+{
+"a": 50.9,
+"b": 51.8,
+"t": "Ça se passe simplement.",
+"peak": -12.7
+},
+{
+"a": 52.62,
+"b": 55.37,
+"t": "Un devis clair, détaillé, où vous savez ce que vous payez.",
+"peak": -6.2
+},
+{
+"a": 56.68,
+"b": 59.47,
+"t": "Un devis clair, détaillé, où vous savez ce que vous payez.",
+"peak": -7.7
+},
+{
+"a": 60.15,
+"b": 61.19,
+"t": "Une assurance décennale.",
+"peak": -10.1
+},
+{
+"a": 61.51,
+"b": 63.64,
+"t": "Un interlocuteur unique qui répond quand vous l'appelez.",
+"peak": -10.0
+},
+{
+"a": 64.33,
+"b": 66.83,
+"t": "Et un chantier mené dans les délais, dans le respect des DTU.",
+"peak": -7.8
+},
+{
+"a": 67.85,
+"b": 69.55,
+"t": "On ne vous demande pas de faire confiance les yeux fermés.",
+"peak": -7.4
+},
+{
+"a": 70.06,
+"b": 71.9,
+"t": "On vous montre comment on travaille avant.",
+"peak": -9.1
+},
+{
+"a": 73.17,
+"b": 75.13,
+"t": "On vous montre comment on travaille avant que vous vous engagez.",
+"peak": -8.1
+},
+{
+"a": 76.15,
+"b": 78.45,
+"t": "On vous montre comment on travaille avant que vous vous engagiez.",
+"peak": -9.5
+},
+{
+"a": 79.6,
+"b": 81.27,
+"t": "Remplissez le formulaire juste en dessous.",
+"peak": -11.1
+},
+{
+"a": 81.74,
+"b": 82.49,
+"t": "Responsable vaut.",
+"peak": -10.7
+},
+{
+"a": 83.23,
+"b": 86.61,
+"t": "Un responsable vous rappelle personnellement et vous recevez votre devise sous 48 heures.",
+"peak": -9.8
+},
+{
+"a": 89.04,
+"b": 90.14,
+"t": "Ok, script 2 maintenant.",
+"peak": -12.2
+},
+{
+"a": 91.25,
+"b": 91.37,
+"t": "Merci.",
+"peak": -25.1
+},
+{
+"a": 91.72,
+"b": 93.75,
+"t": "Un devis trop flou ou trop cher sans exécution.",
+"peak": -7.9
+},
+{
+"a": 94.95,
+"b": 95.1,
+"t": "1.",
+"peak": -19.7
+},
+{
+"a": 96.64,
+"b": 98.99,
+"t": "Un devis trop flou ou trop cher sans explication ?",
+"peak": -6.9
+},
+{
+"a": 99.38,
+"b": 101.0,
+"t": "Voilà pourquoi tant de projets tournent mal.",
+"peak": -7.9
+},
+{
+"a": 101.58,
+"b": 103.12,
+"t": "Vous recevez un document de trois lignes.",
+"peak": -8.3
+},
+{
+"a": 103.32,
+"b": 105.97,
+"t": "Un prix global et aucune idée de ce qui est vrai.",
+"peak": -5.4
+},
+{
+"a": 106.39,
+"b": 108.36,
+"t": "Et aucune idée de ce qui est vraiment compris.",
+"peak": -6.9
+},
+{
+"a": 108.9,
+"b": 110.55,
+"t": "Et au moment des travaux, les suppléments arrivent.",
+"peak": -8.6
+},
+{
+"a": 111.28,
+"b": 112.28,
+"t": "Chez Alp TCR,",
+"peak": -8.8
+},
+{
+"a": 112.54,
+"b": 113.21,
+"t": "On fait l'un verse.",
+"peak": -14.7
+},
+{
+"a": 113.6,
+"b": 114.92,
+"t": "On étudie votre projet.",
+"peak": -10.2
+},
+{
+"a": 115.11,
+"b": 115.85,
+"t": "On se déplace.",
+"peak": -10.9
+},
+{
+"a": 116.18,
+"b": 117.56,
+"t": "On vous explique chaque poste.",
+"peak": -7.3
+},
+{
+"a": 117.93,
+"b": 120.11,
+"t": "Et on vous remet un devis transparent sous 48 heures.",
+"peak": -12.3
+},
+{
+"a": 121.01,
+"b": 123.52,
+"t": "Construction neuve, agrandissement, terrasse.",
+"peak": -8.2
+},
+{
+"a": 123.88,
+"b": 124.45,
+"t": "Piscine",
+"peak": -13.5
+},
+{
+"a": 124.72,
+"b": 125.23,
+"t": "Façade",
+"peak": -11.0
+},
+{
+"a": 125.57,
+"b": 128.29,
+"t": "Quel que soit le projet, vous savez où va chaque euro avant de signer.",
+"peak": -7.7
+},
+{
+"a": 129.83,
+"b": 131.85,
+"t": "Alpe TCR travaille dans le respect des détails.",
+"peak": -8.5
+},
+{
+"a": 132.36,
+"b": 135.89,
+"t": "Avec des matériaux de qualité et un chantier propre du début à la fin.",
+"peak": -6.4
+},
+{
+"a": 136.8,
+"b": 137.53,
+"t": "Que votre projet...",
+"peak": -11.5
+},
+{
+"a": 137.86,
+"b": 140.47,
+"t": "Que votre projet soit modeste ou plus confortable.",
+"peak": -6.8
+},
+{
+"a": 140.72,
+"b": 141.75,
+"t": "Vous avez le même sérieux.",
+"peak": -10.5
+},
+{
+"a": 142.22,
+"b": 142.92,
+"t": "La même écoute.",
+"peak": -9.6
+},
+{
+"a": 143.13,
+"b": 144.16,
+"t": "Et la même exigence.",
+"peak": -10.4
+},
+{
+"a": 144.77,
+"b": 147.71,
+"t": "Décrivez votre projet dans le formulaire ci-dessous, vous recevrez un devis.",
+"peak": -8.7
+},
+{
+"a": 148.8,
+"b": 151.16,
+"t": "Vous recevrez un chiffrage clair, sans surprise.",
+"peak": -10.5
+},
+{
+"a": 152.65,
+"b": 153.96,
+"t": "Maintenant le script 3.",
+"peak": -9.8
+},
+{
+"a": 155.92,
+"b": 157.88,
+"t": "Vous avez une maison en pierre ou en pisée ?",
+"peak": -7.2
+},
+{
+"a": 158.82,
+"b": 161.32,
+"t": "Vous avez une maison en pierre ou en pisé et vous voulez où ?",
+"peak": -7.8
+},
+{
+"a": 161.84,
+"b": 164.76,
+"t": "Vous avez une maison en pierre ou en pisée et vous voulez ouvrir un mur ?",
+"peak": -9.0
+},
+{
+"a": 165.11,
+"b": 166.38,
+"t": "Ne confiez pas ça à n'importe qui.",
+"peak": -12.6
+},
+{
+"a": 166.95,
+"b": 169.4,
+"t": "Un mur en pierre ou en pisé ne se perce pas comme une cloison classique.",
+"peak": -8.4
+},
+{
+"a": 170.03,
+"b": 172.13,
+"t": "Une mauvaise ouverture, un mauvais renfort ?",
+"peak": -7.5
+},
+{
+"a": 172.44,
+"b": 174.3,
+"t": "Et c'est toute la structure qui peut être fragile.",
+"peak": -10.1
+},
+{
+"a": 174.77,
+"b": 174.97,
+"t": "Et c'est tout.",
+"peak": -15.1
+},
+{
+"a": 175.15,
+"b": 176.45,
+"t": "Toute la structure qui peut être fagée.",
+"peak": -10.1
+},
+{
+"a": 177.34,
+"b": 179.22,
+"t": "Et c'est toute la structure qui peut être fragilisée.",
+"peak": -8.7
+},
+{
+"a": 179.79,
+"b": 181.67,
+"t": "Chez Alpe TCR, c'est l'une des spécialités.",
+"peak": -7.5
+},
+{
+"a": 182.15,
+"b": 182.5,
+"t": "Les quips.",
+"peak": -12.2
+},
+{
+"a": 183.48,
+"b": 185.14,
+"t": "L'équipe sait étudier la structure.",
+"peak": -5.9
+},
+{
+"a": 186.17,
+"b": 186.94,
+"t": "L'équipe s'est éclatée.",
+"peak": -10.9
+},
+{
+"a": 189.03,
+"b": 190.64,
+"t": "L'équipe sait étudier la structure.",
+"peak": -6.5
+},
+{
+"a": 190.86,
+"b": 193.05,
+"t": "Posez les bons renforts et réalisez l'ouverture.",
+"peak": -7.7
+},
+{
+"a": 194.53,
+"b": 196.14,
+"t": "L'équipe sait étudier la structure.",
+"peak": -7.5
+},
+{
+"a": 196.48,
+"b": 197.38,
+"t": "Posez les bras au fort.",
+"peak": -7.5
+},
+{
+"a": 197.76,
+"b": 197.84,
+"t": "Merci.",
+"peak": -26.6
+},
+{
+"a": 198.52,
+"b": 200.06,
+"t": "L'équipe sait étudier la structure.",
+"peak": -7.1
+},
+{
+"a": 200.42,
+"b": 205.56,
+"t": "Posez les bons renforts et réalisez l'ouverture proprement, avec des finitions soignées qui respectent le caractère de votre maison.",
+"peak": -7.4
+},
+{
+"a": 206.9,
+"b": 207.61,
+"t": "L'équipe s'est étudiée.",
+"peak": -11.8
+},
+{
+"a": 208.01,
+"b": 209.57,
+"t": "L'équipe sait étudier la structure.",
+"peak": -7.8
+},
+{
+"a": 209.83,
+"b": 214.94,
+"t": "Posez les bons renforts et réalisez l'ouverture proprement avec des finitions soignées qui respectent le caractère de votre maison.",
+"peak": -8.3
+},
+{
+"a": 216.96,
+"b": 219.8,
+"t": "Alpe TCR intervient autour de Grenoble, Chambéry...",
+"peak": -7.8
+},
+{
+"a": 220.03,
+"b": 223.0,
+"t": "Annecy et Lyon, pour des extensions, des rénovations.",
+"peak": -8.6
+},
+{
+"a": 224.13,
+"b": 225.82,
+"t": "Pour des extensions, des rénovations.",
+"peak": -9.3
+},
+{
+"a": 226.08,
+"b": 226.6,
+"t": "Et des ouvrières.",
+"peak": -11.5
+},
+{
+"a": 227.54,
+"b": 228.43,
+"t": "Pour des extensions,",
+"peak": -11.5
+},
+{
+"a": 228.61,
+"b": 230.71,
+"t": "Des rénovations et des ouvertures de murs porteurs.",
+"peak": -8.8
+},
+{
+"a": 231.38,
+"b": 233.11,
+"t": "L'entreprise est assurée en décennale.",
+"peak": -9.7
+},
+{
+"a": 233.64,
+"b": 234.76,
+"t": "Et vous êtes suivi par un",
+"peak": -11.5
+},
+{
+"a": 235.59,
+"b": 237.62,
+"t": "Et vous êtes suivi par un interlocuteur du Téléphone.",
+"peak": -9.9
+},
+{
+"a": 238.1,
+"b": 239.15,
+"t": "Et vous êtes suivi par un autre.",
+"peak": -14.4
+},
+{
+"a": 239.86,
+"b": 242.58,
+"t": "Vous êtes suivi par un interlocuteur du début à la fin.",
+"peak": -10.2
+},
+{
+"a": 243.15,
+"b": 244.92,
+"t": "Vous avez un projet de rénovation ou d'extension ?",
+"peak": -7.4
+},
+{
+"a": 245.3,
+"b": 247.87,
+"t": "Remplissez le formulaire ci-dessous et vous recevez votre...",
+"peak": -10.0
+},
+{
+"a": 249.02,
+"b": 252.04,
+"t": "Remplissez le formulaire ci-dessous et vous recevrez votre devis sous 48 heures.",
+"peak": -10.0
+},
+{
+"a": 254.11,
+"b": 255.2,
+"t": "Ok, le script 4 maintenant.",
+"peak": -9.8
+},
+{
+"a": 256.54,
+"b": 257.84,
+"t": "Construire sa maison ou sa piste.",
+"peak": -11.6
+},
+{
+"a": 258.37,
+"b": 258.86,
+"t": "Conspir.",
+"peak": -11.9
+},
+{
+"a": 259.81,
+"b": 259.92,
+"t": "Merci.",
+"peak": -20.4
+},
+{
+"a": 261.46,
+"b": 263.66,
+"t": "Construire sa maison ou sa piscine, c'est le projet d'une vie.",
+"peak": -8.4
+},
+{
+"a": 264.01,
+"b": 264.45,
+"t": "Et c'était ceci.",
+"peak": -12.7
+},
+{
+"a": 265.79,
+"b": 266.94,
+"t": "Et c'est aussi celui qui fait...",
+"peak": -10.7
+},
+{
+"a": 267.84,
+"b": 269.22,
+"t": "Et c'est aussi celui qui fait le plus peur.",
+"peak": -10.8
+},
+{
+"a": 269.87,
+"b": 270.61,
+"t": "Peur des retards",
+"peak": -9.5
+},
+{
+"a": 271.75,
+"b": 273.05,
+"t": "Peur des retards qui s'accumulent.",
+"peak": -8.7
+},
+{
+"a": 273.29,
+"b": 274.43,
+"t": "Lors d'un travail bâclé,",
+"peak": -6.9
+},
+{
+"a": 274.71,
+"b": 277.92,
+"t": "Peur de découvrir le problème trop tard, quand il est impossible de revenir en arrière.",
+"peak": -8.5
+},
+{
+"a": 278.79,
+"b": 280.35,
+"t": "Chez Alp TCR, on s'occupe de tout.",
+"peak": -8.7
+},
+{
+"a": 280.83,
+"b": 282.19,
+"t": "Du terrassement jusqu'aux finitions.",
+"peak": -8.5
+},
+{
+"a": 282.53,
+"b": 284.15,
+"t": "Construction d'oeuvres, extension.",
+"peak": -8.1
+},
+{
+"a": 284.46,
+"b": 284.96,
+"t": "Terrasse",
+"peak": -7.0
+},
+{
+"a": 285.49,
+"b": 286.08,
+"t": "Façade",
+"peak": -8.5
+},
+{
+"a": 286.33,
+"b": 286.88,
+"t": "Piscine",
+"peak": -12.1
+},
+{
+"a": 287.52,
+"b": 289.94,
+"t": "Un seul interlocuteur pour l'ensemble de votre projet.",
+"peak": -6.9
+},
+{
+"a": 290.57,
+"b": 291.17,
+"t": "Ce qui compte ?",
+"peak": -11.2
+},
+{
+"a": 291.54,
+"b": 292.01,
+"t": "Dans ces temps.",
+"peak": -12.1
+},
+{
+"a": 292.64,
+"b": 293.84,
+"t": "Ce qui compte dans cet angle.",
+"peak": -10.6
+},
+{
+"a": 294.39,
+"b": 295.31,
+"t": "Respectez les délais.",
+"peak": -6.7
+},
+{
+"a": 296.64,
+"b": 297.86,
+"t": "Ce qui compte dans cet ordre.",
+"peak": -12.4
+},
+{
+"a": 298.4,
+"b": 300.46,
+"t": "Respectez les délais, maîtrisez la technique.",
+"peak": -6.2
+},
+{
+"a": 300.77,
+"b": 302.08,
+"t": "Soignez le design et les...",
+"peak": -7.8
+},
+{
+"a": 302.67,
+"b": 304.21,
+"t": "Soignez le design et les finitions.",
+"peak": -7.4
+},
+{
+"a": 304.61,
+"b": 306.92,
+"t": "Choisir des matériaux de qualité et respecter.",
+"peak": -8.8
+},
+{
+"a": 307.75,
+"b": 309.53,
+"t": "Et restez disponible après la livraison.",
+"peak": -10.2
+},
+{
+"a": 310.2,
+"b": 312.05,
+"t": "Alp TCR est assuré en décennal.",
+"peak": -7.3
+},
+{
+"a": 312.47,
+"b": 313.58,
+"t": "Respecter les DTU.",
+"peak": -7.7
+},
+{
+"a": 315.94,
+"b": 316.51,
+"t": "Alptes...",
+"peak": -7.6
+},
+{
+"a": 317.37,
+"b": 319.1,
+"t": "App TCR est assurée en décennale.",
+"peak": -7.9
+},
+{
+"a": 319.41,
+"b": 321.54,
+"t": "Respecte les DTU et laisse un chantier propre.",
+"peak": -8.1
+},
+{
+"a": 322.03,
+"b": 323.57,
+"t": "Vous avez un terrain ou un projet en tête ?",
+"peak": -7.5
+},
+{
+"a": 323.78,
+"b": 328.75,
+"t": "Remplissez le formulaire en dessous, un responsable vous rappelle personnellement et vous recevez votre devise sous 48 heures.",
+"peak": -9.0
+}
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "reprises_fines : 7 morceaux",
+  "note": "OK : inventions (« zéphalite », « l'humilité », « avancez ») ; aucune moitié ne redonne le début de l'autre",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/jf_voix_scripts_2-4.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt, BT services/outils/ecoute_alertes.py)"
+ },
+ {
+  "t": 12.6,
+  "verdict": "OK",
+  "cas": "« et un jour, / vous vous retrouvez avec une réfection complète à financer » (réenregistrée le 06/11 soir : m118 + m119)",
+  "note": "Whisper écrit « réflexion » partout, y compris sur le témoin « une réfection de toiture » (script 2) une fois isolé : test non discriminant. Choix forcé (log-probabilité « réfection » − « réflexion », moins l'a priori mesuré sans voix) : témoin réfection +8,1 (large-v3) / +2,6 (medium) ; nouvelle prise 2 +7,6 / +2,4 (comme le témoin) ; ancienne prise 1 +0,4 / −4,7 (réflexion) -> réfection. Pause de 0,21 s après « et un jour » = celle de la prise."
+ },
+ {
+  "t": 39.09,
+  "verdict": "OK",
+  "cas": "fins_avalees « besoin. » AVALÉ? (-5,57 ancienne voix / -5,58 sans réverb)",
+  "valide_par": "claude_preuves",
+  "note": "biais du test : la prise montée m111 fait MIEUX que sa sœur m110 (large -2,2 contre -4,3 ; medium +2,4 contre -2,3)",
+  "preuve": "choix forcé 17/11 (a priori bruit +19,72 / +19,04) ; profil voix montée : « z » 39,25-39,29 (3-8 kHz +18/+26), « -oin » voisé 39,31-39,41 à -19/-27 dB puis extinction naturelle -46 dB à 39,49 avant le silence"
+ }
+]

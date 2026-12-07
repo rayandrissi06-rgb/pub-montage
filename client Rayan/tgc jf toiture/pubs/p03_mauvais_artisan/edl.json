@@ -1,0 +1,355 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "frames": 1251
+  }
+ ],
+ "shots": [
+  {
+   "f": [
+    0,
+    33
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/stock_jf/mixkit_4714.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.66,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.66,
+    0.45,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    33,
+    113
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/stock_jf/mixkit_1587.mp4",
+   "look": "stock",
+   "in": 4.0,
+   "c0": [
+    0.3,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.36,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    113,
+    178
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/stock_jf/mixkit_4504.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.6,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.6,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    178,
+    201
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/stock_jf/mixkit_28901.mp4",
+   "look": "stock",
+   "in": 2.0,
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    201,
+    242
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/stock_jf/mixkit_2459.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.45,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    242,
+    271
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/stock_jf/mixkit_39790.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.32,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.37,
+    0.45,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    271,
+    339
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/stock_jf/mixkit_4701.mp4",
+   "look": "stock",
+   "in": 6.5,
+   "c0": [
+    0.73,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.75,
+    0.45,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    339,
+    421
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/asset/bruno/IMG_20250801_144437 (1).jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    421,
+    480
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/stock_jf/mixkit_4523.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.52,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.52,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    480,
+    572
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    572,
+    617
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/asset/bruno/IMG_01021.jpg",
+   "look": "photo",
+   "c0": [
+    0.55,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.57,
+    0.4,
+    1.2
+   ]
+  },
+  {
+   "f": [
+    617,
+    700
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/stock_jf/mixkit_241.mp4",
+   "look": "stock",
+   "in": 2.0,
+   "c0": [
+    0.38,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.38,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    700,
+    796
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/asset/bruno/20250722_152303.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    796,
+    864
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/asset/bruno/20250801_141232.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    864,
+    944
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/stock_jf/mixkit_1442.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.55,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.55,
+    0.45,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    944,
+    1018
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/stock_jf/mixkit_4517.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.42,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.42,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    1018,
+    1043
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/asset/bruno/20231023_092855.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    1043,
+    1100
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/asset/bruno/20231103_140502.jpg",
+   "look": "photo",
+   "xf": 8,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    1100,
+    1169
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc jf toiture/asset/bruno/20250624_122155.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    1169,
+    1251
+   ],
+   "src": "blank"
+  }
+ ]
+}

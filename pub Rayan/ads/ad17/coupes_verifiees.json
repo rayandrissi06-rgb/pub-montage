@@ -1,0 +1,26 @@
+[
+ {
+  "rush": "0012",
+  "cote": "DÉBUT",
+  "t": 88.56,
+  "note": "écoute isolée 06/11 : 87,50-88,62 = rien (silences -32/-36 dB) ; 88,20-90,20 et 88,58-90,20 commencent tous deux par un seul « Accompagner nos partenaires » (le faux départ « …simple progéné » finit à 87,79)"
+ },
+ {
+  "rush": "0012",
+  "cote": "DÉBUT",
+  "t": 168.49,
+  "note": "écoute 168,20-170,95 et 168,49-170,95 : « Je vous appellerai personnellement… » identiques, rien de laissé avant (silence -36/-38 dB)"
+ },
+ {
+  "rush": "0017",
+  "cote": "FIN",
+  "t": 6.603,
+  "note": "07/11, même coupe que la pub 16 (« …pour une maison, », liste lue) : palier régulier de souffle -34/-38 dB, pas la traîne du mot (respiration ≠ traîne), masqué par la musique ; +0,18 s remettait le blanc signalé"
+ },
+ {
+  "rush": "0012",
+  "cote": "FIN",
+  "t": 3.243,
+  "note": "07/11, après « Signé BTP. » : vraie traîne qui DÉCROÎT (-15 dB à 3,05 -> -42 dB à 3,24) ; fin prolongée jusqu'au silence (3,243) avec fondu_fin 80 ms qui suit la décroissance, au lieu de +0,17 s (blanc de 0,31 s signalé par l'utilisateur)"
+ }
+]

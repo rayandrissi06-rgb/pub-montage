@@ -1,0 +1,149 @@
+{
+ "DJI_20261102161916_0063_D-014.MP4|DÉBUT|48.790": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.9,
+  "ecart": 0.13,
+  "elan": [
+   47.13,
+   48.69
+  ],
+  "pause": 0.2,
+  "garde": "Et je vais t'expliquer exactement les trois points.",
+  "retire_seul": "trois points sur le texte piqué.",
+  "contexte": "exactement les trois points sur le texte. Je vais t'expliquer exactement les trois points. | 2e : Je vais t'expliquer exactement les trois points sur le texte. Je vais t'expliquer exactement les trois points.",
+  "verdict": "ok"
+ },
+ "DJI_20261102161916_0063_D-014.MP4|FIN|98.450": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.3,
+  "ecart": 0.05,
+  "elan": [
+   98.47,
+   99.05
+  ],
+  "pause": 0.26,
+  "garde": "tu dois faire pour arriver à ton objectif.",
+  "retire_seul": "Sauf que...",
+  "contexte": "tu dois faire pour arriver à ton objectif. Sauf que...",
+  "verdict": "ok"
+ },
+ "DJI_20261102161916_0063_D-014.MP4|DÉBUT|94.550": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -10.3,
+  "ecart": 0.12,
+  "elan": [
+   94.28,
+   94.46
+  ],
+  "pause": 0.17,
+  "garde": "Parce que 94% du temps, tu sais égoûter.",
+  "retire_seul": "tu...",
+  "contexte": "du temps du temps | 2e : Parce que 90% du temps, tu sais égoiser.",
+  "verdict": "ok"
+ },
+ "DJI_20261102161916_0063_D-014.MP4|DÉBUT|173.220": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.8,
+  "ecart": 0.14,
+  "elan": [
+   172.65,
+   173.11
+  ],
+  "pause": 0.21,
+  "garde": "Au contraire, tout le temps, on se réunit sur les idées.",
+  "retire_seul": "Au contraire, au contraire.",
+  "contexte": "Au contraire, on traite uniquement sur les idées.",
+  "verdict": "ok"
+ },
+ "DJI_20261102161916_0063_D-014.MP4|FIN|213.680": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.8,
+  "ecart": 0.02,
+  "elan": [
+   213.67,
+   214.89
+  ],
+  "pause": 0.12,
+  "garde": "voici 20h30, on cache.",
+  "retire_seul": "que tu trouveras toujours.",
+  "contexte": "C'est 21 tâches que tu trouveras toujours.",
+  "verdict": "coupé",
+  "cheval": "trouveras"
+ },
+ "DJI_20261102161916_0063_D-014.MP4|DÉBUT|239.790": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 4.7,
+  "ecart": 0.25,
+  "elan": [
+   238.95,
+   239.57
+  ],
+  "pause": 0.32,
+  "garde": "Abonne-toi à mon page Facebook.",
+  "retire_seul": "Abonne-toi !",
+  "contexte": "Abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-toi, abonne-",
+  "verdict": "ok"
+ },
+ "DJI_20261102161916_0063_D-014.MP4|FIN|213.647": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.8,
+  "ecart": 0.05,
+  "elan": [
+   213.67,
+   214.89
+  ],
+  "pause": 0.117,
+  "garde": "Merci, merci, merci.",
+  "retire_seul": "que tu trouveras toujours.",
+  "contexte": "C'est 21 tâches que tu trouveras toujours.",
+  "verdict": "coupé",
+  "cheval": "trouveras"
+ },
+ "DJI_20261102161916_0063_D-014.MP4|FIN|213.613": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.8,
+  "ecart": 0.09,
+  "elan": [
+   213.67,
+   214.89
+  ],
+  "pause": 0.123,
+  "garde": "Merci, merci, merci.",
+  "retire_seul": "que tu trouveras toujours.",
+  "contexte": "passer 20 heures sur une tâche que tu trouveras toujours...",
+  "verdict": "coupé",
+  "cheval": "trouveras"
+ },
+ "DJI_20261102161916_0063_D-014.MP4|FIN|213.580": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.8,
+  "ecart": 0.12,
+  "elan": [
+   213.67,
+   214.89
+  ],
+  "pause": 0.12,
+  "garde": "Merci, merci, merci. Tu m'en saches.",
+  "retire_seul": "que tu trouveras toujours.",
+  "contexte": "passer par ces 20 tâches que tu trouveras toujours",
+  "verdict": "ok"
+ }
+}

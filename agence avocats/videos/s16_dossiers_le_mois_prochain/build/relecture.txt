@@ -1,0 +1,11 @@
+dérush : « Notique. notre équipe. » retiré avant « Notre équipe s'occupe de tout » ; « et / Comme vous… / Et comme nous… / Nous en… » retirés avant « Et comme nous nous engageons »
+coupe S9 (3180.13) : -55 dB, isolée 23.85-24.6 = « et comme nous nous » propre (aucun reste du faux départ)
+sous-titre « Avocats indépendants, » -> « Avocat indépendant, » (homophone, script) ; elle dit « pas des dossiers flous » (gardé)
+reprises : 0 signalée
+passe coupes : « !! » début 24,03 tranché au profil (faux départ fini avant la coupe) ; blanc « métier. | Et comme » 0,13 s -> fin de « métier » allongée de 0,13 s de silence (retoucher --allonger) ; ressaut 10,00 recollé ; propre, 0 doublement, texte 109/109 (Avocat(s) indépendant(s) = homophone)
+
+2026-11-05 : nouvelle chaîne de voix (agence avocats/voix_chaine.txt), montage inchangé ; reprises_fines relancé : 0 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json).
+
+2026-11-05 : nouvelle chaîne de voix (agence avocats/voix_chaine.txt), montage inchangé ; reprises_fines relancé : 0 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json).
+
+2026-11-14 : voix v3 (videos/s16_dossiers_le_mois_prochain/voix_chaine.txt : compresseur doux et continu calé sur la voix isolée de la réf), montage inchangé ; reprises_fines relancé : 1 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json) ; masquage par la musique : aucun.

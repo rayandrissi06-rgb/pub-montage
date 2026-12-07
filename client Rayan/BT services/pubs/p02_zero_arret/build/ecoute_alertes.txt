@@ -1,0 +1,32 @@
+--- mot 39 « équipes » (10.64 s) attendu : temps pendant lequel vos équipes ne peuvent pas travailler
+    entier : C'est le temps pendant lequel vos équipes ne peuvent pas travailler.
+    avant  : C'est le temps pendant lequel vos équipes
+    après  : Vos équipes ne peuvent pas travailler.
+--- mot 49 « les » (14.12 s) attendu : BT Services intervient pour les entreprises avec trois engagements :
+    entier : BT Service intervient pour les entreprises avec trois engagements.
+    avant  : BT Service intervient pour les
+    après  : pour les entreprises avec trois engagements.
+--- mot 72 « suit » (22.18 s) attendu : charges, et le paiement suit l'avancement des travaux. Vous
+    entier : et le paiement suit l'avancement des travaux.
+    avant  : charge et le paiement sur
+    après  : Et on suit l'avancement des travaux.
+--- mot 86 « plus» » (25.99 s) attendu : Cliquez sur «En savoir plus» et envoyez-nous votre besoin.
+    entier : Cliquez sur En savoir plus et envoyez-nous votre besoin.
+    avant  : Cliquez sur en savoir plus.
+    après  : Savoir plus et envoyez-nous votre besoin.
+--- mot 153 « avec » (48.44 s) attendu : sites industriels dans l'Aube avec un cahier des charges
+    entier : Et site industriel dans l'aube avec un cahier des charges de...
+    avant  : Et si t'es industriel dans l'aube, allez...
+    après  : ... avec un cahier des charges de...
+--- mot 163 « besoin » (50.76 s) attendu : Pas adapté si le besoin n'est pas encore précisé.
+    entier : Pas adapté si le besoin n'est pas encore précisé.
+    avant  : Pas adapté si le besoin
+    après  : si le besoin n'est pas encore précisé.
+--- mot 170 « «En » (52.81 s) attendu : encore précisé. Cliquez sur «En savoir plus» : décrivez votre
+    entier : pas encore précisé. Cliquez sur en savoir plus, décrivez votre
+    avant  : Pas encore précisé. Cliquez sur « Entrepris ».
+    après  : Sur En Savoir Plus, décrivez votre
+--- mot 192 « l'intervention » (58.97 s) attendu : plus on peut planifier l'intervention sans gêner votre activité.
+    entier : Plus on peut planifier l'intervention sans gêner votre activité.
+    avant  : Plus on peut planifier l'intervention
+    après  : vérifiez l'intervention sans gêner votre activité.

@@ -1,0 +1,8 @@
+[
+ {"t": 14.6, "verdict": "faux", "note": "DOUBLON « responsable » (reprises_fines) : écoute isolée « personne n'est responsable du planning global », un seul « responsable »"},
+ {"t": 59.1, "verdict": "faux", "note": "EN PLUS « dans » (texte_attendu) : écoute isolée « plus de 40 ans d'expérience dans les Bouches-du-Rhône », un seul « dans »"},
+ {"t": 26.6, "verdict": "faux", "note": "« peut-on faire » sur un bout court ; en contexte « entre plusieurs corps de métier, c'est des semaines perdues »"},
+ {"t": 50.4, "verdict": "faux", "note": "« problème. Aucun » sur un bout court ; en contexte « Un seul interlocuteur, vous ne gérez aucun artisan vous-même »"},
+ {"t": 19.8, "verdict": "faux", "note": "« Cliquez sur « Faire » » aux deux appels : même motif que la pub 01 (bout coupé avant « en savoir plus »)"},
+ {"t": 82.8, "verdict": "faux", "note": "« sous-traitent » écrit « sous-traite » par Whisper : même prononciation"}
+]

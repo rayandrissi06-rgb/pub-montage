@@ -1,0 +1,17 @@
+# Chaîne de la voix des pubs ScaleLabs (lue par kit/bake_voice.py ; lignes collées bout à bout, # = commentaire).
+# 2026-11-14 (v3), retour de l'utilisateur : la voix « encore bizarre » après la correction du 05/11 ; l'autre monteur « a réussi à
+# faire un truc où ça se voit pas du tout ». Mesuré sur SA voix isolée (musique Le Monde soustraite des réfs Pub5 / Pub7, alignées
+# syllabe par syllabe sur le micro brut, notre voix accélérée comme la sienne) : même micro, PAS de débruiteur ni d'IA ; il accélère
+# tout ×1,09 (hauteur gardée) ; son égaliseur ≈ le nôtre ; la vraie différence = la DYNAMIQUE : sa voix est très égale (syllabe
+# médiane 4,4 dB sous les fortes, contre 8,0 chez nous ; fins de mots et consonnes douces +3 à +5 dB) alors que notre compresseur
+# 4:1 rapide (seuil -24 dB, relâche 90 ms) écrasait les voyelles en laissant le reste en retrait = voix « pompée ».
+# -> compresseur doux et continu (seuil -45 dB, ratio 5, attaque 8 ms, relâche 450 ms, genou 6 dB), grave +2 dB à 100 Hz (au lieu
+# de +7) et -2 dB à 200 Hz (fondamentale de sa voix : les 13 pubs avaient encore +2,8 dB de grave sur les voyelles par rapport à SA
+# voix ; banc : grave des voyelles à 0,0 dB de la réf), aigus -3 dB. Banc d'essai (écart à sa voix, plus bas = mieux) : 6,45 -> 1,12 ; voyelles à ±0,3 dB dans toutes les bandes ; dynamique
+# 5,2 / 14,1 dB (réf 4,4 / 14,1). Outils de mesure : outils/voix_ref/ (voix isolée de la réf, banc, timbre par pub). Chaîne du 05/11 gardée : voix_chaine_2026-11-05.txt.
+highpass=f=55,
+firequalizer=gain_entry='entry(0,0);entry(55,0);entry(100,2.0);entry(160,0.5);entry(200,-2.0);entry(250,-1.4);entry(400,-0.3);entry(630,-1.1);entry(1000,0);entry(1600,0.7);entry(2500,2.2);entry(4000,1.4);entry(6300,0.9);entry(10000,1.6);entry(14000,1.4);entry(20000,0)',
+deesser=i=0.6:m=0.6:f=0.5,
+acompressor=threshold=-45dB:ratio=5:attack=8:release=450:knee=6:makeup=4dB,
+loudnorm=I=-15.5:TP=-1.5:LRA=5:linear=true,
+alimiter=limit=0.84:attack=3:release=60:level=disabled

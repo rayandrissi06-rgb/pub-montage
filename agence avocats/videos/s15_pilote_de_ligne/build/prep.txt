@@ -1,0 +1,33 @@
+s15_pilote_de_ligne (script agence, accroche s15)
+agence avocats/videos/s15_pilote_de_ligne : 39.77 s -> 34.20 s (5.57 s de blanc en moins, 15 morceaux)
+  pause de 0.91 s dans la prise S1 (micro_cale 2952.38) ramenée à 0.24 s
+  pause de 0.57 s dans la prise S1 (micro_cale 2955.30) ramenée à 0.24 s
+  pause de 0.67 s dans la prise S1 (micro_cale 2958.04) ramenée à 0.24 s
+  pause de 0.59 s dans la prise S2 (micro_cale 2965.94) ramenée à 0.24 s
+  pause de 0.43 s dans la prise S2 (micro_cale 2968.59) ramenée à 0.24 s
+  pause de 0.53 s dans la prise S3 (micro_cale 3015.90) ramenée à 0.24 s
+  pause de 1.01 s dans la prise S3 (micro_cale 3020.01) ramenée à 0.24 s
+  pause de 0.50 s dans la prise S3 (micro_cale 3022.91) ramenée à 0.24 s
+  pause de 0.85 s dans la prise S3 (micro_cale 3025.64) ramenée à 0.24 s
+  pause de 1.02 s dans la prise S3 (micro_cale 3028.48) ramenée à 0.24 s
+  pause de 0.53 s dans la prise S3 (micro_cale 3031.11) ramenée à 0.24 s
+  pause de 0.74 s dans la prise S3 (micro_cale 3033.76) ramenée à 0.24 s
+  S3 (micro_cale) : 0.16 s de blanc retirées aux bords
+
+COUPES (voix juste à côté ; > voix-20 dB = à corriger) :
+s15_pilote_de_ligne                15 morceaux, 0 coupe(s) hors silence
+TOTAL 0
+
+MOTS ÉTIRÉS (reprise cachée ? écouter le profil + bouts isolés) : aucun
+
+MOTS :
+0:Avocat,@0.07 1:votre@0.73 2:valeur@0.83 3:n'est@1.17 4:pas@1.37 5:dans@1.47 6:la@1.63 7:prospection.@1.73 8:Un@2.60 9:pilote@2.70 10:de@2.97 11:ligne@3.03 12:ne@3.23 13:vend@3.40 14:pas@3.57 15:lui-même@3.73 16:les@4.13 17:billets.@4.27 18:Il@4.73 19:ne@4.83 20:contrôle@4.93 21:pas@5.23 22:non@5.43 23:plus@5.53 24:les@5.77 25:valises@5.87 26:ni@6.30 27:l'embarquement.@6.43 28:Il@7.27 29:pilote@7.40 30:parce@7.67 31:que@7.83 32:c'est@7.97 33:là@8.17 34:que@8.23 35:sa@8.33 36:valeur@8.43 37:est@8.67 38:la@8.83 39:plus@8.90 40:haute.@9.10 41:Votre@9.47 42:cabinet@9.70 43:fonctionne@9.97 44:pareil.@10.37 45:Votre@11.10 46:valeur,@11.40 47:c'est@11.70 48:le@11.97 49:conseil@11.97 50:et@12.57 51:la@12.77 52:défense,@12.87 53:pas@13.40 54:la@13.53 55:prospection.@13.70 56:Nous@14.37 57:avons@14.37 58:construit@14.57 59:un@14.97 60:système@15.00 61:pour@15.37 62:que@15.60 63:vous@15.77 64:restiez@15.87 65:au@16.23 66:poste@16.33 67:de@16.73 68:pilotage.@16.77 69:Nous@17.40 70:générons@17.57 71:les@18.03 72:prospects,@18.30 73:nous@18.93 74:les@19.20 75:contactons,@19.67 76:nous@20.40 77:qualifions,@20.50 78:nous@21.30 79:vérifions@21.40 80:le@21.97 81:besoin@22.07 82:et@22.37 83:les@22.80 84:budgets.@22.90 85:Et@23.37 86:nous@23.57 87:vous@23.70 88:transmettons@23.87 89:les@24.40 90:dossiers@24.50 91:prêts@25.03 92:à@25.20 93:être@25.30 94:traités.@25.40 95:Garantis@26.03 96:par@26.53 97:un@26.70 98:volume@26.87 99:défini@27.07 100:chaque@27.53 101:mois.@27.73 102:Maître@28.13 103:Daniel@28.47 104:a@28.73 105:repris@29.03 106:les@29.33 107:commandes.@29.43 108:Cliquez@30.00 109:ci-dessous@30.30 110:pour@30.80 111:voir@30.90 112:si@31.10 113:vous@31.33 114:êtes@31.47 115:éligible.@31.63 116:Seulement@32.47 117:5@32.77 118:avocats@32.93 119:par@33.33 120:trimestre.@33.47
+
+0:Avocat,@0.05 1:votre@0.72 2:valeur@0.82 3:n'est@1.18 4:pas@1.38 5:dans@1.48 6:la@1.62 7:prospection.@1.72 8:Un@3.25 9:pilote@3.36 10:de@3.64 11:ligne@3.70 12:ne@3.90 13:vend@4.06 14:pas@4.22 15:lui-même@4.38 16:les@4.78 17:billets.@4.92 18:Il@5.54 19:ne@5.82 20:contrôle@5.90 21:pas@6.22 22:non@6.40 23:plus@6.52 24:les@6.74 25:valises@6.86 26:ni@7.28 27:l'embarquement.@7.40 28:Il@8.67 29:pilote@8.82 30:parce@9.10 31:que@9.24 32:c'est@9.38 33:là@9.58 34:que@9.66 35:sa@9.74 36:valeur@9.84 37:est@10.08 38:la@10.24 39:plus@10.32 40:haute.@10.52 41:Votre@10.88 42:cabinet@11.09 43:fonctionne@11.37 44:pareil.@11.75 45:Votre@12.65 46:valeur,@13.13 47:c'est@13.43 48:le@13.69 49:conseil@13.71 50:et@14.31 51:la@14.49 52:défense,@14.59 53:pas@15.13 54:la@15.45 55:prospection.@15.61 56:Nous@16.30 57:avons@16.31 58:construit@16.51 59:un@16.89 60:système@16.95 61:pour@17.29 62:que@17.55 63:vous@17.70 64:restiez@17.81 65:au@18.17 66:poste@18.27 67:de@18.67 68:pilotage.@18.69 69:Nous@19.33 70:générons@19.80 71:les@20.27 72:prospects,@20.52 73:nous@21.17 74:les@21.42 75:contactons,@21.88 76:nous@22.62 77:qualifions,@22.71 78:nous@23.91 79:vérifions@24.39 80:le@24.93 81:besoin@25.03 82:et@25.35 83:les@25.78 84:budgets.@25.89 85:Et@26.33 86:nous@26.79 87:vous@26.93 88:transmettons@27.09 89:les@27.63 90:dossiers@27.75 91:prêts@28.26 92:à@28.43 93:être@28.53 94:traités.@28.65 95:Garantis@29.87 96:par@30.39 97:un@30.55 98:volume@30.73 99:défini@30.91 100:chaque@31.39 101:mois.@31.57 102:Maître@32.57 103:Daniel@33.09 104:a@33.37 105:repris@33.67 106:les@33.97 107:commandes.@34.05 108:Cliquez@34.67 109:ci-dessous@35.19 110:pour@35.71 111:voir@35.79 112:si@36.01 113:vous@36.23 114:êtes@36.35 115:éligible.@36.53 116:Seulement@37.87 117:5@38.15 118:avocats@38.31 119:par@38.73 120:trimestre.@38.87
+ATTENTION mots faibles (voix de l'équipe ?) : [('haute.', 10.52), ('nous', 22.62), ('vous', 36.227), ('trimestre.', 38.867)]
+contrôle rushes : chaque morceau est au niveau de Rayan 
+
+REPRISES :
+  2.06-  2.30 [m1] « merci » | « merci »  >>> REPRISE (le bout précédent est le début de celui-ci) ; DOUBLON « merci »
+  5.42-  6.75 [m3] « pas non plus » | « plus les valises ni l'embarquement »  >>> DOUBLON « plus »
+-> agence avocats/videos/s15_pilote_de_ligne/assets/voice.reprises.txt (2 signalés)

@@ -1,0 +1,90 @@
+{
+ "voltancre_voix.m4a|FIN|300.500": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.2,
+  "ecart": 0.21,
+  "elan": [
+   300.68,
+   301.4
+  ],
+  "pause": 0.3,
+  "garde": "Ce qui fait peur à la plupart des clients.",
+  "retire_seul": "Ils ont raison.",
+  "contexte": "Ce qui fait peur à la plupart des clients. Et ils ont raison.",
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|FIN|320.630": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -20.7,
+  "ecart": 0.2,
+  "elan": [
+   320.8,
+   321.83
+  ],
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|DÉBUT|326.900": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.2,
+  "ecart": 0.12,
+  "elan": [
+   325.39,
+   326.81
+  ],
+  "pause": 0.19,
+  "garde": "C'est la phrase qui fait rappeler.",
+  "retire_seul": "C'est de la phrase qui fait grimper les pieds.",
+  "contexte": "C'est la phrase qui fait grimper. C'est la phrase qui fait grimper.",
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|FIN|339.460": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.9,
+  "ecart": 0.04,
+  "elan": [
+   339.47,
+   341.03
+  ],
+  "pause": 0.6,
+  "garde": "...de borne IRVE...",
+  "retire_seul": "Remise en conformité de tableau.",
+  "contexte": "...de borne IRVE, remise en conformité de tableau, réfection...",
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|FIN|355.430": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 5.6,
+  "ecart": 0.18,
+  "elan": [
+   355.58,
+   357.05
+  ],
+  "pause": 0.31,
+  "garde": "Garantie décennale.",
+  "retire_seul": "Particuliers",
+  "contexte": "Garantie décennale. Particulier...",
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|FIN|367.530": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -24.1,
+  "ecart": 0.03,
+  "elan": [
+   367.53,
+   367.95
+  ],
+  "verdict": "ok"
+ }
+}

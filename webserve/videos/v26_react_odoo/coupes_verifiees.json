@@ -1,0 +1,51 @@
+[
+ {
+  "rush": "0071",
+  "cote": "DÉBUT",
+  "t": 70.4,
+  "note": "« Alors, lui… » : -31 dB à la coupe ; ce qui précède = la fin du reel joué par le téléphone (« J'ai rien quoi ») (05/11)"
+ },
+ {
+  "rush": "0071",
+  "cote": "FIN",
+  "t": 93.48,
+  "note": "« …à un moment, » : ce qui reprend 0,02 s après = le « ça, » bégayé (retiré) (05/11)"
+ },
+ {
+  "rush": "0071",
+  "cote": "DÉBUT",
+  "t": 94.62,
+  "note": "« ça te fait plus rien » : écoutes isolées 0071 94,60-95,40 « Ça te fait plus rien » ; avant = « ça, ça » bégayé (retiré) (05/11)"
+ },
+ {
+  "rush": "0071",
+  "cote": "FIN",
+  "t": 93.647,
+  "note": "« …à un moment, » (fin rallongée par --appliquer) : vrai silence 93,44-93,80 ; ce qui reprend 0,15 s après = le « ça, » bégayé (retiré) (05/11)"
+ },
+ {
+  "rush": "0071",
+  "cote": "DÉBUT",
+  "t": 70.4,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "voix : « Alors lui, c'est un entrepreneur… » (« Alors » entier) juste après la fin du reel ; rien de redit"
+ },
+ {
+  "rush": "0071",
+  "cote": "DÉBUT",
+  "t": 94.62,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "creux avant la coupe ; voix en 2 fenêtres : « …à un moment, ça te fait plus rien, ça t'attire plus » ; texte logique"
+ },
+ {
+  "rush": "0071",
+  "cote": "DÉBUT",
+  "t": 84.15,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "note": "creux -20/-30 avant la coupe, « 95 % » attaque après ; voix en 2 fenêtres : « …que je trouve qui touche… 95 % des entrepreneurs, même plus » ; rien de redit, texte logique",
+  "preuve": "creux -20/-30 avant la coupe, « 95 % » attaque après ; voix en 2 fenêtres : « …que je trouve qui touche… 95 % des entrepreneurs, même plus » ; rien de redit, texte logique"
+ }
+]

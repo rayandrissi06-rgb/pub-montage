@@ -1,0 +1,239 @@
+{
+ "Script Cameron.m4a|DÉBUT|312.790": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -25.1,
+  "ecart": 0.01,
+  "elan": [
+   312.49,
+   312.81
+  ],
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|319.510": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.2,
+  "ecart": 0.16,
+  "elan": [
+   319.64,
+   320.96
+  ],
+  "pause": 0.28,
+  "garde": "Voici ce qu'il faut chercher.",
+  "retire_seul": "Une file qui a glissé ?",
+  "contexte": "Voici ce qu'il faut chercher. Une cuillère qui a glissé, une zone verte.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|DÉBUT|318.360": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 4.1,
+  "ecart": 0.21,
+  "elan": [
+   317.39,
+   318.18
+  ],
+  "pause": 0.35,
+  "garde": "Voici ce qu'il faut chercher. Une cuillère.",
+  "retire_seul": "Une tuile qui a glissé.",
+  "contexte": "Une tuile qui a glissé... Voici ce qu'il faut chercher.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|318.270": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.9,
+  "ecart": 0.23,
+  "elan": [
+   318.47,
+   320.03
+  ],
+  "pause": 0.35,
+  "garde": "...",
+  "retire_seul": "Voici ce qu'il faut chercher, une huile qui",
+  "contexte": "... | pause de 0.35 s",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|339.550": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.2,
+  "ecart": 0.06,
+  "elan": [
+   339.58,
+   341.14
+  ],
+  "pause": 0.13,
+  "garde": "Si vous avez vu l'un de ces signes,",
+  "retire_seul": "Il se dépasse gratuitement, exactement.",
+  "contexte": "Si vous avez vu l'un de ces signes, il se dépasse gratuitement. Examinez votre toit.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|214.240": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.4,
+  "ecart": 0.04,
+  "elan": [
+   214.25,
+   215.81
+  ],
+  "pause": 0.3,
+  "garde": "Il se déplace gratuitement.",
+  "retire_seul": "Examine la toiture et vous remercie.",
+  "contexte": "Il se déplace gratuitement, examine la toiture et vous remet un...",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|DÉBUT|212.440": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.3,
+  "ecart": 0.23,
+  "elan": [
+   211.58,
+   212.24
+  ],
+  "pause": 0.63,
+  "garde": "Il se déplace gratuitement.",
+  "retire_seul": "Pas de passage.",
+  "contexte": "Pas de passage. Il se déplace gratuitement.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|DÉBUT|340.930": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.5,
+  "ecart": 0.16,
+  "elan": [
+   339.24,
+   340.8
+  ],
+  "pause": 0.22,
+  "garde": "Examine votre toiture et vous",
+  "retire_seul": "Le signe, il se dépasse gratuitement.",
+  "contexte": "Vous avez vu l'un de ces signes, il se dépasse gratuitement, examinez votre toiture et vous verrez que vous avez un bon résultat.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|351.770": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.7,
+  "ecart": 0.04,
+  "elan": [
+   351.78,
+   353.34
+  ],
+  "pause": 0.24,
+  "garde": "de Saint-Lô, Grandville,",
+  "retire_seul": "Cherbourg est dessiné sur...",
+  "contexte": "... de Saint-Lô, Grandville, Cherbourg et Essigny-sur-M...",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|230.160": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.2,
+  "ecart": 0.04,
+  "elan": [
+   230.17,
+   231.73
+  ],
+  "pause": 0.18,
+  "garde": "Grandville, Cherbourg,",
+  "retire_seul": "Et ici, mission mère, remplissez-le.",
+  "contexte": "Grandville, Cherbourg et Isigny-sur-Mer, remplissez le formulaire...",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|DÉBUT|229.330": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.9,
+  "ecart": 0.22,
+  "elan": [
+   227.58,
+   229.14
+  ],
+  "pause": 0.32,
+  "garde": "Cherbourg et Isigny-sur-Mer",
+  "retire_seul": "autour de Saint-Lô, Grandville,",
+  "contexte": "autour de Saint-Lô, Grandville, Cherbourg et Isigny-sur-Mer.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|355.110": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.8,
+  "ecart": 0.06,
+  "elan": [
+   355.14,
+   356.7
+  ],
+  "pause": 0.14,
+  "garde": "Et ici Nice en mer.",
+  "retire_seul": "Remplissez le formulaire ci-dessous.",
+  "contexte": "Et ici Nice en mer, remplissez le formulaire ci-dessous.",
+  "verdict": "coupé",
+  "cheval": "remplissez"
+ },
+ "Script Cameron.m4a|FIN|337.610": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.4,
+  "ecart": 0.04,
+  "elan": [
+   337.62,
+   338.23
+  ],
+  "pause": 0.36,
+  "garde": "tôt, moins ça coûte.",
+  "retire_seul": "Si vous n'a...",
+  "contexte": "tôt, moins ça coûte. Si vous avez vu",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|DÉBUT|338.210": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.8,
+  "ecart": 0.12,
+  "elan": [
+   337.59,
+   338.12
+  ],
+  "pause": 0.17,
+  "garde": "Si vous avez vu l'un de ces signes,",
+  "retire_seul": "Si vous n'êtes pas abonné, n'oubliez pas de vous abonner à ma chaîne.",
+  "contexte": "à goutte si vous n'êtes si vous avez vu l'un de ces signes ils sont | 2e : tôt moins ça coûte si vous n'êtes si vous avez vu l'un de ces signes ils sont",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|231.380": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.3,
+  "ecart": 0.04,
+  "elan": [
+   231.39,
+   232.95
+  ],
+  "pause": 0.32,
+  "garde": "...et ici Nice en mer...",
+  "retire_seul": "Remplissez le formulaire ci-dessous",
+  "contexte": "...et ici, ni sur mer, remplissez le formulaire ci-dessous et...",
+  "verdict": "ok"
+ }
+}

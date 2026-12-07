@@ -1,0 +1,232 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164418_0027_D.MP4",
+   "in": 18.88,
+   "frames": 142,
+   "text": "Agent immobilier, comme vous le savez, appeler un propriétaire sans son accord, c'est désormais interdit."
+  },
+  {
+   "id": "S2",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164418_0027_D.MP4",
+   "in": 25.86,
+   "frames": 82,
+   "text": "Alors comment continuer à rentrer des mandats ?"
+  },
+  {
+   "id": "S3",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164418_0027_D.MP4",
+   "in": 36.43,
+   "frames": 140,
+   "text": "Chez Signé, c'est exactement ce qu'on fait. On crée pour vous un système d'acquisition sur mesure."
+  },
+  {
+   "id": "S4",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164418_0027_D.MP4",
+   "in": 78.34,
+   "frames": 184,
+   "text": "Concrètement, on vous amène des propriétaires qui pensent à vendre, qui voient votre agence et qui vous demandent eux-mêmes d'être rappelés."
+  },
+  {
+   "id": "S5",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164418_0027_D.MP4",
+   "in": 123.14,
+   "frames": 198,
+   "text": "Le but, c'est que vous recevez des rendez-vous directement dans votre agenda avec des propriétaires dont le projet est déjà qualifié."
+  },
+  {
+   "id": "S6",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164418_0027_D.MP4",
+   "in": 137.4,
+   "frames": 98,
+   "text": "En d'autres termes, plus de numéros froids, plus de temps perdu."
+  },
+  {
+   "id": "S7",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164418_0027_D.MP4",
+   "in": 144.25,
+   "frames": 148,
+   "text": "Le but est que vous vous concentrez sur ce que vous faites de mieux, c'est-à-dire convaincre et signer avec le propriétaire."
+  },
+  {
+   "id": "S8",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164418_0027_D.MP4",
+   "in": 152.76,
+   "frames": 122,
+   "text": "Ah oui, et chaque contact est exclusif, il n'est partagé avec aucun de vos concurrents."
+  },
+  {
+   "id": "S9",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164418_0027_D.MP4",
+   "in": 163.34,
+   "frames": 140,
+   "text": "Cliquez sur « En savoir plus » si vous voulez rentrer plus de mandats avec des propriétaires qui vous attendent."
+  },
+  {
+   "id": "S10",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164418_0027_D.MP4",
+   "in": 172.96,
+   "frames": 142,
+   "text": "Je vous appellerai personnellement pour voir comment on peut mettre en place ce système dans votre agence."
+  }
+ ],
+ "grade": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+ "grades": {
+  "0078": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0079": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0080": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0087": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0088": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0090": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0091": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0082": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+  "0081": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+  "0084": "curves=all='0/0 0.15/0.03 0.33/0.27 0.50/0.56 0.74/0.84 0.93/0.98 1/1',eq=saturation=1.18,colorbalance=rs=0.02:gs=-0.01:bs=-0.02:rm=0.01:gm=-0.03:bm=0.02:rh=-0.01:gh=-0.02:bh=0.01,vignette=PI/5.4",
+  "0085": "curves=all='0/0 0.15/0.03 0.33/0.27 0.50/0.56 0.74/0.84 0.93/0.98 1/1',eq=saturation=1.18,colorbalance=rs=0.02:gs=-0.01:bs=-0.02:rm=0.01:gm=-0.03:bm=0.02:rh=-0.01:gh=-0.02:bh=0.01,vignette=PI/5.4",
+  "0093": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0095": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0096": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0097": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0027": "eq=contrast=1.04:saturation=1.03",
+  "0028": "eq=contrast=1.04:saturation=1.03",
+  "0029": "eq=contrast=1.04:saturation=1.03",
+  "0030": "eq=contrast=1.04:saturation=1.03"
+ },
+ "shots": [
+  {
+   "f": [
+    0,
+    142
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    142,
+    224
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    224,
+    364
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    364,
+    548
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    548,
+    746
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    746,
+    844
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    844,
+    992
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    992,
+    1114
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1114,
+    1254
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1254,
+    1396
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  }
+ ],
+ "timemap": [
+  [
+   0.01,
+   4.7433,
+   0.0
+  ],
+  [
+   4.9767,
+   7.71,
+   4.7333
+  ],
+  [
+   8.1933,
+   12.86,
+   7.4667
+  ],
+  [
+   13.2333,
+   19.3667,
+   12.1333
+  ],
+  [
+   20.0667,
+   26.6667,
+   18.2667
+  ],
+  [
+   27.23,
+   30.4967,
+   24.8667
+  ],
+  [
+   31.11,
+   36.0433,
+   28.1333
+  ],
+  [
+   36.2233,
+   40.29,
+   33.0667
+  ],
+  [
+   40.5533,
+   45.22,
+   37.1333
+  ],
+  [
+   45.8733,
+   50.6067,
+   41.8
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert"
+}

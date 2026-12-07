@@ -1,0 +1,10 @@
+{
+ "_methode": "écoute isolée (Whisper large-v3 sur l'extrait seul, plusieurs découpes : travail/ecoute_doutes.txt) + spectre (kit/spectre.py) du brut travail/voix_AB.wav, 05/11",
+ "texte_attendu EN PLUS « ou » (« Extension, surélévation de A à Z »)": "NON DIT : m21 (43,55-44,08) transcrit seul « Extension » ; 43,50-46,15 « Extension sur élévation de A à Z » ; spectre : e (43,56) / ks (43,58-43,72) / tɑ̃ / s (43,80-43,92) / jɔ̃ (43,94-44,08) = 3 syllabes, puis silence -40 dB jusqu'à 44,32 et m22 commence par le « s » de surélévation (44,34). Seule la voix entière (a priori de langue, la 1re phrase dit « extension ou surélévation ») l'entend -> texte « Extension, surélévation de A à Z. »",
+ "m15 « qui vous couvre ? » entendu « Kiwuku / Chiwuku » seul": "OK : dit vite (0,48 s) ; avec la phrase entière (brut 28,80-30,85) « Et si l'entreprise a un problème, qui vous couvre ? ». Seule prise -> gardée, 0,22 s d'air avant (gap).",
+ "m4 coupé à 8,25 s (« …Bouches-du-Rhône ? » | « le vrai risque » repris en m9)": "coupe au vrai silence : -40 à -42 dB de 8,18 à 8,28 (voix -13), attaque de « le » à 8,30 ; la phrase reprise (m9 « Le vrai risque n'est pas le prix », m10 « …sur le chantier… ») remplace m4-fin / m5 (« sur les chantiers »).",
+ "« Bouches-du-Rhône » entendu « boules du Rhône » (m4)": "accent / débit : seule prise de la 1re phrase ; morceau seul « bouches du Rhône ».",
+ "reprises_fines m4, m9, m14, m27, m28, m38, m46 (« visitez www… », « 8 heures », « merci pour votre soutien »)": "FAUX POSITIFS : Whisper invente sur les bouts de 0,3 s ; chaque morceau transcrit seul (relecture_voix.txt) et la voix entière (texte_attendu : 159 attendus / 160 entendus = le « ou » ci-dessus) disent le texte exact.",
+ "m37 « Pas adapté aux petits travaux » (6 reprises m31-m37)": "dernière bonne prise m37 (76,16-77,07), entendue exacte seule.",
+ "texte_attendu « gratuits », « détaillés », « propriétaire »": "homophones : rien à couper."
+}

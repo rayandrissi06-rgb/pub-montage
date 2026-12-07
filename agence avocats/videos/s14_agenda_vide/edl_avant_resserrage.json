@@ -1,0 +1,38 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2861.15,
+   "frames": 114,
+   "text": "Avocat indépendant, votre agenda vide coûte bien plus que vous ne pensez."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2866.87,
+   "frames": 590,
+   "text": "Il y a un coût que personne ne calcule : celui du silence. Les mois où votre agenda est vide, ce n'est pas seulement du chiffre d'affaires en moins, c'est de l'angoisse en plus, des décisions prises dans l'urgence, des dossiers acceptés qu'il aurait fallu refuser. Maître Daniel a vécu ça. Puis il a choisi de transformer l'incertitude en système."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2891.92,
+   "frames": 568,
+   "text": "Génération des prospects, prise de contact, qualification, vérification du besoin et du budget, transmission : tout est pris en charge par notre équipe, avec un engagement sur le nombre de dossiers et une garantie. Vous retrouverez le luxe de choisir. Cliquez ci-dessous pour voir si vous êtes éligible. 5 places par trimestre."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    1272
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2950.05,
+   "frames": 325,
+   "text": "Avocat, votre valeur n'est pas dans la prospection. Un pilote de ligne ne vend pas lui-même les billets. Il ne contrôle pas non plus les valises, ni l'embarquement. Il pilote, parce que c'est là que sa valeur est la plus haute."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2964.42,
+   "frames": 163,
+   "text": "Votre cabinet fonctionne pareil : votre valeur, c'est le conseil et la défense, pas la prospection."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3012.9,
+   "frames": 705,
+   "text": "Nous avons construit un système pour que vous restiez au poste de pilotage. Nous générons les prospects, nous les contactons, nous qualifions, nous vérifions le besoin et les budgets. Et nous vous transmettons les dossiers prêts à être traités. Garanti par un volume défini chaque mois. Maître Daniel a repris les commandes. Cliquez ci-dessous pour voir si vous êtes éligible. Seulement 5 avocats par trimestre."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    1193
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  }
+ ]
+}

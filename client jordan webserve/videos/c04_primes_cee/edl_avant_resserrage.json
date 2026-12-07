@@ -1,0 +1,31 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3389.37,
+   "frames": 727,
+   "text": "Vous maîtrisez les primes CEE, mais qui vous apporte les clients qui vont en profiter ? Julien, en rénovation énergétique, ouvre son agenda chaque matin. Il y retrouve des rendez-vous déjà qualifiés avec adresse et coordonnées. Thomas a signé son premier devis en 48 heures. Sofiane, lui, vient tout juste de nous rejoindre. Nous générons, relançons, qualifions directement les prospects dans votre agenda."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3416.58,
+   "frames": 112,
+   "text": "Seulement 4 places ce mois-ci, clique sur En savoir plus si ça t'intéresse."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    839
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0
+  }
+ ]
+}

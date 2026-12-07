@@ -1,0 +1,281 @@
+{
+ "dur": 42.34,
+ "segments": [
+  {
+   "k": 4,
+   "text": "Extension ou surélévation dans les Bouches-du-Rhône ?",
+   "t0": 0.25,
+   "t1": 2.337,
+   "raw": [
+    6.16,
+    8.25
+   ],
+   "gain": -2.1,
+   "gap": 0.25
+  },
+  {
+   "k": 9,
+   "text": "Le vrai risque n'est pas le prix :",
+   "t0": 2.617,
+   "t1": 3.81,
+   "raw": [
+    18.58,
+    19.78
+   ],
+   "gain": 0.2,
+   "gap": 0.28
+  },
+  {
+   "k": 10,
+   "text": "c'est l'entreprise qu'on ne voit plus sur le chantier au bout de 3 semaines.",
+   "t0": 3.95,
+   "t1": 6.219,
+   "raw": [
+    19.92,
+    22.2
+   ],
+   "gain": 3.4,
+   "gap": 0.14
+  },
+  {
+   "k": 11,
+   "text": "Les ouvriers viennent un jour sur deux.",
+   "t0": 6.639,
+   "t1": 7.904,
+   "raw": [
+    23.13,
+    24.4
+   ],
+   "gain": -0.2,
+   "gap": 0.42
+  },
+  {
+   "k": 12,
+   "text": "Le chef de chantier ne répond plus.",
+   "t0": 8.184,
+   "t1": 9.409,
+   "raw": [
+    25.02,
+    26.25
+   ],
+   "gain": -0.0,
+   "gap": 0.28
+  },
+  {
+   "k": 13,
+   "text": "Personne ne sait quand ça finit.",
+   "t0": 9.689,
+   "t1": 10.913,
+   "raw": [
+    26.79,
+    28.02
+   ],
+   "gain": 0.1,
+   "gap": 0.28
+  },
+  {
+   "k": 14,
+   "text": "Et si l'entreprise a un problème,",
+   "t0": 11.193,
+   "t1": 12.315,
+   "raw": [
+    28.82,
+    29.95
+   ],
+   "gain": -1.5,
+   "gap": 0.28
+  },
+  {
+   "k": 15,
+   "text": "qui vous couvre ?",
+   "t0": 12.535,
+   "t1": 13.09,
+   "raw": [
+    30.27,
+    30.83
+   ],
+   "gain": 2.9,
+   "gap": 0.22
+  },
+  {
+   "k": 20,
+   "text": "TGC Rénovation gère votre rénovation générale.",
+   "t0": 13.51,
+   "t1": 15.965,
+   "raw": [
+    40.7,
+    43.16
+   ],
+   "gain": 0.0,
+   "gap": 0.42
+  },
+  {
+   "k": 21,
+   "text": "Extension,",
+   "t0": 16.245,
+   "t1": 16.891,
+   "raw": [
+    43.52,
+    44.17
+   ],
+   "gain": 1.8,
+   "gap": 0.28
+  },
+  {
+   "k": 22,
+   "text": "surélévation de A",
+   "t0": 17.011,
+   "t1": 18.297,
+   "raw": [
+    44.29,
+    45.58
+   ],
+   "gain": -0.9,
+   "gap": 0.12
+  },
+  {
+   "k": 23,
+   "text": "à Z.",
+   "t0": 18.397,
+   "t1": 18.824,
+   "raw": [
+    45.77,
+    46.2
+   ],
+   "gain": 5.0,
+   "gap": 0.1
+  },
+  {
+   "k": 24,
+   "text": "Devis gratuit sous 48 heures.",
+   "t0": 19.104,
+   "t1": 20.509,
+   "raw": [
+    46.58,
+    47.99
+   ],
+   "gain": -0.3,
+   "gap": 0.28
+  },
+  {
+   "k": 25,
+   "text": "Garantie décennale :",
+   "t0": 20.789,
+   "t1": 21.783,
+   "raw": [
+    48.56,
+    49.56
+   ],
+   "gain": -0.8,
+   "gap": 0.28
+  },
+  {
+   "k": 26,
+   "text": "vous êtes couvert pendant 10 ans.",
+   "t0": 21.993,
+   "t1": 23.187,
+   "raw": [
+    49.77,
+    50.97
+   ],
+   "gain": 2.9,
+   "gap": 0.21
+  },
+  {
+   "k": 27,
+   "text": "Un interlocuteur et une présence régulière sur site.",
+   "t0": 23.467,
+   "t1": 25.771,
+   "raw": [
+    51.39,
+    53.7
+   ],
+   "gain": 0.6,
+   "gap": 0.28
+  },
+  {
+   "k": 28,
+   "text": "Devis détaillé, poste par poste.",
+   "t0": 26.051,
+   "t1": 27.746,
+   "raw": [
+    54.32,
+    56.02
+   ],
+   "gain": -1.4,
+   "gap": 0.28
+  },
+  {
+   "k": 30,
+   "text": "Propriétaires dans les Bouches-du-Rhône avec un projet de rénovation lourde.",
+   "t0": 28.166,
+   "t1": 30.85,
+   "raw": [
+    62.87,
+    65.56
+   ],
+   "gain": -0.7,
+   "gap": 0.42
+  },
+  {
+   "k": 37,
+   "text": "Pas adapté aux petits travaux.",
+   "t0": 31.13,
+   "t1": 32.122,
+   "raw": [
+    76.13,
+    77.13
+   ],
+   "gain": -1.4,
+   "gap": 0.28
+  },
+  {
+   "k": 38,
+   "text": "Cliquez sur « En savoir plus » : devis gratuit sous 48 heures.",
+   "t0": 32.542,
+   "t1": 35.1,
+   "raw": [
+    77.67,
+    80.23
+   ],
+   "gain": 2.1,
+   "gap": 0.42
+  },
+  {
+   "k": 39,
+   "text": "Plus vous le demandez tôt,",
+   "t0": 35.38,
+   "t1": 36.273,
+   "raw": [
+    80.83,
+    81.73
+   ],
+   "gain": -0.6,
+   "gap": 0.28
+  },
+  {
+   "k": 43,
+   "text": "plus vite, on cale votre date de démarrage.",
+   "t0": 36.413,
+   "t1": 38.04,
+   "raw": [
+    87.86,
+    89.49
+   ],
+   "gain": 0.7,
+   "gap": 0.14
+  },
+  {
+   "k": 46,
+   "text": "Et chaque mois d'attente est un mois de plus avant de profiter de vos nouveaux mètres carrés.",
+   "t0": 38.32,
+   "t1": 41.244,
+   "raw": [
+    97.52,
+    100.45
+   ],
+   "gain": 0.4,
+   "gap": 0.28
+  }
+ ]
+}

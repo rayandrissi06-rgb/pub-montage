@@ -1,0 +1,28 @@
+--- mot 52 « ou » (15.80 s) attendu : tableau électrique non conforme ou une ligne en plus
+    entier : Un tableau électrique non conforme ou une ligne en plus.
+    avant  : Un tableau électrique non conforme ou
+    après  : ou une ligne en plus.
+--- mot 65 « 30 » (19.76 s) attendu : Voltancre, deux électrotechniciens avec 30 ans d'expérience, habilités IRVE
+    entier : Chez Voltancre, deux électro-techniciens avec 30 ans d'expérience habilités IRVE.
+    avant  : Chez Voltancre, deux électro-techniciens avec 30 ans.
+    après  : Avec 30 ans d'expérience, habilité IRVE.
+--- mot 149 « remet » (46.54 s) attendu : borne de recharge et remet votre tableau électrique en
+    entier : Votre bande d'eau au charge et remuez votre tableau électrique en cours.
+    avant  : Votre bandeau au charge est remis dans le sac.
+    après  : Et remet votre tableau électrique en cours.
+--- mot 168 « normes » (54.12 s) attendu : jours. Matériel conforme aux normes françaises et européennes. Garantie
+    entier : Deux jours, matériel conforme aux normes françaises et européennes.
+    avant  : Deux jours, matériel conforme aux normes françaises.
+    après  : aux normes françaises et européennes. Garantie d'éducation.
+--- mot 205 « plus », » (69.69 s) attendu : Cliquez sur « En savoir plus », décrivez votre logement et
+    entier : Cliquez sur En savoir plus, décrivez votre logement et rendez-vous.
+    avant  : cliquez sur en savoir plus
+    après  : Pour en savoir plus, décrivez votre logement et rendez-vous.
+--- mot 207 « votre » (70.67 s) attendu : « En savoir plus », décrivez votre logement et recevez votre
+    entier : Sur En Savoir Plus, décrivez votre logement et recevez votre...
+    avant  : Sur En Savoir Plus, décrivez votre.
+    après  : S'inscrivez votre logement et recevez votre
+--- mot 218 « borne » (73.88 s) attendu : devis aujourd'hui, c'est une borne installée en 2 jours,
+    entier : Un devis aujourd'hui, cette young born installée en deux jours
+    avant  : Un devis aujourd'hui, c'est John Barnard.
+    après  : Station de borne installée en deux jours.

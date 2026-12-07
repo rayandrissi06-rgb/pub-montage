@@ -1,0 +1,416 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "frames": 1055
+  }
+ ],
+ "shots": [
+  {
+   "f": [
+    0,
+    43
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/stock_tgc/mixkit_1440.mp4",
+   "look": "stock",
+   "in": 1.6,
+   "c0": [
+    0.5,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.45,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    43,
+    98
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/asset/bruno/appartement fini 1.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    98,
+    197
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/stock_tgc/mixkit_4904.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.55,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.55,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    197,
+    227
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/stock_tgc/mixkit_600.mp4",
+   "look": "stock",
+   "in": 0.5,
+   "c0": [
+    0.42,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.42,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    227,
+    285
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/stock_tgc/mixkit_2459.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.45,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    285,
+    308
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/stock_tgc/mixkit_4517.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.42,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.42,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    308,
+    360
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/stock_tgc/mixkit_1436.mp4",
+   "look": "stock",
+   "in": 2.0,
+   "c0": [
+    0.5,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.45,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    360,
+    406
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    406,
+    451
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/stock_tgc/mixkit_241.mp4",
+   "look": "stock",
+   "in": 2.0,
+   "c0": [
+    0.38,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.38,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    451,
+    484
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/asset/bruno/20240319_112432.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    484,
+    518
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/asset/bruno/Snapchat-1091920420.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    518,
+    539
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/asset/bruno/Snapchat-1211795937.jpg",
+   "look": "photo",
+   "xf": 6,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    539,
+    563
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/asset/bruno/Snapchat-1923858132.jpg",
+   "look": "photo",
+   "xf": 8,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    563,
+    587
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/asset/bruno/pose de parquet de versaille en cour.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    587,
+    608
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/asset/bruno/pose parquet versaille fini.jpg",
+   "look": "photo",
+   "xf": 8,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    608,
+    645
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/asset/bruno/20250722_152303.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    645,
+    697
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/asset/bruno/20251025_112346.jpg",
+   "look": "photo",
+   "c0": [
+    0.36,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.36,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    697,
+    729
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/asset/bruno/20260302_165415.jpg",
+   "look": "photo",
+   "xf": 8,
+   "c0": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.45,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    729,
+    805
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/stock_tgc/mixkit_4533.mp4",
+   "look": "stock",
+   "in": 4.0,
+   "c0": [
+    0.6,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.6,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    805,
+    892
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/asset/bruno/osature bois fini 3.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    892,
+    931
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/stock_tgc/mixkit_1457.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.25,
+    0.55,
+    1.0
+   ],
+   "c1": [
+    0.25,
+    0.55,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    931,
+    970
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/tgc renovation/stock_tgc/mixkit_4526.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    970,
+    1055
+   ],
+   "src": "blank"
+  }
+ ]
+}

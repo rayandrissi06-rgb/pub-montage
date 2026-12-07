@@ -1,0 +1,276 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114165130_0029_D.MP4",
+   "in": 8.56,
+   "frames": 114,
+   "text": "Agent immobilier, vous payez des contacts que vos concurrents reçoivent aussi."
+  },
+  {
+   "id": "S2",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114165130_0029_D.MP4",
+   "in": 18.31,
+   "frames": 189,
+   "text": "Vous courez après le même propriétaire que quatre autres agences, et vous vous demandez pourquoi vous ne faites pas rentrer de mandats."
+  },
+  {
+   "id": "S3",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114165130_0029_D.MP4",
+   "in": 38.31,
+   "frames": 123,
+   "text": "Il faut arrêter ça. Chez Signé, avec notre système, tout change."
+  },
+  {
+   "id": "S4",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114165130_0029_D.MP4",
+   "in": 50.57,
+   "frames": 209,
+   "text": "C'est le propriétaire qui vous demande à être rappelé, le contact est exclusif et le rendez-vous est posé directement dans votre agenda."
+  },
+  {
+   "id": "S5",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114165130_0029_D.MP4",
+   "in": 87.26,
+   "frames": 238,
+   "text": "Vous ne partagez plus rien avec personne. Vous construisez votre propre source de mandats, qui vous appartient et qui travaille pour votre agence tous les mois."
+  },
+  {
+   "id": "S6",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114165130_0029_D.MP4",
+   "in": 129.26,
+   "frames": 152,
+   "text": "Cliquez sur « En savoir plus » si vous voulez rentrer des mandats sans courir après les mêmes contacts que tout le monde."
+  },
+  {
+   "id": "S8",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114165130_0029_D.MP4",
+   "in": 136.31,
+   "frames": 199,
+   "text": "Je vous appelle personnellement pour voir comment implémenter ce système directement dans votre agence immobilière."
+  }
+ ],
+ "grade": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+ "grades": {
+  "0078": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0079": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0080": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0087": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0088": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0090": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0091": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0082": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+  "0081": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+  "0084": "curves=all='0/0 0.15/0.03 0.33/0.27 0.50/0.56 0.74/0.84 0.93/0.98 1/1',eq=saturation=1.18,colorbalance=rs=0.02:gs=-0.01:bs=-0.02:rm=0.01:gm=-0.03:bm=0.02:rh=-0.01:gh=-0.02:bh=0.01,vignette=PI/5.4",
+  "0085": "curves=all='0/0 0.15/0.03 0.33/0.27 0.50/0.56 0.74/0.84 0.93/0.98 1/1',eq=saturation=1.18,colorbalance=rs=0.02:gs=-0.01:bs=-0.02:rm=0.01:gm=-0.03:bm=0.02:rh=-0.01:gh=-0.02:bh=0.01,vignette=PI/5.4",
+  "0093": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0095": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0096": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0097": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0027": "eq=contrast=1.04:saturation=1.03",
+  "0028": "eq=contrast=1.04:saturation=1.03",
+  "0029": "eq=contrast=1.04:saturation=1.03",
+  "0030": "eq=contrast=1.04:saturation=1.03"
+ },
+ "shots": [
+  {
+   "type": "cam",
+   "f": [
+    0,
+    17
+   ],
+   "zoom": 0.72,
+   "crop": [
+    117,
+    423,
+    1460,
+    2596
+   ]
+  },
+  {
+   "type": "cam",
+   "f": [
+    17,
+    114
+   ],
+   "zoom": 0.62,
+   "crop": [
+    4,
+    56,
+    1696,
+    3016
+   ]
+  },
+  {
+   "type": "cam",
+   "f": [
+    114,
+    303
+   ],
+   "zoom": 0.7,
+   "crop": [
+    141,
+    377,
+    1502,
+    2672
+   ]
+  },
+  {
+   "type": "cam",
+   "f": [
+    303,
+    426
+   ],
+   "zoom": 0.62,
+   "crop": [
+    32,
+    56,
+    1696,
+    3016
+   ]
+  },
+  {
+   "type": "cam",
+   "f": [
+    426,
+    635
+   ],
+   "zoom": 0.7,
+   "crop": [
+    195,
+    377,
+    1502,
+    2672
+   ]
+  },
+  {
+   "type": "cam",
+   "f": [
+    635,
+    687
+   ],
+   "zoom": 0.76,
+   "crop": [
+    222,
+    460,
+    1384,
+    2460
+   ]
+  },
+  {
+   "type": "cam",
+   "f": [
+    687,
+    873
+   ],
+   "zoom": 0.62,
+   "crop": [
+    32,
+    56,
+    1696,
+    3016
+   ]
+  },
+  {
+   "type": "cam",
+   "f": [
+    873,
+    906
+   ],
+   "zoom": 0.7,
+   "crop": [
+    138,
+    383,
+    1502,
+    2672
+   ]
+  },
+  {
+   "type": "cam",
+   "f": [
+    906,
+    1025
+   ],
+   "zoom": 0.78,
+   "crop": [
+    236,
+    461,
+    1348,
+    2398
+   ]
+  },
+  {
+   "type": "cam",
+   "f": [
+    1025,
+    1224
+   ],
+   "zoom": 0.62,
+   "crop": [
+    32,
+    56,
+    1696,
+    3016
+   ]
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   40.8,
+   0.0
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert",
+ "retouches": [
+  {
+   "coupe": 34.167,
+   "mots_retires": [],
+   "recale": false
+  }
+ ],
+ "timemap_resserrage": [
+  [
+   0.02,
+   3.82,
+   0.0
+  ],
+  [
+   4.2033,
+   10.5033,
+   3.8
+  ],
+  [
+   10.8567,
+   14.9567,
+   10.1
+  ],
+  [
+   15.1767,
+   22.1433,
+   14.2
+  ],
+  [
+   22.3433,
+   30.2767,
+   21.1667
+  ],
+  [
+   30.7667,
+   35.8333,
+   29.1
+  ],
+  [
+   35.9967,
+   36.3967,
+   34.1667
+  ],
+  [
+   36.9933,
+   42.6267,
+   34.1667
+  ]
+ ],
+ "cut_eps": 0.004
+}

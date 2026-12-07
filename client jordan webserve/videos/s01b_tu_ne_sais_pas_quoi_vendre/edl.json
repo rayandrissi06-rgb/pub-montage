@@ -1,0 +1,331 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 205.08,
+   "frames": 176,
+   "text": "Tu ne sais pas quoi vendre, tu n'as jamais créé de boutique et tu ne connais rien à la publicité. Regarde comment on va organiser ton démarrage."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 420.9,
+   "frames": 192,
+   "text": "Pour lancer ta boutique, il faut trois choses. Un produit qui répond à une demande, une boutique qui donne envie d'acheter et des clients intéressés."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 439.43,
+   "frames": 106,
+   "text": "Ces étapes, je les ai réunies dans un plan issu de plus de 8 ans d'e-commerce. Quoi faire, dans quel ordre et quoi vérifier ?"
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 443.28,
+   "frames": 68,
+   "text": "Ces étapes, je les ai réunies dans un plan issu de plus de 8 ans d'e-commerce. Quoi faire, dans quel ordre et quoi vérifier ?"
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 462.39,
+   "frames": 136,
+   "text": "Parce que trouver un bon produit, c'est facile à dire, mais quand tu débutes, comment tu le reconnais et comment tu sais si tu fais le bon choix ?"
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 467.09,
+   "frames": 58,
+   "text": "Parce que trouver un bon produit, c'est facile à dire, mais quand tu débutes, comment tu le reconnais et comment tu sais si tu fais le bon choix ?"
+  },
+  {
+   "id": "S7",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 490.6,
+   "frames": 216,
+   "text": "L'objectif, c'est que tu puisses enfin construire ta boutique et comprendre tes décisions au lieu de rester bloqué sur par où commencer, quoi faire."
+  },
+  {
+   "id": "S8",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 534.62,
+   "frames": 248,
+   "text": "Si tu veux avancer sur ton projet, réserve un appel via le lien. On regarde la situation, tes blocages et les premières étapes à poser et on voit si je peux t'accompagner."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    120
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    109,
+    159,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    120,
+    176
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    176,
+    269
+   ],
+   "type": "cam",
+   "cam": 3,
+   "zoom": 1.1,
+   "angle": "C",
+   "crop": [
+    42,
+    73,
+    980,
+    1744
+   ]
+  },
+  {
+   "f": [
+    269,
+    368
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    368,
+    474
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    109,
+    154,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    474,
+    542
+   ],
+   "type": "cam",
+   "cam": 3,
+   "zoom": 1.1,
+   "angle": "C",
+   "crop": [
+    43,
+    72,
+    980,
+    1744
+   ]
+  },
+  {
+   "f": [
+    542,
+    609
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    609,
+    678
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    106,
+    155,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    678,
+    736
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    736,
+    860
+   ],
+   "type": "cam",
+   "cam": 3,
+   "zoom": 1.1,
+   "angle": "C",
+   "crop": [
+    43,
+    71,
+    980,
+    1744
+   ]
+  },
+  {
+   "f": [
+    860,
+    952
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    952,
+    1034
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    113,
+    155,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    1034,
+    1129
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    1129,
+    1200
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    111,
+    154,
+    870,
+    1548
+   ]
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   5.8667,
+   0.0
+  ],
+  [
+   5.8667,
+   12.2667,
+   5.8667
+  ],
+  [
+   12.2667,
+   15.8,
+   12.2667
+  ],
+  [
+   16.1167,
+   18.3833,
+   15.8
+  ],
+  [
+   18.3667,
+   22.9,
+   18.0667
+  ],
+  [
+   23.0667,
+   25.0,
+   22.6
+  ],
+  [
+   25.0,
+   32.2,
+   24.5333
+  ],
+  [
+   32.2,
+   40.0667,
+   31.7333
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert"
+}

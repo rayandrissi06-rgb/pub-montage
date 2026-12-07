@@ -1,0 +1,9 @@
+14.94-15.54 DOUBLON « faire » : faux — « c'est de faire » | « le tri avant tout », un seul « faire »
+dérush : « Combien ont le budget… » 1re prise avalée retirée ; « Puis… nous nous transmettons / Puis… nous vous transmettons / Nous… ne vous… » retirés (4e départ gardé)
+passe coupes : ressauts 2,67 et 10,57 recollés ; 5 bornes rendues
+reprises (voix finale) : « merci | merci » à 28,6 s = souffle (Whisper) ; texte complet 128/128
+fins de mots : « FIN de la vidéo coupe dans la parole » faux — rush 2459,5-2460,4 entre -74 et -86 dB (silence), réécoute « Merci. » inventé
+
+2026-11-05 : nouvelle chaîne de voix (agence avocats/voix_chaine.txt), montage inchangé ; reprises_fines relancé : 4 alerte(s) nouvelle(s), écoutées isolément (outils/reentendre.py) : toutes fausses (reprises_verifiees.json).
+
+2026-11-14 : voix v3 (videos/s10_cent_personnes/voix_chaine.txt : compresseur doux et continu calé sur la voix isolée de la réf), montage inchangé ; reprises_fines relancé : 1 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json) ; masquage par la musique : aucun.

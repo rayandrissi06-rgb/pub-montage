@@ -1,0 +1,82 @@
+{
+ "jf_voix_scripts_2-4.m4a|FIN|109.390": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 5.3,
+  "ecart": 0.04,
+  "elan": [
+   109.4,
+   110.96
+  ],
+  "pause": 0.51,
+  "garde": "qui disparaît en plein chantier.",
+  "retire_seul": "Vous avez peut-être déjà entendu l'histoire d'un...",
+  "contexte": "... qui disparaît en plein chantier. Vous avez peut-être déjà entendu l'histoire d'un...",
+  "verdict": "ok"
+ },
+ "jf_voix_scripts_2-4.m4a|DÉBUT|120.590": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -18.0,
+  "ecart": 0.16,
+  "elan": [
+   120.1,
+   120.46
+  ],
+  "verdict": "ok"
+ },
+ "jf_voix_scripts_2-4.m4a|FIN|146.840": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.2,
+  "ecart": 0.07,
+  "elan": [
+   146.88,
+   148.11
+  ],
+  "pause": 0.25,
+  "garde": "... professionnel...",
+  "retire_seul": "Un chantier nettoyé avant...",
+  "contexte": "... professionnel, un chantier nettoyé avant...",
+  "verdict": "ok"
+ },
+ "jf_voix_scripts_2-4.m4a|FIN|150.350": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -19.7,
+  "ecart": 0.26,
+  "elan": [
+   150.58,
+   150.97
+  ],
+  "verdict": "ok"
+ },
+ "jf_voix_scripts_2-4.m4a|DÉBUT|155.430": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -23.7,
+  "ecart": 0.15,
+  "elan": [
+   155.0,
+   155.31
+  ],
+  "verdict": "ok"
+ },
+ "jf_voix_scripts_2-4.m4a|DÉBUT|165.750": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -18.7,
+  "ecart": 0.16,
+  "elan": [
+   165.25,
+   165.62
+  ],
+  "verdict": "ok"
+ }
+}

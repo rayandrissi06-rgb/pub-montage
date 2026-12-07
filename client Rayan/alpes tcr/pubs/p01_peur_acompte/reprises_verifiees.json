@@ -1,0 +1,23 @@
+[
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "reprises_fines : 10 morceaux",
+  "note": "inventions de fin de fenêtre (« épicerie », « traçages », « bien joué ») ; aucune moitié ne redonne le début de l'autre",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/alpes_voix.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt)"
+ },
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "texte_attendu : « Alpes » / « alpe, alps, alptesser », « devis » / « devise », « pisé » / « pisée », « assuré » / « assurée »",
+  "note": "homophones (écriture de Whisper) : texte du script gardé à l'écran",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/alpes_voix.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt)"
+ },
+ {
+  "t": 1.14,
+  "verdict": "OK (à refaire si possible)",
+  "cas": "« un acompte » entendu « un incompte »",
+  "note": "1re prise gardée (2e prise : « incompte » aussi) ; phrase proposée à l'utilisateur le 06/11",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/alpes_voix.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt)"
+ }
+]

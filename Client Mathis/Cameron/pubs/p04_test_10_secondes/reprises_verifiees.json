@@ -1,0 +1,27 @@
+[
+ {
+  "t": 22.53,
+  "verdict": "vrai_corrige",
+  "note": "REPRISE CACHÉE m185 « Si vous a… | Si vous avez vu l'un de ces signes » : début reculé à 338,21 (après la respiration) ; bouts transcrits seuls (14/11)"
+ },
+ {
+  "t": 5.72,
+  "verdict": "faux",
+  "note": "reprises_fines m177 « verte ou verte » : 2 fenêtres « Une zone verte » | « On noircit. », entier une fois (14/11)"
+ },
+ {
+  "t": 15.82,
+  "verdict": "faux",
+  "note": "reprises_fines m182 « le pain de la nuque » : 2 fenêtres « …depuis » | « 20 ans de père en fils vous le dit. » (14/11)"
+ },
+ {
+  "t": 4.54,
+  "verdict": "vrai_corrige",
+  "note": "16/11 : MON VERDICT « faux » DU 14/11 ÉTAIT FAUX — la prise 174 avalait le « é » de « glissé » (choix forcé glissé / gliss' -4,2 contre +4,8 pour la 176, a priori retiré) ; je l'avais écarté en retranscrivant le RUSH (Whisper complète le mot). Corrigé : « Une tuile » (174) + « qui a glissé » (176) raccordés dans la fermeture du k, validé à l'écoute par l'utilisateur."
+ },
+ {
+  "t": 20.0,
+  "verdict": "faux",
+  "note": "relecture m183 « plus on s'en bat » / m187 « clair et gratuit » : morceaux consécutifs du rush (183-184, 187-188) montés bout à bout = son continu ; Whisper invente sur la fin du bout isolé (14/11)"
+ }
+]

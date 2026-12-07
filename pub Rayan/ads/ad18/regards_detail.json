@@ -1,0 +1,192 @@
+[
+ {
+  "t0": 4.4,
+  "t1": 4.7,
+  "morceau": "S1",
+  "sens": "droite",
+  "silence": false,
+  "mots": "après ce",
+  "i0": 17,
+  "i1": 18
+ },
+ {
+  "t0": 18.6,
+  "t1": 18.8,
+  "morceau": "S4",
+  "sens": "droite",
+  "silence": false,
+  "mots": "garantit",
+  "i0": 67,
+  "i1": 67
+ },
+ {
+  "t0": 19.6,
+  "t1": 19.9,
+  "morceau": "S4",
+  "sens": "droite",
+  "silence": false,
+  "mots": "on vous envoie",
+  "i0": 70,
+  "i1": 72
+ },
+ {
+  "t0": 20.9,
+  "t1": 21.2,
+  "morceau": "S4",
+  "sens": "bas",
+  "silence": false,
+  "mots": "Et qu'est-ce",
+  "i0": 75,
+  "i1": 76
+ },
+ {
+  "t0": 22.7,
+  "t1": 23.1,
+  "morceau": "S5",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Les leads",
+  "i0": 82,
+  "i1": 83
+ },
+ {
+  "t0": 28.8,
+  "t1": 29.2,
+  "morceau": "S7",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Et pendant ce",
+  "i0": 100,
+  "i1": 102
+ },
+ {
+  "t0": 32.1,
+  "t1": 32.9,
+  "morceau": "S7",
+  "sens": "bas",
+  "silence": false,
+  "mots": "Parce que si tu",
+  "i0": 110,
+  "i1": 113
+ },
+ {
+  "t0": 35.8,
+  "t1": 36.1,
+  "morceau": "S9",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Samedi à 18h,",
+  "i0": 121,
+  "i1": 123
+ },
+ {
+  "t0": 38.3,
+  "t1": 38.6,
+  "morceau": "S9",
+  "sens": "droite",
+  "silence": true,
+  "mots": "",
+  "i0": null,
+  "i1": null
+ },
+ {
+  "t0": 70.8,
+  "t1": 71.3,
+  "morceau": "S15",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Des agences",
+  "i0": 241,
+  "i1": 242
+ },
+ {
+  "t0": 72.5,
+  "t1": 72.9,
+  "morceau": "S16",
+  "sens": "gauche",
+  "silence": false,
+  "mots": "On va me dire",
+  "i0": 246,
+  "i1": 249
+ },
+ {
+  "t0": 73.1,
+  "t1": 73.2,
+  "morceau": "S16",
+  "sens": "gauche",
+  "silence": false,
+  "mots": "je casse",
+  "i0": 251,
+  "i1": 252
+ },
+ {
+  "t0": 75.7,
+  "t1": 76.3,
+  "morceau": "S16",
+  "sens": "gauche",
+  "silence": false,
+  "mots": "Parce qu'un marché",
+  "i0": 262,
+  "i1": 264
+ },
+ {
+  "t0": 80.9,
+  "t1": 81.2,
+  "morceau": "S18",
+  "sens": "droite",
+  "silence": false,
+  "mots": "écoute bien,",
+  "i0": 276,
+  "i1": 277
+ },
+ {
+  "t0": 81.4,
+  "t1": 81.6,
+  "morceau": "S18",
+  "sens": "bas",
+  "silence": false,
+  "mots": "c'est",
+  "i0": 278,
+  "i1": 278
+ },
+ {
+  "t0": 84.4,
+  "t1": 85.7,
+  "morceau": "S18",
+  "sens": "droite",
+  "silence": false,
+  "mots": "reproduira pas. Une seule session,",
+  "i0": 290,
+  "i1": 294
+ },
+ {
+  "t0": 87.2,
+  "t1": 87.4,
+  "morceau": "S19",
+  "sens": "gauche",
+  "silence": true,
+  "mots": "",
+  "i0": null,
+  "i1": null
+ },
+ {
+  "t0": 97.8,
+  "t1": 98.7,
+  "morceau": "S23",
+  "sens": "droite",
+  "silence": false,
+  "mots": "encore une place.",
+  "i0": 334,
+  "i1": 336
+ },
+ {
+  "t0": 99.8,
+  "t1": 99.9,
+  "morceau": "S23",
+  "sens": "gauche",
+  "silence": true,
+  "mots": "",
+  "i0": null,
+  "i1": null
+ }
+]

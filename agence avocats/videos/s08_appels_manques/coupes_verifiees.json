@@ -1,0 +1,38 @@
+[
+ {
+  "rush": "micro_cale.wav",
+  "cote": "DÉBUT",
+  "t": 1644.63,
+  "note": "écoute auto : « 18h47, votre télé... » / avec le bout voisin « 18h47, votre télé... »"
+ },
+ {
+  "rush": "micro_cale.wav",
+  "cote": "FIN",
+  "t": 1648.13,
+  "note": "écoute auto : « Le téléphone sonne pendant que vous êtes en rendez-vous. » / avec le bout voisin « Le téléphone sonne pendant que vous êtes en rendez-vous. Vous ne décrochez pas. »"
+ },
+ {
+  "rush": "micro_cale.wav",
+  "cote": "FIN",
+  "t": 1651.453,
+  "note": "écoute auto : « Vous vous dites que vous rappelerez demain matin. » / avec le bout voisin « Vous vous dites que vous rappelerez demain matin. Mais à dire... »"
+ },
+ {
+  "rush": "micro_cale.wav",
+  "cote": "DÉBUT",
+  "t": 1651.92,
+  "note": "écoute auto : « Mais à 18h52, cette personne... » / avec le bout voisin « Mais à 18h52, cette personne... »"
+ },
+ {
+  "rush": "micro_cale.wav",
+  "cote": "FIN",
+  "t": 1743.84,
+  "note": "écoute auto : « J'ai ci-dessous pour voir si vous êtes éligible. » / avec le bout voisin « J'ai six dessous pour voir si vous êtes éligible. »"
+ },
+ {
+  "rush": "micro_cale.wav",
+  "cote": "DÉBUT",
+  "t": 1745.72,
+  "note": "écoute auto : « Nous n'accompagnons que 5 avocats particuliers. » / avec le bout voisin « Cinq... Non, nous n'accompagnons que cinq avocats particuliers. »"
+ }
+]

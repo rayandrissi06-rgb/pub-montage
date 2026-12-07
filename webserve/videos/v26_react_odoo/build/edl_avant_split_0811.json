@@ -1,0 +1,466 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "webserve/travail/react_sources/odoo_fondateur.mp4",
+   "in": 0.0,
+   "frames": 665,
+   "text": "[reel] Tu fais quoi d'être milliardaire ? Rien, mais je ne suis pas milliardaire comme les gens pensent. Je n'ai pas des millions sur un compte. Je n'ai même pas un million. J'ai une petite voiture, je n'ai pas de maison, je vis dans la maison de ma femme. Ma richesse, c'est la société. J'ai juste des parts d'Andou, mais comme je ne souhaite pas les vendre, ça ne se transforme pas en cash. Et d'ailleurs, c'est l'inverse. Dans toutes les précédentes opérations, j'ai acheté des parts.",
+   "reel": true,
+   "pre": "volume=-14.5dB"
+  },
+  {
+   "id": "S2",
+   "src": "webserve/rush/DJI_20261102165826_0071_D.MP4",
+   "in": 23.35,
+   "frames": 100,
+   "text": "Ce qu'il dit, ça révèle beaucoup de choses sur la vie de beaucoup d'entrepreneurs."
+  },
+  {
+   "id": "S3",
+   "src": "webserve/travail/react_sources/odoo_fondateur.mp4",
+   "in": 22.16,
+   "frames": 1312,
+   "text": "[reel] J'ai essayé de regrappiller des parts aux investisseurs. Donc tu es all-in dans ta boîte. C'est l'inverse, je me suis même endetté pour racheter des parts de ma boîte. tu as une boîte qui vaut autant, pourquoi tu travailles, pourquoi tu ne vends pas une partie de tes parts, tu lèves un petit peu le pied, tu fais un tour du monde, etc. Est-ce que c'est des choses qui sont passées par ta pensée ou vraiment pas du tout ? Et tu vois, aller craquer un marché, aller péter un Shopify et faire quelque chose de vachement mieux, ou un SAP, à l'époque j'ai fait BorisAP. Avoir des millions d'utilisateurs qui sont contents, c'est génial, c'est excitant. À côté de ça, j'irais faire quoi à la plage ? D'ailleurs, une vacance sur deux, je ne vais pas avec ma famille, ils vivent en tout seul, parce que moi j'aime bien travailler, j'adore ce que je fais. Et donc j'ai rien de mieux Et rien de plus impactant dans le monde que je pourrais faire qu'Odou Odou a vraiment un énorme impact Qu'est-ce que je pourrais faire de mieux que ça ? J'ai rien quoi",
+   "reel": true,
+   "pre": "volume=-14.5dB"
+  },
+  {
+   "id": "S4",
+   "src": "webserve/rush/DJI_20261102165826_0071_D.MP4",
+   "in": 70.4,
+   "frames": 249,
+   "text": "Alors, lui, c'est un entrepreneur qui a une boîte qui vaut plus d'un milliard. En plus, c'est à l'extrême, il n'a rien à voir avec nous, qui sommes des petites fourmis par rapport à lui."
+  },
+  {
+   "id": "S5",
+   "src": "webserve/rush/DJI_20261102165826_0071_D.MP4",
+   "in": 78.95,
+   "frames": 93,
+   "text": "Mais ça révèle quelque chose que je trouve qui touche"
+  },
+  {
+   "id": "S6",
+   "src": "webserve/rush/DJI_20261102165826_0071_D.MP4",
+   "in": 84.15,
+   "frames": 80,
+   "text": "95 % des entrepreneurs, même plus."
+  },
+  {
+   "id": "S7",
+   "src": "webserve/rush/DJI_20261102165826_0071_D.MP4",
+   "in": 86.8133,
+   "frames": 205,
+   "text": "En fait, au début, on commence pour avoir la belle vie, le lifestyle, la liberté géographique, financière, etc. Et en fait, à un moment,"
+  },
+  {
+   "id": "S8",
+   "src": "webserve/rush/DJI_20261102165826_0071_D.MP4",
+   "in": 94.62,
+   "frames": 108,
+   "text": "ça ne te fait plus rien, ça ne t'attire plus, et tout ce que tu veux, c'est de développer ta société."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+ "grades": {
+  "0001": "curves=all='0/0.0025 0.25/0.2375 0.5/0.5025 0.75/0.7625 1/0.9925',eq=saturation=1.015:contrast=1.03,colorbalance=rs=0.01:bs=-0.005:rm=0.02:gm=0.004:bm=-0.02:rh=0.01:bh=-0.01,vignette=PI/7.5",
+  "0004": "curves=all='0/0.0025 0.25/0.2375 0.5/0.5025 0.75/0.7625 1/0.9925',eq=saturation=1.015:contrast=1.03,colorbalance=rs=0.01:bs=-0.005:rm=0.02:gm=0.004:bm=-0.02:rh=0.01:bh=-0.01,vignette=PI/7.5",
+  "0002": "curves=all='0/0.0025 0.25/0.2375 0.5/0.5025 0.75/0.7625 1/0.9925',eq=saturation=1.015:contrast=1.03,colorbalance=rs=0.01:bs=-0.005:rm=0.02:gm=0.004:bm=-0.02:rh=0.01:bh=-0.01,vignette=PI/7.5",
+  "0003": "curves=all='0/0.0025 0.25/0.2375 0.5/0.5025 0.75/0.7625 1/0.9925',eq=saturation=1.015:contrast=1.03,colorbalance=rs=0.01:bs=-0.005:rm=0.02:gm=0.004:bm=-0.02:rh=0.01:bh=-0.01,vignette=PI/7.5",
+  "0010": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0005": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0014": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0009": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0007": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0008": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0013": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0006": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0011": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "img_7295": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1954": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1303": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "c68eca7dc9eb47ccb92b22eb2479daf2": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_6617": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_9986": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "9031729fd9544f9bad538e3822212fae": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0296": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_9987": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_6108": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0829": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_2262": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1739": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0912": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0831": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1087": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0465": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0841": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0837": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_6820": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0081": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_5397": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "7c281b9ed85e46c7a199cd6cc19ea07b": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "ce91292d24b74cc1975482d19b648b59": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0470": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0827": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1797": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0135": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1387": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0291": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0832": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "4500be4718ed4e5db1f26f402999b411": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_7455": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "dji_20261013182352_0003_d001": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1134": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_2524": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0828": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "271da7115b404e47910bd81490998f55": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_6819": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_2900": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "0071": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "odoo_fondateur": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5"
+ },
+ "shots": [
+  {
+   "f": [
+    0,
+    357
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "cx": 360,
+   "cy": 420,
+   "face_y": 0.5,
+   "crop": [
+    0,
+    150,
+    720,
+    540
+   ]
+  },
+  {
+   "f": [
+    357,
+    429
+   ],
+   "type": "broll",
+   "src": "0071",
+   "in": 12.088,
+   "zoom": 1.0,
+   "face_y": 0.45,
+   "crop": [
+    943,
+    0,
+    2880,
+    2160
+   ]
+  },
+  {
+   "f": [
+    429,
+    665
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "cx": 360,
+   "cy": 420,
+   "face_y": 0.5,
+   "crop": [
+    0,
+    150,
+    720,
+    540
+   ]
+  },
+  {
+   "f": [
+    665,
+    765
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "face_y": 0.4,
+   "crop": [
+    869,
+    198,
+    2618,
+    1962
+   ]
+  },
+  {
+   "f": [
+    765,
+    1588
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "cx": 360,
+   "cy": 420,
+   "face_y": 0.5,
+   "crop": [
+    0,
+    150,
+    720,
+    540
+   ]
+  },
+  {
+   "f": [
+    1588,
+    1660
+   ],
+   "type": "broll",
+   "src": "0071",
+   "in": 54.404,
+   "zoom": 1.0,
+   "face_y": 0.45,
+   "crop": [
+    534,
+    0,
+    2880,
+    2160
+   ]
+  },
+  {
+   "f": [
+    1660,
+    1795
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "cx": 360,
+   "cy": 420,
+   "face_y": 0.5,
+   "crop": [
+    0,
+    150,
+    720,
+    540
+   ]
+  },
+  {
+   "f": [
+    1795,
+    1867
+   ],
+   "type": "broll",
+   "src": "0071",
+   "in": 61.304,
+   "zoom": 1.0,
+   "face_y": 0.45,
+   "crop": [
+    484,
+    0,
+    2880,
+    2160
+   ]
+  },
+  {
+   "f": [
+    1867,
+    2077
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "cx": 360,
+   "cy": 420,
+   "face_y": 0.5,
+   "crop": [
+    0,
+    150,
+    720,
+    540
+   ]
+  },
+  {
+   "f": [
+    2077,
+    2239
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "face_y": 0.4,
+   "crop": [
+    811,
+    198,
+    2618,
+    1962
+   ]
+  },
+  {
+   "f": [
+    2239,
+    2326
+   ],
+   "type": "broll",
+   "src": "IMG_2262.mov",
+   "in": 0.3,
+   "zoom": 1.0,
+   "cx": 1080,
+   "cy": 2100,
+   "face_y": 0.5,
+   "crop": [
+    0,
+    1290,
+    2160,
+    1620
+   ]
+  },
+  {
+   "f": [
+    2326,
+    2419
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "face_y": 0.4,
+   "crop": [
+    806,
+    0,
+    2880,
+    2160
+   ]
+  },
+  {
+   "f": [
+    2419,
+    2499
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "face_y": 0.4,
+   "crop": [
+    823,
+    198,
+    2618,
+    1962
+   ]
+  },
+  {
+   "f": [
+    2499,
+    2528
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "face_y": 0.4,
+   "crop": [
+    754,
+    0,
+    2880,
+    2160
+   ]
+  },
+  {
+   "f": [
+    2528,
+    2599
+   ],
+   "type": "broll",
+   "src": "IMG_0135.MOV",
+   "in": 3.0,
+   "zoom": 1.0,
+   "cx": 1080,
+   "cy": 2000,
+   "face_y": 0.5,
+   "crop": [
+    0,
+    1190,
+    2160,
+    1620
+   ]
+  },
+  {
+   "f": [
+    2599,
+    2662
+   ],
+   "type": "broll",
+   "src": "IMG_7295.mov",
+   "in": 0.3,
+   "zoom": 1.0,
+   "cx": 1080,
+   "cy": 2050,
+   "face_y": 0.5,
+   "crop": [
+    0,
+    1240,
+    2160,
+    1620
+   ]
+  },
+  {
+   "f": [
+    2662,
+    2704
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "face_y": 0.4,
+   "crop": [
+    735,
+    0,
+    2880,
+    2160
+   ]
+  },
+  {
+   "f": [
+    2704,
+    2812
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "face_y": 0.4,
+   "crop": [
+    870,
+    198,
+    2618,
+    1962
+   ]
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   22.1667,
+   0.0
+  ],
+  [
+   22.1667,
+   25.4333,
+   22.1667
+  ],
+  [
+   25.4333,
+   69.1667,
+   25.4999
+  ],
+  [
+   69.1667,
+   77.2,
+   69.2333
+  ],
+  [
+   77.2,
+   80.1667,
+   77.5333
+  ],
+  [
+   80.1667,
+   82.7667,
+   80.6333
+  ],
+  [
+   82.7667,
+   89.3667,
+   83.3667
+  ],
+  [
+   89.4,
+   92.8667,
+   90.1333
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert"
+}

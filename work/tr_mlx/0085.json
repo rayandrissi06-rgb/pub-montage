@@ -1,0 +1,4663 @@
+{
+ "text": " Pour la plupart des entreprises du bâtiment, la réponse varie d'un mois à l'autre. Et c'est ça le vrai problème. Et c'est exactement ça le vrai problème. Nous avons mis en place un système qui apporte des demandes de construction de maison neuve directement dans votre entreprise. Nous avons créé, inventé, mais c'est quand déjà que tu prouves. Nous avons mis en place un système qui apporte des demandes de construction de maison neuve directement dans votre entreprise. Nous avons créé, inventé, mais c'est quand déjà que tu prouves. Nous avons mis en place un système qui apporte des demandes de construction de maison neuve directement dans votre entreprise. Nous avons mis en place un système qui apporte des demandes de construction de maison neuve directement dans votre entreprise. dans votre agenda directement. Répète la phrase, pardon. C'est moi. Nous avons mis en place un système qui apporte des demandes de construction de maisons de noeuds directement dans votre entreprise. Nous avons mis en place un système qui apporte directement des demandes de chantier de construction de noeuds. C'est dur avec le tout. Nous avons mis en place un système que nous implémentons directement dans votre entreprise et qui vous apportent des chantiers de construction neuves directement dans votre agenda. Je t'en prie, n'hésite pas. Ok, je le refaire. Leur photo. Nous avons un système... Je pense que je ne vais pas pouvoir le faire maintenant. Il va falloir qu'on lui en barre. Oh, je me suis mis. C'est bon, c'est bon. Vas-y, vas-y, vas-y, vas-y. Répète, nous avons un système. Non, non, il y a le vu, il y a le vu, il y a le vu. Il y a le vu, il y a le vu. Nous avons un système que, répète pendant celle-là une dernière fois. Zamed, répète une dernière fois s'il te plaît, ça me donne. Nous avons un système, nous avons mis en place un système qui apporte des vies de construction de maison 9 directement dans la chambre de la caisse. Ok, ok. Nous avons un système qui apporte directement des demandes de maison neuve dans votre agenda. Pardon, excusez-moi. On y va dans 3 minutes. Dès que tu veux, on y va. Nous avons mis en place un système qui apporte directement des demandes de construction neuve dans votre agenda. Je me coupe, je regarde à la fin. Chez T&T Construction, on a apporté 5 demandes de construction de maison neuve et 8 demandes de rénovation complète en moins d'un mois de campagne pour seulement 400 euros de budget publicitaire investi. Chez New Home, sur la code d'Azure, nous avons généré plus d'un million d'euros de demandes de... Chez New Home, sur la Côte d'Azur, nous avons généré plus d'un million d'euros de demandes de projets. Non mais t'inquiètes, avec New Home ça passe bien. C'est bon, quoi.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 4.26,
+   "text": " Pour la plupart des entreprises du bâtiment, la réponse varie d'un mois à l'autre.",
+   "tokens": [
+    50364,
+    8732,
+    635,
+    45403,
+    730,
+    41657,
+    1581,
+    272,
+    29190,
+    2328,
+    11,
+    635,
+    40967,
+    1374,
+    414,
+    274,
+    6,
+    409,
+    19230,
+    1531,
+    287,
+    6,
+    19702,
+    13,
+    50577
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2380429416232639,
+   "compression_ratio": 3.9464285714285716,
+   "no_speech_prob": 0.05085427686572075,
+   "words": [
+    {
+     "word": " Pour",
+     "start": 0.0,
+     "end": 0.52,
+     "probability": 0.70751953125
+    },
+    {
+     "word": " la",
+     "start": 0.52,
+     "end": 0.76,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " plupart",
+     "start": 0.76,
+     "end": 0.96,
+     "probability": 0.998046875
+    },
+    {
+     "word": " des",
+     "start": 0.96,
+     "end": 1.18,
+     "probability": 0.994140625
+    },
+    {
+     "word": " entreprises",
+     "start": 1.18,
+     "end": 1.46,
+     "probability": 0.99609375
+    },
+    {
+     "word": " du",
+     "start": 1.46,
+     "end": 1.66,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " bâtiment,",
+     "start": 1.66,
+     "end": 2.08,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " la",
+     "start": 2.34,
+     "end": 2.38,
+     "probability": 0.98681640625
+    },
+    {
+     "word": " réponse",
+     "start": 2.38,
+     "end": 2.74,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " varie",
+     "start": 2.74,
+     "end": 3.26,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " d",
+     "start": 3.26,
+     "end": 3.48,
+     "probability": 0.9931640625
+    },
+    {
+     "word": "'un",
+     "start": 3.48,
+     "end": 3.56,
+     "probability": 1.0
+    },
+    {
+     "word": " mois",
+     "start": 3.56,
+     "end": 3.88,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " à",
+     "start": 3.88,
+     "end": 4.12,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " l",
+     "start": 4.12,
+     "end": 4.24,
+     "probability": 0.99853515625
+    },
+    {
+     "word": "'autre.",
+     "start": 4.24,
+     "end": 4.460000000000002,
+     "probability": 0.9990234375
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 5.52,
+   "end": 6.74,
+   "text": " Et c'est ça le vrai problème.",
+   "tokens": [
+    50620,
+    3790,
+    269,
+    6,
+    377,
+    2788,
+    476,
+    17815,
+    21111,
+    13,
+    50720
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2380429416232639,
+   "compression_ratio": 3.9464285714285716,
+   "no_speech_prob": 0.05085427686572075,
+   "words": [
+    {
+     "word": " Et",
+     "start": 5.52,
+     "end": 5.58,
+     "probability": 0.728515625
+    },
+    {
+     "word": " c",
+     "start": 5.58,
+     "end": 5.68,
+     "probability": 0.99267578125
+    },
+    {
+     "word": "'est",
+     "start": 5.68,
+     "end": 5.84,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " ça",
+     "start": 5.84,
+     "end": 6.08,
+     "probability": 0.08599853515625
+    },
+    {
+     "word": " le",
+     "start": 6.08,
+     "end": 6.2,
+     "probability": 0.9033203125
+    },
+    {
+     "word": " vrai",
+     "start": 6.2,
+     "end": 6.36,
+     "probability": 0.9599609375
+    },
+    {
+     "word": " problème.",
+     "start": 6.36,
+     "end": 6.74,
+     "probability": 0.9970703125
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 6.9,
+   "end": 9.92,
+   "text": " Et c'est exactement ça le vrai problème.",
+   "tokens": [
+    50738,
+    3790,
+    269,
+    6,
+    377,
+    38111,
+    2788,
+    476,
+    17815,
+    21111,
+    13,
+    50838
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2380429416232639,
+   "compression_ratio": 3.9464285714285716,
+   "no_speech_prob": 0.05085427686572075,
+   "words": [
+    {
+     "word": " Et",
+     "start": 6.9,
+     "end": 7.1,
+     "probability": 0.6640625
+    },
+    {
+     "word": " c",
+     "start": 7.1,
+     "end": 7.18,
+     "probability": 0.98974609375
+    },
+    {
+     "word": "'est",
+     "start": 7.18,
+     "end": 7.28,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " exactement",
+     "start": 7.28,
+     "end": 8.6,
+     "probability": 0.455322265625
+    },
+    {
+     "word": " ça",
+     "start": 8.6,
+     "end": 9.18,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " le",
+     "start": 9.18,
+     "end": 9.34,
+     "probability": 0.83056640625
+    },
+    {
+     "word": " vrai",
+     "start": 9.34,
+     "end": 9.5,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " problème.",
+     "start": 9.5,
+     "end": 9.92,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 10.46,
+   "end": 16.24,
+   "text": " Nous avons mis en place un système qui apporte des demandes de construction de maison neuve directement dans votre entreprise.",
+   "tokens": [
+    50838,
+    15343,
+    18990,
+    3346,
+    465,
+    1081,
+    517,
+    25142,
+    1956,
+    724,
+    12752,
+    730,
+    4733,
+    279,
+    368,
+    6435,
+    368,
+    28511,
+    22510,
+    303,
+    37297,
+    2680,
+    10087,
+    3962,
+    8900,
+    13,
+    51138
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2380429416232639,
+   "compression_ratio": 3.9464285714285716,
+   "no_speech_prob": 0.05085427686572075,
+   "words": [
+    {
+     "word": " Nous",
+     "start": 10.46,
+     "end": 10.62,
+     "probability": 0.87255859375
+    },
+    {
+     "word": " avons",
+     "start": 10.62,
+     "end": 10.82,
+     "probability": 0.98388671875
+    },
+    {
+     "word": " mis",
+     "start": 10.82,
+     "end": 10.96,
+     "probability": 0.69384765625
+    },
+    {
+     "word": " en",
+     "start": 10.96,
+     "end": 11.18,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " place",
+     "start": 11.18,
+     "end": 11.3,
+     "probability": 0.99609375
+    },
+    {
+     "word": " un",
+     "start": 11.3,
+     "end": 11.4,
+     "probability": 0.966796875
+    },
+    {
+     "word": " système",
+     "start": 11.4,
+     "end": 11.74,
+     "probability": 0.998046875
+    },
+    {
+     "word": " qui",
+     "start": 11.74,
+     "end": 11.96,
+     "probability": 0.90478515625
+    },
+    {
+     "word": " apporte",
+     "start": 11.96,
+     "end": 12.22,
+     "probability": 0.90673828125
+    },
+    {
+     "word": " des",
+     "start": 12.22,
+     "end": 12.44,
+     "probability": 0.9287109375
+    },
+    {
+     "word": " demandes",
+     "start": 12.44,
+     "end": 12.68,
+     "probability": 0.9404296875
+    },
+    {
+     "word": " de",
+     "start": 12.68,
+     "end": 12.92,
+     "probability": 0.97998046875
+    },
+    {
+     "word": " construction",
+     "start": 12.92,
+     "end": 13.3,
+     "probability": 0.9755859375
+    },
+    {
+     "word": " de",
+     "start": 13.3,
+     "end": 13.52,
+     "probability": 0.84228515625
+    },
+    {
+     "word": " maison",
+     "start": 13.52,
+     "end": 13.84,
+     "probability": 0.57763671875
+    },
+    {
+     "word": " neuve",
+     "start": 13.84,
+     "end": 14.68,
+     "probability": 0.6279296875
+    },
+    {
+     "word": " directement",
+     "start": 14.68,
+     "end": 15.34,
+     "probability": 0.92138671875
+    },
+    {
+     "word": " dans",
+     "start": 15.34,
+     "end": 15.6,
+     "probability": 0.96240234375
+    },
+    {
+     "word": " votre",
+     "start": 15.6,
+     "end": 15.74,
+     "probability": 0.84912109375
+    },
+    {
+     "word": " entreprise.",
+     "start": 15.74,
+     "end": 16.24,
+     "probability": 0.9326171875
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 16.94,
+   "end": 18.98,
+   "text": " Nous avons créé, inventé, mais c'est quand déjà que tu prouves.",
+   "tokens": [
+    51188,
+    15343,
+    18990,
+    15609,
+    526,
+    11,
+    7962,
+    526,
+    11,
+    2420,
+    269,
+    6,
+    377,
+    6932,
+    12027,
+    631,
+    2604,
+    582,
+    263,
+    977,
+    13,
+    51288
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2380429416232639,
+   "compression_ratio": 3.9464285714285716,
+   "no_speech_prob": 0.05085427686572075,
+   "words": [
+    {
+     "word": " Nous",
+     "start": 16.94,
+     "end": 17.04,
+     "probability": 0.724609375
+    },
+    {
+     "word": " avons",
+     "start": 17.04,
+     "end": 17.38,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " créé,",
+     "start": 17.38,
+     "end": 17.9,
+     "probability": 0.64697265625
+    },
+    {
+     "word": " inventé,",
+     "start": 17.96,
+     "end": 18.28,
+     "probability": 0.9599609375
+    },
+    {
+     "word": " mais",
+     "start": 18.48,
+     "end": 18.48,
+     "probability": 0.8505859375
+    },
+    {
+     "word": " c",
+     "start": 18.48,
+     "end": 18.62,
+     "probability": 0.63671875
+    },
+    {
+     "word": "'est",
+     "start": 18.62,
+     "end": 18.62,
+     "probability": 0.998046875
+    },
+    {
+     "word": " quand",
+     "start": 18.62,
+     "end": 18.72,
+     "probability": 0.9267578125
+    },
+    {
+     "word": " déjà",
+     "start": 18.72,
+     "end": 18.8,
+     "probability": 0.306884765625
+    },
+    {
+     "word": " que",
+     "start": 18.8,
+     "end": 18.96,
+     "probability": 0.1361083984375
+    },
+    {
+     "word": " tu",
+     "start": 18.96,
+     "end": 18.98,
+     "probability": 0.5078125
+    },
+    {
+     "word": " prouves.",
+     "start": 18.98,
+     "end": 18.98,
+     "probability": 0.42431640625
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 0,
+   "start": 21.32,
+   "end": 25.86,
+   "text": " Nous avons mis en place un système qui apporte des demandes de construction de maison neuve directement dans votre entreprise.",
+   "tokens": [
+    51288,
+    15343,
+    18990,
+    3346,
+    465,
+    1081,
+    517,
+    25142,
+    1956,
+    724,
+    12752,
+    730,
+    4733,
+    279,
+    368,
+    6435,
+    368,
+    28511,
+    22510,
+    303,
+    37297,
+    2680,
+    10087,
+    3962,
+    8900,
+    13,
+    51288
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2380429416232639,
+   "compression_ratio": 3.9464285714285716,
+   "no_speech_prob": 0.05085427686572075,
+   "words": [
+    {
+     "word": " Nous",
+     "start": 21.32,
+     "end": 21.76,
+     "probability": 0.175537109375
+    },
+    {
+     "word": " avons",
+     "start": 21.76,
+     "end": 22.2,
+     "probability": 0.97509765625
+    },
+    {
+     "word": " mis",
+     "start": 22.2,
+     "end": 22.38,
+     "probability": 0.9619140625
+    },
+    {
+     "word": " en",
+     "start": 22.38,
+     "end": 22.62,
+     "probability": 0.99609375
+    },
+    {
+     "word": " place",
+     "start": 22.62,
+     "end": 23.08,
+     "probability": 0.99609375
+    },
+    {
+     "word": " un",
+     "start": 23.08,
+     "end": 23.38,
+     "probability": 0.9443359375
+    },
+    {
+     "word": " système",
+     "start": 23.38,
+     "end": 23.68,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " qui",
+     "start": 23.68,
+     "end": 23.86,
+     "probability": 0.96337890625
+    },
+    {
+     "word": " apporte",
+     "start": 23.86,
+     "end": 24.12,
+     "probability": 0.986328125
+    },
+    {
+     "word": " des",
+     "start": 24.12,
+     "end": 24.64,
+     "probability": 0.85986328125
+    },
+    {
+     "word": " demandes",
+     "start": 24.64,
+     "end": 24.68,
+     "probability": 0.91748046875
+    },
+    {
+     "word": " de",
+     "start": 24.68,
+     "end": 24.72,
+     "probability": 0.0926513671875
+    },
+    {
+     "word": " construction",
+     "start": 24.72,
+     "end": 24.92,
+     "probability": 0.77685546875
+    },
+    {
+     "word": " de",
+     "start": 24.92,
+     "end": 24.92,
+     "probability": 0.728515625
+    },
+    {
+     "word": " maison",
+     "start": 24.92,
+     "end": 24.92,
+     "probability": 0.8662109375
+    },
+    {
+     "word": " neuve",
+     "start": 24.92,
+     "end": 24.94,
+     "probability": 0.9775390625
+    },
+    {
+     "word": " directement",
+     "start": 24.94,
+     "end": 25.86,
+     "probability": 0.96630859375
+    },
+    {
+     "word": " dans",
+     "start": 25.86,
+     "end": 25.86,
+     "probability": 0.9921875
+    },
+    {
+     "word": " votre",
+     "start": 25.86,
+     "end": 25.86,
+     "probability": 0.986328125
+    },
+    {
+     "word": " entreprise.",
+     "start": 25.86,
+     "end": 25.86,
+     "probability": 0.99609375
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 0,
+   "start": 25.86,
+   "end": 26.5,
+   "text": " Nous avons créé, inventé, mais c'est quand déjà que tu prouves.",
+   "tokens": [
+    51288,
+    15343,
+    18990,
+    15609,
+    526,
+    11,
+    7962,
+    526,
+    11,
+    2420,
+    269,
+    6,
+    377,
+    6932,
+    12027,
+    631,
+    2604,
+    582,
+    263,
+    977,
+    13,
+    51288
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2380429416232639,
+   "compression_ratio": 3.9464285714285716,
+   "no_speech_prob": 0.05085427686572075,
+   "words": [
+    {
+     "word": " Nous",
+     "start": 25.86,
+     "end": 26.06,
+     "probability": 0.83251953125
+    },
+    {
+     "word": " avons",
+     "start": 26.06,
+     "end": 26.32,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " créé,",
+     "start": 26.32,
+     "end": 26.5,
+     "probability": 0.55419921875
+    },
+    {
+     "word": " inventé,",
+     "start": 26.5,
+     "end": 26.5,
+     "probability": 0.9794921875
+    },
+    {
+     "word": " mais",
+     "start": 26.5,
+     "end": 26.5,
+     "probability": 0.98193359375
+    },
+    {
+     "word": " c",
+     "start": 26.5,
+     "end": 26.5,
+     "probability": 0.9814453125
+    },
+    {
+     "word": "'est",
+     "start": 26.5,
+     "end": 26.5,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " quand",
+     "start": 26.5,
+     "end": 26.5,
+     "probability": 0.998046875
+    },
+    {
+     "word": " déjà",
+     "start": 26.5,
+     "end": 26.5,
+     "probability": 0.9921875
+    },
+    {
+     "word": " que",
+     "start": 26.5,
+     "end": 26.5,
+     "probability": 0.89404296875
+    },
+    {
+     "word": " tu",
+     "start": 26.5,
+     "end": 26.5,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " prouves.",
+     "start": 26.5,
+     "end": 26.5,
+     "probability": 0.99072265625
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 0,
+   "start": 26.5,
+   "end": 27.48,
+   "text": " Nous avons mis en place un système qui apporte des demandes de construction de maison neuve directement dans votre entreprise.",
+   "tokens": [
+    51288,
+    15343,
+    18990,
+    3346,
+    465,
+    1081,
+    517,
+    25142,
+    1956,
+    724,
+    12752,
+    730,
+    4733,
+    279,
+    368,
+    6435,
+    368,
+    28511,
+    22510,
+    303,
+    37297,
+    2680,
+    10087,
+    3962,
+    8900,
+    13,
+    51313
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2380429416232639,
+   "compression_ratio": 3.9464285714285716,
+   "no_speech_prob": 0.05085427686572075,
+   "words": [
+    {
+     "word": " Nous",
+     "start": 26.5,
+     "end": 26.5,
+     "probability": 0.496337890625
+    },
+    {
+     "word": " avons",
+     "start": 26.5,
+     "end": 26.5,
+     "probability": 0.990234375
+    },
+    {
+     "word": " mis",
+     "start": 26.5,
+     "end": 26.5,
+     "probability": 0.955078125
+    },
+    {
+     "word": " en",
+     "start": 26.5,
+     "end": 26.58,
+     "probability": 0.99609375
+    },
+    {
+     "word": " place",
+     "start": 26.58,
+     "end": 26.8,
+     "probability": 0.998046875
+    },
+    {
+     "word": " un",
+     "start": 26.8,
+     "end": 26.86,
+     "probability": 0.96044921875
+    },
+    {
+     "word": " système",
+     "start": 26.86,
+     "end": 27.28,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " qui",
+     "start": 27.28,
+     "end": 27.44,
+     "probability": 0.974609375
+    },
+    {
+     "word": " apporte",
+     "start": 27.44,
+     "end": 27.48,
+     "probability": 0.98876953125
+    },
+    {
+     "word": " des",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.96875
+    },
+    {
+     "word": " demandes",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.9853515625
+    },
+    {
+     "word": " de",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.90087890625
+    },
+    {
+     "word": " construction",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.96484375
+    },
+    {
+     "word": " de",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.9853515625
+    },
+    {
+     "word": " maison",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.98193359375
+    },
+    {
+     "word": " neuve",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.9921875
+    },
+    {
+     "word": " directement",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " dans",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " votre",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " entreprise.",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.998046875
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "seek": 0,
+   "start": 27.48,
+   "end": 27.48,
+   "text": "",
+   "tokens": [],
+   "temperature": 0.0,
+   "avg_logprob": -0.2380429416232639,
+   "compression_ratio": 3.9464285714285716,
+   "no_speech_prob": 0.05085427686572075,
+   "words": []
+  },
+  {
+   "id": 9,
+   "seek": 0,
+   "start": 27.48,
+   "end": 29.98,
+   "text": " Nous avons mis en place un système qui apporte des demandes de construction de maison neuve directement dans votre entreprise.",
+   "tokens": [
+    51338,
+    15343,
+    18990,
+    3346,
+    465,
+    1081,
+    517,
+    25142,
+    1956,
+    724,
+    12752,
+    730,
+    4733,
+    279,
+    368,
+    6435,
+    368,
+    28511,
+    22510,
+    303,
+    37297,
+    2680,
+    10087,
+    3962,
+    8900,
+    13,
+    51363
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2380429416232639,
+   "compression_ratio": 3.9464285714285716,
+   "no_speech_prob": 0.05085427686572075,
+   "words": [
+    {
+     "word": " Nous",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.88232421875
+    },
+    {
+     "word": " avons",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " mis",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.96484375
+    },
+    {
+     "word": " en",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " place",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " un",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.984375
+    },
+    {
+     "word": " système",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " qui",
+     "start": 27.48,
+     "end": 27.48,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " apporte",
+     "start": 27.48,
+     "end": 27.92,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " des",
+     "start": 27.92,
+     "end": 28.64,
+     "probability": 0.9814453125
+    },
+    {
+     "word": " demandes",
+     "start": 28.64,
+     "end": 28.98,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " de",
+     "start": 28.98,
+     "end": 29.58,
+     "probability": 0.96826171875
+    },
+    {
+     "word": " construction",
+     "start": 29.58,
+     "end": 29.58,
+     "probability": 0.96923828125
+    },
+    {
+     "word": " de",
+     "start": 29.58,
+     "end": 29.58,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " maison",
+     "start": 29.58,
+     "end": 29.58,
+     "probability": 0.98095703125
+    },
+    {
+     "word": " neuve",
+     "start": 29.58,
+     "end": 29.58,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " directement",
+     "start": 29.58,
+     "end": 29.58,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " dans",
+     "start": 29.58,
+     "end": 29.58,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " votre",
+     "start": 29.58,
+     "end": 29.84,
+     "probability": 0.998046875
+    },
+    {
+     "word": " entreprise.",
+     "start": 29.84,
+     "end": 29.98,
+     "probability": 0.99755859375
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "seek": 2998,
+   "start": 29.98,
+   "end": 31.68,
+   "text": " dans votre agenda directement.",
+   "tokens": [
+    50364,
+    2680,
+    10087,
+    9829,
+    37297,
+    13,
+    50464
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2921045917575642,
+   "compression_ratio": 2.2244897959183674,
+   "no_speech_prob": 0.4743286967277527,
+   "words": [
+    {
+     "word": " dans",
+     "start": 29.98,
+     "end": 30.52,
+     "probability": 0.35009765625
+    },
+    {
+     "word": " votre",
+     "start": 30.52,
+     "end": 30.78,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " agenda",
+     "start": 30.78,
+     "end": 31.1,
+     "probability": 0.97119140625
+    },
+    {
+     "word": " directement.",
+     "start": 31.1,
+     "end": 31.68,
+     "probability": 0.943359375
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "seek": 2998,
+   "start": 33.3,
+   "end": 33.3,
+   "text": "",
+   "tokens": [],
+   "temperature": 0.0,
+   "avg_logprob": -0.2921045917575642,
+   "compression_ratio": 2.2244897959183674,
+   "no_speech_prob": 0.4743286967277527,
+   "words": []
+  },
+  {
+   "id": 12,
+   "seek": 2998,
+   "start": 34.04,
+   "end": 34.76,
+   "text": " Répète la phrase, pardon.",
+   "tokens": [
+    50514,
+    41587,
+    22279,
+    635,
+    9535,
+    11,
+    22440,
+    13,
+    50564
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2921045917575642,
+   "compression_ratio": 2.2244897959183674,
+   "no_speech_prob": 0.4743286967277527,
+   "words": [
+    {
+     "word": " Répète",
+     "start": 34.04,
+     "end": 34.3,
+     "probability": 0.7216796875
+    },
+    {
+     "word": " la",
+     "start": 34.3,
+     "end": 34.38,
+     "probability": 0.64794921875
+    },
+    {
+     "word": " phrase,",
+     "start": 34.38,
+     "end": 34.48,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " pardon.",
+     "start": 34.76,
+     "end": 34.76,
+     "probability": 0.92236328125
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "seek": 2998,
+   "start": 34.98,
+   "end": 35.26,
+   "text": " C'est moi.",
+   "tokens": [
+    50564,
+    383,
+    6,
+    377,
+    7748,
+    13,
+    50614
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2921045917575642,
+   "compression_ratio": 2.2244897959183674,
+   "no_speech_prob": 0.4743286967277527,
+   "words": [
+    {
+     "word": " C",
+     "start": 34.98,
+     "end": 34.98,
+     "probability": 0.66259765625
+    },
+    {
+     "word": "'est",
+     "start": 34.98,
+     "end": 34.98,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " moi.",
+     "start": 34.98,
+     "end": 35.26,
+     "probability": 0.95556640625
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "seek": 2998,
+   "start": 35.5,
+   "end": 38.84,
+   "text": " Nous avons mis en place un système qui apporte des demandes de construction de maisons de",
+   "tokens": [
+    50614,
+    15343,
+    18990,
+    3346,
+    465,
+    1081,
+    517,
+    25142,
+    1956,
+    724,
+    12752,
+    730,
+    4733,
+    279,
+    368,
+    6435,
+    368,
+    2420,
+    892,
+    368,
+    50864
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2921045917575642,
+   "compression_ratio": 2.2244897959183674,
+   "no_speech_prob": 0.4743286967277527,
+   "words": [
+    {
+     "word": " Nous",
+     "start": 35.5,
+     "end": 35.62,
+     "probability": 0.368896484375
+    },
+    {
+     "word": " avons",
+     "start": 35.62,
+     "end": 35.84,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " mis",
+     "start": 35.84,
+     "end": 36.0,
+     "probability": 0.994140625
+    },
+    {
+     "word": " en",
+     "start": 36.0,
+     "end": 36.16,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " place",
+     "start": 36.16,
+     "end": 36.32,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " un",
+     "start": 36.32,
+     "end": 36.52,
+     "probability": 0.9619140625
+    },
+    {
+     "word": " système",
+     "start": 36.52,
+     "end": 36.7,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " qui",
+     "start": 36.7,
+     "end": 36.92,
+     "probability": 0.9697265625
+    },
+    {
+     "word": " apporte",
+     "start": 36.92,
+     "end": 37.24,
+     "probability": 0.947265625
+    },
+    {
+     "word": " des",
+     "start": 37.24,
+     "end": 37.4,
+     "probability": 0.9638671875
+    },
+    {
+     "word": " demandes",
+     "start": 37.4,
+     "end": 37.62,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " de",
+     "start": 37.62,
+     "end": 37.74,
+     "probability": 0.98193359375
+    },
+    {
+     "word": " construction",
+     "start": 37.74,
+     "end": 38.24,
+     "probability": 0.7666015625
+    },
+    {
+     "word": " de",
+     "start": 38.24,
+     "end": 38.42,
+     "probability": 0.94189453125
+    },
+    {
+     "word": " maisons",
+     "start": 38.42,
+     "end": 38.76,
+     "probability": 0.7080078125
+    },
+    {
+     "word": " de",
+     "start": 38.76,
+     "end": 38.84,
+     "probability": 0.5478515625
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "seek": 2998,
+   "start": 38.84,
+   "end": 41.06,
+   "text": " noeuds directement dans votre entreprise.",
+   "tokens": [
+    50864,
+    572,
+    68,
+    32083,
+    37297,
+    2680,
+    10087,
+    3962,
+    8900,
+    13,
+    51064
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2921045917575642,
+   "compression_ratio": 2.2244897959183674,
+   "no_speech_prob": 0.4743286967277527,
+   "words": [
+    {
+     "word": " noeuds",
+     "start": 38.84,
+     "end": 39.12,
+     "probability": 0.720703125
+    },
+    {
+     "word": " directement",
+     "start": 39.12,
+     "end": 39.86,
+     "probability": 0.95263671875
+    },
+    {
+     "word": " dans",
+     "start": 39.86,
+     "end": 40.38,
+     "probability": 0.87548828125
+    },
+    {
+     "word": " votre",
+     "start": 40.38,
+     "end": 40.58,
+     "probability": 0.91650390625
+    },
+    {
+     "word": " entreprise.",
+     "start": 40.58,
+     "end": 41.06,
+     "probability": 0.9775390625
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "seek": 2998,
+   "start": 44.6,
+   "end": 48.82,
+   "text": " Nous avons mis en place un système qui apporte directement des demandes de chantier de construction",
+   "tokens": [
+    51064,
+    15343,
+    18990,
+    3346,
+    465,
+    1081,
+    517,
+    25142,
+    1956,
+    724,
+    12752,
+    37297,
+    730,
+    4733,
+    279,
+    368,
+    28280,
+    811,
+    368,
+    6435,
+    51302
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2921045917575642,
+   "compression_ratio": 2.2244897959183674,
+   "no_speech_prob": 0.4743286967277527,
+   "words": [
+    {
+     "word": " Nous",
+     "start": 44.6,
+     "end": 44.74,
+     "probability": 0.26611328125
+    },
+    {
+     "word": " avons",
+     "start": 44.74,
+     "end": 44.94,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " mis",
+     "start": 44.94,
+     "end": 45.1,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " en",
+     "start": 45.1,
+     "end": 45.3,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " place",
+     "start": 45.3,
+     "end": 45.4,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " un",
+     "start": 45.4,
+     "end": 45.62,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " système",
+     "start": 45.62,
+     "end": 45.92,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " qui",
+     "start": 45.92,
+     "end": 46.18,
+     "probability": 0.998046875
+    },
+    {
+     "word": " apporte",
+     "start": 46.18,
+     "end": 46.54,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " directement",
+     "start": 46.54,
+     "end": 47.16,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " des",
+     "start": 47.16,
+     "end": 47.44,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " demandes",
+     "start": 47.44,
+     "end": 47.72,
+     "probability": 0.998046875
+    },
+    {
+     "word": " de",
+     "start": 47.72,
+     "end": 47.92,
+     "probability": 0.9921875
+    },
+    {
+     "word": " chantier",
+     "start": 47.92,
+     "end": 48.2,
+     "probability": 0.740234375
+    },
+    {
+     "word": " de",
+     "start": 48.2,
+     "end": 48.42,
+     "probability": 0.8681640625
+    },
+    {
+     "word": " construction",
+     "start": 48.42,
+     "end": 48.82,
+     "probability": 0.9873046875
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "seek": 2998,
+   "start": 48.82,
+   "end": 49.74,
+   "text": " de noeuds.",
+   "tokens": [
+    51302,
+    368,
+    572,
+    68,
+    32083,
+    13,
+    51352
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2921045917575642,
+   "compression_ratio": 2.2244897959183674,
+   "no_speech_prob": 0.4743286967277527,
+   "words": [
+    {
+     "word": " de",
+     "start": 48.82,
+     "end": 49.02,
+     "probability": 0.96044921875
+    },
+    {
+     "word": " noeuds.",
+     "start": 49.02,
+     "end": 49.74,
+     "probability": 0.8818359375
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "seek": 2998,
+   "start": 51.36000000000001,
+   "end": 52.82,
+   "text": " C'est dur avec le tout.",
+   "tokens": [
+    51352,
+    383,
+    6,
+    377,
+    4861,
+    4163,
+    476,
+    3486,
+    13,
+    51564
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2921045917575642,
+   "compression_ratio": 2.2244897959183674,
+   "no_speech_prob": 0.4743286967277527,
+   "words": [
+    {
+     "word": " C",
+     "start": 51.36000000000001,
+     "end": 51.84,
+     "probability": 0.7783203125
+    },
+    {
+     "word": "'est",
+     "start": 51.84,
+     "end": 52.32,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " dur",
+     "start": 52.32,
+     "end": 52.46,
+     "probability": 0.9150390625
+    },
+    {
+     "word": " avec",
+     "start": 52.46,
+     "end": 52.6,
+     "probability": 0.91552734375
+    },
+    {
+     "word": " le",
+     "start": 52.6,
+     "end": 52.7,
+     "probability": 0.90966796875
+    },
+    {
+     "word": " tout.",
+     "start": 52.7,
+     "end": 52.82,
+     "probability": 0.55859375
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "seek": 2998,
+   "start": 54.52,
+   "end": 58.36,
+   "text": " Nous avons mis en place un système que nous implémentons directement dans votre entreprise",
+   "tokens": [
+    51564,
+    15343,
+    18990,
+    3346,
+    465,
+    1081,
+    517,
+    25142,
+    631,
+    4666,
+    8484,
+    17595,
+    892,
+    37297,
+    2680,
+    10087,
+    3962,
+    8900,
+    51782
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2921045917575642,
+   "compression_ratio": 2.2244897959183674,
+   "no_speech_prob": 0.4743286967277527,
+   "words": [
+    {
+     "word": " Nous",
+     "start": 54.52,
+     "end": 55.0,
+     "probability": 0.82861328125
+    },
+    {
+     "word": " avons",
+     "start": 55.0,
+     "end": 55.24,
+     "probability": 0.994140625
+    },
+    {
+     "word": " mis",
+     "start": 55.24,
+     "end": 55.4,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " en",
+     "start": 55.4,
+     "end": 55.6,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " place",
+     "start": 55.6,
+     "end": 55.72,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " un",
+     "start": 55.72,
+     "end": 55.94,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " système",
+     "start": 55.94,
+     "end": 56.18,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " que",
+     "start": 56.18,
+     "end": 56.3,
+     "probability": 0.9853515625
+    },
+    {
+     "word": " nous",
+     "start": 56.3,
+     "end": 56.48,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " implémentons",
+     "start": 56.48,
+     "end": 56.94,
+     "probability": 0.95166015625
+    },
+    {
+     "word": " directement",
+     "start": 56.94,
+     "end": 57.4,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " dans",
+     "start": 57.4,
+     "end": 57.68,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " votre",
+     "start": 57.68,
+     "end": 57.94,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " entreprise",
+     "start": 57.94,
+     "end": 58.36,
+     "probability": 0.9990234375
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "seek": 5836,
+   "start": 58.36,
+   "end": 61.08,
+   "text": " et qui vous apportent des chantiers de construction neuves",
+   "tokens": [
+    50364,
+    1030,
+    1956,
+    2630,
+    724,
+    477,
+    317,
+    730,
+    28280,
+    4890,
+    368,
+    6435,
+    22510,
+    977,
+    50494
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4398329062540023,
+   "compression_ratio": 1.2589928057553956,
+   "no_speech_prob": 0.22122539579868317,
+   "words": [
+    {
+     "word": " et",
+     "start": 58.36,
+     "end": 58.48,
+     "probability": 0.6806640625
+    },
+    {
+     "word": " qui",
+     "start": 58.48,
+     "end": 58.64,
+     "probability": 0.9326171875
+    },
+    {
+     "word": " vous",
+     "start": 58.64,
+     "end": 58.88,
+     "probability": 0.9208984375
+    },
+    {
+     "word": " apportent",
+     "start": 58.88,
+     "end": 59.44,
+     "probability": 0.9130859375
+    },
+    {
+     "word": " des",
+     "start": 59.44,
+     "end": 59.66,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " chantiers",
+     "start": 59.66,
+     "end": 60.02,
+     "probability": 0.984375
+    },
+    {
+     "word": " de",
+     "start": 60.02,
+     "end": 60.32,
+     "probability": 0.99609375
+    },
+    {
+     "word": " construction",
+     "start": 60.32,
+     "end": 60.62,
+     "probability": 0.9501953125
+    },
+    {
+     "word": " neuves",
+     "start": 60.62,
+     "end": 61.08,
+     "probability": 0.73828125
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "seek": 5836,
+   "start": 61.08,
+   "end": 62.36,
+   "text": " directement dans votre agenda.",
+   "tokens": [
+    50494,
+    37297,
+    2680,
+    10087,
+    9829,
+    13,
+    50594
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4398329062540023,
+   "compression_ratio": 1.2589928057553956,
+   "no_speech_prob": 0.22122539579868317,
+   "words": [
+    {
+     "word": " directement",
+     "start": 61.08,
+     "end": 61.58,
+     "probability": 0.9482421875
+    },
+    {
+     "word": " dans",
+     "start": 61.58,
+     "end": 61.82,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " votre",
+     "start": 61.82,
+     "end": 62.04,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " agenda.",
+     "start": 62.04,
+     "end": 62.36,
+     "probability": 0.986328125
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "seek": 5836,
+   "start": 63.64,
+   "end": 64.46,
+   "text": " Je t'en prie, n'hésite pas.",
+   "tokens": [
+    50594,
+    2588,
+    256,
+    6,
+    268,
+    582,
+    414,
+    11,
+    297,
+    6,
+    34913,
+    642,
+    1736,
+    13,
+    50694
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4398329062540023,
+   "compression_ratio": 1.2589928057553956,
+   "no_speech_prob": 0.22122539579868317,
+   "words": [
+    {
+     "word": " Je",
+     "start": 63.64,
+     "end": 63.74,
+     "probability": 0.8427734375
+    },
+    {
+     "word": " t",
+     "start": 63.74,
+     "end": 63.82,
+     "probability": 0.88525390625
+    },
+    {
+     "word": "'en",
+     "start": 63.82,
+     "end": 63.94,
+     "probability": 0.99609375
+    },
+    {
+     "word": " prie,",
+     "start": 63.94,
+     "end": 63.98,
+     "probability": 0.99072265625
+    },
+    {
+     "word": " n",
+     "start": 64.06,
+     "end": 64.08,
+     "probability": 0.375
+    },
+    {
+     "word": "'hésite",
+     "start": 64.08,
+     "end": 64.28,
+     "probability": 0.83203125
+    },
+    {
+     "word": " pas.",
+     "start": 64.28,
+     "end": 64.46,
+     "probability": 0.9990234375
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "seek": 5836,
+   "start": 70.22000000000001,
+   "end": 71.88,
+   "text": " Ok, je le refaire.",
+   "tokens": [
+    50994,
+    3477,
+    11,
+    1506,
+    476,
+    1895,
+    9020,
+    13,
+    51044
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4398329062540023,
+   "compression_ratio": 1.2589928057553956,
+   "no_speech_prob": 0.22122539579868317,
+   "words": [
+    {
+     "word": " Ok,",
+     "start": 70.22000000000001,
+     "end": 70.68,
+     "probability": 0.28466796875
+    },
+    {
+     "word": " je",
+     "start": 71.3,
+     "end": 71.44,
+     "probability": 0.478515625
+    },
+    {
+     "word": " le",
+     "start": 71.44,
+     "end": 71.56,
+     "probability": 0.431640625
+    },
+    {
+     "word": " refaire.",
+     "start": 71.56,
+     "end": 71.88,
+     "probability": 0.6904296875
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "seek": 5836,
+   "start": 72.24,
+   "end": 72.44,
+   "text": " Leur photo.",
+   "tokens": [
+    51044,
+    1456,
+    374,
+    5052,
+    13,
+    51094
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4398329062540023,
+   "compression_ratio": 1.2589928057553956,
+   "no_speech_prob": 0.22122539579868317,
+   "words": [
+    {
+     "word": " Leur",
+     "start": 72.24,
+     "end": 72.32,
+     "probability": 0.47412109375
+    },
+    {
+     "word": " photo.",
+     "start": 72.32,
+     "end": 72.44,
+     "probability": 0.90869140625
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "seek": 5836,
+   "start": 73.4,
+   "end": 74.96000000000001,
+   "text": " Nous avons un système...",
+   "tokens": [
+    51094,
+    15343,
+    18990,
+    517,
+    25142,
+    485,
+    51194
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4398329062540023,
+   "compression_ratio": 1.2589928057553956,
+   "no_speech_prob": 0.22122539579868317,
+   "words": [
+    {
+     "word": " Nous",
+     "start": 73.4,
+     "end": 73.56,
+     "probability": 0.97900390625
+    },
+    {
+     "word": " avons",
+     "start": 73.56,
+     "end": 73.74,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " un",
+     "start": 73.74,
+     "end": 74.02,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " système...",
+     "start": 74.02,
+     "end": 74.96000000000001,
+     "probability": 0.74609375
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "seek": 7496,
+   "start": 76.22,
+   "end": 77.76,
+   "text": " Je pense que je ne vais pas pouvoir le faire maintenant.",
+   "tokens": [
+    50364,
+    2588,
+    11209,
+    631,
+    1506,
+    408,
+    9369,
+    1736,
+    14874,
+    476,
+    4865,
+    14817,
+    13,
+    50514
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.5160247960041479,
+   "compression_ratio": 1.9222972972972974,
+   "no_speech_prob": 0.4259319603443146,
+   "words": [
+    {
+     "word": " Je",
+     "start": 76.22,
+     "end": 76.46,
+     "probability": 0.163330078125
+    },
+    {
+     "word": " pense",
+     "start": 76.46,
+     "end": 76.62,
+     "probability": 0.46875
+    },
+    {
+     "word": " que",
+     "start": 76.62,
+     "end": 76.7,
+     "probability": 0.73486328125
+    },
+    {
+     "word": " je",
+     "start": 76.7,
+     "end": 76.8,
+     "probability": 0.486328125
+    },
+    {
+     "word": " ne",
+     "start": 76.8,
+     "end": 76.82,
+     "probability": 0.52294921875
+    },
+    {
+     "word": " vais",
+     "start": 76.82,
+     "end": 76.82,
+     "probability": 0.798828125
+    },
+    {
+     "word": " pas",
+     "start": 76.82,
+     "end": 76.86,
+     "probability": 0.974609375
+    },
+    {
+     "word": " pouvoir",
+     "start": 76.86,
+     "end": 77.06,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " le",
+     "start": 77.06,
+     "end": 77.14,
+     "probability": 0.378173828125
+    },
+    {
+     "word": " faire",
+     "start": 77.14,
+     "end": 77.24,
+     "probability": 0.89599609375
+    },
+    {
+     "word": " maintenant.",
+     "start": 77.24,
+     "end": 77.76,
+     "probability": 0.15966796875
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "seek": 7496,
+   "start": 79.16,
+   "end": 79.16,
+   "text": "",
+   "tokens": [],
+   "temperature": 0.0,
+   "avg_logprob": -0.5160247960041479,
+   "compression_ratio": 1.9222972972972974,
+   "no_speech_prob": 0.4259319603443146,
+   "words": []
+  },
+  {
+   "id": 28,
+   "seek": 7496,
+   "start": 79.16,
+   "end": 79.76,
+   "text": " Il va falloir qu'on lui en barre.",
+   "tokens": [
+    50564,
+    4416,
+    2773,
+    2100,
+    9043,
+    421,
+    6,
+    266,
+    8783,
+    465,
+    43834,
+    13,
+    50664
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.5160247960041479,
+   "compression_ratio": 1.9222972972972974,
+   "no_speech_prob": 0.4259319603443146,
+   "words": [
+    {
+     "word": " Il",
+     "start": 79.16,
+     "end": 79.16,
+     "probability": 0.10772705078125
+    },
+    {
+     "word": " va",
+     "start": 79.16,
+     "end": 79.28,
+     "probability": 0.171630859375
+    },
+    {
+     "word": " falloir",
+     "start": 79.28,
+     "end": 79.4,
+     "probability": 0.8681640625
+    },
+    {
+     "word": " qu",
+     "start": 79.4,
+     "end": 79.44,
+     "probability": 0.6357421875
+    },
+    {
+     "word": "'on",
+     "start": 79.44,
+     "end": 79.44,
+     "probability": 0.998046875
+    },
+    {
+     "word": " lui",
+     "start": 79.44,
+     "end": 79.52,
+     "probability": 0.368896484375
+    },
+    {
+     "word": " en",
+     "start": 79.52,
+     "end": 79.68,
+     "probability": 0.2060546875
+    },
+    {
+     "word": " barre.",
+     "start": 79.68,
+     "end": 79.76,
+     "probability": 0.35009765625
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "seek": 7496,
+   "start": 80.82000000000001,
+   "end": 81.6,
+   "text": " Oh, je me suis mis.",
+   "tokens": [
+    50664,
+    876,
+    11,
+    1506,
+    385,
+    7624,
+    3346,
+    13,
+    50764
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.5160247960041479,
+   "compression_ratio": 1.9222972972972974,
+   "no_speech_prob": 0.4259319603443146,
+   "words": [
+    {
+     "word": " Oh,",
+     "start": 80.82000000000001,
+     "end": 81.06,
+     "probability": 0.0183563232421875
+    },
+    {
+     "word": " je",
+     "start": 81.14,
+     "end": 81.26,
+     "probability": 0.272705078125
+    },
+    {
+     "word": " me",
+     "start": 81.26,
+     "end": 81.36,
+     "probability": 0.2301025390625
+    },
+    {
+     "word": " suis",
+     "start": 81.36,
+     "end": 81.56,
+     "probability": 0.03240966796875
+    },
+    {
+     "word": " mis.",
+     "start": 81.56,
+     "end": 81.6,
+     "probability": 0.1180419921875
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "seek": 7496,
+   "start": 82.46000000000001,
+   "end": 84.42,
+   "text": " C'est bon, c'est bon.",
+   "tokens": [
+    50764,
+    383,
+    6,
+    377,
+    4428,
+    11,
+    269,
+    6,
+    377,
+    4428,
+    13,
+    50864
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.5160247960041479,
+   "compression_ratio": 1.9222972972972974,
+   "no_speech_prob": 0.4259319603443146,
+   "words": [
+    {
+     "word": " C",
+     "start": 82.46000000000001,
+     "end": 82.7,
+     "probability": 0.06268310546875
+    },
+    {
+     "word": "'est",
+     "start": 82.7,
+     "end": 82.94,
+     "probability": 0.8671875
+    },
+    {
+     "word": " bon,",
+     "start": 82.94,
+     "end": 84.42,
+     "probability": 0.368896484375
+    },
+    {
+     "word": " c",
+     "start": 84.42,
+     "end": 84.42,
+     "probability": 0.2271728515625
+    },
+    {
+     "word": "'est",
+     "start": 84.42,
+     "end": 84.42,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " bon.",
+     "start": 84.42,
+     "end": 84.42,
+     "probability": 0.50927734375
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "seek": 7496,
+   "start": 84.42,
+   "end": 86.14,
+   "text": " Vas-y, vas-y, vas-y, vas-y.",
+   "tokens": [
+    50864,
+    23299,
+    12,
+    88,
+    11,
+    11481,
+    12,
+    88,
+    11,
+    11481,
+    12,
+    88,
+    11,
+    11481,
+    12,
+    88,
+    13,
+    50964
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.5160247960041479,
+   "compression_ratio": 1.9222972972972974,
+   "no_speech_prob": 0.4259319603443146,
+   "words": [
+    {
+     "word": " Vas",
+     "start": 84.42,
+     "end": 84.42,
+     "probability": 0.00479888916015625
+    },
+    {
+     "word": "-y,",
+     "start": 84.42,
+     "end": 85.34,
+     "probability": 0.982421875
+    },
+    {
+     "word": " vas",
+     "start": 85.42,
+     "end": 85.48,
+     "probability": 0.319091796875
+    },
+    {
+     "word": "-y,",
+     "start": 85.48,
+     "end": 85.58,
+     "probability": 0.978515625
+    },
+    {
+     "word": " vas",
+     "start": 85.7,
+     "end": 85.9,
+     "probability": 0.26513671875
+    },
+    {
+     "word": "-y,",
+     "start": 85.9,
+     "end": 86.0,
+     "probability": 0.970703125
+    },
+    {
+     "word": " vas",
+     "start": 86.06,
+     "end": 86.06,
+     "probability": 0.419677734375
+    },
+    {
+     "word": "-y.",
+     "start": 86.06,
+     "end": 86.14,
+     "probability": 0.98046875
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "seek": 7496,
+   "start": 87.16000000000001,
+   "end": 87.94,
+   "text": " Répète, nous avons un système.",
+   "tokens": [
+    50964,
+    41587,
+    22279,
+    11,
+    4666,
+    18990,
+    517,
+    25142,
+    13,
+    51064
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.5160247960041479,
+   "compression_ratio": 1.9222972972972974,
+   "no_speech_prob": 0.4259319603443146,
+   "words": [
+    {
+     "word": " Répète,",
+     "start": 87.16000000000001,
+     "end": 87.4,
+     "probability": 0.85302734375
+    },
+    {
+     "word": " nous",
+     "start": 87.42,
+     "end": 87.52,
+     "probability": 0.97998046875
+    },
+    {
+     "word": " avons",
+     "start": 87.52,
+     "end": 87.62,
+     "probability": 0.994140625
+    },
+    {
+     "word": " un",
+     "start": 87.62,
+     "end": 87.74,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " système.",
+     "start": 87.74,
+     "end": 87.94,
+     "probability": 0.9990234375
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "seek": 7496,
+   "start": 89.76,
+   "end": 91.26,
+   "text": " Non, non, il y a le vu, il y a le vu, il y a le vu.",
+   "tokens": [
+    51064,
+    8774,
+    11,
+    2107,
+    11,
+    1930,
+    288,
+    257,
+    476,
+    9732,
+    11,
+    1930,
+    288,
+    257,
+    476,
+    9732,
+    11,
+    1930,
+    288,
+    257,
+    476,
+    9732,
+    13,
+    51214
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.5160247960041479,
+   "compression_ratio": 1.9222972972972974,
+   "no_speech_prob": 0.4259319603443146,
+   "words": [
+    {
+     "word": " Non,",
+     "start": 89.76,
+     "end": 90.0,
+     "probability": 0.62744140625
+    },
+    {
+     "word": " non,",
+     "start": 90.1,
+     "end": 90.12,
+     "probability": 0.73681640625
+    },
+    {
+     "word": " il",
+     "start": 90.2,
+     "end": 90.48,
+     "probability": 0.2205810546875
+    },
+    {
+     "word": " y",
+     "start": 90.48,
+     "end": 90.48,
+     "probability": 0.83251953125
+    },
+    {
+     "word": " a",
+     "start": 90.48,
+     "end": 90.48,
+     "probability": 0.96875
+    },
+    {
+     "word": " le",
+     "start": 90.48,
+     "end": 90.54,
+     "probability": 0.67919921875
+    },
+    {
+     "word": " vu,",
+     "start": 90.54,
+     "end": 90.54,
+     "probability": 0.267822265625
+    },
+    {
+     "word": " il",
+     "start": 90.64,
+     "end": 90.66,
+     "probability": 0.97265625
+    },
+    {
+     "word": " y",
+     "start": 90.66,
+     "end": 90.66,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " a",
+     "start": 90.66,
+     "end": 90.66,
+     "probability": 0.99609375
+    },
+    {
+     "word": " le",
+     "start": 90.66,
+     "end": 90.76,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " vu,",
+     "start": 90.76,
+     "end": 90.82,
+     "probability": 0.9921875
+    },
+    {
+     "word": " il",
+     "start": 90.9,
+     "end": 90.94,
+     "probability": 0.9921875
+    },
+    {
+     "word": " y",
+     "start": 90.94,
+     "end": 90.94,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " a",
+     "start": 90.94,
+     "end": 90.94,
+     "probability": 0.998046875
+    },
+    {
+     "word": " le",
+     "start": 90.94,
+     "end": 91.24,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " vu.",
+     "start": 91.24,
+     "end": 91.26,
+     "probability": 0.9951171875
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "seek": 7496,
+   "start": 92.46,
+   "end": 92.94,
+   "text": " Il y a le vu, il y a le vu.",
+   "tokens": [
+    51214,
+    4416,
+    288,
+    257,
+    476,
+    9732,
+    11,
+    1930,
+    288,
+    257,
+    476,
+    9732,
+    13,
+    51314
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.5160247960041479,
+   "compression_ratio": 1.9222972972972974,
+   "no_speech_prob": 0.4259319603443146,
+   "words": [
+    {
+     "word": " Il",
+     "start": 92.46,
+     "end": 92.46,
+     "probability": 0.8935546875
+    },
+    {
+     "word": " y",
+     "start": 92.46,
+     "end": 92.46,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " a",
+     "start": 92.46,
+     "end": 92.58,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " le",
+     "start": 92.58,
+     "end": 92.66,
+     "probability": 0.921875
+    },
+    {
+     "word": " vu,",
+     "start": 92.66,
+     "end": 92.68,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " il",
+     "start": 92.74,
+     "end": 92.8,
+     "probability": 0.93896484375
+    },
+    {
+     "word": " y",
+     "start": 92.8,
+     "end": 92.8,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " a",
+     "start": 92.8,
+     "end": 92.8,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " le",
+     "start": 92.8,
+     "end": 92.88,
+     "probability": 0.99609375
+    },
+    {
+     "word": " vu.",
+     "start": 92.88,
+     "end": 92.94,
+     "probability": 0.99560546875
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "seek": 7496,
+   "start": 93.44,
+   "end": 95.16,
+   "text": " Nous avons un système que, répète pendant celle-là une dernière fois.",
+   "tokens": [
+    51314,
+    15343,
+    18990,
+    517,
+    25142,
+    631,
+    11,
+    14243,
+    22279,
+    17338,
+    25722,
+    12,
+    14972,
+    2251,
+    29028,
+    9576,
+    13,
+    51414
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.5160247960041479,
+   "compression_ratio": 1.9222972972972974,
+   "no_speech_prob": 0.4259319603443146,
+   "words": [
+    {
+     "word": " Nous",
+     "start": 93.44,
+     "end": 93.54,
+     "probability": 0.9501953125
+    },
+    {
+     "word": " avons",
+     "start": 93.54,
+     "end": 93.68,
+     "probability": 0.998046875
+    },
+    {
+     "word": " un",
+     "start": 93.68,
+     "end": 93.82,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " système",
+     "start": 93.82,
+     "end": 94.0,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " que,",
+     "start": 94.0,
+     "end": 94.26,
+     "probability": 0.6318359375
+    },
+    {
+     "word": " répète",
+     "start": 94.26,
+     "end": 94.44,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " pendant",
+     "start": 94.44,
+     "end": 94.62,
+     "probability": 0.5625
+    },
+    {
+     "word": " celle",
+     "start": 94.62,
+     "end": 94.76,
+     "probability": 0.39453125
+    },
+    {
+     "word": "-là",
+     "start": 94.76,
+     "end": 94.86,
+     "probability": 0.859375
+    },
+    {
+     "word": " une",
+     "start": 94.86,
+     "end": 94.98,
+     "probability": 0.477783203125
+    },
+    {
+     "word": " dernière",
+     "start": 94.98,
+     "end": 94.98,
+     "probability": 0.293701171875
+    },
+    {
+     "word": " fois.",
+     "start": 94.98,
+     "end": 95.16,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "seek": 7496,
+   "start": 95.82000000000001,
+   "end": 96.96,
+   "text": " Zamed, répète une dernière fois s'il te plaît, ça me donne.",
+   "tokens": [
+    51414,
+    1176,
+    3475,
+    11,
+    14243,
+    22279,
+    2251,
+    29028,
+    9576,
+    262,
+    6,
+    388,
+    535,
+    15256,
+    20028,
+    11,
+    2788,
+    385,
+    21837,
+    13,
+    51514
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.5160247960041479,
+   "compression_ratio": 1.9222972972972974,
+   "no_speech_prob": 0.4259319603443146,
+   "words": [
+    {
+     "word": " Zamed,",
+     "start": 95.82000000000001,
+     "end": 96.06,
+     "probability": 0.37109375
+    },
+    {
+     "word": " répète",
+     "start": 96.06,
+     "end": 96.3,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " une",
+     "start": 96.3,
+     "end": 96.4,
+     "probability": 0.66748046875
+    },
+    {
+     "word": " dernière",
+     "start": 96.4,
+     "end": 96.46,
+     "probability": 0.477783203125
+    },
+    {
+     "word": " fois",
+     "start": 96.46,
+     "end": 96.48,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " s",
+     "start": 96.48,
+     "end": 96.64,
+     "probability": 0.68798828125
+    },
+    {
+     "word": "'il",
+     "start": 96.64,
+     "end": 96.66,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " te",
+     "start": 96.66,
+     "end": 96.66,
+     "probability": 0.7763671875
+    },
+    {
+     "word": " plaît,",
+     "start": 96.66,
+     "end": 96.68,
+     "probability": 0.8173828125
+    },
+    {
+     "word": " ça",
+     "start": 96.76,
+     "end": 96.84,
+     "probability": 0.22509765625
+    },
+    {
+     "word": " me",
+     "start": 96.84,
+     "end": 96.88,
+     "probability": 0.62548828125
+    },
+    {
+     "word": " donne.",
+     "start": 96.88,
+     "end": 96.96,
+     "probability": 0.2056884765625
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "seek": 7496,
+   "start": 97.84,
+   "end": 103.24,
+   "text": " Nous avons un système, nous avons mis en place un système qui apporte des vies de construction de maison 9 directement dans la chambre de la caisse.",
+   "tokens": [
+    51514,
+    15343,
+    18990,
+    517,
+    25142,
+    11,
+    4666,
+    18990,
+    3346,
+    465,
+    1081,
+    517,
+    25142,
+    1956,
+    724,
+    12752,
+    730,
+    371,
+    530,
+    368,
+    6435,
+    368,
+    28511,
+    1722,
+    37297,
+    2680,
+    635,
+    417,
+    48230,
+    368,
+    635,
+    1335,
+    7746,
+    13,
+    51814
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.5160247960041479,
+   "compression_ratio": 1.9222972972972974,
+   "no_speech_prob": 0.4259319603443146,
+   "words": [
+    {
+     "word": " Nous",
+     "start": 97.84,
+     "end": 98.08,
+     "probability": 0.54931640625
+    },
+    {
+     "word": " avons",
+     "start": 98.08,
+     "end": 98.28,
+     "probability": 0.99609375
+    },
+    {
+     "word": " un",
+     "start": 98.28,
+     "end": 98.38,
+     "probability": 0.9423828125
+    },
+    {
+     "word": " système,",
+     "start": 98.38,
+     "end": 98.9,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " nous",
+     "start": 99.9,
+     "end": 100.26,
+     "probability": 0.8515625
+    },
+    {
+     "word": " avons",
+     "start": 100.26,
+     "end": 100.42,
+     "probability": 0.994140625
+    },
+    {
+     "word": " mis",
+     "start": 100.42,
+     "end": 100.54,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " en",
+     "start": 100.54,
+     "end": 100.66,
+     "probability": 0.990234375
+    },
+    {
+     "word": " place",
+     "start": 100.66,
+     "end": 100.76,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " un",
+     "start": 100.76,
+     "end": 100.86,
+     "probability": 0.95458984375
+    },
+    {
+     "word": " système",
+     "start": 100.86,
+     "end": 101.06,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " qui",
+     "start": 101.06,
+     "end": 101.2,
+     "probability": 0.9453125
+    },
+    {
+     "word": " apporte",
+     "start": 101.2,
+     "end": 101.4,
+     "probability": 0.8994140625
+    },
+    {
+     "word": " des",
+     "start": 101.4,
+     "end": 101.52,
+     "probability": 0.9384765625
+    },
+    {
+     "word": " vies",
+     "start": 101.52,
+     "end": 101.7,
+     "probability": 0.21826171875
+    },
+    {
+     "word": " de",
+     "start": 101.7,
+     "end": 101.88,
+     "probability": 0.44287109375
+    },
+    {
+     "word": " construction",
+     "start": 101.88,
+     "end": 102.18,
+     "probability": 0.783203125
+    },
+    {
+     "word": " de",
+     "start": 102.18,
+     "end": 102.32,
+     "probability": 0.50048828125
+    },
+    {
+     "word": " maison",
+     "start": 102.32,
+     "end": 102.48,
+     "probability": 0.308349609375
+    },
+    {
+     "word": " 9",
+     "start": 102.48,
+     "end": 102.66,
+     "probability": 0.1839599609375
+    },
+    {
+     "word": " directement",
+     "start": 102.66,
+     "end": 103.18,
+     "probability": 0.91259765625
+    },
+    {
+     "word": " dans",
+     "start": 103.18,
+     "end": 103.24,
+     "probability": 0.89990234375
+    },
+    {
+     "word": " la",
+     "start": 103.24,
+     "end": 103.24,
+     "probability": 0.1290283203125
+    },
+    {
+     "word": " chambre",
+     "start": 103.24,
+     "end": 103.24,
+     "probability": 0.65087890625
+    },
+    {
+     "word": " de",
+     "start": 103.24,
+     "end": 103.24,
+     "probability": 0.3095703125
+    },
+    {
+     "word": " la",
+     "start": 103.24,
+     "end": 103.24,
+     "probability": 0.1572265625
+    },
+    {
+     "word": " caisse.",
+     "start": 103.24,
+     "end": 103.24,
+     "probability": 0.54248046875
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "seek": 10324,
+   "start": 103.24,
+   "end": 104.4,
+   "text": " Ok, ok.",
+   "tokens": [
+    50364,
+    3477,
+    11,
+    3133,
+    13,
+    50414
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3908885998672314,
+   "compression_ratio": 1.75,
+   "no_speech_prob": 0.15539321303367615,
+   "words": [
+    {
+     "word": " Ok,",
+     "start": 103.24,
+     "end": 103.48,
+     "probability": 0.1182861328125
+    },
+    {
+     "word": " ok.",
+     "start": 104.4,
+     "end": 104.4,
+     "probability": 0.62939453125
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "seek": 10324,
+   "start": 104.54,
+   "end": 107.96,
+   "text": " Nous avons un système qui apporte directement des demandes de maison neuve dans votre agenda.",
+   "tokens": [
+    50414,
+    15343,
+    18990,
+    517,
+    25142,
+    1956,
+    724,
+    12752,
+    37297,
+    730,
+    4733,
+    279,
+    368,
+    28511,
+    22510,
+    303,
+    2680,
+    10087,
+    9829,
+    13,
+    50604
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3908885998672314,
+   "compression_ratio": 1.75,
+   "no_speech_prob": 0.15539321303367615,
+   "words": [
+    {
+     "word": " Nous",
+     "start": 104.54,
+     "end": 104.6,
+     "probability": 0.90869140625
+    },
+    {
+     "word": " avons",
+     "start": 104.6,
+     "end": 104.78,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " un",
+     "start": 104.78,
+     "end": 105.0,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " système",
+     "start": 105.0,
+     "end": 105.26,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " qui",
+     "start": 105.26,
+     "end": 105.52,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " apporte",
+     "start": 105.52,
+     "end": 105.82,
+     "probability": 0.994140625
+    },
+    {
+     "word": " directement",
+     "start": 105.82,
+     "end": 106.28,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " des",
+     "start": 106.28,
+     "end": 106.52,
+     "probability": 0.98828125
+    },
+    {
+     "word": " demandes",
+     "start": 106.52,
+     "end": 106.74,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " de",
+     "start": 106.74,
+     "end": 106.96,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " maison",
+     "start": 106.96,
+     "end": 107.14,
+     "probability": 0.407958984375
+    },
+    {
+     "word": " neuve",
+     "start": 107.14,
+     "end": 107.32,
+     "probability": 0.8642578125
+    },
+    {
+     "word": " dans",
+     "start": 107.32,
+     "end": 107.5,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " votre",
+     "start": 107.5,
+     "end": 107.68,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " agenda.",
+     "start": 107.68,
+     "end": 107.96,
+     "probability": 0.9658203125
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "seek": 10324,
+   "start": 109.06,
+   "end": 109.44,
+   "text": " Pardon, excusez-moi.",
+   "tokens": [
+    50604,
+    32392,
+    11,
+    8960,
+    89,
+    12,
+    29292,
+    13,
+    50654
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3908885998672314,
+   "compression_ratio": 1.75,
+   "no_speech_prob": 0.15539321303367615,
+   "words": [
+    {
+     "word": " Pardon,",
+     "start": 109.06,
+     "end": 109.18,
+     "probability": 0.257568359375
+    },
+    {
+     "word": " excusez",
+     "start": 109.26,
+     "end": 109.4,
+     "probability": 0.90576171875
+    },
+    {
+     "word": "-moi.",
+     "start": 109.4,
+     "end": 109.44,
+     "probability": 0.962890625
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "seek": 10324,
+   "start": 112.14,
+   "end": 113.94,
+   "text": " On y va dans 3 minutes.",
+   "tokens": [
+    50654,
+    1282,
+    288,
+    2773,
+    2680,
+    805,
+    2077,
+    13,
+    50904
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3908885998672314,
+   "compression_ratio": 1.75,
+   "no_speech_prob": 0.15539321303367615,
+   "words": [
+    {
+     "word": " On",
+     "start": 112.14,
+     "end": 112.58,
+     "probability": 0.28125
+    },
+    {
+     "word": " y",
+     "start": 112.58,
+     "end": 113.02,
+     "probability": 0.861328125
+    },
+    {
+     "word": " va",
+     "start": 113.02,
+     "end": 113.04,
+     "probability": 0.99609375
+    },
+    {
+     "word": " dans",
+     "start": 113.04,
+     "end": 113.38,
+     "probability": 0.8994140625
+    },
+    {
+     "word": " 3",
+     "start": 113.38,
+     "end": 113.76,
+     "probability": 0.607421875
+    },
+    {
+     "word": " minutes.",
+     "start": 113.76,
+     "end": 113.94,
+     "probability": 0.88671875
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "seek": 10324,
+   "start": 114.36,
+   "end": 115.36,
+   "text": " Dès que tu veux, on y va.",
+   "tokens": [
+    50904,
+    413,
+    3645,
+    631,
+    2604,
+    16389,
+    11,
+    322,
+    288,
+    2773,
+    13,
+    51124
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3908885998672314,
+   "compression_ratio": 1.75,
+   "no_speech_prob": 0.15539321303367615,
+   "words": [
+    {
+     "word": " Dès",
+     "start": 114.36,
+     "end": 114.68,
+     "probability": 0.9228515625
+    },
+    {
+     "word": " que",
+     "start": 114.68,
+     "end": 114.78,
+     "probability": 0.98193359375
+    },
+    {
+     "word": " tu",
+     "start": 114.78,
+     "end": 114.9,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " veux,",
+     "start": 114.9,
+     "end": 114.94,
+     "probability": 0.9443359375
+    },
+    {
+     "word": " on",
+     "start": 114.98,
+     "end": 115.04,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " y",
+     "start": 115.04,
+     "end": 115.16,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " va.",
+     "start": 115.16,
+     "end": 115.36,
+     "probability": 0.99658203125
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "seek": 10324,
+   "start": 119.02,
+   "end": 122.72,
+   "text": " Nous avons mis en place un système qui apporte directement des demandes de construction neuve",
+   "tokens": [
+    51124,
+    15343,
+    18990,
+    3346,
+    465,
+    1081,
+    517,
+    25142,
+    1956,
+    724,
+    12752,
+    37297,
+    730,
+    4733,
+    279,
+    368,
+    6435,
+    22510,
+    303,
+    51336
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3908885998672314,
+   "compression_ratio": 1.75,
+   "no_speech_prob": 0.15539321303367615,
+   "words": [
+    {
+     "word": " Nous",
+     "start": 119.02,
+     "end": 119.24,
+     "probability": 0.736328125
+    },
+    {
+     "word": " avons",
+     "start": 119.24,
+     "end": 119.46,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " mis",
+     "start": 119.46,
+     "end": 119.62,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " en",
+     "start": 119.62,
+     "end": 119.76,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " place",
+     "start": 119.76,
+     "end": 119.84,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " un",
+     "start": 119.84,
+     "end": 120.02,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " système",
+     "start": 120.02,
+     "end": 120.38,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " qui",
+     "start": 120.38,
+     "end": 120.7,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " apporte",
+     "start": 120.7,
+     "end": 120.96,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " directement",
+     "start": 120.96,
+     "end": 121.48,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " des",
+     "start": 121.48,
+     "end": 121.74,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " demandes",
+     "start": 121.74,
+     "end": 121.96,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " de",
+     "start": 121.96,
+     "end": 122.22,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " construction",
+     "start": 122.22,
+     "end": 122.48,
+     "probability": 0.96337890625
+    },
+    {
+     "word": " neuve",
+     "start": 122.48,
+     "end": 122.72,
+     "probability": 0.9599609375
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "seek": 10324,
+   "start": 122.72,
+   "end": 123.44,
+   "text": " dans votre agenda.",
+   "tokens": [
+    51336,
+    2680,
+    10087,
+    9829,
+    13,
+    51386
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3908885998672314,
+   "compression_ratio": 1.75,
+   "no_speech_prob": 0.15539321303367615,
+   "words": [
+    {
+     "word": " dans",
+     "start": 122.72,
+     "end": 122.92,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " votre",
+     "start": 122.92,
+     "end": 123.12,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " agenda.",
+     "start": 123.12,
+     "end": 123.44,
+     "probability": 0.99755859375
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "seek": 10324,
+   "start": 124.48,
+   "end": 124.48,
+   "text": "",
+   "tokens": [],
+   "temperature": 0.0,
+   "avg_logprob": -0.3908885998672314,
+   "compression_ratio": 1.75,
+   "no_speech_prob": 0.15539321303367615,
+   "words": []
+  },
+  {
+   "id": 46,
+   "seek": 12448,
+   "start": 126.26,
+   "end": 128.04,
+   "text": " Je me coupe, je regarde à la fin.",
+   "tokens": [
+    50364,
+    2588,
+    385,
+    45136,
+    11,
+    1506,
+    33357,
+    1531,
+    635,
+    962,
+    13,
+    50542
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3183992332387193,
+   "compression_ratio": 1.5,
+   "no_speech_prob": 0.5169243216514587,
+   "words": [
+    {
+     "word": " Je",
+     "start": 126.26,
+     "end": 126.7,
+     "probability": 0.046844482421875
+    },
+    {
+     "word": " me",
+     "start": 126.7,
+     "end": 127.04,
+     "probability": 0.6337890625
+    },
+    {
+     "word": " coupe,",
+     "start": 127.04,
+     "end": 127.18,
+     "probability": 0.11822509765625
+    },
+    {
+     "word": " je",
+     "start": 127.36,
+     "end": 127.54,
+     "probability": 0.96923828125
+    },
+    {
+     "word": " regarde",
+     "start": 127.54,
+     "end": 127.7,
+     "probability": 0.41259765625
+    },
+    {
+     "word": " à",
+     "start": 127.7,
+     "end": 127.84,
+     "probability": 0.95458984375
+    },
+    {
+     "word": " la",
+     "start": 127.84,
+     "end": 127.94,
+     "probability": 0.998046875
+    },
+    {
+     "word": " fin.",
+     "start": 127.94,
+     "end": 128.16,
+     "probability": 0.998046875
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "seek": 12448,
+   "start": 128.98,
+   "end": 137.96,
+   "text": " Chez T&T Construction, on a apporté 5 demandes de construction de maison neuve et 8 demandes",
+   "tokens": [
+    50542,
+    3351,
+    89,
+    314,
+    5,
+    51,
+    40017,
+    11,
+    322,
+    257,
+    724,
+    477,
+    526,
+    1025,
+    4733,
+    279,
+    368,
+    6435,
+    368,
+    28511,
+    22510,
+    303,
+    1030,
+    1649,
+    4733,
+    279,
+    51036
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3183992332387193,
+   "compression_ratio": 1.5,
+   "no_speech_prob": 0.5169243216514587,
+   "words": [
+    {
+     "word": " Chez",
+     "start": 128.98,
+     "end": 128.98,
+     "probability": 0.6416015625
+    },
+    {
+     "word": " T",
+     "start": 128.98,
+     "end": 129.1,
+     "probability": 0.6455078125
+    },
+    {
+     "word": "&T",
+     "start": 129.1,
+     "end": 129.36,
+     "probability": 0.65234375
+    },
+    {
+     "word": " Construction,",
+     "start": 129.36,
+     "end": 129.74,
+     "probability": 0.490234375
+    },
+    {
+     "word": " on",
+     "start": 134.86,
+     "end": 134.86,
+     "probability": 0.88916015625
+    },
+    {
+     "word": " a",
+     "start": 134.86,
+     "end": 135.04,
+     "probability": 0.98291015625
+    },
+    {
+     "word": " apporté",
+     "start": 135.04,
+     "end": 135.42,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " 5",
+     "start": 135.42,
+     "end": 135.68,
+     "probability": 0.5927734375
+    },
+    {
+     "word": " demandes",
+     "start": 135.68,
+     "end": 135.94,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " de",
+     "start": 135.94,
+     "end": 136.2,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " construction",
+     "start": 136.2,
+     "end": 136.6,
+     "probability": 0.98095703125
+    },
+    {
+     "word": " de",
+     "start": 136.6,
+     "end": 136.86,
+     "probability": 0.9853515625
+    },
+    {
+     "word": " maison",
+     "start": 136.86,
+     "end": 137.0,
+     "probability": 0.312255859375
+    },
+    {
+     "word": " neuve",
+     "start": 137.0,
+     "end": 137.26,
+     "probability": 0.92919921875
+    },
+    {
+     "word": " et",
+     "start": 137.26,
+     "end": 137.44,
+     "probability": 0.90283203125
+    },
+    {
+     "word": " 8",
+     "start": 137.44,
+     "end": 137.68,
+     "probability": 0.916015625
+    },
+    {
+     "word": " demandes",
+     "start": 137.68,
+     "end": 137.96,
+     "probability": 0.9921875
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "seek": 12448,
+   "start": 137.96,
+   "end": 142.24,
+   "text": " de rénovation complète en moins d'un mois de campagne pour seulement 400 euros de budget",
+   "tokens": [
+    51036,
+    368,
+    3960,
+    4185,
+    399,
+    1209,
+    22279,
+    465,
+    13099,
+    274,
+    6,
+    409,
+    19230,
+    368,
+    2255,
+    13887,
+    2016,
+    27772,
+    8423,
+    14160,
+    368,
+    4706,
+    51250
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3183992332387193,
+   "compression_ratio": 1.5,
+   "no_speech_prob": 0.5169243216514587,
+   "words": [
+    {
+     "word": " de",
+     "start": 137.96,
+     "end": 138.18,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " rénovation",
+     "start": 138.18,
+     "end": 138.62,
+     "probability": 0.9853515625
+    },
+    {
+     "word": " complète",
+     "start": 138.62,
+     "end": 139.04,
+     "probability": 0.869140625
+    },
+    {
+     "word": " en",
+     "start": 139.04,
+     "end": 139.34,
+     "probability": 0.84814453125
+    },
+    {
+     "word": " moins",
+     "start": 139.34,
+     "end": 139.62,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " d",
+     "start": 139.62,
+     "end": 139.78,
+     "probability": 0.98876953125
+    },
+    {
+     "word": "'un",
+     "start": 139.78,
+     "end": 139.88,
+     "probability": 0.990234375
+    },
+    {
+     "word": " mois",
+     "start": 139.88,
+     "end": 140.0,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " de",
+     "start": 140.0,
+     "end": 140.2,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " campagne",
+     "start": 140.2,
+     "end": 140.62,
+     "probability": 0.982421875
+    },
+    {
+     "word": " pour",
+     "start": 140.62,
+     "end": 140.86,
+     "probability": 0.8466796875
+    },
+    {
+     "word": " seulement",
+     "start": 140.86,
+     "end": 141.2,
+     "probability": 0.99609375
+    },
+    {
+     "word": " 400",
+     "start": 141.2,
+     "end": 141.54,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " euros",
+     "start": 141.54,
+     "end": 141.78,
+     "probability": 0.5751953125
+    },
+    {
+     "word": " de",
+     "start": 141.78,
+     "end": 142.0,
+     "probability": 0.994140625
+    },
+    {
+     "word": " budget",
+     "start": 142.0,
+     "end": 142.24,
+     "probability": 0.92822265625
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "seek": 12448,
+   "start": 142.24,
+   "end": 143.46,
+   "text": " publicitaire investi.",
+   "tokens": [
+    51250,
+    1908,
+    30914,
+    1963,
+    72,
+    13,
+    51308
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3183992332387193,
+   "compression_ratio": 1.5,
+   "no_speech_prob": 0.5169243216514587,
+   "words": [
+    {
+     "word": " publicitaire",
+     "start": 142.24,
+     "end": 142.82,
+     "probability": 0.98828125
+    },
+    {
+     "word": " investi.",
+     "start": 142.82,
+     "end": 143.46,
+     "probability": 0.91845703125
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "seek": 12448,
+   "start": 148.1,
+   "end": 151.64,
+   "text": " Chez New Home, sur la code d'Azure, nous avons généré plus d'un million d'euros de demandes",
+   "tokens": [
+    51308,
+    3351,
+    89,
+    1873,
+    8719,
+    11,
+    1022,
+    635,
+    3089,
+    274,
+    6,
+    32,
+    89,
+    540,
+    11,
+    4666,
+    18990,
+    14575,
+    29071,
+    1804,
+    274,
+    6,
+    409,
+    2459,
+    274,
+    6,
+    68,
+    8977,
+    368,
+    4733,
+    279,
+    51720
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3183992332387193,
+   "compression_ratio": 1.5,
+   "no_speech_prob": 0.5169243216514587,
+   "words": [
+    {
+     "word": " Chez",
+     "start": 148.1,
+     "end": 148.54,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " New",
+     "start": 148.54,
+     "end": 148.72,
+     "probability": 0.93505859375
+    },
+    {
+     "word": " Home,",
+     "start": 148.72,
+     "end": 148.86,
+     "probability": 0.68310546875
+    },
+    {
+     "word": " sur",
+     "start": 148.96,
+     "end": 149.02,
+     "probability": 0.8603515625
+    },
+    {
+     "word": " la",
+     "start": 149.02,
+     "end": 149.14,
+     "probability": 0.9814453125
+    },
+    {
+     "word": " code",
+     "start": 149.14,
+     "end": 149.28,
+     "probability": 0.56591796875
+    },
+    {
+     "word": " d",
+     "start": 149.28,
+     "end": 149.48,
+     "probability": 0.96337890625
+    },
+    {
+     "word": "'Azure,",
+     "start": 149.48,
+     "end": 149.66,
+     "probability": 0.9248046875
+    },
+    {
+     "word": " nous",
+     "start": 149.8,
+     "end": 149.82,
+     "probability": 0.681640625
+    },
+    {
+     "word": " avons",
+     "start": 149.82,
+     "end": 150.04,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " généré",
+     "start": 150.04,
+     "end": 150.38,
+     "probability": 0.978515625
+    },
+    {
+     "word": " plus",
+     "start": 150.38,
+     "end": 150.58,
+     "probability": 0.9765625
+    },
+    {
+     "word": " d",
+     "start": 150.58,
+     "end": 150.68,
+     "probability": 0.978515625
+    },
+    {
+     "word": "'un",
+     "start": 150.68,
+     "end": 150.78,
+     "probability": 0.953125
+    },
+    {
+     "word": " million",
+     "start": 150.78,
+     "end": 151.0,
+     "probability": 0.97509765625
+    },
+    {
+     "word": " d",
+     "start": 151.0,
+     "end": 151.14,
+     "probability": 0.97705078125
+    },
+    {
+     "word": "'euros",
+     "start": 151.14,
+     "end": 151.26,
+     "probability": 0.99609375
+    },
+    {
+     "word": " de",
+     "start": 151.26,
+     "end": 151.38,
+     "probability": 0.9365234375
+    },
+    {
+     "word": " demandes",
+     "start": 151.38,
+     "end": 151.64,
+     "probability": 0.87158203125
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "seek": 12448,
+   "start": 151.64,
+   "end": 152.1,
+   "text": " de...",
+   "tokens": [
+    51720,
+    368,
+    485,
+    51770
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3183992332387193,
+   "compression_ratio": 1.5,
+   "no_speech_prob": 0.5169243216514587,
+   "words": [
+    {
+     "word": " de...",
+     "start": 151.64,
+     "end": 152.1,
+     "probability": 0.44775390625
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "seek": 15210,
+   "start": 152.62,
+   "end": 156.08,
+   "text": " Chez New Home, sur la Côte d'Azur, nous avons généré plus d'un million d'euros de demandes de projets.",
+   "tokens": [
+    50364,
+    3351,
+    89,
+    1873,
+    8719,
+    11,
+    1022,
+    635,
+    383,
+    2851,
+    975,
+    274,
+    6,
+    32,
+    50210,
+    11,
+    4666,
+    18990,
+    14575,
+    29071,
+    1804,
+    274,
+    6,
+    409,
+    2459,
+    274,
+    6,
+    68,
+    8977,
+    368,
+    4733,
+    279,
+    368,
+    49830,
+    13,
+    50564
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3453844487667084,
+   "compression_ratio": 1.2054794520547945,
+   "no_speech_prob": 0.39944663643836975,
+   "words": [
+    {
+     "word": " Chez",
+     "start": 152.62,
+     "end": 152.86,
+     "probability": 0.62890625
+    },
+    {
+     "word": " New",
+     "start": 152.86,
+     "end": 152.98,
+     "probability": 0.91845703125
+    },
+    {
+     "word": " Home,",
+     "start": 152.98,
+     "end": 153.12,
+     "probability": 0.69287109375
+    },
+    {
+     "word": " sur",
+     "start": 153.22,
+     "end": 153.26,
+     "probability": 0.95166015625
+    },
+    {
+     "word": " la",
+     "start": 153.26,
+     "end": 153.36,
+     "probability": 0.9921875
+    },
+    {
+     "word": " Côte",
+     "start": 153.36,
+     "end": 153.5,
+     "probability": 0.83837890625
+    },
+    {
+     "word": " d",
+     "start": 153.5,
+     "end": 153.62,
+     "probability": 0.99609375
+    },
+    {
+     "word": "'Azur,",
+     "start": 153.62,
+     "end": 153.74,
+     "probability": 0.97802734375
+    },
+    {
+     "word": " nous",
+     "start": 153.86,
+     "end": 153.9,
+     "probability": 0.97265625
+    },
+    {
+     "word": " avons",
+     "start": 153.9,
+     "end": 154.08,
+     "probability": 0.99609375
+    },
+    {
+     "word": " généré",
+     "start": 154.08,
+     "end": 154.46,
+     "probability": 0.9853515625
+    },
+    {
+     "word": " plus",
+     "start": 154.46,
+     "end": 154.64,
+     "probability": 0.986328125
+    },
+    {
+     "word": " d",
+     "start": 154.64,
+     "end": 154.76,
+     "probability": 0.98583984375
+    },
+    {
+     "word": "'un",
+     "start": 154.76,
+     "end": 154.88,
+     "probability": 0.939453125
+    },
+    {
+     "word": " million",
+     "start": 154.88,
+     "end": 155.06,
+     "probability": 0.98583984375
+    },
+    {
+     "word": " d",
+     "start": 155.06,
+     "end": 155.14,
+     "probability": 0.98974609375
+    },
+    {
+     "word": "'euros",
+     "start": 155.14,
+     "end": 155.32,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " de",
+     "start": 155.32,
+     "end": 155.48,
+     "probability": 0.98779296875
+    },
+    {
+     "word": " demandes",
+     "start": 155.48,
+     "end": 155.68,
+     "probability": 0.8564453125
+    },
+    {
+     "word": " de",
+     "start": 155.68,
+     "end": 155.92,
+     "probability": 0.931640625
+    },
+    {
+     "word": " projets.",
+     "start": 155.92,
+     "end": 156.08,
+     "probability": 0.703125
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "seek": 15210,
+   "start": 156.44,
+   "end": 158.24,
+   "text": " Non mais t'inquiètes, avec New Home ça passe bien.",
+   "tokens": [
+    50564,
+    8774,
+    2420,
+    256,
+    6,
+    259,
+    18170,
+    1462,
+    7269,
+    11,
+    4163,
+    1873,
+    8719,
+    2788,
+    14530,
+    3610,
+    13,
+    50664
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3453844487667084,
+   "compression_ratio": 1.2054794520547945,
+   "no_speech_prob": 0.39944663643836975,
+   "words": [
+    {
+     "word": " Non",
+     "start": 156.44,
+     "end": 156.52,
+     "probability": 0.11602783203125
+    },
+    {
+     "word": " mais",
+     "start": 156.52,
+     "end": 156.6,
+     "probability": 0.748046875
+    },
+    {
+     "word": " t",
+     "start": 156.6,
+     "end": 156.64,
+     "probability": 0.87939453125
+    },
+    {
+     "word": "'inquiètes,",
+     "start": 156.64,
+     "end": 156.8,
+     "probability": 0.92724609375
+    },
+    {
+     "word": " avec",
+     "start": 156.88,
+     "end": 156.88,
+     "probability": 0.97216796875
+    },
+    {
+     "word": " New",
+     "start": 156.88,
+     "end": 157.0,
+     "probability": 0.85302734375
+    },
+    {
+     "word": " Home",
+     "start": 157.0,
+     "end": 157.04,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " ça",
+     "start": 157.04,
+     "end": 157.16,
+     "probability": 0.59521484375
+    },
+    {
+     "word": " passe",
+     "start": 157.16,
+     "end": 157.28,
+     "probability": 0.87939453125
+    },
+    {
+     "word": " bien.",
+     "start": 157.28,
+     "end": 158.24,
+     "probability": 0.9970703125
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "seek": 15210,
+   "start": 159.99999999999997,
+   "end": 160.76,
+   "text": " C'est bon, quoi.",
+   "tokens": [
+    50664,
+    383,
+    6,
+    377,
+    4428,
+    11,
+    11714,
+    13,
+    50764
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3453844487667084,
+   "compression_ratio": 1.2054794520547945,
+   "no_speech_prob": 0.39944663643836975,
+   "words": [
+    {
+     "word": " C",
+     "start": 159.99999999999997,
+     "end": 160.23999999999998,
+     "probability": 0.4951171875
+    },
+    {
+     "word": "'est",
+     "start": 160.23999999999998,
+     "end": 160.48,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " bon,",
+     "start": 160.48,
+     "end": 160.56,
+     "probability": 0.908203125
+    },
+    {
+     "word": " quoi.",
+     "start": 160.7,
+     "end": 160.76,
+     "probability": 0.17529296875
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

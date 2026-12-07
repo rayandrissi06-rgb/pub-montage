@@ -1,0 +1,330 @@
+{
+ "dur": 50.482,
+ "segments": [
+  {
+   "k": 0,
+   "text": "Vous avez passé des heures sur internet à chercher la bonne démarche. Lisez ceci.",
+   "t0": 0.15,
+   "t1": 3.189,
+   "raw": [
+    0.89,
+    4.13
+   ],
+   "gain": 1.5,
+   "gap": 0.15
+  },
+  {
+   "k": 1,
+   "text": "Prenons une situation que beaucoup de personnes connaissent.",
+   "t0": 3.469,
+   "t1": 5.154,
+   "raw": [
+    4.67,
+    6.46
+   ],
+   "gain": -0.2,
+   "gap": 0.28
+  },
+  {
+   "k": 2,
+   "text": "Samira vit en Île-de-France depuis plusieurs années.",
+   "t0": 5.434,
+   "t1": 7.196,
+   "raw": [
+    6.88,
+    8.77
+   ],
+   "gain": -1.7,
+   "gap": 0.28
+  },
+  {
+   "k": 3,
+   "text": "Elle veut déposer une demande pour son titre de séjour, mais elle ne sait pas par où commencer.",
+   "t0": 7.476,
+   "t1": 10.568,
+   "raw": [
+    9.1,
+    12.4
+   ],
+   "gain": -0.0,
+   "gap": 0.28
+  },
+  {
+   "k": 4,
+   "text": "Alors, elle fait comme tout le monde : elle cherche en ligne.",
+   "t0": 10.848,
+   "t1": 12.887,
+   "raw": [
+    13.03,
+    15.21
+   ],
+   "gain": 1.6,
+   "gap": 0.28
+  },
+  {
+   "k": 5,
+   "text": "Un article lui dit de rassembler certains documents. Une vidéo",
+   "t0": 13.167,
+   "t1": 15.658,
+   "raw": [
+    15.58,
+    18.25
+   ],
+   "gain": -0.7,
+   "gap": 0.28
+  },
+  {
+   "k": 6,
+   "text": "lui en demande d'autres.",
+   "t0": 15.758,
+   "t1": 16.525,
+   "raw": [
+    18.44,
+    19.28
+   ],
+   "gain": -4.2,
+   "gap": 0.1
+  },
+  {
+   "k": 7,
+   "text": "Un groupe de discussion lui explique qu'il vaut mieux attendre.",
+   "t0": 16.742,
+   "t1": 18.625,
+   "raw": [
+    19.51,
+    21.53
+   ],
+   "gain": -1.3,
+   "gap": 0.217
+  },
+  {
+   "k": 8,
+   "text": "Un autre,",
+   "t0": 18.899,
+   "t1": 19.369,
+   "raw": [
+    21.82,
+    22.33
+   ],
+   "gain": -4.0,
+   "gap": 0.274
+  },
+  {
+   "k": 9,
+   "text": "qu'il faut déposer tout de suite.",
+   "t0": 19.509,
+   "t1": 20.765,
+   "raw": [
+    22.53,
+    23.89
+   ],
+   "gain": -2.4,
+   "gap": 0.14
+  },
+  {
+   "k": 10,
+   "text": "Trois mois plus tard, elle n'a toujours rien déposé.",
+   "t0": 21.125,
+   "t1": 22.706,
+   "raw": [
+    24.45,
+    26.16
+   ],
+   "gain": -2.6,
+   "gap": 0.36
+  },
+  {
+   "k": 11,
+   "text": "Elle a peur de se tromper.",
+   "t0": 22.942,
+   "t1": 23.768,
+   "raw": [
+    26.41,
+    27.32
+   ],
+   "gain": -0.2,
+   "gap": 0.236
+  },
+  {
+   "k": 12,
+   "text": "Peur qu'une erreur ferme la porte, peur de perdre du temps.",
+   "t0": 24.048,
+   "t1": 26.426,
+   "raw": [
+    27.62,
+    30.17
+   ],
+   "gain": -0.8,
+   "gap": 0.28
+  },
+  {
+   "k": 14,
+   "text": "Le problème ?",
+   "t0": 26.786,
+   "t1": 27.408,
+   "raw": [
+    31.14,
+    31.82
+   ],
+   "gain": -2.4,
+   "gap": 0.36
+  },
+  {
+   "k": 15,
+   "text": "Ce n'est pas le manque d'informations.",
+   "t0": 27.653,
+   "t1": 28.804,
+   "raw": [
+    32.08,
+    33.32
+   ],
+   "gain": 2.6,
+   "gap": 0.245
+  },
+  {
+   "k": 16,
+   "text": "C'est qu'aucune ne s'applique vraiment à sa situation.",
+   "t0": 29.084,
+   "t1": 31.114,
+   "raw": [
+    33.68,
+    35.86
+   ],
+   "gain": 3.7,
+   "gap": 0.28
+  },
+  {
+   "k": 17,
+   "text": "Avec Maître Chaib Hidouci,",
+   "t0": 31.564,
+   "t1": 32.973,
+   "raw": [
+    36.32,
+    37.84
+   ],
+   "gain": 1.5,
+   "gap": 0.45
+  },
+  {
+   "k": 18,
+   "text": "une consultation de 30 minutes suffit",
+   "t0": 33.113,
+   "t1": 34.597,
+   "raw": [
+    38.39,
+    39.99
+   ],
+   "gain": 0.8,
+   "gap": 0.14
+  },
+  {
+   "k": 19,
+   "text": "pour poser votre cas sur la table.",
+   "t0": 34.697,
+   "t1": 35.936,
+   "raw": [
+    40.12,
+    41.46
+   ],
+   "gain": 1.8,
+   "gap": 0.1
+  },
+  {
+   "k": 20,
+   "text": "Vous expliquez votre parcours, elle vous répond précisément, sans jargon.",
+   "t0": 36.216,
+   "t1": 39.119,
+   "raw": [
+    41.98,
+    45.08
+   ],
+   "gain": 3.2,
+   "gap": 0.28
+  },
+  {
+   "k": 21,
+   "text": "Et vous savez enfin quoi faire,",
+   "t0": 39.383,
+   "t1": 40.427,
+   "raw": [
+    45.36,
+    46.49
+   ],
+   "gain": 3.9,
+   "gap": 0.264
+  },
+  {
+   "k": 22,
+   "text": "et dans quel ordre.",
+   "t0": 40.567,
+   "t1": 41.136,
+   "raw": [
+    46.66,
+    47.3
+   ],
+   "gain": 3.7,
+   "gap": 0.14
+  },
+  {
+   "k": 23,
+   "text": "Consultation à 120 euros, en vidéo,",
+   "t0": 41.416,
+   "t1": 43.072,
+   "raw": [
+    47.76,
+    49.54
+   ],
+   "gain": 0.0,
+   "gap": 0.28
+  },
+  {
+   "k": 24,
+   "text": "par téléphone ou au cabinet.",
+   "t0": 43.212,
+   "t1": 44.49,
+   "raw": [
+    49.76,
+    51.15
+   ],
+   "gain": -1.2,
+   "gap": 0.14
+  },
+  {
+   "k": 25,
+   "text": "Du lundi au vendredi, sauf le mercredi.",
+   "t0": 44.707,
+   "t1": 46.543,
+   "raw": [
+    51.38,
+    53.36
+   ],
+   "gain": 0.9,
+   "gap": 0.217
+  },
+  {
+   "k": 26,
+   "text": "Cliquez ci-dessous",
+   "t0": 46.823,
+   "t1": 47.633,
+   "raw": [
+    53.69,
+    54.57
+   ],
+   "gain": 2.0,
+   "gap": 0.28
+  },
+  {
+   "k": 27,
+   "text": "pour choisir votre créneau.",
+   "t0": 47.733,
+   "t1": 48.732,
+   "raw": [
+    54.72,
+    55.808
+   ],
+   "gain": 5.0,
+   "gap": 0.1
+  }
+ ],
+ "dur_voix": 49.082
+}

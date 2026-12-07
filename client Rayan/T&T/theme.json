@@ -1,0 +1,30 @@
+{
+ "nom": "T&T Construction",
+ "couleurs": {
+  "nuit": "#1d1d1d",
+  "nuit2": "#2e2e2e",
+  "or": "#ec6a1c",
+  "orf": "#b8480b",
+  "orpale": "#fde2cf",
+  "toile": "#f3f2f0",
+  "alerte": "#c01818"
+ },
+ "transition": "pente",
+ "zone": "occitanie",
+ "logos": {
+  "coin_clair": "logo_full_light.png",
+  "coin_sombre": "logo_full_dark.png",
+  "grand_clair": "logo_full_light.png",
+  "grand_sombre": "logo_full_dark.png",
+  "marque_clair": "logo_mark_light.png",
+  "marque_sombre": "logo_mark_dark.png"
+ },
+ "coin": {
+  "w": 104,
+  "left": 72,
+  "top": 232
+ },
+ "grand_w": 420,
+ "fin_w": 360,
+ "fin_zdy": 470
+}

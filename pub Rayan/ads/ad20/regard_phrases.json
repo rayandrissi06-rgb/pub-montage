@@ -1,0 +1,223 @@
+[
+ {
+  "morceau": "S1",
+  "t0": 0.0,
+  "t1": 6.17,
+  "rush": "0035",
+  "rush_in": 4.89,
+  "part": 0.03,
+  "plus_longue": 0.1,
+  "t_plus_longue": 0.6,
+  "instants": [
+   "0.6",
+   "2.5"
+  ],
+  "texte": "Toi qui as une entreprise dans le BTP, si on t'a déjà vendu des prospects qui ne décrochent jamais, écoute bien."
+ },
+ {
+  "morceau": "S2",
+  "t0": 6.17,
+  "t1": 11.27,
+  "rush": "0035",
+  "rush_in": 16.54,
+  "part": 0.06,
+  "plus_longue": 0.1,
+  "t_plus_longue": 6.4,
+  "instants": [
+   "6.4",
+   "7.0",
+   "7.2"
+  ],
+  "texte": "Je suis Rayan je dirige l'agence Signé et ce que je vais faire ce samedi va énerver beaucoup de monde."
+ },
+ {
+  "morceau": "S3",
+  "t0": 11.27,
+  "t1": 13.1,
+  "rush": "0035",
+  "rush_in": 42.06,
+  "part": 0.17,
+  "plus_longue": 0.2,
+  "t_plus_longue": 12.2,
+  "instants": [
+   "11.9",
+   "12.2",
+   "12.3"
+  ],
+  "texte": "Dans le bâtiment, tu travailles dur."
+ },
+ {
+  "morceau": "S4",
+  "t0": 13.1,
+  "t1": 17.87,
+  "rush": "0035",
+  "rush_in": 50.44,
+  "part": 0.17,
+  "plus_longue": 0.3,
+  "t_plus_longue": 14.1,
+  "instants": [
+   "13.2",
+   "13.4",
+   "14.1",
+   "14.2",
+   "14.3",
+   "15.6",
+   "16.1",
+   "16.2"
+  ],
+  "texte": "Tu es sur les chantiers toute la semaine et le soir, tu n'as pas le temps de comprendre le marketing."
+ },
+ {
+  "morceau": "S5",
+  "t0": 17.87,
+  "t1": 23.7,
+  "rush": "0035",
+  "rush_in": 63.01,
+  "part": 0.03,
+  "plus_longue": 0.2,
+  "t_plus_longue": 19.2,
+  "instants": [
+   "19.2",
+   "19.3"
+  ],
+  "texte": "Alors, quand quelqu'un t'appelle en te promettant 20 chantiers par mois, tu y crois, parce que tu as besoin d'y croire."
+ },
+ {
+  "morceau": "S6",
+  "t0": 23.7,
+  "t1": 27.97,
+  "rush": "0035",
+  "rush_in": 85.04,
+  "part": 0.02,
+  "plus_longue": 0.1,
+  "t_plus_longue": 25.9,
+  "instants": [
+   "25.9"
+  ],
+  "texte": "Résultat, tu signes, tu paies chaque mois parfois des milliers d'euros."
+ },
+ {
+  "morceau": "S8",
+  "t0": 33.67,
+  "t1": 36.7,
+  "rush": "0035",
+  "rush_in": 127.71,
+  "part": 0.0,
+  "plus_longue": 0.0,
+  "t_plus_longue": null,
+  "instants": [],
+  "texte": "Et quand tu te plains, on te dit que ça demande du temps."
+ },
+ {
+  "morceau": "S9",
+  "t0": 36.7,
+  "t1": 40.8,
+  "rush": "0035",
+  "rush_in": 133.45,
+  "part": 0.12,
+  "plus_longue": 0.2,
+  "t_plus_longue": 37.6,
+  "instants": [
+   "37.4",
+   "37.6",
+   "37.7",
+   "38.9",
+   "39.7"
+  ],
+  "texte": "Et beaucoup d'artisans que je connais ont perdu des milliers d'euros comme ça."
+ },
+ {
+  "morceau": "S10",
+  "t0": 40.8,
+  "t1": 46.03,
+  "rush": "0035",
+  "rush_in": 152.42,
+  "part": 0.06,
+  "plus_longue": 0.1,
+  "t_plus_longue": 42.6,
+  "instants": [
+   "42.6",
+   "44.6",
+   "45.2"
+  ],
+  "texte": "Alors samedi à 18h, je fais ce que mon secteur redoute, je montre tout en direct."
+ },
+ {
+  "morceau": "S13",
+  "t0": 56.27,
+  "t1": 62.0,
+  "rush": "0035",
+  "rush_in": 216.62,
+  "part": 0.04,
+  "plus_longue": 0.2,
+  "t_plus_longue": 60.1,
+  "instants": [
+   "60.1",
+   "60.2"
+  ],
+  "texte": "Tu repartiras en sachant exactement ce qui marche avec ou sans moi, c'est le but."
+ },
+ {
+  "morceau": "S14",
+  "t0": 62.0,
+  "t1": 67.87,
+  "rush": "0035",
+  "rush_in": 228.19,
+  "part": 0.05,
+  "plus_longue": 0.1,
+  "t_plus_longue": 62.2,
+  "instants": [
+   "62.2",
+   "62.9",
+   "64.5"
+  ],
+  "texte": "Je me fais des ennemis, je le sais, mais je préfère ça plutôt que de voir des artisans se faire encore avoir."
+ },
+ {
+  "morceau": "S16",
+  "t0": 73.5,
+  "t1": 77.23,
+  "rush": "0035",
+  "rush_in": 260.57,
+  "part": 0.22,
+  "plus_longue": 0.7,
+  "t_plus_longue": 74.8,
+  "instants": [
+   "73.7",
+   "74.8",
+   "74.9",
+   "75.0",
+   "75.1",
+   "75.2",
+   "75.3",
+   "75.4"
+  ],
+  "texte": "C'est gratuit parce que c'est la première fois, ça ne se reproduira pas."
+ },
+ {
+  "morceau": "S17",
+  "t0": 77.23,
+  "t1": 80.83,
+  "rush": "0035",
+  "rush_in": 277.43,
+  "part": 0.0,
+  "plus_longue": 0.0,
+  "t_plus_longue": null,
+  "instants": [],
+  "texte": "10 places seulement pour les entreprises du BTP déjà bien installées."
+ },
+ {
+  "morceau": "S18",
+  "t0": 80.83,
+  "t1": 84.47,
+  "rush": "0035",
+  "rush_in": 283.57,
+  "part": 0.03,
+  "plus_longue": 0.1,
+  "t_plus_longue": 83.3,
+  "instants": [
+   "83.3"
+  ],
+  "texte": "Candidature en bas, tu as jusqu'à vendredi."
+ }
+]

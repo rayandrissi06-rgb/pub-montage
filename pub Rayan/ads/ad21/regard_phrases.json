@@ -1,0 +1,113 @@
+[
+ {
+  "morceau": "S1",
+  "t0": 0.0,
+  "t1": 4.73,
+  "rush": "0027",
+  "rush_in": 18.88,
+  "part": 0.04,
+  "plus_longue": 0.1,
+  "t_plus_longue": 0.9,
+  "instants": [
+   "0.9",
+   "4.7"
+  ],
+  "texte": "Agent immobilier, comme vous le savez, appeler un propriétaire sans son accord, c'est désormais interdit."
+ },
+ {
+  "morceau": "S2",
+  "t0": 4.73,
+  "t1": 7.47,
+  "rush": "0027",
+  "rush_in": 25.86,
+  "part": 0.07,
+  "plus_longue": 0.2,
+  "t_plus_longue": 4.8,
+  "instants": [
+   "4.8",
+   "4.9"
+  ],
+  "texte": "Alors comment continuer à rentrer des mandats?"
+ },
+ {
+  "morceau": "S4",
+  "t0": 13.1,
+  "t1": 19.03,
+  "rush": "0027",
+  "rush_in": 78.34,
+  "part": 0.0,
+  "plus_longue": 0.0,
+  "t_plus_longue": null,
+  "instants": [],
+  "texte": "Concrètement, on vous amène des propriétaires qui pensent à vendre, qui voient votre agence et qui vous demandent eux-mêmes d'être rappelés."
+ },
+ {
+  "morceau": "S6",
+  "t0": 25.63,
+  "t1": 28.9,
+  "rush": "0027",
+  "rush_in": 137.4,
+  "part": 0.06,
+  "plus_longue": 0.1,
+  "t_plus_longue": 26.3,
+  "instants": [
+   "26.3",
+   "27.4"
+  ],
+  "texte": "En d'autres termes, plus de numéros froids, plus de temps perdu."
+ },
+ {
+  "morceau": "S7",
+  "t0": 28.9,
+  "t1": 33.83,
+  "rush": "0027",
+  "rush_in": 144.25,
+  "part": 0.18,
+  "plus_longue": 0.3,
+  "t_plus_longue": 30.5,
+  "instants": [
+   "29.2",
+   "29.3",
+   "29.6",
+   "30.5",
+   "30.6",
+   "30.7",
+   "31.4",
+   "31.5",
+   "31.6"
+  ],
+  "texte": "Le but est que vous vous concentrez sur ce que vous faites de mieux, c'est-à-dire convaincre et signer avec le propriétaire."
+ },
+ {
+  "morceau": "S9",
+  "t0": 37.9,
+  "t1": 42.57,
+  "rush": "0027",
+  "rush_in": 163.34,
+  "part": 0.04,
+  "plus_longue": 0.2,
+  "t_plus_longue": 38.1,
+  "instants": [
+   "38.1",
+   "38.2"
+  ],
+  "texte": "Cliquez sur en savoir plus si vous voulez rentrer plus de mandats avec des propriétaires qui vous attendent."
+ },
+ {
+  "morceau": "S10",
+  "t0": 42.57,
+  "t1": 48.47,
+  "rush": "0027",
+  "rush_in": 172.96,
+  "part": 0.07,
+  "plus_longue": 0.3,
+  "t_plus_longue": 45.9,
+  "instants": [
+   "43.6",
+   "45.9",
+   "46.0",
+   "46.1"
+  ],
+  "texte": "Je vous appellerai personnellement pour voir comment on peut mettre en place ce système dans votre agence."
+ }
+]

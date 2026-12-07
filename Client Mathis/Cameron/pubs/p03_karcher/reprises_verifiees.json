@@ -1,0 +1,27 @@
+[
+ {
+  "t": 15.4,
+  "verdict": "vrai_corrige",
+  "note": "« donc » DIT au début de la prise 154 (attaque 272,49 après silence pur) : texte affiché corrigé en « donc la mousse revient vite, » (14/11)"
+ },
+ {
+  "t": 1.22,
+  "verdict": "faux",
+  "note": "reprises_fines m143 « arrêtez de me faire des bruits » : bouts de 0,3 s ; entier « Si vous passez le nettoyeur haute pression sur votre toit, arrêtez tout de suite. » ; 0 doublement (14/11)"
+ },
+ {
+  "t": 12.28,
+  "verdict": "faux",
+  "note": "reprises_fines m149 : entier « Sauf que le jet abîme la surface des tuiles » une fois (14/11)"
+ },
+ {
+  "t": 26.87,
+  "verdict": "faux",
+  "note": "reprises_fines m161 « préhens / novelt tric » : entier « Le tout avec 20 ans d'expérience de père en fils. » une fois (14/11)"
+ },
+ {
+  "t": 30.41,
+  "verdict": "faux",
+  "note": "reprises_fines m163 « merci d' » : entier « 15% de remise sur le démoussage avec devis » ; texte attendu 136/137 (+1 = « et » de Pro et Toit) (14/11)"
+ }
+]

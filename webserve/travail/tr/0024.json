@@ -1,0 +1,260 @@
+{
+ "text": " Celui qui a tout mais qui n'exprime aucune gratitude et qui cherche toujours plus loin et qui regarde toujours ceux qui ont plus que lui",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 3.1599999999999997,
+   "end": 4.04,
+   "text": " Celui qui a tout",
+   "tokens": [
+    50365,
+    19967,
+    3077,
+    1956,
+    257,
+    3486,
+    50575
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1595892783923027,
+   "compression_ratio": 1.3737373737373737,
+   "no_speech_prob": 0.05876960977911949,
+   "words": [
+    {
+     "word": " Celui",
+     "start": 3.1599999999999997,
+     "end": 3.56,
+     "probability": 0.8447265625
+    },
+    {
+     "word": " qui",
+     "start": 3.56,
+     "end": 3.7,
+     "probability": 0.998046875
+    },
+    {
+     "word": " a",
+     "start": 3.7,
+     "end": 3.82,
+     "probability": 0.9814453125
+    },
+    {
+     "word": " tout",
+     "start": 3.82,
+     "end": 4.04,
+     "probability": 0.9990234375
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 4.04,
+   "end": 8.02,
+   "text": " mais qui n'exprime aucune gratitude",
+   "tokens": [
+    50575,
+    2420,
+    1956,
+    297,
+    6,
+    3121,
+    1424,
+    1312,
+    40076,
+    16935,
+    50773
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1595892783923027,
+   "compression_ratio": 1.3737373737373737,
+   "no_speech_prob": 0.05876960977911949,
+   "words": [
+    {
+     "word": " mais",
+     "start": 4.04,
+     "end": 4.42,
+     "probability": 0.54638671875
+    },
+    {
+     "word": " qui",
+     "start": 4.42,
+     "end": 4.56,
+     "probability": 0.99609375
+    },
+    {
+     "word": " n",
+     "start": 4.56,
+     "end": 4.7,
+     "probability": 0.95703125
+    },
+    {
+     "word": "'exprime",
+     "start": 4.7,
+     "end": 7.32,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " aucune",
+     "start": 7.32,
+     "end": 7.62,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " gratitude",
+     "start": 7.62,
+     "end": 8.02,
+     "probability": 0.9990234375
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 8.02,
+   "end": 9.8,
+   "text": " et qui cherche toujours plus loin",
+   "tokens": [
+    50773,
+    1030,
+    1956,
+    41644,
+    11936,
+    1804,
+    25048,
+    50859
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1595892783923027,
+   "compression_ratio": 1.3737373737373737,
+   "no_speech_prob": 0.05876960977911949,
+   "words": [
+    {
+     "word": " et",
+     "start": 8.02,
+     "end": 8.34,
+     "probability": 0.94921875
+    },
+    {
+     "word": " qui",
+     "start": 8.34,
+     "end": 8.44,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " cherche",
+     "start": 8.44,
+     "end": 8.66,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " toujours",
+     "start": 8.66,
+     "end": 9.16,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " plus",
+     "start": 9.16,
+     "end": 9.6,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " loin",
+     "start": 9.6,
+     "end": 9.8,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 9.8,
+   "end": 11.5,
+   "text": " et qui regarde toujours ceux qui ont plus que lui",
+   "tokens": [
+    50859,
+    1030,
+    1956,
+    33357,
+    11936,
+    21314,
+    1956,
+    6592,
+    1804,
+    631,
+    8783,
+    50943
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1595892783923027,
+   "compression_ratio": 1.3737373737373737,
+   "no_speech_prob": 0.05876960977911949,
+   "words": [
+    {
+     "word": " et",
+     "start": 9.8,
+     "end": 9.94,
+     "probability": 0.984375
+    },
+    {
+     "word": " qui",
+     "start": 9.94,
+     "end": 10.08,
+     "probability": 0.998046875
+    },
+    {
+     "word": " regarde",
+     "start": 10.08,
+     "end": 10.28,
+     "probability": 0.548828125
+    },
+    {
+     "word": " toujours",
+     "start": 10.28,
+     "end": 10.54,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " ceux",
+     "start": 10.54,
+     "end": 10.72,
+     "probability": 0.96533203125
+    },
+    {
+     "word": " qui",
+     "start": 10.72,
+     "end": 10.86,
+     "probability": 1.0
+    },
+    {
+     "word": " ont",
+     "start": 10.86,
+     "end": 10.94,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " plus",
+     "start": 10.94,
+     "end": 11.18,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " que",
+     "start": 11.18,
+     "end": 11.32,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " lui",
+     "start": 11.32,
+     "end": 11.5,
+     "probability": 0.998046875
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

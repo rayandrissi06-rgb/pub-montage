@@ -1,0 +1,11 @@
+{
+ "_methode": "écoute isolée (Whisper large-v3 sur l'extrait seul, plusieurs découpes) de la voix d'origine et de la voix montée, 2026-10-30",
+ "26.33 « tout le travail » (voix_ia, EN PLUS)": "FAUX : passage entier 24,7-28,8 = « GatRénov prend en charge toute votre rénovation depuis 2001 » ; Whisper invente une fin quand la découpe tombe sur « toute »",
+ "64.36 « Faire » (voix_ia, EN PLUS)": "FAUX (faux positif connu) : 63,1-66,6 = « Cliquez sur « En savoir plus », répondez à 5 questions »",
+ "22.98 doublons « et vous | vous payez »": "VOULU par le script (« et vous, vous payez deux logements ») ; 22,4-24,3 entendu une seule fois",
+ "29.24 / 30.22 doublons « un seul … un seul »": "VOULU par le script (un seul interlocuteur, un seul devis, un seul planning) ; 29,9-34,5 propre",
+ "reprises_fines m5 « le plaquiste »": "VOULU par le script (l'électricien qui attend le plaquiste, le plaquiste qui attend le plombier) ; 14,7-19,8 propre",
+ "reprises_fines m7 « responsable »": "FAUX : 19,7-24,3 et 20,9-22,5 = « personne n'est responsable » une seule fois",
+ "reprises_fines m0 m1 m3 m4 m6 m11 m19 m21 m22 (mots en plus)": "FAUX : inventions de Whisper sur les bouts de 0,3 s ; passages entiers propres (1,8-5,4 ; 10,8-14,8 ; 42,9-45,3 ; 53,9-59,6 ; 59,5-61,9 ; 61,8-69,4)",
+ "texte_attendu MANQUANT": "aucun vrai manque : chiffres écrits en lettres (4, 6 000, 10 000, 2001, 48, 7, 20, 5 000, 5), singulier / pluriel (détaillé, joignables, chantiers, chiffre), « Angel » prononcé à la française (= « Angèle »), « Gatt Rénov » = « GatRénov »"
+}

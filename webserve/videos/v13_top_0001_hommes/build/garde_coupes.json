@@ -1,0 +1,82 @@
+{
+ "DJI_20261102151644_0019_D.MP4|DÉBUT|34.390": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.4,
+  "ecart": 0.26,
+  "elan": [
+   32.91,
+   34.16
+  ],
+  "pause": 0.34,
+  "garde": "Il y a tout le monde qui nous aime.",
+  "retire_seul": "Et il y a trois choses que...",
+  "contexte": "Et il y a trois choses que je vais m'exagérer. | 2e : Et il y a trois choses que je voulais vous expliquer.",
+  "verdict": "ok"
+ },
+ "DJI_20261102151644_0019_D.MP4|FIN|58.400": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 5.4,
+  "ecart": 0.02,
+  "elan": [
+   58.39,
+   59.95
+  ],
+  "pause": 0.1,
+  "garde": "C'est bien, c'est pas si petit, tu as marre.",
+  "retire_seul": "Si tu veux, je vous défie les études.",
+  "contexte": "si tu veux un jour défier les épisodes.",
+  "verdict": "ok"
+ },
+ "DJI_20261102151644_0019_D.MP4|DÉBUT|64.033": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.4,
+  "ecart": 0.02,
+  "elan": [
+   63.77,
+   64.04
+  ],
+  "pause": 0.087,
+  "garde": "Ça, ça, c'est la mentalité des clés qui n'a rien à voir.",
+  "retire_seul": "Non, non.",
+  "contexte": "Ça, ça, non, ça, ça, c'est la mentalité de mes clients qui n'a...",
+  "verdict": "coupé"
+ },
+ "DJI_20261102151644_0019_D.MP4|DÉBUT|103.070": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.3,
+  "ecart": 0.1,
+  "elan": [
+   101.91,
+   103.0
+  ],
+  "pause": 0.18,
+  "garde": "Numéro 2, les guillemets n'existent pas.",
+  "retire_seul": "Numéro 2, les...",
+  "contexte": "Numéro 2, les guillemets n'existent pas.",
+  "verdict": "ok"
+ },
+ "DJI_20261102151644_0019_D.MP4|DÉBUT|64.067": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.4,
+  "ecart": 0.06,
+  "elan": [
+   63.77,
+   64.04
+  ],
+  "pause": 0.093,
+  "garde": "Ça, ça, c'est la volonté faible et claire qui n'arrive pas.",
+  "retire_seul": "Non, non.",
+  "contexte": "Ça, ça, non, ça, ça, c'est la mentalité de l'écrivain qui n'arrive pas à...",
+  "verdict": "ok"
+ }
+}

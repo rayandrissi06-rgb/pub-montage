@@ -1,0 +1,57 @@
+[
+ {
+  "t": 23.91,
+  "verdict": "faux",
+  "note": "REPRISE « c'est exactement… » : faux — « la piloter. C'est exactement ce qu'on met en place » une fois (2 fenêtres)"
+ },
+ {
+  "t": 45.23,
+  "verdict": "faux",
+  "note": "Lenny « vous voyez bien » : faux — une fois"
+ },
+ {
+  "t": 57.54,
+  "verdict": "faux",
+  "note": "« merci | merci d' » au raccord de Steve : faux — réécoute 56,7 / 57,3 : « 24 clients pour la couverture », rien en double"
+ },
+ {
+  "t": 67.99,
+  "verdict": "faux",
+  "note": "DOUBLON « pas » : faux — « je ne travaille pas avec tout le monde » une fois (2 fenêtres)"
+ },
+ {
+  "t": 78.7,
+  "verdict": "faux",
+  "note": "REPRISE « je ne pourrai pas » : faux — « Si vous débutez, je ne pourrai pas vous garantir de signer » une fois (2 fenêtres)"
+ },
+ {
+  "t": 24.41,
+  "verdict": "faux",
+  "note": "REPRISE « c'est exactement » : faux — 2 fenêtres (24,27 / 24,90) : « C'est exactement ce qu'on met en place. » une fois"
+ },
+ {
+  "t": 68.52,
+  "verdict": "faux",
+  "note": "DOUBLON « pas » : faux — 2 fenêtres (67,20 / 68,95) : « je ne travaille pas avec tout le monde » une fois"
+ },
+ {
+  "t": 25.12,
+  "verdict": "faux",
+  "note": "DOUBLON « plus » (v2) : faux — Whisper ; 2 fenêtres : « C'est exactement ce qu'on met en place. La publicité » une fois"
+ },
+ {
+  "t": 44.29,
+  "verdict": "faux",
+  "note": "« merci » (Lenny, v2) : faux — « Ça fait trois semaines que je travaille avec Mathis, vous voyez bien » une fois"
+ },
+ {
+  "t": 68.05,
+  "verdict": "faux",
+  "note": "DOUBLON « pas » (v2) : faux — 2 fenêtres : « je ne travaille pas avec tout le monde » une fois"
+ },
+ {
+  "t": 78.8,
+  "verdict": "faux",
+  "note": "REPRISE « je ne pourrai pas » (v2) : faux — 2 fenêtres : « je ne pourrai pas vous garantir de signer les visites » une fois"
+ }
+]

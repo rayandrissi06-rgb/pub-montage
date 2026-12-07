@@ -1,0 +1,13 @@
+{
+ "_methode": "écoute isolée (Whisper large-v3 sur l'extrait seul, plusieurs découpes : travail/ecoute_doutes.txt, ecoute_et.txt) + spectre (kit/spectre.py) du brut travail/voix_AB.wav, 05/11",
+ "m58 « Maison trop petite ? » entendu « Mais entre petites »": "OK : prise nette (brut 122,63-123,27) entendue « Maison trop petite » seule (ecouter 122,55-123,35) ; dite vite. La dernière prise (m62, 127,91) est entendue « Mais entre petites » à chaque écoute -> écartée au profit de m58.",
+ "m76-m78 « Suivi régulier du chantier »": "m76 entendu « Suivi régulier du chantier » ; les deux reprises m77 « Suis les réguliers », m78 « Suivez régulier » (3 écoutes, seule et avec la phrase suivante) -> m76 gardée.",
+ "m85 bout « non » (reprises_fines)": "FAUX POSITIF : spectre 179,55-180,05 = « maintenant » (fermeture du t à 179,71-179,79 puis « -nant » 179,81-179,97, puis silence) ; contexte 179,10-183,15 « Commencer dès maintenant, c'est être prêt… » sans « non ».",
+ "m86 « prêt à / a lancer » (bouts)": "FAUX POSITIF : un seul « à » (contexte 179,10-183,15 « prêt à lancer ») ; doublons.py : 0 doublement.",
+ "m87 « pas en plein hiver » entendu « Par en plein univers »": "OK : contexte 179,10-183,15 « pas en plein hiver ».",
+ "m68 « et vous éloigne de votre quartier »": "OK : contexte 137,95-140,25 « et vous éloignent de votre quartier » (le « de » est dit).",
+ "m79 « Propriétaires… » (sans « Les »)": "OK : 2 écoutes sur 3 (163,30-164,40 et 160,55-166,55) commencent à « Propriétaire » ; texte sans « Les ».",
+ "reprises_fines m64, m72, m79, m80": "FAUX POSITIFS (bouts de 0,3 s : « visitez www… », « bonsoir », « bisous ») ; relecture et texte_attendu donnent le texte exact.",
+ "texte_attendu « frais de » (entendu « freine »), « nervation », « de vie gratuite », « décidé »": "accent / débit : contexte brut correct (« frais de notaire » : ecouter 127,85-133,85) ; rien à couper.",
+ "texte_attendu EN PLUS « et » (« conçoit et réalise »)": "NON DIT : test des 2 fenêtres sur le brut (travail/ecoute_et.txt) : 147,28-148,50 et 147,36-148,50, qui partent de la pause après « conçoit », donnent « Réalisez votre agrandissement » (un « et » serait entendu en tête) ; 146,70-148,50 « Conçois, réalise… » ; morceau m72 seul « conçoit, réalise ». Seule la voix entière (contexte, a priori de langue) l'entend -> texte « conçoit, réalise »."
+}

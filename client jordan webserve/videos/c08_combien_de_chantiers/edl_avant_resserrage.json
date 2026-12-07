@@ -1,0 +1,24 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3836.81,
+   "frames": 679,
+   "text": "Installateur RGE, combien de chantiers CEE pourriez-vous signer par mois avec un flux régulier de demandes qualifiées ? Thomas, premier devis signé en 48 heures. Julien, des rendez-vous qualifiés chaque matin. Sofiane, lancement en cours. Nous construisons ce flux directement dans votre entreprise. Nous n'ouvrons que 4 places ce mois-ci. Cliquez sur En savoir plus."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    679
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0
+  }
+ ]
+}

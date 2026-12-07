@@ -1,0 +1,601 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 230.92,
+   "frames": 316,
+   "text": "Je vais te donner 6 habitudes qui me permettent d'avoir entre 9 et 12 appels de vente par jour pour mon agence. Elles sont progressivement de plus en plus efficaces. La plupart des gens ne peuvent même pas dépasser la troisième, mais voyons jusqu'où toi tu peux aller."
+  },
+  {
+   "id": "S2",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 315.41,
+   "frames": 249,
+   "text": "Numéro 1, tu vas apprendre à écrire des bons hooks pour ton contenu. Savoir écrire des bons hooks qui performent va te permettre de garder ta cible plus longtemps sur tes vidéos"
+  },
+  {
+   "id": "S3",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 327.68,
+   "frames": 239,
+   "text": "et de cette manière ils vont écouter ce que tu as à dire. Et si tu es assez pertinent, à ce moment-là, ils vont réserver un appel avec toi pour discuter de ta solution et de ton produit."
+  },
+  {
+   "id": "S4",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 350.31,
+   "frames": 134,
+   "text": "Numéro 2, tu vas trouver ton format de contenu gagnant. Qu'est-ce que c'est ton format de contenu gagnant ?"
+  },
+  {
+   "id": "S5",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 359.8,
+   "frames": 384,
+   "text": "C'est le format qui t'apporte des rendez-vous, donc des ventes et donc de l'argent, mais qui est aussi facile à réaliser pour toi… De cette manière, tu pourras le répliquer à l'infini et derrière scaler sans limite."
+  },
+  {
+   "id": "S6",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 380.03,
+   "frames": 144,
+   "text": "Et qu'il pleuve, qu'il neige ou qu'il vente, je veux que tu me postes un réel de ce format tous les jours."
+  },
+  {
+   "id": "S7",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 424.91,
+   "frames": 168,
+   "text": "Numéro 3, et je veux que tu le fasses tout de suite après avoir regardé cette vidéo, je veux que tu appelles tous tes clients et que tu leur demandes"
+  },
+  {
+   "id": "S8",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 434.0,
+   "frames": 422,
+   "text": "pourquoi et comment ils ont réservé un rendez-vous avec toi avant de t'avoir payé. De cette manière, tu sauras ce qui a amené les gens qui ont dépensé chez toi… qui suivent la même chaîne."
+  },
+  {
+   "id": "S9",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 468.42,
+   "frames": 544,
+   "text": "Numéro 4, je veux que tu passes 5 fois 15 minutes dans ta journée à engager la conversation… qui se trouvent dans tes interactions."
+  },
+  {
+   "id": "S10",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 505.05,
+   "frames": 153,
+   "text": "Numéro 5, je veux que tu te ruines en ads, mets tout ton argent en ads avant de faire quoi que ce soit d'autre."
+  },
+  {
+   "id": "S11",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 516.98,
+   "frames": 192,
+   "text": "Mais ça, uniquement si tu as un show-up rate au-dessus de 80 % et uniquement si tu as un closing rate au-dessus de 20 %."
+  },
+  {
+   "id": "S12",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 554.33,
+   "frames": 295,
+   "text": "Et enfin numéro 6, tant que tu ne fais pas 50 000 euros par mois, je veux que tu passes 9 heures minimum de tes journées à faire les actions que je t'ai données dans cette vidéo qui vont vendre ton produit à ta place. Ok ?"
+  },
+  {
+   "id": "S13",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 584.96,
+   "frames": 88,
+   "text": "Et surtout, n'hésite pas à t'abonner à mon compte si tu veux plus de conseils comme ça."
+  }
+ ],
+ "grade": "curves=all='0/0.0025 0.25/0.2375 0.5/0.5025 0.75/0.7625 1/0.9925',eq=saturation=1.015:contrast=1.03,colorbalance=rs=0.01:bs=-0.005:rm=0.02:gm=0.004:bm=-0.02:rh=0.01:bh=-0.01,vignette=PI/7.5",
+ "grades": {
+  "0004": "curves=all='0/0.0025 0.25/0.2375 0.5/0.5025 0.75/0.7625 1/0.9925',eq=saturation=1.015:contrast=1.03,colorbalance=rs=0.01:bs=-0.005:rm=0.02:gm=0.004:bm=-0.02:rh=0.01:bh=-0.01,vignette=PI/7.5",
+  "0002": "curves=all='0/0.0025 0.25/0.2375 0.5/0.5025 0.75/0.7625 1/0.9925',eq=saturation=1.015:contrast=1.03,colorbalance=rs=0.01:bs=-0.005:rm=0.02:gm=0.004:bm=-0.02:rh=0.01:bh=-0.01,vignette=PI/7.5",
+  "0001": "curves=all='0/0.0025 0.25/0.2375 0.5/0.5025 0.75/0.7625 1/0.9925',eq=saturation=1.015:contrast=1.03,colorbalance=rs=0.01:bs=-0.005:rm=0.02:gm=0.004:bm=-0.02:rh=0.01:bh=-0.01,vignette=PI/7.5",
+  "0003": "curves=all='0/0.0025 0.25/0.2375 0.5/0.5025 0.75/0.7625 1/0.9925',eq=saturation=1.015:contrast=1.03,colorbalance=rs=0.01:bs=-0.005:rm=0.02:gm=0.004:bm=-0.02:rh=0.01:bh=-0.01,vignette=PI/7.5",
+  "0007": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0013": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0005": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0010": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0008": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0009": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0014": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0011": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0006": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "img_0296": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0829": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0470": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "7c281b9ed85e46c7a199cd6cc19ea07b": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_2900": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0828": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_6819": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0081": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "271da7115b404e47910bd81490998f55": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0291": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1134": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1303": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1954": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_9986": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_7455": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1087": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_6820": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0831": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_7295": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_6108": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "c68eca7dc9eb47ccb92b22eb2479daf2": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1739": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_5397": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0832": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "4500be4718ed4e5db1f26f402999b411": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_2262": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_2524": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_9987": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "ce91292d24b74cc1975482d19b648b59": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0912": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1797": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0837": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0841": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0827": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0465": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_6617": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1387": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0135": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "9031729fd9544f9bad538e3822212fae": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5"
+ },
+ "shots": [
+  {
+   "f": [
+    0,
+    81
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    81,
+    132
+   ],
+   "type": "broll",
+   "src": "IMG_0831.MOV",
+   "in": 17.5,
+   "zoom": 1.6,
+   "cx": 600,
+   "cy": 1610,
+   "face_y": 0.3
+  },
+  {
+   "f": [
+    132,
+    199
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    199,
+    267
+   ],
+   "type": "broll",
+   "src": "IMG_2262.mov",
+   "in": 0.3,
+   "zoom": 1.0,
+   "cx": 1080,
+   "cy": 2100,
+   "face_y": 0.5
+  },
+  {
+   "f": [
+    267,
+    316
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    316,
+    354
+   ],
+   "type": "cam",
+   "zoom": 1.15
+  },
+  {
+   "f": [
+    354,
+    402
+   ],
+   "type": "broll",
+   "src": "0003",
+   "in": 165.0,
+   "zoom": 1.0,
+   "cx": 864,
+   "cy": 860,
+   "face_y": 0.3
+  },
+  {
+   "f": [
+    402,
+    565
+   ],
+   "type": "cam",
+   "zoom": 1.15
+  },
+  {
+   "f": [
+    565,
+    705
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    705,
+    804
+   ],
+   "type": "broll",
+   "src": "IMG_6819.MOV",
+   "in": 0.3,
+   "zoom": 1.0,
+   "cx": 1080,
+   "cy": 2100,
+   "face_y": 0.5
+  },
+  {
+   "f": [
+    804,
+    840
+   ],
+   "type": "cam",
+   "zoom": 1.15
+  },
+  {
+   "f": [
+    840,
+    892
+   ],
+   "type": "broll",
+   "src": "IMG_1797.mov",
+   "in": 0.3,
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    892,
+    938
+   ],
+   "type": "cam",
+   "zoom": 1.15
+  },
+  {
+   "f": [
+    938,
+    986
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    986,
+    1032
+   ],
+   "type": "broll",
+   "src": "IMG_0135.MOV",
+   "in": 6.6,
+   "zoom": 1.0,
+   "cx": 1080,
+   "cy": 2000,
+   "face_y": 0.5
+  },
+  {
+   "f": [
+    1032,
+    1096
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1096,
+    1203
+   ],
+   "type": "broll",
+   "src": "IMG_0841.MOV",
+   "in": 0.1,
+   "zoom": 1.25,
+   "cx": 820,
+   "cy": 1500,
+   "face_y": 0.5,
+   "crop": [
+    0,
+    852,
+    1728,
+    1296
+   ]
+  },
+  {
+   "f": [
+    1203,
+    1235
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1235,
+    1322
+   ],
+   "type": "broll",
+   "src": "IMG_2524.mov",
+   "in": 0.3,
+   "zoom": 1.0,
+   "cx": 1080,
+   "cy": 2100,
+   "face_y": 0.5
+  },
+  {
+   "f": [
+    1322,
+    1373
+   ],
+   "type": "cam",
+   "zoom": 1.15
+  },
+  {
+   "f": [
+    1373,
+    1467
+   ],
+   "type": "broll",
+   "src": "0003",
+   "in": 113.0,
+   "zoom": 1.35,
+   "cx": 1200,
+   "cy": 820,
+   "face_y": 0.3
+  },
+  {
+   "f": [
+    1467,
+    1570
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1570,
+    1635
+   ],
+   "type": "broll",
+   "src": "IMG_0828.MOV",
+   "in": 12.0,
+   "zoom": 1.3,
+   "cx": 1728,
+   "cy": 1420,
+   "face_y": 0.33
+  },
+  {
+   "f": [
+    1635,
+    1832
+   ],
+   "type": "cam",
+   "zoom": 1.15
+  },
+  {
+   "f": [
+    1832,
+    1863
+   ],
+   "type": "broll",
+   "src": "IMG_7455.MOV",
+   "in": 0.6,
+   "zoom": 1.0,
+   "cx": 970,
+   "cy": 2050,
+   "face_y": 0.5
+  },
+  {
+   "f": [
+    1863,
+    2005
+   ],
+   "type": "broll",
+   "src": "IMG_0829.MOV",
+   "in": 8.5,
+   "zoom": 1.3
+  },
+  {
+   "f": [
+    2005,
+    2056
+   ],
+   "type": "cam",
+   "zoom": 1.15
+  },
+  {
+   "f": [
+    2056,
+    2150
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    2150,
+    2281
+   ],
+   "type": "broll",
+   "src": "0011",
+   "in": 200.0,
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    2281,
+    2600
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    2600,
+    2645
+   ],
+   "type": "cam",
+   "zoom": 1.15
+  },
+  {
+   "f": [
+    2645,
+    2709
+   ],
+   "type": "broll",
+   "src": "0007",
+   "in": 200.0,
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    2709,
+    2753
+   ],
+   "type": "cam",
+   "zoom": 1.15
+  },
+  {
+   "f": [
+    2753,
+    2945
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    2945,
+    3031
+   ],
+   "type": "cam",
+   "zoom": 1.15
+  },
+  {
+   "f": [
+    3031,
+    3111
+   ],
+   "type": "broll",
+   "src": "IMG_1134.mov",
+   "in": 9.6,
+   "zoom": 1.0,
+   "cx": 1080,
+   "cy": 2250,
+   "face_y": 0.5
+  },
+  {
+   "f": [
+    3111,
+    3240
+   ],
+   "type": "cam",
+   "zoom": 1.15
+  },
+  {
+   "f": [
+    3240,
+    3328
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  }
+ ],
+ "timemap": [
+  [
+   0.01,
+   10.5433,
+   0.0
+  ],
+  [
+   10.5533,
+   18.8533,
+   10.5333
+  ],
+  [
+   18.8667,
+   26.8333,
+   18.8333
+  ],
+  [
+   26.8433,
+   31.31,
+   26.8
+  ],
+  [
+   31.31,
+   44.11,
+   31.2667
+  ],
+  [
+   44.11,
+   48.91,
+   44.0667
+  ],
+  [
+   48.91,
+   54.51,
+   48.8667
+  ],
+  [
+   54.51,
+   68.5767,
+   54.4667
+  ],
+  [
+   68.5767,
+   86.71,
+   68.5333
+  ],
+  [
+   86.71,
+   91.81,
+   86.6667
+  ],
+  [
+   91.8,
+   98.2,
+   91.7667
+  ],
+  [
+   98.22,
+   108.0533,
+   98.1667
+  ],
+  [
+   108.0767,
+   111.01,
+   108.0
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert",
+ "gains": [
+  [
+   6.52,
+   6.92,
+   9.0
+  ]
+ ]
+}

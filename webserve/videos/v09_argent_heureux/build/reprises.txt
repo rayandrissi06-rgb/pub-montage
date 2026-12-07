@@ -1,0 +1,75 @@
+   0.02-  1.84 (0:00.02)  Est-ce que l'argent aura heureux ?
+   2.02-  3.02 (0:02.02)  Je peux répondre maintenant parce que...
+                 attendu : Je peux répondre maintenant parce
+                 >>> en suspens
+   3.12-  3.58 (0:03.12)  Que j'en ai ?
+   3.76-  5.14 (0:03.76)  En fait, l'argent, c'est comme l'eau.
+   5.46-  7.68 (0:05.46)  Le moment où tu as aperçu qu'il n'y a pas d'eau à côté de toi,
+   7.98-  9.70 (0:07.98)  Tu penses qu'à ça, tu dis donnez-moi de l'eau si tu veux.
+   9.84- 11.78 (0:09.84)  C'est tout ce qu'il me faut pour être heureux à l'instant TAU.
+  12.00- 12.52 (0:12.00)  Parce que t'en manque.
+  12.64- 13.08 (0:12.64)  소리
+                 attendu : littéralement.
+                 >>> texte différent des mots attendus (0.00)
+  13.40- 14.88 (0:13.40)  Là, aujourd'hui, tu regardes ma vidéo.
+  15.10- 16.62 (0:15.10)  Tu as de l'eau, il y en a partout à côté de toi.
+  16.92- 17.22 (0:16.92)  Et donc,
+  17.58- 20.10 (0:17.58)  T'es pas en train de te conscientiser à quel point t'as de la chance d'avoir de l'eau.
+  20.44- 22.00 (0:20.44)  T'as juste de l'eau et t'en bois et c'est ok.
+  22.40- 23.18 (0:22.40)  Donc la même ressource.
+  23.46- 25.08 (0:23.46)  Pas du tout la même valeur en fonction du contexte.
+  25.54- 26.54 (0:25.54)  L'argent, c'est exactement pareil.
+  26.92- 27.70 (0:26.92)  Le zoom, t'en as pas.
+  27.92- 28.56 (0:27.92)  C'est la fin du moment.
+  28.84- 29.46 (0:28.84)  Tu penses qu'à ça ?
+  29.72- 31.04 (0:29.72)  Et tu ne pourras jamais être heureux.
+  31.26- 31.76 (0:31.26)  Donc, ça va pas.
+                 attendu : que t'en as pas.
+                 >>> texte différent des mots attendus (0.48)
+  32.18- 32.92 (0:32.18)  Le jour où t'en as,
+  33.16- 34.62 (0:33.16)  C'est pas le fait d'en avoir qui te rend heureux.
+  34.88- 36.00 (0:34.88)  C'est pas le fait d'avoir de l'eau.
+                 attendu : toi, c'est pas le fait d'avoir de l'eau tous
+                 >>> REPRISE (commence comme le morceau d'avant)
+  36.12- 37.62 (0:36.12)  Tous les jours et de pouvoir voir qui travaille le plus.
+  37.92- 38.74 (0:37.92)  Mais en fait, ça te permet juste
+  38.88- 39.52 (0:38.88)  De plus en plus.
+                 attendu : de ne plus y penser et
+                 >>> texte différent des mots attendus (0.59)
+  39.64- 40.70 (0:39.64)  Et ton espace mental.
+  40.94- 41.68 (0:40.94)  Ils sont libérés.
+                 attendu : libéré
+                 >>> texte différent des mots attendus (0.55)
+  42.00- 43.84 (0:42.00)  Pour en fait apprécier ce que tu vas faire au quotidien.
+  44.12- 44.60 (0:44.12)  Je vous semble.
+                 attendu : choses simples,
+                 >>> texte différent des mots attendus (0.50)
+  44.78- 45.02 (0:44.78)  D'accord ?
+  45.20- 45.90 (0:45.20)  Ton petit déjeuner.
+  46.26- 47.62 (0:46.26)  La petite balade que tu te chutes faire le matin.
+  47.92- 48.08 (0:47.92)  Voilà.
+  48.30- 49.54 (0:48.30)  Le café que tu vas te boire à 13h.
+  49.68- 50.14 (0:49.68)  etc.
+  50.38- 52.54 (0:50.38)  En fait, exactement les mêmes choses que tu ferais sans avoir d'argent.
+  52.86- 53.86 (0:52.86)  Tu commences à les apprécier.
+  54.10- 55.36 (0:54.10)  Parce qu'en fait, tu as cet espace dans ta tête
+  55.50- 56.14 (0:55.50)  C'est libéré.
+  56.40- 60.16 (0:56.40)  Et tes pensées ne sont pas brouillées par le fait qu'il faut absolument de l'argent, sinon là je vais mourir de faim.
+  60.52- 60.98 (1:00.52)  Tu vois ce que je veux dire ?
+== raccords
+raccord    1.93 (0:01.93)  … rend heureux? | Je peux …  entendu : que l'argent enfin heureux peut répondre maintenant
+                 >>> MOT ROGNÉ ? pas entendu : rend
+raccord    3.67 (0:03.67)  … j'en ai. | En fait, …  entendu : je vais répondre maintenant parce que j'en ai en fait l'argent c'est comme
+raccord    5.30 (0:05.30)  … comme l'eau. | Le moment …  entendu : en fait l'argent c'est comme l'eau le moment où tu as hyper
+raccord    9.77 (0:09.77)  … de l'eau. | C'est tout …  entendu : je pense qu'à ça tu dis donnez moi de l'eau c'est tout ce qu'il me faut pour être
+raccord   11.90 (0:11.90)  … l'instant T | Parce que …  entendu : c'est tout ce qu'il me faut pour être heureux à l'instant tôt parce que t'en manques littéralement
+raccord   15.00 (0:15.00)  … ma vidéo... | Tu as …  entendu : aujourd'hui tu regardes ma vidéo tu as de l'eau il y en a partout
+raccord   22.20 (0:22.20)  … c'est ok. | Donc la …  entendu : de l'eau est en bois et c'est ok donc la même ressource
+raccord   27.80 (0:27.80)  … as pas, | C'est la …  entendu : on parait le jour où t'en as pas c'est la fin du moment
+raccord   37.70 (0:37.70)  … rend heureux. | Mais en …  entendu : l'eau tous les jours et de pouvoir boire quelques repas mais en fait ça te permet juste
+                 >>> MOT ROGNÉ ? pas entendu : rend, heureux.
+raccord   45.10 (0:45.10)  … simples, d'accord? | ton petit …  entendu : les choses simples d'accord ton petit déjeuner
+raccord   48.20 (0:48.20)  … le matin, | le café …  entendu : que tu vas te faire le matin le café que tu vas te boire
+raccord   50.20 (0:50.20)  … 13h, etc. | en fait …  entendu : tu vas te boire à 13h etc en fait exactement les mêmes choses
+raccord   56.30 (0:56.30)  … est libéré | Et tes …  entendu : fait à cet espace dans ta tête qui est libéré et des pensées sont pas brouillés
+                 >>> MOT ROGNÉ ? pas entendu : tes

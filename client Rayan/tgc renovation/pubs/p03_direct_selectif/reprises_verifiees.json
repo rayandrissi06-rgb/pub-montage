@@ -1,0 +1,9 @@
+{
+ "_methode": "écoute isolée (Whisper large-v3 sur l'extrait seul, plusieurs découpes : travail/ecoute_doutes.txt, ecoute_et.txt) + spectre (kit/spectre.py) du brut travail/voix_AB.wav, 05/11",
+ "DOUBLEMENT 6,20 s « …et sans mauvaise surprise » | « sur un gros chantier… »": "FAUX POSITIF : « surprise » puis « Sur un gros chantier » = deux mots différents (le « sur » de surprise). Brut m90 (190,33-191,18) transcrit seul « Et sans mauvaise surprise. », m91 (191,86-192,61) seul « Sur un gros chantier, », ensemble (190,30-191,25) « Et sans mauvaise surprise » : aucune répétition.",
+ "reprises_fines m92, m93, m115, m118, m119 (« entschieden », « sous-titres par… », « visitez www… », « petit débrief »)": "FAUX POSITIFS : Whisper invente sur les bouts de 0,3 s ; chaque morceau transcrit seul (relecture_voix.txt) et la voix entière (texte_attendu : 117 attendus / 119 entendus, que des homophones) disent le texte exact.",
+ "m110 « détaillé et sans zones d'ombre » entendu « sans endôme »": "OK : contexte brut 236,55-239,35 « détaillée et sans zone d'ombre » ; « zones / zone » homophones.",
+ "m117 « 30 000 € »": "OK : il dit « 30 000 euros » (brut 251,05-253,55) ; affiché « 30 000 € » (un seul mot).",
+ "texte_attendu « du / de » (Bouches-du-Rhône), « gratuits », « détaillés », « projet défini »": "homophones / accent : rien à couper.",
+ "« Chez TGC Rénovation » (texte à lire)": "NON DIT dans les deux enregistrements (A m93 -> m94, B m3/m5 commencent à « Devis gratuit ») -> le logo arrive sur « Devis gratuit sous 48 heures », écrit au-dessus du logo."
+}

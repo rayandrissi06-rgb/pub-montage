@@ -1,0 +1,23 @@
+[
+ {
+  "t_rush": 337.51,
+  "cas": "m167 DÉBUT au ras",
+  "verdict": "OK",
+  "note": "coupe commune entre deux morceaux CONSÉCUTIFS de la même prise, au point le plus bas du silence qui les sépare (-67 à -75 dB) : l'attaque suit à 10-40 ms, hors du fondu de 8 ms -> OK",
+  "methode": "outils/fins_morceaux.py (rush débruité DeepFilterNet, silence < -57 dB, voix -17 dB), 06/11 ; bornes posées par outils/bornes_fines.py"
+ },
+ {
+  "t_rush": 375.82,
+  "cas": "m187 FIN au ras (40 ms)",
+  "verdict": "OK",
+  "note": "coupe commune entre deux morceaux CONSÉCUTIFS de la même prise, au point le plus bas du silence qui les sépare (-67 à -75 dB) : l'attaque suit à 10-40 ms, hors du fondu de 8 ms -> OK",
+  "methode": "outils/fins_morceaux.py (rush débruité DeepFilterNet, silence < -57 dB, voix -17 dB), 06/11 ; bornes posées par outils/bornes_fines.py"
+ },
+ {
+  "t_rush": 389.47,
+  "cas": "m195 DÉBUT entamé",
+  "verdict": "OK",
+  "note": "son de -53 dB avant l'attaque : plus de 35 dB sous la voix (-17 dB), inaudible -> OK",
+  "methode": "outils/fins_morceaux.py (rush débruité DeepFilterNet, silence < -57 dB, voix -17 dB), 06/11 ; bornes posées par outils/bornes_fines.py"
+ }
+]

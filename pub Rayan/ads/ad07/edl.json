@@ -1,0 +1,239 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "pub Rayan/Rush/ancien rush/DJI_20261008145636_0080_D.MP4",
+   "in": 1.17,
+   "frames": 239,
+   "text": "On est actuellement sur un chantier qu'on a généré pour un de nos partenaires, du coup, sur la Côte d'Azur. On est actuellement à Roquefort-les-Pins, c'est du coup une maison de plus de 100 mètres carrés, il y a tout à refaire."
+  },
+  {
+   "id": "S2",
+   "src": "pub Rayan/Rush/ancien rush/DJI_20261008145636_0080_D.MP4",
+   "in": 143.12,
+   "frames": 148,
+   "text": "j'ai un système que j'installe directement dans votre entreprise et qui a même permis de générer ce genre de chantier."
+  },
+  {
+   "id": "S3",
+   "src": "pub Rayan/Rush/ancien rush/DJI_20261008145636_0080_D.MP4",
+   "in": 223.34,
+   "frames": 247,
+   "text": "Avec ce système, vous allez recevoir plusieurs demandes de devis chaque mois pour de la rénovation complète ou de la construction de maison, exactement comme notre partenaire ici sur la Côte d'Azur."
+  },
+  {
+   "id": "S4",
+   "src": "pub Rayan/Rush/ancien rush/DJI_20261008151157_0082_D.MP4",
+   "in": 377.9,
+   "frames": 127,
+   "text": "Cliquez sur En savoir plus et on regarde ensemble quel chantier on pourrait vous apporter."
+  }
+ ],
+ "grade": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+ "grades": {
+  "0078": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0079": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0080": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0087": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0088": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0090": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0091": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0082": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+  "0081": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+  "0084": "curves=all='0/0 0.15/0.03 0.33/0.27 0.50/0.56 0.74/0.84 0.93/0.98 1/1',eq=saturation=1.18,colorbalance=rs=0.02:gs=-0.01:bs=-0.02:rm=0.01:gm=-0.03:bm=0.02:rh=-0.01:gh=-0.02:bh=0.01,vignette=PI/5.4",
+  "0085": "curves=all='0/0 0.15/0.03 0.33/0.27 0.50/0.56 0.74/0.84 0.93/0.98 1/1',eq=saturation=1.18,colorbalance=rs=0.02:gs=-0.01:bs=-0.02:rm=0.01:gm=-0.03:bm=0.02:rh=-0.01:gh=-0.02:bh=0.01,vignette=PI/5.4",
+  "0093": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0095": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0096": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0097": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4"
+ },
+ "shots": [
+  {
+   "f": [
+    0,
+    38
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "crop": [
+    402,
+    1038,
+    1052,
+    1870
+   ]
+  },
+  {
+   "f": [
+    38,
+    87
+   ],
+   "type": "cam",
+   "zoom": 1.15,
+   "crop": [
+    587,
+    1102,
+    914,
+    1626
+   ]
+  },
+  {
+   "f": [
+    87,
+    154
+   ],
+   "type": "cam",
+   "zoom": "wide",
+   "crop": [
+    221,
+    672,
+    1350,
+    2400
+   ]
+  },
+  {
+   "f": [
+    154,
+    247
+   ],
+   "type": "broll",
+   "src": "pub Rayan/Rush/ancien rush/DJI_20261008145636_0080_D.MP4",
+   "in": 468.45
+  },
+  {
+   "f": [
+    247,
+    277
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "crop": [
+    468,
+    1208,
+    956,
+    1700
+   ]
+  },
+  {
+   "f": [
+    277,
+    320
+   ],
+   "type": "cam",
+   "zoom": 1.25,
+   "crop": [
+    543,
+    1281,
+    842,
+    1496
+   ]
+  },
+  {
+   "f": [
+    320,
+    387
+   ],
+   "type": "cam",
+   "zoom": "wide",
+   "crop": [
+    246,
+    672,
+    1350,
+    2400
+   ]
+  },
+  {
+   "f": [
+    387,
+    489
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "crop": [
+    506,
+    1079,
+    956,
+    1700
+   ]
+  },
+  {
+   "f": [
+    489,
+    554
+   ],
+   "type": "cam",
+   "zoom": 1.22,
+   "crop": [
+    500,
+    1117,
+    862,
+    1532
+   ]
+  },
+  {
+   "f": [
+    554,
+    634
+   ],
+   "type": "cam",
+   "zoom": "wide",
+   "crop": [
+    231,
+    672,
+    1350,
+    2400
+   ]
+  },
+  {
+   "f": [
+    634,
+    672
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "crop": [
+    434,
+    1167,
+    1052,
+    1870
+   ]
+  },
+  {
+   "f": [
+    672,
+    761
+   ],
+   "type": "cam",
+   "zoom": 1.18,
+   "crop": [
+    505,
+    1264,
+    892,
+    1586
+   ]
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   7.9667,
+   0.0
+  ],
+  [
+   8.0767,
+   13.01,
+   7.9667
+  ],
+  [
+   13.1767,
+   21.41,
+   12.9
+  ],
+  [
+   21.51,
+   25.7433,
+   21.1333
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert"
+}

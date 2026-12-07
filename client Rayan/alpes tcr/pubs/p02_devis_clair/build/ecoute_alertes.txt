@@ -1,0 +1,36 @@
+--- mot 12 « de » (3.50 s) attendu : explication ? Voilà pourquoi tant de projets tournent mal. Vous
+    entier : Sans explication, voilà pourquoi tant de projets tournent mal.
+    avant  : Sans explication, voilà pourquoi tant de...
+    après  : Tant de projets tournent mal.
+--- mot 30 « ce » (8.62 s) attendu : et aucune idée de ce qui est vraiment compris.
+    entier : et aucune idée de ce qui est vraiment compris.
+    avant  : Et aucune idée de son...
+    après  : et de ce qui est vraiment compris.
+--- mot 47 « fait » (13.42 s) attendu : Chez Alpes TCR, on fait l'inverse. On étudie votre
+    entier : Chez Alp TCR, on fait l'inverse. On étudie votre...
+    avant  : Chez Alp TCR, on fait la même chose.
+    après  : On fait l'inverse. On étudie votre Merci.
+--- mot 84 « où » (26.75 s) attendu : le projet, vous savez où va chaque euro avant
+    entier : Soit le projet, vous savez où va chaque euro à vendre.
+    avant  : ... le projet, vous savez où...
+    après  : Vous savez où va chaque euro avant de...
+--- mot 106 « chantier » (32.63 s) attendu : de qualité, et un chantier propre du début à
+    entier : de qualité et un chantier propre du début à la fin.
+    avant  : de qualité et un chantier
+    après  : et un chantier propre du début à la fin.
+--- mot 117 « modeste » (35.64 s) attendu : Que votre projet soit modeste ou plus confortable, vous
+    entier : Que votre projet soit modeste ou plus confortable, vous allez pouvoir faire ce que vous voulez.
+    avant  : Que votre projet soit modeste.
+    après  : ...que soit modeste ou plus confortable, vous allez...
+--- mot 123 « le » (37.85 s) attendu : plus confortable, vous avez le même sérieux, la même
+    entier : ou plus confortable, vous avez le même sérieux, la même...
+    avant  : ou plus confortable, vous avez le
+    après  : Vous avez le même sérieux, la même...
+--- mot 127 « même » (38.99 s) attendu : le même sérieux, la même écoute et la même
+    entier : Vous avez le même sérieux, la même écoute et la même émotion.
+    avant  : Vous avez le même sérieux, la même...
+    après  : La même écoute et la même écrite.
+--- mot 136 « dans » (42.08 s) attendu : exigence. Décrivez votre projet dans le formulaire ci-dessous, vous
+    entier : Même exigence. Décrivez votre projet dans le formulaire ci-dessous.
+    avant  : Même exigence. Décrivez votre projet dans le lien.
+    après  : Le projet dans le formulaire ci-dessous vous représente.

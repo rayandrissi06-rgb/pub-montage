@@ -1,0 +1,205 @@
+   0.08-  0.74 (0:00.08)  C'est quoi d'être milliardaire ?
+   0.90-  1.04 (0:00.90)  ...
+                 attendu : 
+                 >>> en suspens
+   1.34-  1.76 (0:01.34)  ...
+                 attendu : 
+                 >>> en suspens
+   1.92-  2.20 (0:01.92)  warming Или Recoverymayı aire
+   2.30-  2.52 (0:02.30)  Merci à tous pour votre soutien !
+                 attendu : Rien,
+                 >>> texte différent des mots attendus (0.23)
+   2.70-  3.50 (0:02.70)  Mais...
+                 attendu : je ne
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+   3.78-  4.46 (0:03.78)  Je suis pas milliardaire
+   4.56-  5.26 (0:04.56)  Comme les gens pensent.
+   5.64-  7.20 (0:05.64)  J'ai pas 2 millions sur un compte, quoi.
+   7.42-  7.50 (0:07.42)  OK.
+                 attendu : Je
+                 >>> texte différent des mots attendus (0.00)
+   7.62-  8.76 (0:07.62)  J'ai même pas un million, j'ai même pas...
+                 attendu : n'ai même pas un million.
+                 >>> en suspens
+   8.94-  9.26 (0:08.94)  ...
+                 attendu : 
+                 >>> en suspens
+   9.52-  9.70 (0:09.52)  ...
+                 attendu : une petite
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+   9.88- 12.60 (0:09.88)  Petite voiture, j'ai pas de maison, je vis dans la maison de ma femme.
+  12.74- 14.94 (0:12.74)  Ma richesse, c'est la société.
+  15.44- 16.82 (0:15.44)  J'ai juste des parts d'Handou, mais comme je souhaite...
+                 attendu : juste des parts d'Odoo, mais comme je ne souhaite
+                 >>> en suspens
+  16.92- 17.40 (0:16.92)  ...
+                 attendu : pas les vendre, ça ne se
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  17.70- 18.06 (0:17.70)  On peut en cacher.
+                 attendu : pas en cash.
+                 >>> texte différent des mots attendus (0.57)
+  19.10- 19.98 (0:19.10)  D'ailleurs c'est l'inverse.
+  20.26- 22.00 (0:20.26)  Dans toutes les précédentes opérations, j'ai acheté des pâtes.
+  22.30- 25.32 (0:22.30)  Ce qu'il dit, ça révèle beaucoup de choses sur la vie de beaucoup d'entrepreneurs.
+  25.62- 26.00 (0:25.62)  Et c'est drôle.
+                 attendu : J'ai essayé de
+                 >>> texte différent des mots attendus (0.43)
+  26.18- 26.46 (0:26.18)  Regarde.
+                 attendu : regrappiller
+                 >>> texte différent des mots attendus (0.53)
+  26.56- 27.50 (0:26.56)  Pieds départs aux incités.
+                 attendu : des parts aux investisseurs. Donc
+                 >>> texte différent des mots attendus (0.56)
+  27.78- 28.00 (0:27.78)  warming bowlingwarming
+                 attendu : all-in
+                 >>> texte différent des mots attendus (0.21)
+  28.18- 28.46 (0:28.18)  In.
+                 attendu : dans
+                 >>> texte différent des mots attendus (0.33)
+  28.82- 29.22 (0:28.82)  Dans ta boîte.
+  29.44- 31.46 (0:29.44)  Je me suis même endetté pour racheter des parts dans ma boîte.
+  31.60- 32.16 (0:31.60)  Tu as une boîte
+  32.46- 32.76 (0:32.46)  Vous autres.
+                 attendu : autant.
+                 >>> texte différent des mots attendus (0.35)
+  32.88- 33.04 (0:32.88)  Donc,
+  33.16- 34.26 (0:33.16)  Pourquoi tu travailles ?
+  34.38- 34.80 (0:34.38)  Quotier
+                 attendu : tu ne
+                 >>> texte différent des mots attendus (0.33)
+  35.32- 36.38 (0:35.32)  Tu ne vends pas une partie de...
+                 attendu : pas une partie de
+                 >>> en suspens
+  36.52- 36.62 (0:36.52)  ...
+                 attendu : tes
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  36.72- 37.12 (0:36.72)  warming T'as
+                 attendu : parts?
+                 >>> texte différent des mots attendus (0.47)
+  37.28- 39.12 (0:37.28)  Tu lèves un petit peu le pied.
+  39.38- 40.36 (0:39.38)  Faire un tour du monde.
+  40.46- 41.46 (0:40.46)  C'est des choses qui t'ont...
+                 attendu : Est-ce que c'est des choses qui sont
+                 >>> en suspens
+  41.70- 42.84 (0:41.70)  Ils sont passés par ta pensée ou alors ?
+  43.12- 43.18 (0:43.12)  ...
+                 attendu : pas
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  44.08- 44.42 (0:44.08)  Et tu vois...
+                 attendu : tu vois,
+                 >>> en suspens
+  44.56- 45.48 (0:44.56)  Allez craquer un marché !
+  46.20- 46.98 (0:46.20)  Allez...
+                 attendu : péter
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.20)
+  47.10- 51.00 (0:47.10)  ...
+                 attendu : un Shopify et faire quelque chose de vachement mieux, ou un SAP, à l'époque j'ai fait pour SAP. Avoir
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  51.44- 52.32 (0:51.44)  Des millions d'utilisateurs.
+  52.42- 52.86 (0:52.42)  Ils sont contents ?
+  53.36- 54.66 (0:53.36)  C'est génial, c'est excitant !
+  54.78- 54.92 (0:54.78)  A good day.
+                 attendu : côté de
+                 >>> texte différent des mots attendus (0.24)
+  55.04- 56.36 (0:55.04)  Ça je veux que tu réfères quoi à la plage ?
+  56.46- 59.70 (0:56.46)  D'ailleurs, une vacance sur deux, je ne vais pas avec ma famille, ils vont tout seuls.
+  59.80- 60.36 (0:59.80)  Parce que moi j'aime bien...
+                 attendu : que moi j'aime bien travailler
+                 >>> en suspens
+  60.46- 60.86 (1:00.46)  J'adore ça.
+  60.98- 61.24 (1:00.98)  warming revive Belgique
+                 attendu : que je fais
+                 >>> texte différent des mots attendus (0.18)
+  61.54- 61.78 (1:01.54)  Hum.
+  62.14- 62.26 (1:02.14)  Et donc...
+                 attendu : donc
+                 >>> en suspens
+  62.52- 63.54 (1:02.52)  J'ai rien de mieux...
+                 attendu : rien de mieux et
+                 >>> en suspens
+  63.76- 64.52 (1:03.76)  Et rien de plus impactant.
+  64.62- 65.18 (1:04.62)  ...
+                 attendu : dans le monde que je
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  65.30- 65.76 (1:05.30)  Je préfère Kodoo.
+                 attendu : pourrais faire qu'Odoo.
+                 >>> texte différent des mots attendus (0.47)
+  65.90- 67.10 (1:05.90)  Odoo a vraiment un énorme impact.
+  67.34- 67.58 (1:07.34)  Qu'est-ce que je fais ?
+                 attendu : que je
+                 >>> texte différent des mots attendus (0.44)
+  67.70- 69.00 (1:07.70)  Je pourrais faire mieux que ça, j'ai rien quoi.
+  69.26- 70.44 (1:09.26)  Alors, lui, c'est...
+                 attendu : Alors lui, c'est un
+                 >>> en suspens
+  70.54- 74.84 (1:10.54)  Un entrepreneur qui ne voit plus d'un milliard, en plus c'est à l'extrême, il n'a rien à voir avec nous.
+  75.20- 75.42 (1:15.20)  ...
+                 attendu : sommes des
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  75.60- 75.78 (1:15.60)  C'est tout.
+  75.92- 77.12 (1:15.92)  Souvenez-vous à pas aborder.
+                 attendu : fourmis par rapport à lui.
+                 >>> texte différent des mots attendus (0.27)
+  77.54- 78.84 (1:17.54)  Mais ça révèle quelque chose.
+  78.96- 79.32 (1:18.96)  ...
+                 attendu : je
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  79.46- 79.64 (1:19.46)  ...
+                 attendu : qui
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  79.94- 80.36 (1:19.94)  warming Breaking Wave
+                 attendu : touche...
+                 >>> texte différent des mots attendus (0.07)
+  80.66- 80.86 (1:20.66)  ...
+                 attendu : 
+                 >>> en suspens
+  80.96- 81.46 (1:20.96)  80
+                 attendu : 95 %
+                 >>> texte différent des mots attendus (0.00)
+  81.60- 81.74 (1:21.60)  ...
+                 attendu : 
+                 >>> en suspens
+  82.04- 82.26 (1:22.04)  ...
+                 attendu : des entrepreneurs,
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  82.48- 82.80 (1:22.48)  warmingopotKeep造
+                 attendu : même plus.
+                 >>> texte différent des mots attendus (0.17)
+  82.90- 83.08 (1:22.90)  Plus.
+  83.38- 84.48 (1:23.38)  Au début on commence...
+                 attendu : Parce qu'en fait, au début, on commence
+                 >>> en suspens
+  84.82- 86.28 (1:24.82)  Pour avoir la belle vie, le lifestyle.
+  86.40- 86.76 (1:26.40)  Ça y est.
+  87.04- 88.10 (1:27.04)  La liberté géographique
+  88.22- 89.74 (1:28.22)  Et en fait, à un moment...
+                 attendu : financière, etc. Et en fait, à un moment...
+                 >>> en suspens
+  90.16- 90.68 (1:30.16)  Ça fait plus rien.
+  91.00- 91.30 (1:31.00)  Ça, c'est tout.
+                 attendu : t'attire
+                 >>> texte différent des mots attendus (0.19)
+  91.44- 93.46 (1:31.44)  Tout ce que tu veux, c'est de développer ta société.
+== raccords
+raccord   22.17 (0:22.17)  … des parts. | Ce qu'il …  entendu : précédente opération j'ai acheté des parts ce qu'ils disent ça
+raccord   25.50 (0:25.50)  … beaucoup d'entrepreneurs. | J'ai essayé …  entendu : sur la vie de beaucoup d'entrepreneurs j'essaie de regretter
+                 >>> MOT ROGNÉ ? pas entendu : J'ai, essayé
+raccord   69.23 (1:09.23)  … rien quoi | Alors lui, …  entendu : on va faire de mieux que ça j'ai rien quoi alors le but c'est
+                 >>> MOT ROGNÉ ? pas entendu : lui,
+raccord   77.53 (1:17.53)  … à lui. | mais ça …  entendu : petite fourmi tu vois par rapport à lui mais ça révèle quelque chose
+raccord   80.63 (1:20.63)  … qui touche... | 95 % des …  entendu : je trouve qu'il touche à 95
+                 >>> MOT ROGNÉ ? pas entendu : des
+raccord   83.30 (1:23.30)  … même plus. | Parce qu'en …  entendu : pour 100 des entrepreneurs même plus parce qu'en fait au début on commence
+raccord   90.13 (1:30.13)  … un moment... | ça te …  entendu : en fait à un moment ça ne te fait plus rien

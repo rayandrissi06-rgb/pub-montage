@@ -1,0 +1,296 @@
+   0.24-  1.92 (0:00.24)  On frappe un homme tous les jours pendant 99 heures.
+   2.04-  2.14 (0:02.04)  Bonjour.
+   2.28-  2.56 (0:02.28)  Arrête aussi.
+   2.66-  2.98 (0:02.66)  ...
+                 attendu : centième, il te
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+   3.08-  3.30 (0:03.08)  Je te remercie.
+   3.44-  3.58 (0:03.44)  Merci.
+   3.82-  4.26 (0:03.82)  Nous rien nomme.
+   4.38-  4.68 (0:04.38)  Tous les jours.
+   4.78-  5.52 (0:04.78)  ...pendant 99 ans...
+                 attendu : pendant 99 jours,
+                 >>> en suspens
+   5.66-  5.74 (0:05.66)  Bonjour.
+                 attendu : puis
+                 >>> texte différent des mots attendus (0.18)
+   5.88-  6.22 (0:05.88)  ...
+                 attendu : arrête au
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+   6.50-  6.58 (0:06.50)  Merci à vous.
+   7.00-  7.38 (0:07.00)  ...
+                 attendu : détestera.
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+   7.50-  7.66 (0:07.50)  C'est bon.
+   8.00-  8.10 (0:08.00)  Je te dis au revoir.
+                 attendu : J'adore
+                 >>> texte différent des mots attendus (0.31)
+   8.24-  8.34 (0:08.24)  ...
+                 attendu : cette
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+   9.16-  9.80 (0:09.16)  Même homme réagit.
+   9.94- 10.02 (0:09.94)  ...
+                 attendu : 
+                 >>> en suspens
+  10.12- 10.28 (0:10.12)  Reposez.
+                 attendu : opposée.
+                 >>> texte différent des mots attendus (0.57)
+  10.44- 10.68 (0:10.44)  Et il y a...
+                 attendu : Et il y a un
+                 >>> en suspens
+  10.80- 11.44 (0:10.80)  Proverbe chinois.
+  11.54- 11.64 (0:11.54)  ...
+                 attendu : a
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  12.22- 12.38 (0:12.22)  ...
+                 attendu : il y a
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  12.52- 12.70 (0:12.52)  ...
+                 attendu : ans.
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  13.10- 14.40 (0:13.10)  Ça dit qu'une petite mesure de riz...
+                 attendu : dit qu'une petite mesure de riz créé
+                 >>> en suspens
+  14.56- 15.00 (0:14.56)  Et la gratitude.
+  15.14- 15.28 (0:15.14)  ...
+                 attendu : et
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  15.50- 16.02 (0:15.50)  Et une grande...
+                 attendu : une grande créé
+                 >>> en suspens
+  16.18- 16.54 (0:16.18)  Et la ronde.
+                 attendu : la rancune.
+                 >>> texte différent des mots attendus (0.57)
+  17.04- 17.56 (0:17.04)  Quand un homme a fait...
+                 attendu : un homme affamé
+                 >>> en suspens
+  17.66- 18.26 (0:17.66)  La famille reçoit le...
+                 attendu : reçoit le peu
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.55)
+  18.40- 18.62 (0:18.40)  Un peu de riz.
+                 attendu : de riz que
+                 >>> texte différent des mots attendus (0.52)
+  18.86- 19.00 (0:18.86)  ...
+                 attendu : as laissé
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  19.26- 19.50 (0:19.26)  Côté
+  19.90- 20.44 (0:19.90)  Je lui sauve la vie.
+  20.72- 21.34 (0:20.72)  Donc quand il te dit mercredi...
+                 attendu : quand il te dit merci,
+                 >>> en suspens
+  21.46- 22.08 (0:21.46)  S'il le pense vraiment.
+  22.30- 23.30 (0:22.30)  Mais donne-lui-en beaucoup de...
+                 attendu : donne-lui-en beaucoup tous
+                 >>> en suspens
+  23.44- 23.72 (0:23.44)  Bonjour !
+                 attendu : les jours et
+                 >>> texte différent des mots attendus (0.42)
+  24.00- 24.46 (0:24.00)  Et petit à petit, on va pouvoir faire un petit déjeuner.
+                 attendu : petit à petit
+                 >>> texte différent des mots attendus (0.39)
+  24.60- 25.20 (0:24.60)  Si ça arrête d'être...
+                 attendu : ça arrête d'être
+                 >>> en suspens
+  25.32- 25.68 (0:25.32)  ...
+                 attendu : cadeau.
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  25.96- 26.04 (0:25.96)  ...
+                 attendu : devient
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  26.20- 26.76 (0:26.20)  C'est bien la norme.
+                 attendu : la norme
+                 >>> texte différent des mots attendus (0.59)
+  26.90- 27.06 (0:26.90)  Et maintenant,
+  27.40- 28.26 (0:27.40)  Là, ce qu'il dit, c'est là.
+  28.42- 29.68 (0:28.42)  ...le plus grosse leçon de vie qu'on peut...
+                 attendu : grosse leçon de vie qu'on peut tous
+                 >>> en suspens
+  29.78- 30.40 (0:29.78)  Tous en tirer.
+  30.70- 30.92 (0:30.70)  ...
+                 attendu : il s'y
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  31.10- 31.38 (0:31.10)  Merci à toi.
+                 attendu : attend. Le
+                 >>> texte différent des mots attendus (0.20)
+  31.52- 32.14 (0:31.52)  Le premier jour où...
+                 attendu : premier jour où tu
+                 >>> en suspens
+  32.28- 32.88 (0:32.28)  Je lui en donne un peu moins.
+  33.30- 33.62 (0:33.30)  Dans sa tête.
+  33.82- 34.30 (0:33.82)  Il n'a pas aidé.
+  34.46- 34.88 (0:34.46)  La volée.
+  35.10- 35.72 (0:35.10)  Les gens ne ressentent
+  35.82- 36.52 (0:35.82)  ...
+                 attendu : le niveau de ce
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  36.68- 36.88 (0:36.68)  ...
+                 attendu : reçoivent,
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  37.00- 37.56 (0:37.00)  ...
+                 attendu : ils ressentent
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  37.82- 38.08 (0:37.82)  Changement.
+  38.42- 38.56 (0:38.42)  Alors,
+  38.74- 38.90 (0:38.74)  illusions illusions
+                 attendu : ce
+                 >>> texte différent des mots attendus (0.00)
+  39.16- 39.24 (0:39.16)  ...
+                 attendu : est bien
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  39.34- 39.58 (0:39.34)  Bien, mais...
+                 attendu : mais qui
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.47)
+  39.68- 39.84 (0:39.68)  ...
+                 attendu : reste
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  40.00- 40.06 (0:40.00)  ...
+                 attendu : constant
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  40.20- 40.44 (0:40.20)  ...
+                 attendu : devient
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  40.54- 40.76 (0:40.54)  Bien la vision.
+                 attendu : invisible.
+                 >>> texte différent des mots attendus (0.52)
+  41.28- 41.50 (0:41.28)  La jante
+                 attendu : La
+                 >>> texte différent des mots attendus (0.40)
+  41.66- 41.74 (0:41.66)  ...
+                 attendu : gentillesse
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  42.06- 42.20 (0:42.06)  ...
+                 attendu : s'arrête
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  42.30- 42.54 (0:42.30)  Jamais ?
+  42.86- 43.60 (0:42.86)  C'est elle qu'on arrête de voir.
+  43.88- 43.96 (0:43.88)  ...
+                 attendu : c'est
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  44.06- 44.48 (0:44.06)  C'est exactement...
+                 attendu : exactement
+                 >>> en suspens
+  44.62- 44.88 (0:44.62)  Tout le monde pour.
+                 attendu : pour ça
+                 >>> texte différent des mots attendus (0.32)
+  45.00- 45.08 (0:45.00)  ...
+                 attendu : que
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  45.18- 45.64 (0:45.18)  Les gens qui sont...
+                 attendu : les gens qui sont
+                 >>> en suspens
+  45.76- 46.02 (0:45.76)  Toujours la première.
+                 attendu : là pour
+                 >>> texte différent des mots attendus (0.22)
+  46.24- 46.38 (0:46.24)  Toi?
+  46.66- 47.04 (0:46.66)  Ce sont ceux qui ont été écrits.
+                 attendu : sont ceux que
+                 >>> texte différent des mots attendus (0.55)
+  47.18- 47.82 (0:47.18)  Je remercie le moins.
+  48.08- 48.64 (0:48.08)  Ils sont devenus
+  48.84- 49.16 (0:48.84)  C'est énorme.
+                 attendu : norme.
+                 >>> texte différent des mots attendus (0.59)
+  49.60- 51.46 (0:49.60)  Là, ce dont Evan parle dans ce réel, c'est...
+                 attendu : Là, ce dont Evan parle dans ce réel, c'est
+                 >>> en suspens
+  51.56- 51.76 (0:51.56)  ...
+                 attendu : extrêmement
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  51.88- 52.72 (0:51.88)  Très important de le...
+                 attendu : important de le comprendre.
+                 >>> en suspens
+  52.82- 52.88 (0:52.82)  ...
+                 attendu : 
+                 >>> en suspens
+  53.00- 53.78 (0:53.00)  Prends le émoussade.
+                 attendu : Et moi, ça a tout
+                 >>> texte différent des mots attendus (0.29)
+  53.88- 55.46 (0:53.88)  Tout changer dans mon niveau de bonheur dans ma vie.
+  55.80- 55.94 (0:55.80)  J'ai pas...
+                 attendu : J'ai compris
+                 >>> en suspens
+  56.04- 58.10 (0:56.04)  J'ai compris que ton niveau de bonheur ne dépendait pas des...
+                 attendu : que ton niveau de bonheur ne dépendait pas des
+                 >>> en suspens
+  58.20- 59.26 (0:58.20)  Bien fait que la vie...
+                 attendu : bienfaits que la vie te
+                 >>> en suspens
+  59.78- 60.10 (0:59.78)  Donnez !
+  60.46- 60.60 (1:00.46)  Merci.
+                 attendu : mais plutôt
+                 >>> texte différent des mots attendus (0.25)
+  60.72- 61.68 (1:00.72)  ...de la gratitude...
+                 attendu : de la gratitude que
+                 >>> en suspens
+  62.04- 62.20 (1:02.04)  ...
+                 attendu : exprimes
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  62.30- 62.52 (1:02.30)  Simple.
+                 attendu : pour ces
+                 >>> texte différent des mots attendus (0.14)
+  62.64- 63.02 (1:02.64)  C'est bien fait là.
+  63.48- 64.70 (1:03.48)  C'est-à-dire que quelqu'un qui n'a rien.
+  64.98- 65.72 (1:04.98)  ...
+                 attendu : conscience de tous ces
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  65.82- 66.22 (1:05.82)  C'est bien fait.
+  66.68- 67.64 (1:06.68)  Tous les jours, ils se prennent de la graisse.
+  67.80- 69.52 (1:07.80)  Je suis de rien que envers le fait d'avoir la vue.
+  69.94- 71.20 (1:09.94)  Qui a un bienfait énormissime.
+  71.60- 71.92 (1:11.60)  Maison.
+                 attendu : Mais il sera plus
+                 >>> texte différent des mots attendus (0.35)
+  72.08- 72.36 (1:12.08)  illusions illusions
+  72.64- 72.84 (1:12.64)  Bonjour.
+  73.06- 75.76 (1:13.06)  ...
+                 attendu : que celui qui a tout mais qui n'exprime aucune gratitude et qui cherche
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  75.96- 76.38 (1:15.96)  Toujours.
+  76.66- 77.78 (1:16.66)  Plus loin, il s'y regarde toujours ce type.
+  77.94- 78.02 (1:17.94)  ...
+                 attendu : plus
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  78.18- 78.52 (1:18.18)  illusions
+                 attendu : que lui.
+                 >>> texte différent des mots attendus (0.38)
+== raccords
+raccord   27.13 (0:27.13)  … et maintenant | Là, ce …  entendu : ça devient la norme là ce qu'il dit c'est
+                 >>> MOT ROGNÉ ? pas entendu : maintenant
+raccord   30.67 (0:30.67)  … en tirer. | il s'y …  entendu : une vie qu'on peut tous en tirer non il s'y attend
+raccord   49.53 (0:49.53)  … ta norme. | Là, ce …  entendu : ils sont devenus ta norme là selon evan par exemple
+raccord   60.40 (1:00.40)  … te donnait. | mais plutôt …  entendu : la vie de donner mais plutôt de la gratifier
+                 >>> MOT ROGNÉ ? pas entendu : donnait.
+raccord   63.33 (1:03.33)  … ces bienfaits-là. | C'est-à-dire que …  entendu : que tu exprimes pour ces bienfaits là c'est à dire que quelqu'un qui n'a
+raccord   66.47 (1:06.47)  … ces bienfaits, | qui tous …  entendu : mais qui a conscience de tous ses bienfaits qui tous les jours exprime de la exactitude
+                 >>> MOT ROGNÉ ? pas entendu : ces
+raccord   72.83 (1:12.83)  … plus heureux | que celui …  entendu : mais il sera plus heureux que celui qui a tout mais qui est

@@ -1,0 +1,122 @@
+{
+ "bt_voix.m4a|FIN|2.960": {
+  "v": 6,
+  "seek": true,
+  "nature": "voix",
+  "crete_db": 0.1,
+  "ecart": 0.13,
+  "elan": [
+   3.06,
+   4.62
+  ],
+  "pause": 0.32,
+  "garde": "Le plus dur n'est pas de trouver un artisan.",
+  "retire_seul": "C'est d'en trouver un qui tient ses délais.",
+  "contexte": "Le plus dur n'est pas de trouver un artisan, c'est d'en trouver un qui tient ses délais.",
+  "verdict": "ok"
+ },
+ "bt_voix.m4a|FIN|14.440": {
+  "v": 6,
+  "seek": true,
+  "nature": "souffle",
+  "crete_db": -24.2,
+  "ecart": 0.04,
+  "elan": [
+   14.45,
+   14.81
+  ],
+  "verdict": "ok"
+ },
+ "bt_voix.m4a|FIN|23.830": {
+  "v": 6,
+  "seek": true,
+  "nature": "souffle",
+  "crete_db": -26.2,
+  "ecart": 0.16,
+  "elan": [
+   23.96,
+   24.36
+  ],
+  "verdict": "ok"
+ },
+ "bt_voix.m4a|FIN|38.390": {
+  "v": 6,
+  "seek": true,
+  "nature": "voix",
+  "crete_db": 5.7,
+  "ecart": 0.17,
+  "elan": [
+   38.53,
+   39.98
+  ],
+  "pause": 0.27,
+  "garde": "Quand et pour combien ?",
+  "retire_seul": "Grâce à un détaillé",
+  "contexte": "Quand et pour combien ? Grâce à un détail détaillé.",
+  "verdict": "ok"
+ },
+ "bt_voix.m4a|FIN|47.440": {
+  "v": 6,
+  "seek": true,
+  "nature": "voix",
+  "crete_db": -2.4,
+  "ecart": 0.1,
+  "elan": [
+   47.51,
+   47.96
+  ],
+  "pause": 0.23,
+  "garde": "Un projet de rénovation ?",
+  "retire_seul": "Cliquez sur « Render ».",
+  "contexte": "Un projet de rénovation ? Cliquez sur En savoir plus",
+  "verdict": "ok"
+ },
+ "bt_voix.m4a|FIN|94.930": {
+  "v": 6,
+  "seek": true,
+  "nature": "voix",
+  "crete_db": 4.0,
+  "ecart": 0.03,
+  "elan": [
+   94.93,
+   95.5
+  ],
+  "pause": 0.16,
+  "garde": "Projet. Paiement clair.",
+  "retire_seul": "Un acompte ?",
+  "contexte": "Projet. Paiement clair. Un à compte, puis des situations.",
+  "verdict": "ok"
+ },
+ "bt_voix.m4a|FIN|109.890": {
+  "v": 6,
+  "seek": true,
+  "nature": "voix",
+  "crete_db": 1.5,
+  "ecart": 0.12,
+  "elan": [
+   109.98,
+   111.54
+  ],
+  "pause": 0.36,
+  "garde": "...avec un projet de rénovation...",
+  "retire_seul": "Pas adapté aux très petites interventions.",
+  "contexte": "...avec un projet de rénovation pas adapté aux très petites interventions.",
+  "verdict": "ok"
+ },
+ "bt_voix.m4a|FIN|131.680": {
+  "v": 6,
+  "seek": true,
+  "nature": "voix",
+  "crete_db": 4.1,
+  "ecart": 0.09,
+  "elan": [
+   131.74,
+   133.3
+  ],
+  "pause": 0.35,
+  "garde": "Les paniques se remplissent à l'approche de l'hiver.",
+  "retire_seul": "Plutôt vous nous écrivez votre projet,",
+  "contexte": "Les paniques se remplissent à l'approche de l'hiver. Plutôt vous nous écrivez votre projet, plutôt vous nous écrivez votre projet.",
+  "verdict": "ok"
+ }
+}

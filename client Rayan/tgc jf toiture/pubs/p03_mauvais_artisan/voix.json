@@ -1,0 +1,21 @@
+{"src": "client Rayan/tgc jf toiture/voix off/jf_voix_scripts_2-4.m4a", "morceaux": "client Rayan/tgc jf toiture/travail/voix/jf_voix_scripts_2-4.json", "tempo": 1.0, "son": "client Rayan/tgc jf toiture/travail/jf_voix_scripts_2-4_sansreverb.wav", "_son": "17/11 : réverb de la pièce retirée (work/outils/dereverb/sans_reverb.py, Roformer mono) ; bornes et contrôles toujours sur src", "_note": "voix enregistrée par l'utilisateur (06/11 02:18, Téléchargements « The Wabi 6.m4a » -> voix off/jf_voix_scripts_2-4.m4a : scripts 2, 3, 4 à la suite) ; script 3 « La peur du mauvais artisan » ; dernière bonne prise de chaque phrase ; doutes : travail/ecoute_doutes.txt", "keep": [
+  [41, "Vous avez peur de tomber sur un couvreur qui disparaît en plein chantier ?", {"a": 106.28, "b": 109.39}],
+  [47, "Vous avez peut-être déjà entendu l'histoire d'un voisin :", {"gap": 0.42, "a": 120.59, "b": 122.54}],
+  [48, "des retards,", {"a": 122.79, "b": 123.52}],
+  [49, "un chantier laissé sale,", {"a": 123.62, "b": 124.84}],
+  [50, "des appels sans réponse. Alors vous hésitez à lancer vos travaux.", {"a": 125.0, "b": 127.79}],
+  [51, "Et c'est normal.", {"gap": 0.42, "a": 128.29, "b": 129.0}],
+  [53, "Une toiture, c'est un gros investissement,", {"a": 132.69, "b": 134.31}],
+  [54, "et c'est ce qui protège toute votre famille.", {"a": 134.84, "b": 136.38}],
+  [55, "Chez TGC JF Toiture,", {"gap": 0.42, "a": 136.77, "b": 138.42}],
+  [56, "voilà comment ça se passe.", {"a": 138.42, "b": 139.51}],
+  [57, "Un diagnostic sur place.", {"a": 139.79, "b": 141.12}],
+  [58, "Un devis écrit sous 24 à 48 heures.", {"a": 141.31, "b": 143.94}],
+  [59, "Des travaux réalisés avec du matériel professionnel.", {"a": 143.94, "b": 146.84}],
+  [61, "Un chantier nettoyé avant qu'on vous le rende.", {"a": 148.38, "b": 150.35}],
+  [64, "Et surtout, quelqu'un qui décroche son téléphone quand vous appelez.", {"a": 155.43, "b": 157.69}],
+  [66, "Vous nous posez toutes vos questions avant de vous engager.", {"gap": 0.42, "a": 160.27, "b": 162.48}],
+  [68, "On préfère que vous soyez serein plutôt que pressé.", {"a": 165.75, "b": 168.07}],
+  [71, "Parlez-nous de votre toiture via le formulaire ci-dessous.", {"gap": 0.42, "a": 172.04, "b": 174.16}],
+  [72, "Devis gratuit et sans engagement.", {"a": 174.36, "b": 175.96}]
+]}

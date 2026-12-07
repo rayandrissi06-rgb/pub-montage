@@ -1,0 +1,20 @@
+{"src": "client Rayan/tgc jf toiture/travail/jf_voix_AB.wav", "morceaux": "client Rayan/tgc jf toiture/travail/voix/jf_voix_AB.json", "tempo": 1.0, "_note": "voix enregistrée par l'utilisateur (06/11 02:18, Téléchargements « The Wabi 6.m4a » -> voix off/jf_voix_scripts_2-4.m4a : scripts 2, 3, 4 à la suite) ; script 2 « Prix transparent » ; dernière bonne prise de chaque phrase ; doutes : travail/ecoute_doutes.txt ; 06/11 soir : phrases réenregistrées (Téléchargements « Spot & Choo’s Canggu 7.m4a » -> voix off/jf_phrases_reprises.m4a), travail/jf_voix_AB.wav = A + 2 s + B (B = morceaux 113-119)", "keep": [
+  [114, "Combien coûte vraiment une toiture autour d'Aix et de Marseille ?", {"_prov": "réenregistrée le 06/11 (2e prise ; « toiture » entendu 3/3)", "a": 277.92, "b": 280.0}],
+  [11, "Vous avez demandé des devis et vous avez reçu trois prix complètement différents, sans explication.", {"gap": 0.42, "a": 25.79, "b": 29.94}],
+  [13, "Impossible de savoir qui dit vrai,", {"a": 31.83, "b": 33.19}],
+  [14, "ni ce qui est compris.", {"a": 33.58, "b": 34.5}],
+  [17, "Sachez qu'en France,", {"gap": 0.42, "a": 37.51, "b": 38.52}],
+  [18, "une réfection de toiture coûte en général entre 100", {"b_fixe": 40.935, "_note": "« entre 100 et… / et 250 » : le 1er « et » retiré (creux 5 ms à 40,935)", "a": 38.6, "b": 40.94}],
+  [19, "et 250 euros le mètre carré,", {"a": 41.44, "b": 42.76}],
+  [20, "selon le matériau et l'état du support.", {"a": 43.36, "b": 45.16}],
+  [21, "Si on vous propose un prix très en dessous, méfiez-vous :", {"a": 48.37, "b": 50.74}],
+  [22, "c'est souvent un travail bâclé ou des suppléments qui arrivent après.", {"a": 50.95, "b": 53.66}],
+  [28, "On passe voir votre toit, on vous explique ce qu'il faut vraiment faire et ce qui peut attendre,", {"gap": 0.42, "a": 72.56, "b": 76.6}],
+  [30, "et vous recevez un devis détaillé, ligne par ligne.", {"a": 78.0, "b": 80.26}],
+  [32, "Pas de surprise une fois les travaux lancés,", {"a": 82.05, "b": 83.64}],
+  [33, "pas de rallonge de dernière minute.", {"a": 84.02, "b": 85.29}],
+  [34, "Qualité, rapidité, sérieux :", {"gap": 0.42, "a": 85.78, "b": 88.14}],
+  [36, "on prend le temps de vous écouter avant de vous chiffrer quoi que ce soit.", {"a": 90.92, "b": 93.6}],
+  [37, "Décrivez-nous votre projet dans le formulaire ci-dessous,", {"gap": 0.42, "a": 94.03, "b": 96.45}],
+  [38, "et vous recevez votre devis gratuit sous 24 à 48 heures.", {"a": 96.5, "b": 99.65}]
+]}

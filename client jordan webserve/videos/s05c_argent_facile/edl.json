@@ -1,0 +1,375 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 2009.25,
+   "frames": 76,
+   "text": "Si on t'a présenté l'e-commerce comme de l'argent facile, on ne t'a pas tout dit."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 2011.98,
+   "frames": 25,
+   "text": "Si on t'a présenté l'e-commerce comme de l'argent facile, on ne t'a pas tout dit."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 2073.81,
+   "frames": 177,
+   "text": "Créer une boutique, c'est une chose. La faire vendre, c'en est une autre. Ça demande du travail, des tests et des ajustements."
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 2109.07,
+   "frames": 177,
+   "text": "Tu peux très bien passer des semaines sur ton site et ne rien vendre, ou payer des publicités sans comprendre pourquoi personne n'achète."
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 2136.73,
+   "frames": 228,
+   "text": "Alors oui, demande-moi des preuves, pose-moi toutes les questions qui te dérangent, c'est ton argent, tu dois savoir dans quoi tu t'engages et dans quoi tu investis."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 2201.49,
+   "frames": 277,
+   "text": "Mon rôle, c'est de t'aider à comprendre ce qui bloque et quoi faire par la suite. Avec plus de 8 ans d'e-commerce, j'ai construit des process pour analyser, tester et améliorer. Pas une promesse d'argent facile."
+  },
+  {
+   "id": "S7",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 2211.01,
+   "frames": 46,
+   "text": "Mon rôle, c'est de t'aider à comprendre ce qui bloque et quoi faire par la suite. Avec plus de 8 ans d'e-commerce, j'ai construit des process pour analyser, tester et améliorer. Pas une promesse d'argent facile."
+  },
+  {
+   "id": "S8",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 2277.88,
+   "frames": 157,
+   "text": "Réserve un appel et viens avec tes questions. On regarde ton projet, ton temps disponible et ton budget. Tu repars avec une vision plus claire de ce que ça implique et on voit si mon accompagnement te correspond."
+  },
+  {
+   "id": "S9",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 2283.29,
+   "frames": 166,
+   "text": "Réserve un appel et viens avec tes questions. On regarde ton projet, ton temps disponible et ton budget. Tu repars avec une vision plus claire de ce que ça implique et on voit si mon accompagnement te correspond."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    76
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    110,
+    157,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    76,
+    101
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    101,
+    147
+   ],
+   "type": "cam",
+   "cam": 3,
+   "zoom": 1.1,
+   "angle": "C",
+   "crop": [
+    43,
+    71,
+    980,
+    1744
+   ]
+  },
+  {
+   "f": [
+    147,
+    278
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    278,
+    353
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    112,
+    151,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    353,
+    455
+   ],
+   "type": "cam",
+   "cam": 3,
+   "zoom": 1.1,
+   "angle": "C",
+   "crop": [
+    42,
+    70,
+    980,
+    1744
+   ]
+  },
+  {
+   "f": [
+    455,
+    584
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    584,
+    683
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    110,
+    154,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    683,
+    795
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    795,
+    906
+   ],
+   "type": "cam",
+   "cam": 3,
+   "zoom": 1.1,
+   "angle": "C",
+   "crop": [
+    43,
+    71,
+    980,
+    1744
+   ]
+  },
+  {
+   "f": [
+    906,
+    960
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    960,
+    1006
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    112,
+    154,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    1006,
+    1103
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    1103,
+    1163
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    110,
+    155,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    1163,
+    1251
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    1251,
+    1329
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    110,
+    154,
+    870,
+    1548
+   ]
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   2.5333,
+   0.0
+  ],
+  [
+   2.73,
+   3.5633,
+   2.5333
+  ],
+  [
+   3.5667,
+   9.4667,
+   3.3667
+  ],
+  [
+   9.4667,
+   15.3667,
+   9.2667
+  ],
+  [
+   15.3667,
+   22.9667,
+   15.1667
+  ],
+  [
+   22.9667,
+   32.2,
+   22.7667
+  ],
+  [
+   32.4867,
+   34.02,
+   32.0
+  ],
+  [
+   34.0333,
+   39.2667,
+   33.5333
+  ],
+  [
+   39.4433,
+   44.5767,
+   38.7667
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert"
+}

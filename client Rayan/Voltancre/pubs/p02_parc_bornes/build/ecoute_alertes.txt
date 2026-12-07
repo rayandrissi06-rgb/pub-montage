@@ -1,0 +1,36 @@
+--- mot 34 « les » (9.76 s) attendu : la conformité électrique et les coûts qui dérapent, beaucoup
+    entier : La conformité électrique et les coûts qui dérapent.
+    avant  : La conformité électrique et les...
+    après  : Et les coups qui dérapent.
+--- mot 49 « ne » (14.09 s) attendu : la demande de recharge ne va pas baisser. Voltancre
+    entier : Pourtant, la demande de recharge ne va pas baisser. Voletankr
+    avant  : Pourtant, la demande de recharge ne peut pas être faite.
+    après  : charge ne va pas baisser. Voletankr !
+--- mot 63 « IRVE » (19.48 s) attendu : structure d'entreprise solide : habilitations IRVE P1, P2, P3, adhésion
+    entier : Une structure d'entreprise solide. Habilitation IRVE P1, P2, P3. Adhésion.
+    avant  : Une structure d'entreprise solide. Habilitation IRVE.
+    après  : ...IRVE P1, P2, P3, adhésion...
+--- mot 83 « qui » (29.69 s) attendu : Vous avez un interlocuteur qui suit le projet. Un
+    entier : Vous avez un interlocuteur qui suit le projet.
+    avant  : Vous avez un matériau quitteur qui est
+    après  : Le siteur qui suit le projet.
+--- mot 97 « plus » » (33.47 s) attendu : Cliquez sur « En savoir plus » et décrivez votre besoin.
+    entier : Cliquez sur En savoir plus et décrivez votre besoin.
+    avant  : Cliquez sur en savoir plus.
+    après  : Savoir plus et décrivez votre besoin.
+--- mot 152 « et » (54.70 s) attendu : cachés. Contrat de maintenance et service après-vente. Accompagnement administratif.
+    entier : Contraintes de maintenance et services après-vente Accompagnement administratif
+    avant  : très caché.
+    après  : Maintenance et services après-vente. Accompagnement administratif.
+--- mot 174 « demandes » (62.56 s) attendu : installer. Pas adapté aux demandes sans projet défini. Cliquez
+    entier : Installer. Pas adapté aux demandes sans projet défini. Cliquez sur « Installer ».
+    avant  : pas adapté aux demandes
+    après  : et aux demandes sans projet défini. Cliquez sur le bouton.
+--- mot 180 « « En » (64.81 s) attendu : projet défini. Cliquez sur « En savoir plus » : décrivez votre
+    entier : sans projet défini. Cliquez sur « En savoir plus », décrivez votre
+    avant  : sans projet défini. Cliquez sur « Enseigner ».
+    après  : En savoir plus, décrivez votre avis.
+--- mot 194 « cadre » (68.92 s) attendu : adapté. Plus tôt on cadre le projet, plus vite
+    entier : Viens adapter. Plus tôt on cadre le projet, plus vite on le fait.
+    avant  : Viens adapter. Plus tôt, on cadrera.
+    après  : On cadre le projet plus vite.

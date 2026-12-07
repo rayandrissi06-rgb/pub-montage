@@ -1,0 +1,8 @@
+{
+ "_methode": "écoute isolée (Whisper large-v3 sur l'extrait seul, plusieurs découpes) de l'enregistrement brut et de la voix montée, 2026-11-02",
+ "relecture m41 « Gatrylov chiffre 3 »": "FAUX : en contexte 12,4-16,8 et 13,4-15,6 = « Gatrenov chiffre tout dès le départ » (aucun « t » doublé)",
+ "reprises_fines m52 DOUBLON « fin »": "FAUX : 18,5-20,6 = « Un interlocuteur du début à la fin. » une seule fois",
+ "reprises_fines m34 m36 m45 m50 m55 m58 m60 m61 (mots en plus)": "FAUX : inventions de Whisper sur les bouts courts ; passages entiers propres (0,1-3,7 ; 5,2-8,0 ; 12,4-16,8 ; 17,0-18,6 ; 21,8-23,9 ; 24,0-26,7 ; 28,0-29,7 ; 29,7-33,6)",
+ "texte_attendu MANQUANT ghattrenov / detaille / joignables": "FAUX : prononciation du nom, singulier / pluriel",
+ "choix des prises": "« Depuis plus de 20 ans » = 2e prise (m40) ; « y compris ce que les autres oublient » = m45 (m44 ratée) ; devis = m50, interlocuteur = m52, joignables = m55 ; « même si vous démarrez dans quelques mois » = dernière prise m64 (m61 coupée au silence 149,40 s)"
+}

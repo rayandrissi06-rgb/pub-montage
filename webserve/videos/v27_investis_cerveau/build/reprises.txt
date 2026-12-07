@@ -1,0 +1,124 @@
+   0.08-  1.70 (0:00.08)  Au lieu d'acheter un appartement, au lieu d'acheter...
+                 attendu : Au lieu d'acheter un appartement, au lieu d'acheter
+                 >>> en suspens
+   1.80-  2.16 (0:01.80)  C'est bien lourd.
+                 attendu : des locaux
+                 >>> texte différent des mots attendus (0.46)
+   2.28-  2.86 (0:02.28)  Cool !
+                 attendu : ou un actif
+                 >>> texte différent des mots attendus (0.13)
+   2.96-  3.68 (0:02.96)  Merci, vous êtes à temps.
+   3.94-  4.18 (0:03.94)  Voilà.
+   5.08-  5.88 (0:05.08)  Faites plutôt ça.
+   6.14-  6.38 (0:06.14)  La visite.
+                 attendu : investissez dans votre
+                 >>> texte différent des mots attendus (0.32)
+   6.50-  6.84 (0:06.50)  Merci d' et à la bonne route !
+                 attendu : cerveau.
+                 >>> texte différent des mots attendus (0.29)
+   7.06-  7.26 (0:07.06)  C'est un mot.
+   7.72- 10.36 (0:07.72)  Aujourd'hui, le modèle économique à l'ancien moment,
+  10.50- 11.80 (0:10.50)  ...
+                 attendu : oui, j'achète de l'immobilier, oui,
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  12.16- 12.44 (0:12.16)  Oui, là, tu peux...
+                 attendu : tu
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.25)
+  12.62- 13.12 (0:12.62)  Sécurisme.
+  13.58- 14.36 (0:13.58)  C'est pas comme ça que tu vas faire mal.
+  14.46- 14.60 (0:14.46)  ...
+                 attendu : 
+                 >>> en suspens
+  14.90- 15.52 (0:14.90)  Dans l'appartement de...
+                 attendu : Ton appartement que tu
+                 >>> en suspens
+  15.64- 16.68 (0:15.64)  Tu vas mettre 20 ans à payer...
+                 attendu : vas mettre 20 ans à payer, qui te
+                 >>> en suspens
+  16.80- 16.96 (0:16.80)  ...
+                 attendu : rapporte
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  17.12- 17.46 (0:17.12)  Quelques pourcents.
+  17.60- 17.74 (0:17.60)  100.
+  18.34- 19.68 (0:18.34)  Ça a coûté 300 000 euros.
+  19.92- 20.66 (0:19.92)  En fait, aujourd'hui...
+                 attendu : fait aujourd'hui...
+                 >>> en suspens
+  20.96- 21.92 (0:20.96)  Il y a un petit 17 ans,
+  22.22- 23.06 (0:22.22)  qui arrivent à côté.
+  23.40- 24.50 (0:23.40)  Et puis il diminuait.
+                 attendu : paye 10 000 euros,
+                 >>> texte différent des mots attendus (0.22)
+  24.74- 25.20 (0:24.74)  Un mix.
+                 attendu : mec
+                 >>> texte différent des mots attendus (0.22)
+  25.52- 25.66 (0:25.52)  Merci.
+  25.80- 26.54 (0:25.80)  C'est top !
+  26.82- 28.64 (0:26.82)  Et qui fait 500 000 euros par mois.
+  28.88- 29.90 (0:28.88)  Il lui donne ses connaissances.
+  30.12- 30.46 (0:30.12)  La réclut.
+                 attendu : En fait, le petit
+                 >>> texte différent des mots attendus (0.24)
+  30.58- 30.86 (0:30.58)  6.
+                 attendu : se retrouve
+                 >>> texte différent des mots attendus (0.00)
+  30.98- 31.46 (0:30.98)  Tout va faire respecter.
+                 attendu : à faire
+                 >>> texte différent des mots attendus (0.40)
+  31.56- 31.66 (0:31.56)  ...
+                 attendu : 50 000
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  31.78- 32.46 (0:31.78)  ...
+                 attendu : euros par mois
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  32.82- 33.34 (0:32.82)  Cinq mois plus tard.
+  33.58- 35.22 (0:33.58)  Donc en fait, aujourd'hui, plus que jamais, à l'ère du...
+                 attendu : Donc en fait, aujourd'hui plus que jamais à l'ère du
+                 >>> en suspens
+  35.40- 35.84 (0:35.40)  Il m'est riche.
+                 attendu : numérique,
+                 >>> texte différent des mots attendus (0.35)
+  36.28- 37.10 (0:36.28)  La ressource
+  37.22- 37.94 (0:37.22)  Ça a valeur.
+  38.30- 38.76 (0:38.30)  C'est ton cerveau.
+  39.16- 39.36 (0:39.16)  C'est parti !
+                 attendu : D'accord?
+                 >>> texte différent des mots attendus (0.21)
+  39.60- 39.66 (0:39.60)  ...
+                 attendu : et tu
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  39.82- 40.40 (0:39.82)  ...
+                 attendu : mieux d'investir
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  40.54- 41.00 (0:40.54)  Tout est sous.
+  41.36- 42.62 (0:41.36)  ...
+                 attendu : plutôt que de le mettre dans des
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  42.78- 42.98 (0:42.78)  ...
+                 attendu : actifs
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  43.14- 43.22 (0:43.14)  C'est vieux.
+  43.58- 43.70 (0:43.58)  ...
+                 attendu : 
+                 >>> en suspens
+== raccords
+raccord    6.07 (0:06.07)  … plutôt ça. | investissez dans …  entendu : faites plutôt ça investissez dans votre service
+raccord    7.53 (0:07.53)  … votre cerveau. | Parce qu'en …  entendu : investissez dans votre cerveau parce qu'en fait aujourd'hui
+raccord   14.83 (0:14.83)  … de l'argent. | Ton appartement …  entendu : mais c'est pas comme ça que tu vas perdre de l'argent dans l'appartement que tu vas mettre 20 euros
+                 >>> MOT ROGNÉ ? pas entendu : Ton
+raccord   20.83 (0:20.83)  … fait aujourd'hui... | il y …  entendu : en fait aujourd'hui il y a un petit 17 ans
+raccord   26.70 (0:26.70)  … au top. | et qui …  entendu : un mec qui est au top et qui fait 500k
+raccord   30.03 (0:30.03)  … ses connaissances. | En fait, …  entendu : euros par mois il lui donne ses connaissances avec le petit se retrouve à faire
+                 >>> MOT ROGNÉ ? pas entendu : fait,
+raccord   33.50 (0:33.50)  … plus tard. | Donc en …  entendu : par mois 5 mois plus tard donc en fait aujourd'hui
+raccord   36.20 (0:36.20)  … du numérique, | Ta ressource, …  entendu : plus que jamais à l'ère du numérique ta ressource ta valeur
+raccord   39.53 (0:39.53)  … cerveau. D'accord? | et tu …  entendu : c'est ton cerveau d'accord et tu ferais mieux d'investir tout

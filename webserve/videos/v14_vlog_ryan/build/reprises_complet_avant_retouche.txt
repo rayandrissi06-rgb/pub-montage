@@ -1,0 +1,334 @@
+   0.04-  0.92 (0:00.04)  C'est une fin totale de...
+                 attendu : Ce qui nous fait un total de…
+                 >>> en suspens
+   1.78-  2.96 (0:01.78)  13 000.
+   3.06-  3.66 (0:03.06)  ...
+                 attendu : collecté, pas contracté.
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+   3.76-  3.86 (0:03.76)  ...
+                 attendu : 
+                 >>> en suspens
+   4.40-  5.18 (0:04.40)  Les gars, je suis avec Rayan.
+   5.74-  6.16 (0:05.74)  Encore une fois.
+   6.28-  6.72 (0:06.28)  Une fois encore éteint.
+                 attendu : encore et
+                 >>> texte différent des mots attendus (0.52)
+   6.84-  7.10 (0:06.84)  Bonjour !
+   7.54-  7.88 (0:07.54)  Après-mars.
+                 attendu : Marbella,
+                 >>> texte différent des mots attendus (0.33)
+   8.02-  8.18 (0:08.02)  ...
+                 attendu : 
+                 >>> en suspens
+   8.36-  8.44 (0:08.36)  ...
+                 attendu : Monaco.
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+   8.74-  9.06 (0:08.74)  On est...
+                 attendu : est
+                 >>> en suspens
+   9.20-  9.72 (0:09.20)  On est où, réellement ?
+                 attendu : Ryan
+                 >>> REPRISE (commence comme le morceau d'avant)
+                 >>> texte différent des mots attendus (0.08)
+  10.08- 10.44 (0:10.08)  ...
+                 attendu : Nobu,
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  10.92- 11.66 (0:10.92)  Bon, on va faire un saut fermant.
+                 attendu : au Fairmont.
+                 >>> texte différent des mots attendus (0.43)
+  12.32- 12.90 (0:12.32)  ...
+                 attendu : Fairmont à Monaco, pour
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  13.28- 13.50 (0:13.28)  ...
+                 attendu : connaissent.
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  14.02- 25.42 (0:14.02)  On va voir un peu les résultats de Ryan. Regarde, moi c'est Ryan. C'est maintenant après 8 mois, on va dire, que je fais du USM de Nike. Ça fait maintenant 4-5 mois que je travaille avec Raze qui m'accompagne sur la partie de structuration des livres.
+                 attendu : voir un peu les résultats de Ryan. Donc les gars, moi c'est Ryan, c'est maintenant, après 8 mois, on va dire, que je fais du SMMA, etc. Maintenant 4-5 mois que justement je travaille avec Reis, qui m'accompagne du coup sur la partie vraiment, on va dire, structuration, delivery, acquisition
+                 >>> texte différent des mots attendus (0.59)
+  25.54- 26.50 (0:25.54)  Ils ont une agence.
+  26.82- 28.58 (0:26.82)  Déjà, recontextualise quand on s'est connu genre...
+                 attendu : recontextualise quand on s'est connu,
+                 >>> en suspens
+  28.74- 28.86 (0:28.74)  ...
+                 attendu : 
+                 >>> en suspens
+  29.22- 30.16 (0:29.22)  ...
+                 attendu : t'étais, c'était quoi
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  30.26- 30.62 (0:30.26)  ...
+                 attendu : le contexte
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  30.86- 37.46 (0:30.86)  Je faisais 1000-2000 euros par mois pour créer une agence. C'était pas fou, je commençais à peine, moi pas du tout.
+  37.58- 37.64 (0:37.58)  ...
+                 attendu : Ça, c'est
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  37.74- 38.08 (0:37.74)  ...
+                 attendu : vraiment lui qui
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  38.18- 38.58 (0:38.18)  ...
+                 attendu : m'envoie un message
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  38.68- 38.92 (0:38.68)  Ça, je le trouve.
+                 attendu : le 30
+                 >>> texte différent des mots attendus (0.30)
+  39.04- 39.10 (0:39.04)  ...
+                 attendu : mai
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  39.20- 39.38 (0:39.20)  Merci.
+                 attendu : Salut,
+                 >>> texte différent des mots attendus (0.00)
+  39.48- 39.62 (0:39.48)  Salut !
+                 attendu : tu
+                 >>> texte différent des mots attendus (0.29)
+  39.76- 40.08 (0:39.76)  Tout va bien.
+                 attendu : bien
+                 >>> texte différent des mots attendus (0.50)
+  40.72- 41.00 (0:40.72)  On est le
+  41.10- 41.38 (0:41.10)  13.
+  41.72- 41.80 (0:41.72)  ...
+                 attendu : 
+                 >>> en suspens
+  41.96- 42.58 (0:41.96)  Donc maintenant,
+  43.62- 43.82 (0:43.62)  ...
+                 attendu : voilà, ça fait
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  43.94- 44.22 (0:43.94)  C'est vraiment juste...
+                 attendu : vraiment juste quelques
+                 >>> en suspens
+  44.36- 44.44 (0:44.36)  ...
+                 attendu : 
+                 >>> en suspens
+  44.54- 44.84 (0:44.54)  Tout le monde va compter.
+                 attendu : mois qu'on travaille
+                 >>> texte différent des mots attendus (0.14)
+  44.96- 48.74 (0:44.96)  확실히 cette journée qui nous met dans une période difficile mais aussi difficile Nous sommes heureux de pouvoir partager ces informations avec tous ceux qui ont essayé la journée Merci beaucoup Merci à tous Merci à tous Merci à tous
+                 attendu : ensemble. Donc là, je suis entre 10 et 20. Entre
+                 >>> texte différent des mots attendus (0.12)
+  48.84- 48.96 (0:48.84)  Merci d'
+  49.12- 50.54 (0:49.12)  ...
+                 attendu : 10 000 et 20 000 euros. Mais là, le mois de
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  50.72- 51.14 (0:50.72)  C'est tombé.
+                 attendu : septembre, pour
+                 >>> texte différent des mots attendus (0.32)
+  51.26- 51.62 (0:51.26)  Bonjour.
+                 attendu : l'instant,
+                 >>> texte différent des mots attendus (0.12)
+  52.04- 53.52 (0:52.04)  Je vais vous montrer les résultats.
+  53.78- 54.40 (0:53.78)  Du coup, c'est...
+                 attendu : coup,
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.47)
+  54.56- 55.06 (0:54.56)  1000
+                 attendu : 7 882
+                 >>> texte différent des mots attendus (0.00)
+  55.46- 55.86 (0:55.46)  ...
+                 attendu : 
+                 >>> en suspens
+  55.96- 56.34 (0:55.96)  3, 2, 1...
+                 attendu : 
+                 >>> en suspens
+  56.46- 57.16 (0:56.46)  ...
+                 attendu : du coup c'est
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  57.44- 60.44 (0:57.44)  Sur Société Générale, quand vous voyez logement, c'est des virements de clients.
+  60.84- 61.68 (1:00.84)  Donc la révolue.
+  63.06- 63.74 (1:03.06)  6000...
+                 attendu : 6 039
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.44)
+  64.46- 65.22 (1:04.46)  39 euros une...
+                 attendu : euros income.
+                 >>> en suspens
+  65.60- 66.66 (1:05.60)  Nous ce qui nous fait un total de...
+                 attendu : ce qui nous fait un total de…
+                 >>> en suspens
+  67.52- 68.68 (1:07.52)  확실히
+                 attendu : En
+                 >>> texte différent des mots attendus (0.00)
+  68.80- 68.94 (1:08.80)  ...
+                 attendu : collecté,
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  69.06- 69.54 (1:09.06)  ...
+                 attendu : pas contracté.
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  69.76- 69.96 (1:09.76)  ...
+                 attendu : tu
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  70.14- 71.08 (1:10.14)  ...
+                 attendu : situes ça par rapport à là où tu
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  71.24- 71.82 (1:11.24)  Tu veux aller...
+                 attendu : veux aller
+                 >>> en suspens
+  72.08- 72.36 (1:12.08)  ...
+                 attendu : fait, je ne suis
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  72.58- 72.66 (1:12.58)  ...
+                 attendu : fier,
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  72.80- 74.34 (1:12.80)  ...
+                 attendu : parce que moi j'ai un gros problème, c'est que je ne bosse
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  74.74- 75.12 (1:14.74)  Pas beaucoup de différentides à connaître…
+                 attendu : beaucoup.
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.33)
+  75.26- 77.66 (1:15.26)  Et je sais que si je mettais vraiment les actions...
+                 attendu : Et je sais que si je mettais vraiment les actions en place,
+                 >>> en suspens
+  77.76- 78.60 (1:17.76)  ...
+                 attendu : je ferais plus. C'est
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  78.74- 80.16 (1:18.74)  C'est que là je bénéficie juste d'un momentum.
+  80.42- 81.44 (1:20.42)  J'accumulais avec...
+                 attendu : j'ai accumulé avec les
+                 >>> en suspens
+  81.54- 83.28 (1:21.54)  Les mois dans le 10 et les bonnes informations.
+  83.44- 88.08 (1:23.44)  Ne prenez pas ça en compte, ne croyez pas qu'en ne bossant pas vous aurez des résultats similaires.
+  88.36- 88.52 (1:28.36)  Merci.
+  88.80- 89.68 (1:28.80)  Après tu bosses, attention !
+  89.92- 92.34 (1:29.92)  C'est par rapport à tes ambitions, les chiffres que tu veux faire.
+  92.48- 92.82 (1:32.48)  Je bosse pas.
+  93.26- 93.52 (1:33.26)  ...
+                 attendu : ça.
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  93.62- 94.72 (1:33.62)  Ça doit être un chamounapour.
+                 attendu : Je suis à Monaco,
+                 >>> texte différent des mots attendus (0.41)
+  95.18- 97.06 (1:35.18)  On voyage toujours ensemble.
+  97.28- 98.90 (1:37.28)  Là on va encore voyager !
+  99.04- 99.24 (1:39.04)  C'est...
+                 attendu : c'est
+                 >>> en suspens
+  99.48- 99.58 (1:39.48)  ...
+                 attendu : 
+                 >>> en suspens
+  99.68-100.20 (1:39.68)  C'est magnifique.
+                 attendu : une dinguerie,
+                 >>> texte différent des mots attendus (0.34)
+ 100.60-101.44 (1:40.60)  ...
+                 attendu : loin
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+ 101.72-103.00 (1:41.72)  Mais ouais, loin de là où encore...
+                 attendu : de là où je
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.48)
+ 103.12-103.20 (1:43.12)  ...
+                 attendu : veux
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+ 103.32-103.62 (1:43.32)  Tu es être ?
+                 attendu : être.
+                 >>> texte différent des mots attendus (0.57)
+ 103.74-103.98 (1:43.74)  Et...
+                 attendu : Et on
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.57)
+ 104.50-106.50 (1:44.50)  On rigole nous entre nous.
+ 106.60-106.70 (1:46.60)  ...
+                 attendu : équation
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+ 106.84-106.94 (1:46.84)  Bon…
+                 attendu : 
+                 >>> en suspens
+ 107.34-108.28 (1:47.34)  Plus il y a d'argent, moins il faut.
+ 108.40-108.94 (1:48.40)  Ça va aller ?
+                 attendu : travaille. Et
+                 >>> texte différent des mots attendus (0.52)
+ 109.14-111.70 (1:49.14)  Et du coup, qu'est-ce que ça peut être ton objectif pour la fin de l'année ?
+ 112.28-113.52 (1:52.28)  ...
+                 attendu : j'ai dit dans le vlog Marbella, c'est
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+ 113.66-114.08 (1:53.66)  3, 2, 1,
+                 attendu : 50.
+                 >>> texte différent des mots attendus (0.00)
+ 114.50-114.68 (1:54.50)  ...
+                 attendu : 
+                 >>> en suspens
+ 114.88-116.62 (1:54.88)  Là faut vraiment que tu bosses
+ 117.34-117.70 (1:57.34)  Les hauls.
+                 attendu : se
+                 >>> texte différent des mots attendus (0.18)
+ 117.82-118.64 (1:57.82)  On se branche fin d'année, hein !
+ 118.74-120.92 (1:58.74)  Ok, de toute façon, on va montrer que tu les as faits ou pas.
+ 121.10-121.60 (2:01.10)  obligatoire
+== raccords
+raccord    2.33 (0:02.33)  … de… 13 000. | En collecté, …  entendu : on est à 13 000 on va collecter
+raccord    3.87 (0:03.87)  … pas contracté. | Les gars, …  entendu : les gars je suis avec
+                 >>> MOT ROGNÉ ? pas entendu : pas, contracté.
+raccord    8.57 (0:08.57)  … Marbella, Monaco. | On est …  entendu : après marbella monaco on est où
+raccord   13.53 (0:13.53)  … qui connaissent. | On va …  entendu : on va faire un mot à mot d'accord avec ceux qui connaissent et on va voir un
+raccord   15.60 (0:15.60)  … de Ryan. | Donc les …  entendu : on va voir un peu les résultats de ryan
+                 >>> MOT ROGNÉ ? pas entendu : Donc
+raccord   20.07 (0:20.07)  … SMMA, etc. | Maintenant 4-5 …  entendu : on va dire que je fais du smm night maintenant 4 5 mois
+                 >>> MOT ROGNÉ ? pas entendu : etc.
+raccord   26.20 (0:26.20)  … mon agence. | Déjà, recontextualise …  entendu : sur la création des livres et l'acquisition d'une agence
+                 >>> MOT ROGNÉ ? pas entendu : mon, Déjà,, recontextualise
+raccord   30.77 (0:30.77)  … le contexte | Alors je …  entendu : comment tu étais c'était quoi le contexte
+                 >>> MOT ROGNÉ ? pas entendu : Alors
+raccord   37.50 (0:37.50)  … du tout. | Ça, c'est …  entendu : c'est vraiment lui qui m'envoie un message
+                 >>> MOT ROGNÉ ? pas entendu : tout.
+raccord   40.23 (0:40.23)  … vas bien | On est …  entendu : le 30 mai salut tu vas bien on est le 30 mai
+raccord   45.20 (0:45.20)  … travaille ensemble. | Donc là, …  entendu : voilà ça fait vraiment juste quelques mois qu'on travaille ensemble
+                 >>> MOT ROGNÉ ? pas entendu : Donc
+raccord   48.40 (0:48.40)  … et 20. | Entre 10 000 …  entendu : 
+                 >>> MOT ROGNÉ ? pas entendu : Entre, 10 000
+raccord   49.90 (0:49.90)  … 20 000 euros. | Mais là, …  entendu : entre 10 000 et 20 000 euros mais là le mois de sept
+raccord   53.37 (0:53.37)  … tes résultats. | Du coup, …  entendu : si tu veux nous montrer tes résultats du coup c'est
+raccord   58.37 (0:58.37)  … Société Générale. | Quand vous …  entendu : du coup c'est sur société générale quand vous voyez logement c'est
+raccord   60.47 (1:00.47)  … de clients. | Donc la …  entendu : quand vous voyez le logement c'est des virements de clients donc la révolue
+raccord   65.23 (1:05.23)  … euros income. | Du coup, …  entendu : 39 euros initiés vous ce qui nous fait un total
+                 >>> MOT ROGNÉ ? pas entendu : income., coup,
+raccord   68.07 (1:08.07)  … de… 13 000. | En collecté, …  entendu : c'est très zini là
+                 >>> MOT ROGNÉ ? pas entendu : 13 000., collecté,
+raccord   69.60 (1:09.60)  … pas contracté. | Comment tu …  entendu : en collecté par contract comment tu situes ça
+                 >>> MOT ROGNÉ ? pas entendu : pas
+raccord   71.93 (1:11.93)  … veux aller | En fait, …  entendu : ça par rapport à là où tu veux aller en fait je ne suis pas fier
+raccord   72.90 (1:12.90)  … pas fier, | parce que …  entendu : allez en fait je ne suis pas fier de toi parce que moi j'ai un gros problème
+raccord   75.13 (1:15.13)  … pas beaucoup. | Et je …  entendu : le problème c'est que je ne pense pas beaucoup
+raccord   83.27 (1:23.27)  … bonnes informations. | Et ne …  entendu : avec les mois dans le 10 et les bonnes informations et ne prenez pas
+raccord   88.50 (1:28.50)  … c'est faux. | En fait …  entendu : nous ne bossons pas vous aurez des résultats c'est faux arrête tu bosses attention
+                 >>> MOT ROGNÉ ? pas entendu : fait
+raccord   89.73 (1:29.73)  … bosses, attention | C'est par …  entendu : après tu bosses attention
+                 >>> MOT ROGNÉ ? pas entendu : C'est, par
+raccord   93.73 (1:33.73)  … C'est ça. | Je suis …  entendu : faire tu bosses pas pas que tu aimes c'est ça toi je rache à mon accord
+                 >>> MOT ROGNÉ ? pas entendu : suis
+raccord   94.77 (1:34.77)  … à Monaco, | on voyage …  entendu : c'est ça voir le rachat monaco là j'ai fini
+                 >>> MOT ROGNÉ ? pas entendu : voyage
+raccord  103.60 (1:43.60)  … veux être. | Et on …  entendu : mais ouais loin de là où encore je veux être et on rigole
+raccord  105.73 (1:45.73)  … entre nous. | En fait, …  entendu : on rigole nous entre nous et en fait rayane est une équation
+raccord  108.67 (1:48.67)  … il travaille. | Et du …  entendu : plus il a d'argent plus il travaille
+raccord  111.90 (1:51.90)  … fin d'année | Comme j'ai …  entendu : objectif pour fin d'année comme je demande
+                 >>> MOT ROGNÉ ? pas entendu : j'ai
+raccord  113.90 (1:53.90)  … c'est 50. | 50 Là, …  entendu : comme je dis dans morgue morbellas 50
+                 >>> MOT ROGNÉ ? pas entendu : c'est
+raccord  117.07 (1:57.07)  … beaucoup plus. | On se …  entendu : là faut vraiment que tu bosses beaucoup plus on se branche
+raccord  118.63 (1:58.63)  … fin d'année. | Ok, de …  entendu : on se branche fin d'année hein ok de toute façon on va remontrer le tableau
+raccord  121.00 (2:01.00)  … ou pas | Obligatoire. …  entendu : vous attendez fin d'année que tu les aies faites ou pas obligatoire

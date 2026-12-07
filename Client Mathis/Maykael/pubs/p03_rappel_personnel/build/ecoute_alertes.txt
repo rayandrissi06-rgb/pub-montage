@@ -1,0 +1,24 @@
+--- mot 7 « fait » (2.45 s) attendu : artisan vous a déjà fait attendre un devis pendant
+    entier : Si un artisan vous a déjà fait attendre un devis pendant...
+    avant  : C'est un artisan qui vous a déjà fait
+    après  : J'ai déjà fait attendre un devis pendant...
+--- mot 15 « 30 » (4.72 s) attendu : pendant des semaines, écoutez-moi 30 secondes. Chez M.Y Rénovation,
+    entier : pendant des semaines, écoutez-moi 30 secondes. Chez MYC Renovation.
+    avant  : pendant des semaines, écoutez-moi trop.
+    après  : Moins de 30 secondes. Chez MYC Rénovation.
+--- mot 30 « fait » (9.16 s) attendu : grandes promesses, on vous fait un engagement : quand vous
+    entier : Pas de grandes promesses, on vous fait un engagement.
+    avant  : Pas de grandes promesses.
+    après  : Quand vous faites un engagement, quand vous remontez,
+--- mot 41 « qui » (13.25 s) attendu : formulaire, c'est Mickaël lui-même qui vous rappelle. Il se
+    entier : Le formulaire, c'est Michael lui-même qui vous rappelle.
+    avant  : Le formulaire, c'est Michael lui-même qui...
+    après  : Même qui vous rappelle.
+--- mot 68 « avec » (22.35 s) attendu : et traitement de toiture, avec des produits professionnels uniquement.
+    entier : et traitement de toiture avec des produits professionnels uniquement.
+    avant  : et traitement de toiture avec
+    après  : avec des produits professionnels uniquement.
+--- mot 85 « 40 » (27.88 s) attendu : dans un rayon de 40 kilomètres autour de Verneuil-sur-Seine
+    entier : Je reste dans un rayon de 40 km autour de Verneuil-sur-Seine.
+    avant  : resté dans un rayon de 40
+    après  : 40 km autour de Verneuil-sur-Seine

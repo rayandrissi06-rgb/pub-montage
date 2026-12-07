@@ -1,0 +1,109 @@
+   0.08-  2.36 (0:00.08)  Retourne à l'intérim, retourne à l'intérim, retourne à l'intérim.
+   2.58-  2.64 (0:02.58)  ...
+                 attendu : 
+                 >>> en suspens
+   2.78-  3.18 (0:02.78)  ...
+                 attendu : travail et retourne
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+   3.28-  3.52 (0:03.28)  ...
+                 attendu : à
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+   3.62-  3.82 (0:03.62)  Cône.
+                 attendu : l'école.
+                 >>> texte différent des mots attendus (0.36)
+   4.14-  6.18 (0:04.14)  Là où est ta vraie place finalement, laisse-nous à nous sur...
+                 attendu : Là où est ta vraie place finalement? Laisse-nous à nous sur le
+                 >>> en suspens
+   6.28-  6.58 (0:06.28)  L'erre a2
+                 attendu : terrain.
+                 >>> texte différent des mots attendus (0.50)
+   6.86-  8.04 (0:06.86)  On est solide, on a des nerfs à couper.
+   8.24-  8.30 (0:08.24)  ...
+                 attendu : 
+                 >>> en suspens
+   8.42-  8.64 (0:08.42)  ...
+                 attendu : 
+                 >>> en suspens
+   8.94-  9.86 (0:08.94)  Il est 2 heures du matin.
+  10.10- 11.02 (0:10.10)  Je suis en train de tourner du cocon.
+  11.26- 12.70 (0:11.26)  A 3h du matin, j'aurai un appel de vente.
+  13.04- 14.36 (0:13.04)  Peut-être que je vais le close, si je le close je vais être...
+                 attendu : Peut-être que je vais le close. Si je le close, je vais être
+                 >>> en suspens
+  14.50- 15.96 (0:14.50)  Je vais bien commencer ma journée.
+  16.18- 16.38 (0:16.18)  ...
+                 attendu : vais peut-être
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  16.50- 17.00 (0:16.50)  ...
+                 attendu : enchaîner. Je vais peut-être
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  17.10- 18.12 (0:17.10)  ...
+                 attendu : gagner 10 000 euros demain. Je vais être hyper
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  18.44- 18.64 (0:18.44)  C'est important.
+  18.96- 20.12 (0:18.96)  Peut-être que trois jours après je vais gagner...
+                 attendu : Peut-être que 3 jours après, je vais gagner 0
+                 >>> en suspens
+  20.28- 20.80 (0:20.28)  0€.
+                 attendu : euro pendant
+                 >>> texte différent des mots attendus (0.00)
+  21.06- 21.34 (0:21.06)  Bonneau-lite.
+                 attendu : les 3
+                 >>> texte différent des mots attendus (0.24)
+  21.46- 21.84 (0:21.46)  Bonjour.
+  22.12- 22.84 (0:22.12)  Et d'un coup, je me demande question.
+  22.96- 23.58 (0:22.96)  ...toute ma vie...
+                 attendu : toute ma vie.
+                 >>> en suspens
+  23.90- 25.18 (0:23.90)  Je me demande si je fais bien faire du business.
+  25.32- 26.98 (0:25.32)  Est-ce que mon business va durer sur le long terme ?
+  27.10- 27.72 (0:27.10)  5, 10 ans.
+  28.12- 28.54 (0:28.12)  Toujours là.
+  28.78- 30.56 (0:28.78)  Est-ce que mon business model, c'est le meilleur ?
+  30.72- 32.58 (0:30.72)  Est-ce que j'aurais peut-être pas dû écouter lui ou lui ?
+                 attendu : Est-ce que j'aurais peut-être pas dû écouter lui ou lui?
+                 >>> REPRISE (commence comme le morceau d'avant)
+  32.78- 34.32 (0:32.78)  Puis d'un coup je me prends pour le dude Wall Street.
+  34.58- 36.46 (0:34.58)  Ensuite je me demande si je suis vraiment fait pour l'entrepreneuriat.
+  36.74- 38.22 (0:36.74)  Nous on est fait pour ça mon frérot, si tu dois.
+  38.34- 39.20 (0:38.34)  Si tu as des questions,
+  39.32- 39.42 (0:39.32)  ...
+                 attendu : 
+                 >>> en suspens
+  39.64- 40.06 (0:39.64)  C'est pas fait pour...
+                 attendu : c'est pas fait pour
+                 >>> en suspens
+  40.20- 40.34 (0:40.20)  Sous.
+  40.62- 41.00 (0:40.62)  Les métaux sont tous différents.
+                 attendu : Mets-toi sur le
+                 >>> texte différent des mots attendus (0.35)
+  41.10- 41.70 (0:41.10)  Côté au chemical.
+                 attendu : côté, ok, mets-toi
+                 >>> texte différent des mots attendus (0.50)
+  42.06- 42.30 (0:42.06)  Gouche.
+  42.72- 43.10 (0:42.72)  Et on continue.
+                 attendu : Viens, on gagne du
+                 >>> texte différent des mots attendus (0.45)
+  43.30- 43.46 (0:43.30)  Donc,
+                 attendu : temps, tu
+                 >>> texte différent des mots attendus (0.00)
+  43.74- 44.14 (0:43.74)  Les gérissants.
+                 attendu : laisses gérer
+                 >>> texte différent des mots attendus (0.52)
+  44.26- 44.44 (0:44.26)  Ça.
+== raccords
+raccord    3.83 (0:03.83)  … à l'école. | Là où …  entendu : retourne à ton vrai travail et retourne à l'école là où est ta vraie place
+raccord   23.80 (0:23.80)  … ma vie. | Je me …  entendu : je remets en question toute ma vie je me demande est ce que je suis bien tiré du
+raccord   25.20 (0:25.20)  … du business, | Est-ce que …  entendu : je me demande est ce que je suis bien de faire du business est ce que mon business va durer
+raccord   28.70 (0:28.70)  … toujours là? | Est-ce que …  entendu : est ce que dans 5 10 ans je serai toujours là est ce que mon business model
+raccord   30.63 (0:30.63)  … le meilleur? | Est-ce que …  entendu : le business model c'est le meilleur est ce que j'aurais peut être pas dû écouter
+raccord   32.70 (0:32.70)  … ou lui? | Puis d'un …  entendu : est ce que j'aurais peut être pas dû écouter lui ou lui puis d'un coup je me prends pour le douleur
+raccord   34.47 (0:34.47)  … Wall Street. | Ensuite je …  entendu : je me prends pour le wall street ensuite je me demande si je suis vraiment
+raccord   36.67 (0:36.67)  … pour l'entrepreneuriat. | Nous on …  entendu : je suis vraiment fait pour l'entrepreneuriat nous on est fait pour ça mon frère
+raccord   39.53 (0:39.53)  … des questions, | c'est pas …  entendu : si tu doutes si t'as des questions c'est pas fait pour toi
+raccord   42.60 (0:42.60)  … à gauche. | Viens, on …  entendu : mets toi sur le côté mets toi à gauche viens on gagne du temps tu nous lèves

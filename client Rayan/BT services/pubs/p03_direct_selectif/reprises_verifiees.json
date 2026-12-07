@@ -1,0 +1,23 @@
+[
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "reprises_fines : 11 morceaux (m144, m147, m151, m163, m172, m174, m175, m181, m183, m191, m192)",
+  "note": "OK : inventions de Whisper (« den den den… », « france tv access ») ; écoute isolée sans reprise (build/ecoute_alertes.txt).",
+  "methode": "écoute isolée (05/11-06/11) : chaque morceau transcrit seul sur le brut (travail/voix/bt_voix.txt, travail/ecoute_doutes.txt), vote large-v3 + medium (travail/vote_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé par reprises_fines (build/ecoute_alertes.txt, outils/ecoute_alertes.py) ; doublons.py : 0 ; texte_attendu : homophones seuls"
+ },
+ {
+  "t": 34.6,
+  "verdict": "OK",
+  "cas": "m181 « par téléphone ou par téléphone » (grand modèle, morceau seul)",
+  "note": "OK, PAS DE REPRISE : medium « Réponse rapide par téléphone » ; profil de niveau : té (364,26) lé (364,44) phone (364,68-364,84) puis silence -40 dB jusqu'à 365,04 ; m182 « ou e-mail » ; voix montée « par téléphone ou e-mail ».",
+  "methode": "idem"
+ },
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "texte_attendu : « ton » entendu « temps », délai(s) respecté(s), e-mail/email, particulier(s), projet(s) défini(s), « en » entendu « un »",
+  "note": "homophones (181 entendus pour 182 attendus) ; m161 seul au brut : « Ton professionnel ».",
+  "methode": "idem"
+ }
+]

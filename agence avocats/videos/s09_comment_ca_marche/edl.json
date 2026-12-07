@@ -1,0 +1,311 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2310.66,
+   "frames": 104,
+   "text": "Avocat indépendant, voici exactement comment nous vous apportons des dossiers."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2314.8767,
+   "frames": 90,
+   "text": "Vous voulez savoir ce qui se passe, concrètement, une fois que vous êtes avec nous ?"
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2318.6367,
+   "frames": 126,
+   "text": "Étape 1 : nous générons des prospects ciblés sur votre spécialité et votre zone."
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2325.61,
+   "frames": 69,
+   "text": "Étape 2 : nous les contactons directement."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2358.62,
+   "frames": 93,
+   "text": "Étape 3 : nous qualifions chaque demande, en posant les bonnes questions."
+  },
+  {
+   "id": "S7",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2362.5933,
+   "frames": 100,
+   "text": "Étape 4 : nous vérifions le besoin réel et le budget disponible."
+  },
+  {
+   "id": "S8",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2368.97,
+   "frames": 130,
+   "text": "Étape 5 : nous vous transmettons uniquement les dossiers qui passent tous ces filtres."
+  },
+  {
+   "id": "S10",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2376.04,
+   "frames": 74,
+   "text": "Vous n'intervenez qu'à la fin, pour faire ce que vous faites le mieux."
+  },
+  {
+   "id": "S11",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2379.3267,
+   "frames": 115,
+   "text": "Nous nous engageons sur un nombre défini de dossiers chaque mois, avec une garantie. C'est ce que vit Maître Daniel aujourd'hui. Donc cliquez ci-dessous pour voir si vous êtes éligible. 5 avocats par trimestre."
+  },
+  {
+   "id": "S12",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2383.7,
+   "frames": 49,
+   "text": "Nous nous engageons sur un nombre défini de dossiers chaque mois, avec une garantie. C'est ce que vit Maître Daniel aujourd'hui. Donc cliquez ci-dessous pour voir si vous êtes éligible. 5 avocats par trimestre."
+  },
+  {
+   "id": "S13",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2385.82,
+   "frames": 69,
+   "text": "Nous nous engageons sur un nombre défini de dossiers chaque mois, avec une garantie. C'est ce que vit Maître Daniel aujourd'hui. Donc cliquez ci-dessous pour voir si vous êtes éligible. 5 avocats par trimestre."
+  },
+  {
+   "id": "S14",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2388.29,
+   "frames": 52,
+   "text": "Nous nous engageons sur un nombre défini de dossiers chaque mois, avec une garantie. C'est ce que vit Maître Daniel aujourd'hui. Donc cliquez ci-dessous pour voir si vous êtes éligible. 5 avocats par trimestre."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    104
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.9,
+   "face_x": 0.5,
+   "face_y": 0.31,
+   "angle": "S"
+  },
+  {
+   "f": [
+    104,
+    194
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.45,
+   "face_x": 0.5,
+   "face_y": 0.285,
+   "angle": "L"
+  },
+  {
+   "f": [
+    194,
+    320
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.45,
+   "face_x": 0.45,
+   "face_y": 0.285,
+   "angle": "C"
+  },
+  {
+   "f": [
+    320,
+    389
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.9,
+   "face_x": 0.5,
+   "face_y": 0.31,
+   "angle": "S"
+  },
+  {
+   "f": [
+    389,
+    482
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.45,
+   "face_x": 0.5,
+   "face_y": 0.285,
+   "angle": "L"
+  },
+  {
+   "f": [
+    482,
+    582
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.85,
+   "face_x": 0.46,
+   "face_y": 0.31,
+   "angle": "CS"
+  },
+  {
+   "f": [
+    582,
+    712
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.9,
+   "face_x": 0.5,
+   "face_y": 0.31,
+   "angle": "S"
+  },
+  {
+   "f": [
+    712,
+    786
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.45,
+   "face_x": 0.5,
+   "face_y": 0.285,
+   "angle": "L"
+  },
+  {
+   "f": [
+    786,
+    901
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.45,
+   "face_x": 0.45,
+   "face_y": 0.285,
+   "angle": "C"
+  },
+  {
+   "f": [
+    901,
+    950
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.9,
+   "face_x": 0.5,
+   "face_y": 0.31,
+   "angle": "S"
+  },
+  {
+   "f": [
+    950,
+    1019
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.45,
+   "face_x": 0.5,
+   "face_y": 0.285,
+   "angle": "L"
+  },
+  {
+   "f": [
+    1019,
+    1071
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.9,
+   "face_x": 0.5,
+   "face_y": 0.31,
+   "angle": "S"
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   3.4667,
+   0.0
+  ],
+  [
+   3.4667,
+   6.4333,
+   3.5
+  ],
+  [
+   6.4333,
+   7.0667,
+   6.4999
+  ],
+  [
+   7.2933,
+   10.56,
+   7.3666
+  ],
+  [
+   10.5667,
+   12.8333,
+   10.6665
+  ],
+  [
+   12.8333,
+   15.9333,
+   12.9665
+  ],
+  [
+   15.9333,
+   19.2,
+   16.1332
+  ],
+  [
+   19.2,
+   22.5,
+   19.3999
+  ],
+  [
+   22.84,
+   23.5067,
+   23.0332
+  ],
+  [
+   23.5333,
+   26.0,
+   23.7331
+  ],
+  [
+   26.0667,
+   29.8667,
+   26.2331
+  ],
+  [
+   30.4067,
+   32.04,
+   30.0331
+  ],
+  [
+   32.5267,
+   34.8267,
+   31.6664
+  ],
+  [
+   35.0967,
+   36.73,
+   34.0664
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert",
+ "style": "ref",
+ "queue": 23
+}

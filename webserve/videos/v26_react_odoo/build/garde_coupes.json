@@ -1,0 +1,210 @@
+{
+ "DJI_20261102165826_0071_D.MP4|DÉBUT|70.400": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -7.3,
+  "ecart": 0.1,
+  "elan": [
+   68.77,
+   70.33
+  ],
+  "pause": 0.15,
+  "garde": "Merci.",
+  "retire_seul": "Qu'est-ce que je peux faire ?",
+  "contexte": "",
+  "verdict": "coupé"
+ },
+ "DJI_20261102165826_0071_D.MP4|DÉBUT|84.150": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 5.0,
+  "ecart": 0.28,
+  "elan": [
+   82.66,
+   83.9
+  ],
+  "pause": 0.32,
+  "garde": "à 90-95% de vie.",
+  "retire_seul": "Qui touche, touche, je trouve.",
+  "contexte": "qui touche je trouve à 95% de la population",
+  "verdict": "coupé"
+ },
+ "DJI_20261102165826_0071_D.MP4|FIN|93.647": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.7,
+  "ecart": 0.16,
+  "elan": [
+   93.78,
+   94.57
+  ],
+  "pause": 0.497,
+  "garde": "et en fait un moment",
+  "retire_seul": "Ça, ça, ça.",
+  "contexte": "Et en fait, à un moment, ça a duré plus rien.",
+  "verdict": "ok"
+ },
+ "DJI_20261102165826_0071_D.MP4|DÉBUT|94.620": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.4,
+  "ecart": 0.13,
+  "elan": [
+   93.77,
+   94.52
+  ],
+  "pause": 0.19,
+  "garde": "Tu fais plus rien. Attends, attends, attends.",
+  "retire_seul": "Ça, ça, ça.",
+  "contexte": "ça ça ça ça t'attire plus",
+  "verdict": "coupé"
+ },
+ "DJI_20261102165826_0071_D.MP4|DÉBUT|70.367": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -7.1,
+  "ecart": 0.07,
+  "elan": [
+   68.77,
+   70.33
+  ],
+  "pause": 0.113,
+  "garde": "",
+  "retire_seul": "Qu'est-ce que je peux faire ?",
+  "contexte": "C'est un peu comme un taï, parce que je pense que c'est un peu comme ça. C'est un peu comme ça.",
+  "verdict": "indécis"
+ },
+ "DJI_20261102165826_0071_D.MP4|DÉBUT|70.433": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -7.2,
+  "ecart": 0.13,
+  "elan": [
+   68.77,
+   70.33
+  ],
+  "pause": 0.147,
+  "garde": "Elle a plus de missées.",
+  "retire_seul": "Qu'est-ce que je peux faire ?",
+  "contexte": "",
+  "verdict": "coupé"
+ },
+ "DJI_20261102165826_0071_D.MP4|DÉBUT|70.333": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -6.7,
+  "ecart": 0.03,
+  "elan": [
+   68.77,
+   70.33
+  ],
+  "pause": 0.107,
+  "garde": "C'est un peu comme ça.",
+  "retire_seul": "Qu'est-ce que je peux faire ?",
+  "contexte": "",
+  "verdict": "coupé"
+ },
+ "DJI_20261102165826_0071_D.MP4|DÉBUT|70.300": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -6.4,
+  "ecart": 0.0,
+  "elan": [
+   68.77,
+   70.33
+  ],
+  "pause": -0.0,
+  "garde": "Merci.",
+  "retire_seul": "Qu'est-ce que je peux faire ?",
+  "contexte": "",
+  "verdict": "coupé"
+ },
+ "DJI_20261102165826_0071_D.MP4|DÉBUT|84.117": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 5.8,
+  "ecart": 0.25,
+  "elan": [
+   82.66,
+   83.9
+  ],
+  "pause": 0.323,
+  "garde": "à 95% de la population.",
+  "retire_seul": "Qui touche, touche, je trouve.",
+  "contexte": "qui touche je trouve à 95% de la population",
+  "verdict": "coupé"
+ },
+ "DJI_20261102165826_0071_D.MP4|DÉBUT|94.587": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.7,
+  "ecart": 0.1,
+  "elan": [
+   93.77,
+   94.52
+  ],
+  "pause": 0.193,
+  "garde": "Tu fais plus rien. Tu fais plus rien.",
+  "retire_seul": "Ça, ça, ça.",
+  "contexte": "ça ça ça ça t'attire plus",
+  "verdict": "coupé"
+ },
+ "DJI_20261102165826_0071_D.MP4|DÉBUT|94.653": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.1,
+  "ecart": 0.16,
+  "elan": [
+   93.71,
+   94.52
+  ],
+  "pause": 0.187,
+  "garde": "Tu fais plus rien.",
+  "retire_seul": "Ça, ça, ça.",
+  "contexte": "ça ça ça ça t'attire plus",
+  "verdict": "coupé"
+ },
+ "DJI_20261102165826_0071_D.MP4|DÉBUT|94.553": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.6,
+  "ecart": 0.06,
+  "elan": [
+   93.77,
+   94.52
+  ],
+  "pause": 0.187,
+  "garde": "Tu fais plus rien. Tu fais plus rien.",
+  "retire_seul": "Ça, ça, ça.",
+  "contexte": "ça, ça, ça ça ne fait plus rien",
+  "verdict": "coupé"
+ },
+ "DJI_20261102165826_0071_D.MP4|DÉBUT|94.520": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.5,
+  "ecart": 0.03,
+  "elan": [
+   93.77,
+   94.52
+  ],
+  "pause": 0.19,
+  "garde": "Tu fais plus, tu fais plus, tu fais plus.",
+  "retire_seul": "Ça, ça, ça.",
+  "contexte": "Bon, ça, ça, ça... Je vais plus rire. Ça, ça, ça, ça...",
+  "verdict": "coupé"
+ }
+}

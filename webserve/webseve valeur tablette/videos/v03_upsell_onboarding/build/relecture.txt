@@ -1,0 +1,18 @@
+Relecture de la voix (kit/reprises_fines.py, 2026-10-20) — 4 alertes, toutes fausses :
+ 43,02 « merci | merci »      souffle entre « supplémentaires » et « ou quoi que ce soit d'autre » (Whisper invente sur le silence)
+ 75,00 « donc c'est | c'est le moment »  écoute isolée du rush 110,30-112,20 (consigne « avec les répétitions ») : « Donc c'est le moment où il est le plus… » ; profil : Donc / c'est / le moment, pas de doublon
+100,67 « merci | merci »      écoute isolée de la voix montée 99,3-102,6 : « tu auras un problème si tu n'as pas un bon process de nurturing »
+115,15 « merci | merci »      « rien ne t'empêche » (bouts trop courts)
+Corrigé avant : « business » rogné (73,12 -> 73,28) ; fin rallongée (pose), « ok ? » final rendu muet ; sous-titres : upsell, enclin, leads, mois, business, changer, d'autre.
+
+v2 (2026-10-20, début après le clap, voix décalée de 0,47 s) — reprises_fines : 6 alertes « merci | merci », toutes fausses : elles
+tombent au milieu de phrases continues sans aucune coupe à moins de 0,4 s (« de collecter deux fois plus », « réputé aux States »,
+« de l'onboarding, le jour », « ton client va te payer 4000 euros », « de 4000 euros à 6000 », « rien ne t'empêche ») — passages
+identiques à la v1, déjà vérifiés. Whisper invente « merci » sur les bouts très courts.
+
+v3 (2026-10-20, retours : reprise à 0:58, fins de mots coupées à 1:10 et 1:30) — coupes refaites au vrai silence, raccords testés montés :
+ « Pourquoi ? Parce qu'en fait, c'est un mécanisme humain… » (3e prise ; « Parce qu'en fait, c'est un… » repris retiré) ;
+ « …décision de changer et il est plus déterminé… » ; « …tu vas pouvoir l'upsell en lui mettant… » ; « …dans ton business, c'est que
+ quand tu onboardes… » ; « …quand tu onboardes un nouveau client » ; « c'est le délivrer ». reprises_fines : 4 alertes, mêmes fausses
+ alertes que v1/v2 (« merci » ×3, « donc c'est | c'est le moment » vérifié). controle_coupes : 0 coupe dans la voix ; mots étirés
+ « en », « déterminé », « rien » écoutés : pas de reprise.

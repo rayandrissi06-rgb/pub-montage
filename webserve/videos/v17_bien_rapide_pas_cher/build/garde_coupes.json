@@ -1,0 +1,98 @@
+{
+ "DJI_20261102161501_0060_D.MP4|FIN|54.087": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.7,
+  "ecart": 0.06,
+  "elan": [
+   54.12,
+   55.16
+  ],
+  "pause": 0.187,
+  "garde": "Tu peux utiliser en vente.",
+  "retire_seul": "Encore un peu, encore un peu. Spé, spé.",
+  "contexte": "Tu peux utiliser en vente ton compte prospect.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102161501_0060_D.MP4|DÉBUT|98.170": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.0,
+  "ecart": 0.26,
+  "elan": [
+   96.51,
+   97.94
+  ],
+  "pause": 0.33,
+  "garde": "Parce que si vous voulez un truc pas cher...",
+  "retire_seul": "Parce que si vous voulez acheter...",
+  "contexte": "vous voulez un tout lent parce que si vous voulez un tout lent pas cher, parce que si vous voulez un tout lent pas cher, pas cher.",
+  "verdict": "ok"
+ },
+ "DJI_20261102161501_0060_D.MP4|FIN|54.053": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.5,
+  "ecart": 0.09,
+  "elan": [
+   54.11,
+   55.16
+  ],
+  "pause": 0.173,
+  "garde": "tu peux utiliser en vente.",
+  "retire_seul": "Quand on se paie, on se paie.",
+  "contexte": "Tu peux utiliser en vente. Donc, en prospect.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102161501_0060_D.MP4|FIN|54.120": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.8,
+  "ecart": 0.02,
+  "elan": [
+   54.11,
+   55.16
+  ],
+  "pause": 0.17,
+  "garde": "Tu peux utiliser en vente.",
+  "retire_seul": "Quand on se paie, on se paie.",
+  "contexte": "Tu peux utiliser en vente ton compte prospect.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102161501_0060_D.MP4|FIN|54.020": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.4,
+  "ecart": 0.12,
+  "elan": [
+   54.11,
+   55.16
+  ],
+  "pause": 0.18,
+  "garde": "tu peux utiliser en vente.",
+  "retire_seul": "Quand on se paie, on se paie.",
+  "contexte": "Tu peux l'utiliser en vente, en prospect.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102161501_0060_D.MP4|FIN|53.987": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.3,
+  "ecart": 0.15,
+  "elan": [
+   54.11,
+   55.16
+  ],
+  "pause": 0.167,
+  "garde": "que tu peux utiliser en vente.",
+  "retire_seul": "Quand on se paie, on se paie.",
+  "contexte": "tu peux utiliser en vente en ton prospect",
+  "verdict": "coupé"
+ }
+}

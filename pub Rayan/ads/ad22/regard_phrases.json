@@ -1,0 +1,135 @@
+[
+ {
+  "morceau": "S1'",
+  "t0": 0.0,
+  "t1": 4.63,
+  "rush": "0030",
+  "rush_in": 9.8233,
+  "part": 0.0,
+  "plus_longue": 0.0,
+  "t_plus_longue": null,
+  "instants": [],
+  "texte": "Agent immobilier, un propriétaire réfléchit environ 9 mois avant de vendre son bien."
+ },
+ {
+  "morceau": "S3",
+  "t0": 10.7,
+  "t1": 13.17,
+  "rush": "0028",
+  "rush_in": 90.46,
+  "part": 0.29,
+  "plus_longue": 0.6,
+  "t_plus_longue": 11.9,
+  "instants": [
+   "11.9",
+   "12.0",
+   "12.1",
+   "12.2",
+   "12.3",
+   "12.4",
+   "12.8"
+  ],
+  "texte": "Et pour être cette agence-là, trois choses comptent."
+ },
+ {
+  "morceau": "S7",
+  "t0": 22.6,
+  "t1": 26.2,
+  "rush": "0028",
+  "rush_in": 115.8,
+  "part": 0.14,
+  "plus_longue": 0.4,
+  "t_plus_longue": 22.8,
+  "instants": [
+   "22.8",
+   "22.9",
+   "23.0",
+   "23.1",
+   "23.4"
+  ],
+  "texte": "C'est exactement ce système que l'on met en place dans votre agence."
+ },
+ {
+  "morceau": "S8",
+  "t0": 26.2,
+  "t1": 29.4,
+  "rush": "0028",
+  "rush_in": 124.53,
+  "part": 0.34,
+  "plus_longue": 0.5,
+  "t_plus_longue": 26.6,
+  "instants": [
+   "26.2",
+   "26.3",
+   "26.4",
+   "26.6",
+   "26.7",
+   "26.8",
+   "26.9",
+   "27.0",
+   "28.4",
+   "28.5",
+   "28.6"
+  ],
+  "texte": "On s'occupe littéralement de tout et vous obtenez trois choses."
+ },
+ {
+  "morceau": "S9",
+  "t0": 29.4,
+  "t1": 38.0,
+  "rush": "0028",
+  "rush_in": 161.69,
+  "part": 0.13,
+  "plus_longue": 0.6,
+  "t_plus_longue": 35.3,
+  "instants": [
+   "32.4",
+   "32.7",
+   "32.8",
+   "33.1",
+   "35.3",
+   "35.4",
+   "35.5",
+   "35.6",
+   "35.7",
+   "35.8",
+   "36.0"
+  ],
+  "texte": "Une source régulière de propriétaires dans votre ville, des rendez-vous directement dans votre agenda et des contacts exclusifs jamais partagés."
+ },
+ {
+  "morceau": "S11",
+  "t0": 43.8,
+  "t1": 48.83,
+  "rush": "0028",
+  "rush_in": 211.55,
+  "part": 0.1,
+  "plus_longue": 0.3,
+  "t_plus_longue": 44.2,
+  "instants": [
+   "44.2",
+   "44.3",
+   "44.4",
+   "45.3",
+   "45.5"
+  ],
+  "texte": "Cliquez sur en savoir plus si vous voulez devenir le premier agent que les propriétaires de votre ville contactent."
+ },
+ {
+  "morceau": "S12",
+  "t0": 48.83,
+  "t1": 53.73,
+  "rush": "0028",
+  "rush_in": 222.48,
+  "part": 0.08,
+  "plus_longue": 0.3,
+  "t_plus_longue": 49.3,
+  "instants": [
+   "49.3",
+   "49.4",
+   "49.5",
+   "51.1"
+  ],
+  "texte": "Je vous appelle personnellement pour voir comment mettre en place ce système dans votre agence."
+ }
+]

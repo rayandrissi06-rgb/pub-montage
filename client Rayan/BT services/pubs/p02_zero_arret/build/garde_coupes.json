@@ -1,0 +1,50 @@
+{
+ "bt_voix.m4a|DÉBUT|168.980": {
+  "v": 6,
+  "seek": true,
+  "nature": "voix",
+  "crete_db": 3.0,
+  "ecart": 0.29,
+  "elan": [
+   167.95,
+   168.72
+  ],
+  "pause": 0.51,
+  "garde": "Sur un site pro, le vrai coup",
+  "retire_seul": "Sur un site pro,",
+  "contexte": "sur un site pro sur un site pro le vrai coût",
+  "verdict": "ok"
+ },
+ "bt_voix.m4a|FIN|214.090": {
+  "v": 6,
+  "seek": true,
+  "nature": "voix",
+  "crete_db": -1.9,
+  "ecart": 0.01,
+  "elan": [
+   214.07,
+   214.61
+  ],
+  "pause": 0.24,
+  "garde": "Vous avez un cahier d'échange ?",
+  "retire_seul": "Cliquez sur « Appuyer ».",
+  "contexte": "Vous avez un cahier des charges ? Cliquez sur En savoir plus.",
+  "verdict": "ok"
+ },
+ "bt_voix.m4a|FIN|233.290": {
+  "v": 6,
+  "seek": true,
+  "nature": "voix",
+  "crete_db": 2.2,
+  "ecart": 0.16,
+  "elan": [
+   233.42,
+   234.98
+  ],
+  "pause": 0.28,
+  "garde": "Les dérapages viennent d'un planning flou.",
+  "retire_seul": "d'une mauvaise coordination et d'un prestat...",
+  "contexte": "Les dérapages viennent d'un planning flou, d'une mauvaise coordination et d'un prestataire qui ne répond pas.",
+  "verdict": "ok"
+ }
+}

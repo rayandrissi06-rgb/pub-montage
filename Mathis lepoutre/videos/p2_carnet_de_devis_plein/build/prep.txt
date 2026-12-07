@@ -1,0 +1,40 @@
+p2_carnet_de_devis_plein (script mathis, accroche p2)
+Mathis lepoutre/videos/p2_carnet_de_devis_plein : 92.73 s -> 88.67 s (4.07 s de blanc en moins, 27 morceaux)
+  S1 (micro_cale) : 0.06 s de blanc retirées aux bords
+  pause de 0.40 s dans la prise S2 (micro_cale 2144.58) ramenée à 0.24 s
+  pause de 0.62 s dans la prise S4 (micro_cale 2187.31) ramenée à 0.24 s
+  pause de 0.40 s dans la prise S4 (micro_cale 2190.85) ramenée à 0.24 s
+  pause de 0.50 s dans la prise S4 (micro_cale 2192.10) ramenée à 0.24 s
+  pause de 0.41 s dans la prise S5 (micro_cale 2199.48) ramenée à 0.24 s
+  pause de 0.75 s dans la prise S5 (micro_cale 2202.88) ramenée à 0.24 s
+  pause de 0.43 s dans la prise S5 (micro_cale 2205.37) ramenée à 0.24 s
+  S5 (micro_cale) : 0.06 s de blanc retirées aux bords
+  S7 (micro_cale) : 0.08 s de blanc retirées aux bords
+  S13 (micro_cale) : 0.26 s de blanc retirées aux bords
+  pause de 0.65 s dans la prise S14 (micro_cale 2224.76) ramenée à 0.24 s
+  pause de 0.41 s dans la prise S14 (micro_cale 2227.07) ramenée à 0.24 s
+  pause de 0.93 s dans la prise S15 (micro_cale 2254.01) ramenée à 0.24 s
+  pause de 0.53 s dans la prise S16 (micro_cale 2259.82) ramenée à 0.24 s
+  S16 (micro_cale) : 0.21 s de blanc retirées aux bords
+
+COUPES (voix juste à côté ; > voix-20 dB = à corriger) :
+p2_carnet_de_devis_plein           27 morceaux, 2 coupe(s) hors silence
+   S22 début à 2225.32 : -52 dB (voix -22) « Je veux être honnête avec »
+   S27 fin à 2262.90 : -45 dB (voix -19) « …sponibles, audit gratuit. »
+TOTAL 2
+
+MOTS ÉTIRÉS (reprise cachée ? écouter le profil + bouts isolés) : aucun
+
+MOTS :
+0:Votre@0.07 1:carnet@0.37 2:de@0.67 3:devis@0.77 4:est@1.07 5:plein?@1.13 6:Alors@1.60 7:pourquoi@1.67 8:votre@2.03 9:trésorerie@2.33 10:ne@2.97 11:l'est@3.07 12:pas?@3.27 13:Beaucoup@3.60 14:de@3.90 15:couvreurs@4.00 16:vivent@4.37 17:la@4.73 18:même@4.73 19:chose.@4.93 20:Des@5.37 21:devis@5.80 22:envoyés@6.13 23:partout,@6.53 24:des@6.97 25:clients@7.33 26:qui@7.67 27:disent@7.83 28:on@8.23 29:vous@8.47 30:rappelle@8.60 31:et@9.13 32:un@9.40 33:chiffre@9.50 34:d'affaires@9.87 35:qui@10.27 36:fait@10.40 37:le@10.60 38:yo-yo@10.73 39:selon@11.17 40:la@11.67 41:météo@11.87 42:et@12.30 43:le@12.57 44:bouche@12.67 45:à@12.97 46:oreille.@12.97 47:Ce@13.50 48:n'est@13.57 49:pas@13.77 50:un@13.87 51:problème@13.93 52:de@14.27 53:compétences.@14.47 54:C'est@15.37 55:un@15.53 56:problème@15.63 57:de@15.93 58:système.@16.13 59:Sans@16.80 60:méthode@17.03 61:pour@17.47 62:capter@17.57 63:la@17.93 64:demande@18.00 65:locale,@18.23 66:la@18.83 67:relancer@19.10 68:et@19.67 69:la@20.10 70:convertir,@20.20 71:on@21.07 72:subit@21.20 73:son@21.67 74:activité@21.77 75:au@22.40 76:lieu@22.80 77:de@23.00 78:la@23.10 79:piloter.@23.20 80:C'est@23.83 81:exactement@24.00 82:ce@24.47 83:qu'on@24.80 84:met@24.93 85:en@25.10 86:place.@25.20 87:La@25.53 88:publicité,@25.93 89:les@26.70 90:relances,@27.00 91:la@27.67 92:prise@27.83 93:de@28.13 94:rendez-vous,@28.27 95:l'organisation.@28.77 96:Vous@30.10 97:n'avez@30.20 98:plus@30.47 99:à@30.70 100:courir@30.87 101:après@31.20 102:les@31.40 103:demandes.@31.57 104:Elles@32.07 105:arrivent@32.33 106:déjà@32.70 107:qualifiées@32.93 108:dans@33.63 109:votre@34.23 110:calendrier.@34.43 111:ce@35.27 112:que@35.40 113:ça@35.57 114:donne@35.70 115:quand@35.97 116:c'est@36.30 117:bien@36.57 118:fait.@36.67 119:Lény,@37.03 120:patron@37.87 121:de@38.00 122:Pruvo@38.20 123:Couverture@38.57 124:à@39.03 125:Marseille,@39.17 126:72@39.77 127:650@40.13 128:euros@40.83 129:de@41.47 130:chantier@41.60 131:signé@41.97 132:en@42.40 133:un@42.60 134:mois.@42.77 135:Ça@43.23 136:fait@43.30 137:trois@43.50 138:semaines@44.03 139:que@44.30 140:je@44.43 141:travaille@44.53 142:avec@44.77 143:Matisse.@45.20 144:Vous@45.33 145:voyez@45.43 146:bien,@45.57 147:on@45.87 148:est@45.97 149:encore@45.97 150:sur@46.13 151:un@46.37 152:toit.@46.50 153:Il@46.80 154:nous@46.90 155:a@46.97 156:rapporté@47.13 157:déjà@47.57 158:pas@47.73 159:mal@47.93 160:de@48.13 161:chantiers.@48.27 162:Steve,@48.90 163:de@49.33 164:chez@49.57 165:Toiture84,@49.67 166:a@50.80 167:généré@50.97 168:31 000@51.40 169:euros@51.90 170:de@52.10 171:chantier@52.27 172:en@52.67 173:19@52.87 174:jours@53.17 175:avec@53.47 176:notre@53.87 177:système.@54.10 178:Sur@54.80 179:ces@55.10 180:1@55.30 181:mois,@55.57 182:il@55.90 183:m'a@55.97 184:ramené@56.13 185:24@56.80 186:clients.@57.17 187:pour@57.73 188:la@58.13 189:couverture,@58.30 190:pour@58.87 191:la@59.30 192:réfection@59.47 193:de@60.00 194:toiture,@60.03 195:changement.@60.40 196:Réparation,@61.20 197:entretien.@61.83 198:Ménard@62.63 199:couverture,@63.00 200:plus@63.60 201:de@63.77 202:38 000@63.90 203:euros@64.40 204:de@64.60 205:chantier@64.77 206:signé@65.13 207:dès@65.83 208:le@65.93 209:premier@66.07 210:mois.@66.33 211:Je@66.70 212:veux@66.80 213:être@66.93 214:honnête@67.10 215:avec@67.33 216:vous,@67.50 217:je@67.73 218:ne@67.97 219:travaille@68.10 220:pas@68.37 221:avec@68.60 222:tout@68.77 223:le@68.93 224:monde.@69.03 225:Je@69.53 226:cherche@69.60 227:des@69.93 228:entreprises@70.10 229:de@70.53 230:toiture@70.80 231:déjà@71.37 232:solides,@71.53 233:avec@72.47 234:une@72.53 235:vraie@72.73 236:expertise@73.03 237:commerciale@73.33 238:et@74.10 239:un@74.33 240:service@74.43 241:capable@74.80 242:d'absorber@75.10 243:la@75.80 244:demande.@75.90 245:Je@76.43 246:ne@76.47 247:vends@76.63 248:pas@76.87 249:du@76.97 250:rêve.@77.07 251:Si@77.67 252:vous@77.77 253:débutez,@77.93 254:je@78.47 255:ne@78.67 256:pourrai@78.80 257:pas@79.10 258:vous@79.27 259:garantir@79.37 260:de@79.97 261:signer@80.07 262:les@80.67 263:visites@80.73 264:que@81.17 265:je@81.23 266:génère.@81.37 267:Ni@81.83 268:la@81.93 269:qualité@82.13 270:des@82.47 271:chantiers.@82.67 272:Si@83.17 273:c'est@83.27 274:votre@83.47 275:profil,@83.57 276:remplissez@84.40 277:le@84.90 278:formulaire@85.03 279:ci-dessous.@85.47 280:3@86.07 281:places@86.27 282:disponibles,@86.53 283:audite@87.27 284:gratuit.@87.80
+
+ATTENTION mots faibles (voix de l'équipe ?) : [('Matisse.', 47.23)]
+ATTENTION morceaux trop faibles sur le rush (équipe qui souffle ? vérifier les lèvres) : [('S10', 'steve', -8.0)]
+
+REPRISES :
+ 23.91- 25.23 [m11] « c'est exactement ce que nous avons fait » | « c'est exactement ce qu'on met en place »  >>> REPRISE (commence comme le bout précédent)
+ 45.23- 46.10 [m21] « il est très bien » | « bien donc »  >>> DOUBLON « bien »
+ 57.54- 58.04 [m22] « merci » | « merci d' »  >>> REPRISE (le bout précédent est le début de celui-ci) ; DOUBLON « merci »
+ 67.99- 68.85 [m23] « je ne travaille pas » | « pas avec »  >>> DOUBLON « pas »
+ 78.70- 80.58 [m27] « je ne pourrai pas vous dire ce que vous allez voir » | « je ne peux pas vous garantir de signer »  >>> REPRISE (commence comme le bout précédent)
+-> Mathis lepoutre/videos/p2_carnet_de_devis_plein/assets/voice.reprises.txt (5 signalés)

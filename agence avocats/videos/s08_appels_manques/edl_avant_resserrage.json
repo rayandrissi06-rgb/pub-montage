@@ -1,0 +1,66 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 1641.22,
+   "frames": 81,
+   "text": "Avocat, combien d'appels manquez-vous pendant vos rendez-vous ?"
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 1644.63,
+   "frames": 344,
+   "text": "18h47. Votre téléphone sonne pendant que vous êtes en rendez-vous. Vous ne décrochez pas, vous vous dites que vous rappellerez demain matin. Mais à 18h52, cette personne a déjà appelé un autre cabinet, qui a répondu."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 1659.19,
+   "frames": 45,
+   "text": "Voilà comment un dossier disparaît."
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 1664.26,
+   "frames": 307,
+   "text": "Dans notre système, ça n'arrive pas : chaque prospect est contacté rapidement, chaque demande est qualifiée, le besoin et le budget sont vérifiés, et vous ne recevez que les dossiers qui valent votre temps."
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 1728.18,
+   "frames": 105,
+   "text": "Maître Daniel ne rate plus ses appels, parce qu'il n'a plus à les gérer lui-même."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 1739.03,
+   "frames": 144,
+   "text": "Le volume de dossiers est garanti chaque mois. Cliquez ci-dessous pour voir si vous êtes éligible."
+  },
+  {
+   "id": "S7",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 1745.72,
+   "frames": 79,
+   "text": "Nous n'accompagnons que 5 avocats par trimestre."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    1105
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  }
+ ]
+}

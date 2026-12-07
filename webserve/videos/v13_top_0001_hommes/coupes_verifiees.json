@@ -1,0 +1,44 @@
+[
+ {
+  "rush": "0019",
+  "cote": "DÉBUT",
+  "t": 34.39,
+  "note": "écoute auto : « Il y a trois choses que je voudrais savoir. » / avec le bout voisin « Il y a trois choses que je voudrais savoir. »"
+ },
+ {
+  "rush": "0019",
+  "cote": "FIN",
+  "t": 124.63,
+  "note": "écoute auto : « Les kilivres n'existent pas. » / avec le bout voisin « Les kilivs n'existent pas. »"
+ },
+ {
+  "rush": "0019",
+  "cote": "FIN",
+  "t": 116.627,
+  "note": "« accompli » entier : après la coupe, silence -55/-72 dB jusqu'à 117,3 s (la « reprise de parole » est un souffle) — profil 10 ms, 04/11"
+ },
+ {
+  "rush": "0019",
+  "cote": "DÉBUT",
+  "t": 64.047,
+  "note": "« Ça, c'est la mentalité… » : le « s » de « Ça » commence à 64,05 s (énergie 4-10 kHz qui monte), la queue nasale du « non » finit à 64,04 ; aucun silence entre les deux, coupe au point le plus bas (spectre, 04/11)"
+ },
+ {
+  "rush": "0019",
+  "cote": "FIN",
+  "t": 58.367,
+  "note": "après « etc. Non. » : la parole qui reprend à 58,42 est le faux départ « Si tu veux un jour défier les ép… » (retiré)"
+ },
+ {
+  "rush": "0019",
+  "cote": "FIN",
+  "t": 19.23,
+  "note": "après « la médecine. » : silence -55/-75 dB jusqu'à 19,7 s (pas de reprise de parole) — profil 10 ms, 04/11"
+ },
+ {
+  "rush": "0019",
+  "cote": "FIN",
+  "t": 162.29,
+  "note": "fin de vidéo dans le silence (-69 dB) ; petit bruit de bouche à 162,34-162,52 s exclu — profil 10 ms, 04/11"
+ }
+]

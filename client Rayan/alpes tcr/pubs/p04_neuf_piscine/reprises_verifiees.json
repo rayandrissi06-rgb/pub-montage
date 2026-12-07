@@ -1,0 +1,23 @@
+[
+ {
+  "t": 4.32,
+  "verdict": "OK",
+  "cas": "doublons : « …fait le plus peur » | « peur des retards »",
+  "note": "répétition VOULUE par le script (« Peur des retards. Peur d'un travail bâclé. Peur de… »)",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/alpes_voix.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt)"
+ },
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "reprises_fines : 8 morceaux",
+  "note": "inventions de fin de fenêtre ; « construction neuve, extension » = m19 / m20 du script 1 (m122 entendu « construction d'œuvre »)",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/alpes_voix.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt)"
+ },
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "texte_attendu : « Alpes » / « alpe, alps, alptesser », « devis » / « devise », « pisé » / « pisée », « assuré » / « assurée »",
+  "note": "homophones (écriture de Whisper) : texte du script gardé à l'écran",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/alpes_voix.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt)"
+ }
+]

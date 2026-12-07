@@ -1,0 +1,1282 @@
+{
+ "text": " C'est... Cette nuit, j'ai fait... Cette nuit, j'ai fait un rêve qui m'a fait réaliser que sans mon associé, mon business à plus de 6 chiffres par mois, ce serait craché depuis bien longtemps et j'aurais peut-être au fond du trou aujourd'hui. Mais en même temps, travailler avec le mauvais associé, ça a ruiné la vie de plusieurs millions de personnes. Donc je vais t'expliquer comment trouver l'associé qui te fera avancer 10 fois plus vite. Donc je veux que tu scans ton entourage et que tu trouves la personne qui a plus d'ambition que toi, qui n'a pas d'ego, qui n'a pas l'argent dans le cœur, qui n'a aucune grosse addiction et qui a déjà eu des grosses victoires dans sa vie hors business. aussi simple que ça.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 0.66,
+   "text": " C'est...",
+   "tokens": [
+    50365,
+    383,
+    6,
+    377,
+    485,
+    50415
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18044665943492544,
+   "compression_ratio": 1.5695652173913044,
+   "no_speech_prob": 0.011319928802549839,
+   "words": [
+    {
+     "word": " C",
+     "start": 0.0,
+     "end": 0.42,
+     "probability": 0.1929931640625
+    },
+    {
+     "word": "'est...",
+     "start": 0.42,
+     "end": 0.66,
+     "probability": 0.93505859375
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 7.3,
+   "end": 8.44,
+   "text": " Cette nuit, j'ai fait...",
+   "tokens": [
+    50415,
+    25556,
+    38467,
+    11,
+    361,
+    6,
+    1301,
+    3887,
+    485,
+    50817
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18044665943492544,
+   "compression_ratio": 1.5695652173913044,
+   "no_speech_prob": 0.011319928802549839,
+   "words": [
+    {
+     "word": " Cette",
+     "start": 7.3,
+     "end": 7.62,
+     "probability": 0.890625
+    },
+    {
+     "word": " nuit,",
+     "start": 7.62,
+     "end": 7.94,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " j",
+     "start": 8.0,
+     "end": 8.08,
+     "probability": 1.0
+    },
+    {
+     "word": "'ai",
+     "start": 8.08,
+     "end": 8.12,
+     "probability": 1.0
+    },
+    {
+     "word": " fait...",
+     "start": 8.12,
+     "end": 8.44,
+     "probability": 0.9892578125
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 9.879999999999999,
+   "end": 12.64,
+   "text": " Cette nuit, j'ai fait un rêve qui m'a fait réaliser que sans mon associé,",
+   "tokens": [
+    50817,
+    25556,
+    38467,
+    11,
+    361,
+    6,
+    1301,
+    3887,
+    517,
+    38240,
+    303,
+    1956,
+    275,
+    6,
+    64,
+    3887,
+    18911,
+    6694,
+    631,
+    12177,
+    1108,
+    4180,
+    526,
+    11,
+    50999
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18044665943492544,
+   "compression_ratio": 1.5695652173913044,
+   "no_speech_prob": 0.011319928802549839,
+   "words": [
+    {
+     "word": " Cette",
+     "start": 9.879999999999999,
+     "end": 10.2,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " nuit,",
+     "start": 10.2,
+     "end": 10.4,
+     "probability": 1.0
+    },
+    {
+     "word": " j",
+     "start": 10.44,
+     "end": 10.52,
+     "probability": 1.0
+    },
+    {
+     "word": "'ai",
+     "start": 10.52,
+     "end": 10.56,
+     "probability": 1.0
+    },
+    {
+     "word": " fait",
+     "start": 10.56,
+     "end": 10.66,
+     "probability": 1.0
+    },
+    {
+     "word": " un",
+     "start": 10.66,
+     "end": 10.72,
+     "probability": 1.0
+    },
+    {
+     "word": " rêve",
+     "start": 10.72,
+     "end": 10.98,
+     "probability": 1.0
+    },
+    {
+     "word": " qui",
+     "start": 10.98,
+     "end": 11.08,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " m",
+     "start": 11.08,
+     "end": 11.2,
+     "probability": 1.0
+    },
+    {
+     "word": "'a",
+     "start": 11.2,
+     "end": 11.24,
+     "probability": 1.0
+    },
+    {
+     "word": " fait",
+     "start": 11.24,
+     "end": 11.3,
+     "probability": 1.0
+    },
+    {
+     "word": " réaliser",
+     "start": 11.3,
+     "end": 11.78,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 11.78,
+     "end": 11.96,
+     "probability": 1.0
+    },
+    {
+     "word": " sans",
+     "start": 11.96,
+     "end": 12.12,
+     "probability": 0.9853515625
+    },
+    {
+     "word": " mon",
+     "start": 12.12,
+     "end": 12.22,
+     "probability": 0.98779296875
+    },
+    {
+     "word": " associé,",
+     "start": 12.22,
+     "end": 12.64,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 12.66,
+   "end": 14.36,
+   "text": " mon business à plus de 6 chiffres par mois,",
+   "tokens": [
+    51002,
+    1108,
+    1606,
+    1531,
+    1804,
+    368,
+    1386,
+    37627,
+    495,
+    971,
+    19230,
+    11,
+    51085
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18044665943492544,
+   "compression_ratio": 1.5695652173913044,
+   "no_speech_prob": 0.011319928802549839,
+   "words": [
+    {
+     "word": " mon",
+     "start": 12.66,
+     "end": 12.74,
+     "probability": 1.0
+    },
+    {
+     "word": " business",
+     "start": 12.74,
+     "end": 13.04,
+     "probability": 1.0
+    },
+    {
+     "word": " à",
+     "start": 13.04,
+     "end": 13.24,
+     "probability": 0.82861328125
+    },
+    {
+     "word": " plus",
+     "start": 13.24,
+     "end": 13.36,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 13.36,
+     "end": 13.48,
+     "probability": 1.0
+    },
+    {
+     "word": " 6",
+     "start": 13.48,
+     "end": 13.56,
+     "probability": 0.955078125
+    },
+    {
+     "word": " chiffres",
+     "start": 13.56,
+     "end": 13.94,
+     "probability": 1.0
+    },
+    {
+     "word": " par",
+     "start": 13.94,
+     "end": 14.1,
+     "probability": 1.0
+    },
+    {
+     "word": " mois,",
+     "start": 14.1,
+     "end": 14.36,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 14.48,
+   "end": 16.06,
+   "text": " ce serait craché depuis bien longtemps",
+   "tokens": [
+    51101,
+    1769,
+    23139,
+    941,
+    608,
+    526,
+    16062,
+    3610,
+    32437,
+    51175
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18044665943492544,
+   "compression_ratio": 1.5695652173913044,
+   "no_speech_prob": 0.011319928802549839,
+   "words": [
+    {
+     "word": " ce",
+     "start": 14.48,
+     "end": 14.72,
+     "probability": 0.88671875
+    },
+    {
+     "word": " serait",
+     "start": 14.72,
+     "end": 14.88,
+     "probability": 1.0
+    },
+    {
+     "word": " craché",
+     "start": 14.88,
+     "end": 15.34,
+     "probability": 0.8291015625
+    },
+    {
+     "word": " depuis",
+     "start": 15.34,
+     "end": 15.52,
+     "probability": 1.0
+    },
+    {
+     "word": " bien",
+     "start": 15.52,
+     "end": 15.82,
+     "probability": 1.0
+    },
+    {
+     "word": " longtemps",
+     "start": 15.82,
+     "end": 16.06,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 0,
+   "start": 16.06,
+   "end": 18.02,
+   "text": " et j'aurais peut-être au fond du trou aujourd'hui.",
+   "tokens": [
+    51175,
+    1030,
+    361,
+    6,
+    44608,
+    5977,
+    12,
+    9498,
+    1609,
+    9557,
+    1581,
+    3455,
+    14023,
+    6,
+    10556,
+    13,
+    51268
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18044665943492544,
+   "compression_ratio": 1.5695652173913044,
+   "no_speech_prob": 0.011319928802549839,
+   "words": [
+    {
+     "word": " et",
+     "start": 16.06,
+     "end": 16.62,
+     "probability": 0.849609375
+    },
+    {
+     "word": " j",
+     "start": 16.62,
+     "end": 16.72,
+     "probability": 0.82177734375
+    },
+    {
+     "word": "'aurais",
+     "start": 16.72,
+     "end": 16.82,
+     "probability": 0.9423828125
+    },
+    {
+     "word": " peut",
+     "start": 16.82,
+     "end": 16.98,
+     "probability": 0.99951171875
+    },
+    {
+     "word": "-être",
+     "start": 16.98,
+     "end": 17.14,
+     "probability": 1.0
+    },
+    {
+     "word": " au",
+     "start": 17.14,
+     "end": 17.26,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " fond",
+     "start": 17.26,
+     "end": 17.42,
+     "probability": 1.0
+    },
+    {
+     "word": " du",
+     "start": 17.42,
+     "end": 17.52,
+     "probability": 1.0
+    },
+    {
+     "word": " trou",
+     "start": 17.52,
+     "end": 17.68,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " aujourd",
+     "start": 17.68,
+     "end": 17.84,
+     "probability": 1.0
+    },
+    {
+     "word": "'hui.",
+     "start": 17.84,
+     "end": 18.02,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 0,
+   "start": 18.06,
+   "end": 20.64,
+   "text": " Mais en même temps, travailler avec le mauvais associé,",
+   "tokens": [
+    51273,
+    6313,
+    465,
+    5698,
+    8827,
+    11,
+    30968,
+    4163,
+    476,
+    50018,
+    4180,
+    526,
+    11,
+    51399
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18044665943492544,
+   "compression_ratio": 1.5695652173913044,
+   "no_speech_prob": 0.011319928802549839,
+   "words": [
+    {
+     "word": " Mais",
+     "start": 18.06,
+     "end": 18.18,
+     "probability": 1.0
+    },
+    {
+     "word": " en",
+     "start": 18.18,
+     "end": 18.3,
+     "probability": 1.0
+    },
+    {
+     "word": " même",
+     "start": 18.3,
+     "end": 18.48,
+     "probability": 1.0
+    },
+    {
+     "word": " temps,",
+     "start": 18.48,
+     "end": 18.74,
+     "probability": 1.0
+    },
+    {
+     "word": " travailler",
+     "start": 18.76,
+     "end": 19.36,
+     "probability": 1.0
+    },
+    {
+     "word": " avec",
+     "start": 19.36,
+     "end": 19.56,
+     "probability": 1.0
+    },
+    {
+     "word": " le",
+     "start": 19.56,
+     "end": 19.74,
+     "probability": 1.0
+    },
+    {
+     "word": " mauvais",
+     "start": 19.74,
+     "end": 20.08,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " associé,",
+     "start": 20.08,
+     "end": 20.64,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 0,
+   "start": 20.64,
+   "end": 23.32,
+   "text": " ça a ruiné la vie de plusieurs millions de personnes.",
+   "tokens": [
+    51411,
+    2788,
+    257,
+    15514,
+    526,
+    635,
+    4941,
+    368,
+    20208,
+    6803,
+    368,
+    16246,
+    13,
+    51537
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18044665943492544,
+   "compression_ratio": 1.5695652173913044,
+   "no_speech_prob": 0.011319928802549839,
+   "words": [
+    {
+     "word": " ça",
+     "start": 20.64,
+     "end": 20.92,
+     "probability": 0.9921875
+    },
+    {
+     "word": " a",
+     "start": 20.92,
+     "end": 21.02,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " ruiné",
+     "start": 21.02,
+     "end": 21.4,
+     "probability": 1.0
+    },
+    {
+     "word": " la",
+     "start": 21.4,
+     "end": 21.46,
+     "probability": 1.0
+    },
+    {
+     "word": " vie",
+     "start": 21.46,
+     "end": 21.66,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 21.66,
+     "end": 21.78,
+     "probability": 1.0
+    },
+    {
+     "word": " plusieurs",
+     "start": 21.78,
+     "end": 22.04,
+     "probability": 1.0
+    },
+    {
+     "word": " millions",
+     "start": 22.04,
+     "end": 22.58,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 22.58,
+     "end": 22.88,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " personnes.",
+     "start": 22.88,
+     "end": 23.32,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "seek": 3000,
+   "start": 30.04,
+   "end": 34.12,
+   "text": " Donc je vais t'expliquer comment trouver l'associé qui te fera avancer 10 fois plus vite.",
+   "tokens": [
+    50365,
+    7477,
+    1506,
+    9369,
+    256,
+    6,
+    23040,
+    23909,
+    2871,
+    23546,
+    287,
+    6,
+    49146,
+    526,
+    1956,
+    535,
+    50169,
+    1305,
+    28347,
+    1266,
+    9576,
+    1804,
+    24462,
+    13,
+    50574
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1339534648413797,
+   "compression_ratio": 1.5799086757990868,
+   "no_speech_prob": 0.001987250754609704,
+   "words": [
+    {
+     "word": " Donc",
+     "start": 30.04,
+     "end": 30.36,
+     "probability": 0.62451171875
+    },
+    {
+     "word": " je",
+     "start": 30.36,
+     "end": 30.46,
+     "probability": 0.51513671875
+    },
+    {
+     "word": " vais",
+     "start": 30.46,
+     "end": 30.6,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " t",
+     "start": 30.6,
+     "end": 31.04,
+     "probability": 0.99169921875
+    },
+    {
+     "word": "'expliquer",
+     "start": 31.04,
+     "end": 31.98,
+     "probability": 1.0
+    },
+    {
+     "word": " comment",
+     "start": 31.98,
+     "end": 32.16,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " trouver",
+     "start": 32.16,
+     "end": 32.38,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " l",
+     "start": 32.38,
+     "end": 32.5,
+     "probability": 0.98583984375
+    },
+    {
+     "word": "'associé",
+     "start": 32.5,
+     "end": 32.8,
+     "probability": 0.998046875
+    },
+    {
+     "word": " qui",
+     "start": 32.8,
+     "end": 32.86,
+     "probability": 0.998046875
+    },
+    {
+     "word": " te",
+     "start": 32.86,
+     "end": 32.98,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " fera",
+     "start": 32.98,
+     "end": 33.08,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " avancer",
+     "start": 33.08,
+     "end": 33.38,
+     "probability": 1.0
+    },
+    {
+     "word": " 10",
+     "start": 33.38,
+     "end": 33.66,
+     "probability": 0.72412109375
+    },
+    {
+     "word": " fois",
+     "start": 33.66,
+     "end": 33.82,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " plus",
+     "start": 33.82,
+     "end": 33.94,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " vite.",
+     "start": 33.94,
+     "end": 34.12,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "seek": 3000,
+   "start": 41.32,
+   "end": 47.98,
+   "text": " Donc je veux que tu scans ton entourage et que tu trouves la personne qui a plus d'ambition que toi,",
+   "tokens": [
+    50935,
+    7477,
+    1506,
+    16389,
+    631,
+    2604,
+    35116,
+    2952,
+    948,
+    44720,
+    1030,
+    631,
+    2604,
+    3455,
+    977,
+    635,
+    17219,
+    1956,
+    257,
+    1804,
+    274,
+    6,
+    2173,
+    849,
+    631,
+    15648,
+    11,
+    51268
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1339534648413797,
+   "compression_ratio": 1.5799086757990868,
+   "no_speech_prob": 0.001987250754609704,
+   "words": [
+    {
+     "word": " Donc",
+     "start": 41.32,
+     "end": 41.64,
+     "probability": 0.81787109375
+    },
+    {
+     "word": " je",
+     "start": 41.64,
+     "end": 41.78,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " veux",
+     "start": 41.78,
+     "end": 41.88,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 41.88,
+     "end": 41.96,
+     "probability": 1.0
+    },
+    {
+     "word": " tu",
+     "start": 41.96,
+     "end": 42.0,
+     "probability": 1.0
+    },
+    {
+     "word": " scans",
+     "start": 42.0,
+     "end": 42.22,
+     "probability": 0.7255859375
+    },
+    {
+     "word": " ton",
+     "start": 42.22,
+     "end": 42.42,
+     "probability": 0.998046875
+    },
+    {
+     "word": " entourage",
+     "start": 42.42,
+     "end": 42.78,
+     "probability": 1.0
+    },
+    {
+     "word": " et",
+     "start": 42.78,
+     "end": 42.94,
+     "probability": 0.994140625
+    },
+    {
+     "word": " que",
+     "start": 42.94,
+     "end": 43.04,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " tu",
+     "start": 43.04,
+     "end": 43.08,
+     "probability": 1.0
+    },
+    {
+     "word": " trouves",
+     "start": 43.08,
+     "end": 43.4,
+     "probability": 0.998046875
+    },
+    {
+     "word": " la",
+     "start": 43.4,
+     "end": 46.02,
+     "probability": 0.875
+    },
+    {
+     "word": " personne",
+     "start": 46.02,
+     "end": 46.58,
+     "probability": 1.0
+    },
+    {
+     "word": " qui",
+     "start": 46.58,
+     "end": 47.02,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " a",
+     "start": 47.02,
+     "end": 47.12,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " plus",
+     "start": 47.12,
+     "end": 47.34,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " d",
+     "start": 47.34,
+     "end": 47.44,
+     "probability": 1.0
+    },
+    {
+     "word": "'ambition",
+     "start": 47.44,
+     "end": 47.72,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " que",
+     "start": 47.72,
+     "end": 47.86,
+     "probability": 1.0
+    },
+    {
+     "word": " toi,",
+     "start": 47.86,
+     "end": 47.98,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "seek": 3000,
+   "start": 48.06,
+   "end": 50.54,
+   "text": " qui n'a pas d'ego, qui n'a pas l'argent dans le cœur,",
+   "tokens": [
+    51286,
+    1956,
+    297,
+    6,
+    64,
+    1736,
+    274,
+    6,
+    6308,
+    11,
+    1956,
+    297,
+    6,
+    64,
+    1736,
+    287,
+    6,
+    29757,
+    2680,
+    476,
+    43207,
+    11,
+    51397
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1339534648413797,
+   "compression_ratio": 1.5799086757990868,
+   "no_speech_prob": 0.001987250754609704,
+   "words": [
+    {
+     "word": " qui",
+     "start": 48.06,
+     "end": 48.38,
+     "probability": 1.0
+    },
+    {
+     "word": " n",
+     "start": 48.38,
+     "end": 48.52,
+     "probability": 1.0
+    },
+    {
+     "word": "'a",
+     "start": 48.52,
+     "end": 48.58,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 48.58,
+     "end": 48.8,
+     "probability": 1.0
+    },
+    {
+     "word": " d",
+     "start": 48.8,
+     "end": 48.9,
+     "probability": 1.0
+    },
+    {
+     "word": "'ego,",
+     "start": 48.9,
+     "end": 49.04,
+     "probability": 0.92626953125
+    },
+    {
+     "word": " qui",
+     "start": 49.2,
+     "end": 49.48,
+     "probability": 1.0
+    },
+    {
+     "word": " n",
+     "start": 49.48,
+     "end": 49.62,
+     "probability": 1.0
+    },
+    {
+     "word": "'a",
+     "start": 49.62,
+     "end": 49.66,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 49.66,
+     "end": 49.9,
+     "probability": 1.0
+    },
+    {
+     "word": " l",
+     "start": 49.9,
+     "end": 50.02,
+     "probability": 0.98193359375
+    },
+    {
+     "word": "'argent",
+     "start": 50.02,
+     "end": 50.2,
+     "probability": 1.0
+    },
+    {
+     "word": " dans",
+     "start": 50.2,
+     "end": 50.32,
+     "probability": 1.0
+    },
+    {
+     "word": " le",
+     "start": 50.32,
+     "end": 50.42,
+     "probability": 1.0
+    },
+    {
+     "word": " cœur,",
+     "start": 50.42,
+     "end": 50.54,
+     "probability": 0.97607421875
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "seek": 3000,
+   "start": 53.68,
+   "end": 58.64,
+   "text": " qui n'a aucune grosse addiction et qui a déjà eu des grosses victoires dans sa vie hors business.",
+   "tokens": [
+    51566,
+    1956,
+    297,
+    6,
+    64,
+    40076,
+    40009,
+    16835,
+    1030,
+    1956,
+    257,
+    12027,
+    2228,
+    730,
+    11367,
+    279,
+    4403,
+    40483,
+    2680,
+    601,
+    4941,
+    11912,
+    1606,
+    13,
+    51810
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1339534648413797,
+   "compression_ratio": 1.5799086757990868,
+   "no_speech_prob": 0.001987250754609704,
+   "words": [
+    {
+     "word": " qui",
+     "start": 53.68,
+     "end": 54.0,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " n",
+     "start": 54.0,
+     "end": 54.16,
+     "probability": 1.0
+    },
+    {
+     "word": "'a",
+     "start": 54.16,
+     "end": 54.2,
+     "probability": 1.0
+    },
+    {
+     "word": " aucune",
+     "start": 54.2,
+     "end": 54.56,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " grosse",
+     "start": 54.56,
+     "end": 54.96,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " addiction",
+     "start": 54.96,
+     "end": 55.38,
+     "probability": 0.998046875
+    },
+    {
+     "word": " et",
+     "start": 55.38,
+     "end": 55.78,
+     "probability": 0.99609375
+    },
+    {
+     "word": " qui",
+     "start": 55.78,
+     "end": 55.9,
+     "probability": 1.0
+    },
+    {
+     "word": " a",
+     "start": 55.9,
+     "end": 56.06,
+     "probability": 1.0
+    },
+    {
+     "word": " déjà",
+     "start": 56.06,
+     "end": 56.34,
+     "probability": 1.0
+    },
+    {
+     "word": " eu",
+     "start": 56.34,
+     "end": 56.5,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " des",
+     "start": 56.5,
+     "end": 56.62,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " grosses",
+     "start": 56.62,
+     "end": 56.96,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " victoires",
+     "start": 56.96,
+     "end": 57.28,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " dans",
+     "start": 57.28,
+     "end": 57.44,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " sa",
+     "start": 57.44,
+     "end": 57.58,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " vie",
+     "start": 57.58,
+     "end": 57.78,
+     "probability": 1.0
+    },
+    {
+     "word": " hors",
+     "start": 57.78,
+     "end": 58.32,
+     "probability": 0.81103515625
+    },
+    {
+     "word": " business.",
+     "start": 58.32,
+     "end": 58.64,
+     "probability": 0.99560546875
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "seek": 5864,
+   "start": 59.32,
+   "end": 60.06,
+   "text": " aussi simple que ça.",
+   "tokens": [
+    50365,
+    6212,
+    2199,
+    631,
+    2788,
+    13,
+    50537
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.6090272068977356,
+   "compression_ratio": 0.7241379310344828,
+   "no_speech_prob": 0.24684250354766846,
+   "words": [
+    {
+     "word": " aussi",
+     "start": 59.32,
+     "end": 59.6,
+     "probability": 0.410888671875
+    },
+    {
+     "word": " simple",
+     "start": 59.6,
+     "end": 59.82,
+     "probability": 0.85400390625
+    },
+    {
+     "word": " que",
+     "start": 59.82,
+     "end": 59.96,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " ça.",
+     "start": 59.96,
+     "end": 60.06,
+     "probability": 0.9658203125
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

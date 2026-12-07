@@ -1,0 +1,264 @@
+[
+ {
+  "morceau": "S1",
+  "t0": 0.0,
+  "t1": 2.63,
+  "rush": "0034",
+  "rush_in": 4.05,
+  "part": 0.04,
+  "plus_longue": 0.1,
+  "t_plus_longue": 2.5,
+  "instants": [
+   "2.5"
+  ],
+  "texte": "Artisans, patrons du BTP, écoutez-moi."
+ },
+ {
+  "morceau": "S2",
+  "t0": 2.63,
+  "t1": 5.0,
+  "rush": "0034",
+  "rush_in": 8.04,
+  "part": 0.04,
+  "plus_longue": 0.1,
+  "t_plus_longue": 3.4,
+  "instants": [
+   "3.4"
+  ],
+  "texte": "Moi c'est Rayan dirigeant de l'agence Signé."
+ },
+ {
+  "morceau": "S3",
+  "t0": 5.0,
+  "t1": 8.57,
+  "rush": "0034",
+  "rush_in": 17.45,
+  "part": 0.0,
+  "plus_longue": 0.0,
+  "t_plus_longue": null,
+  "instants": [],
+  "texte": "Ce que je fais samedi, je ne le ferai qu'une seule fois et ça va m'attirer des ennemis."
+ },
+ {
+  "morceau": "S4",
+  "t0": 8.57,
+  "t1": 13.03,
+  "rush": "0034",
+  "rush_in": 29.43,
+  "part": 0.04,
+  "plus_longue": 0.2,
+  "t_plus_longue": 12.7,
+  "instants": [
+   "12.7",
+   "12.8"
+  ],
+  "texte": "Mon système de génération de chantier pour le BTP, je le vends à partir de 3 000 euros."
+ },
+ {
+  "morceau": "S5",
+  "t0": 13.03,
+  "t1": 16.9,
+  "rush": "0034",
+  "rush_in": 40.64,
+  "part": 0.05,
+  "plus_longue": 0.1,
+  "t_plus_longue": 14.2,
+  "instants": [
+   "14.2",
+   "14.8"
+  ],
+  "texte": "Et samedi à 18h, je le donne gratuitement en entier."
+ },
+ {
+  "morceau": "S6",
+  "t0": 16.9,
+  "t1": 21.23,
+  "rush": "0034",
+  "rush_in": 70.88,
+  "part": 0.05,
+  "plus_longue": 0.1,
+  "t_plus_longue": 18.2,
+  "instants": [
+   "18.2",
+   "21.1"
+  ],
+  "texte": "Pas un extrait, pas un direct qui s'arrête au moment où ça devient intéressant."
+ },
+ {
+  "morceau": "S8",
+  "t0": 26.17,
+  "t1": 29.87,
+  "rush": "0034",
+  "rush_in": 122.76,
+  "part": 0.36,
+  "plus_longue": 0.7,
+  "t_plus_longue": 28.9,
+  "instants": [
+   "26.9",
+   "27.8",
+   "27.9",
+   "28.4",
+   "28.5",
+   "28.6",
+   "28.9",
+   "29.0",
+   "29.1",
+   "29.2",
+   "29.3",
+   "29.4",
+   "29.5"
+  ],
+  "texte": "Tout ce qui fait qu'une entreprise peut signer trois chantiers par mois."
+ },
+ {
+  "morceau": "S10",
+  "t0": 33.33,
+  "t1": 37.47,
+  "rush": "0034",
+  "rush_in": 146.92,
+  "part": 0.15,
+  "plus_longue": 0.2,
+  "t_plus_longue": 33.6,
+  "instants": [
+   "33.4",
+   "33.6",
+   "33.7",
+   "34.0",
+   "36.3",
+   "36.4"
+  ],
+  "texte": "Et je sais pourquoi, parce que ça met toute la profession face à ses pratiques."
+ },
+ {
+  "morceau": "S11",
+  "t0": 37.47,
+  "t1": 41.0,
+  "rush": "0034",
+  "rush_in": 154.29,
+  "part": 0.46,
+  "plus_longue": 1.4,
+  "t_plus_longue": 39.5,
+  "instants": [
+   "38.0",
+   "38.1",
+   "39.5",
+   "39.6",
+   "39.7",
+   "39.8",
+   "39.9",
+   "40.0",
+   "40.1",
+   "40.2",
+   "40.3",
+   "40.4",
+   "40.5",
+   "40.6",
+   "40.7",
+   "40.8"
+  ],
+  "texte": "Quand tu montres comment ça marche vraiment, tu ne peux plus vendre du rêve."
+ },
+ {
+  "morceau": "S13",
+  "t0": 46.03,
+  "t1": 49.9,
+  "rush": "0034",
+  "rush_in": 173.54,
+  "part": 0.11,
+  "plus_longue": 0.2,
+  "t_plus_longue": 49.0,
+  "instants": [
+   "47.6",
+   "48.0",
+   "49.0",
+   "49.1"
+  ],
+  "texte": "Mes clients seront présents, les entreprises de rénovation et de construction neuve."
+ },
+ {
+  "morceau": "S14",
+  "t0": 49.9,
+  "t1": 53.1,
+  "rush": "0034",
+  "rush_in": 182.73,
+  "part": 0.03,
+  "plus_longue": 0.1,
+  "t_plus_longue": 50.0,
+  "instants": [
+   "50.0"
+  ],
+  "texte": "Ils diront ce que le système leur a vraiment apporté."
+ },
+ {
+  "morceau": "S15",
+  "t0": 53.1,
+  "t1": 57.37,
+  "rush": "0034",
+  "rush_in": 193.37,
+  "part": 0.02,
+  "plus_longue": 0.1,
+  "t_plus_longue": 53.7,
+  "instants": [
+   "53.7"
+  ],
+  "texte": "Et je limite à 10 entreprises, pas 11, pas 50, 10."
+ },
+ {
+  "morceau": "S16",
+  "t0": 57.37,
+  "t1": 62.77,
+  "rush": "0034",
+  "rush_in": 242.58,
+  "part": 0.11,
+  "plus_longue": 0.6,
+  "t_plus_longue": 62.2,
+  "instants": [
+   "62.2",
+   "62.3",
+   "62.4",
+   "62.5",
+   "62.6",
+   "62.7"
+  ],
+  "texte": "Pourquoi ? Parce que je veux répondre à chacun en direct et regarder leur situation une par une."
+ },
+ {
+  "morceau": "S17",
+  "t0": 62.77,
+  "t1": 66.1,
+  "rush": "0034",
+  "rush_in": 259.7,
+  "part": 0.24,
+  "plus_longue": 0.8,
+  "t_plus_longue": 65.2,
+  "instants": [
+   "65.2",
+   "65.3",
+   "65.4",
+   "65.5",
+   "65.6",
+   "65.7",
+   "65.8",
+   "65.9"
+  ],
+  "texte": "C'est gratuit aujourd'hui, c'est la première fois et c'est la dernière."
+ },
+ {
+  "morceau": "S20",
+  "t0": 73.63,
+  "t1": 77.2,
+  "rush": "0034",
+  "rush_in": 287.5,
+  "part": 0.14,
+  "plus_longue": 0.3,
+  "t_plus_longue": 74.1,
+  "instants": [
+   "73.7",
+   "74.1",
+   "74.2",
+   "74.3",
+   "74.5"
+  ],
+  "texte": "Dès que j'ai mes 10 profils, c'est fermé."
+ }
+]

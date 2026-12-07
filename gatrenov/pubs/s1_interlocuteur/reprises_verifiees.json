@@ -1,0 +1,12 @@
+{
+ "_methode": "écoute isolée (Whisper large-v3 sur l'extrait seul, plusieurs découpes) de l'enregistrement brut et de la voix montée, 2026-11-02",
+ "m5 « Depuis plus de 30 ans » (brut 14,1-17,0, 3 découpes)": "VRAI : il dit « trente » ; le script et 2001 disent 20 -> « Depuis plus de 20 ans, » pris dans la prise du script 2 (m39). 1re coupe à 14,78 s FAUSSE (d'après les temps de Whisper) : elle gardait le « …ans » de « trente ans », entendu « temps » par l'utilisateur à 13 s (2026-11-02). Coupe refaite au vrai silence 15,04 s (-40 dB, 15,00-15,08 ; brut 14,18-15,01 seul = « Depuis plus de 30 ans, » entier, 15,01-16,2 = « Gatrenov gère votre chantier »), souffle 0,12 s ; raccord monté 11,95-15,45 = « Depuis plus de 20 ans, Gatrenov gère votre chantier de A à Z » (3 découpes)",
+ "texte_attendu MANQUANT « a z » (1re version)": "VRAI : « à Z » est un morceau à part (m6, après une pause) -> ajouté ; vérifié 11,9-15,75",
+ "relecture m31 « sous 40 euros » (1re version, b = 83,24)": "VRAI : la coupe tombait dans « heures » -> fin de m31 au vrai silence 83,60 s (-44 dB) ; vérifié 27,3-30,3 = « estimation gratuite sous 48 heures, sans engagement »",
+ "relecture m5 « En même temps, Gartrinov »": "VRAI (1re coupe) : c'était le « …ans » de « trente ans » -> corrigé, voir m5",
+ "relecture m8 « De vie claire »": "FAUX (connu) : « Devis clair » est toujours entendu ainsi",
+ "reprises_fines m2 m4 m5 m7 m26 m30 (mots en plus)": "FAUX : inventions de Whisper sur les bouts de 0,3 s ; passages entiers propres (1,7-4,5 ; 4,5-7,3 ; 8,5-11,8 ; 15,6-17,5 ; 25,0-30,3)",
+ "texte_attendu MANQUANT ghattrenov / devis clair / joignables / proprietaires": "FAUX : prononciation du nom (« Gatrenov »), « De vie claire », singulier / pluriel",
+ "choix des prises": "dernière bonne prise de chaque phrase ; « Appartement ou maison ? » absent des 4 dernières prises de « Propriétaires… » (m19, m21, m22, m26) -> non dit ; « Sans engagement. » redit à part (m32) -> pris",
+ "texte_attendu EN PLUS « sous titrage st 501 » à 30,00 s": "FAUX : invention connue de Whisper sur le silence numérique de fin (-inf dB après 30,1 s)"
+}

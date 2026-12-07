@@ -1,0 +1,282 @@
+{
+ "dur": 43.777,
+ "decoupe": "exacte",
+ "segments": [
+  {
+   "k": 54,
+   "text": "Propriétaire,",
+   "t0": 0.25,
+   "t1": 0.944,
+   "raw": [
+    107.29,
+    107.99
+   ],
+   "gain": -1.0,
+   "gap": 0.25
+  },
+  {
+   "k": 55,
+   "text": "un devis de toiture à moitié prix, vous devriez vous méfier.",
+   "t0": 1.044,
+   "t1": 3.793,
+   "raw": [
+    108.09,
+    110.84
+   ],
+   "gain": 1.1,
+   "gap": 0.1
+  },
+  {
+   "k": 56,
+   "text": "Quand on propose un prix très bas pour une toiture, il y a presque toujours une raison :",
+   "t0": 4.213,
+   "t1": 7.578,
+   "raw": [
+    111.28,
+    114.65
+   ],
+   "gain": -0.0,
+   "gap": 0.42
+  },
+  {
+   "k": 57,
+   "text": "un produit inadapté,",
+   "t0": 7.798,
+   "t1": 9.156,
+   "raw": [
+    115.11,
+    116.47
+   ],
+   "gain": 0.0,
+   "gap": 0.22
+  },
+  {
+   "k": 59,
+   "text": "un travail fait trop vite,",
+   "t0": 9.296,
+   "t1": 10.534,
+   "raw": [
+    118.56,
+    119.8
+   ],
+   "gain": 0.5,
+   "gap": 0.14
+  },
+  {
+   "k": 60,
+   "text": "ou des suppléments qui arrivent après.",
+   "t0": 10.594,
+   "t1": 12.233,
+   "raw": [
+    119.85,
+    121.49
+   ],
+   "gain": 1.1,
+   "gap": 0.06
+  },
+  {
+   "k": 61,
+   "text": "C'est pour ça que Mickaël, de M.Y Rénovation, fait les choses autrement.",
+   "t0": 12.653,
+   "t1": 16.101,
+   "raw": [
+    121.92,
+    125.37
+   ],
+   "gain": 0.2,
+   "gap": 0.42
+  },
+  {
+   "k": 62,
+   "text": "Il passe sur place,",
+   "t0": 16.381,
+   "t1": 17.698,
+   "raw": [
+    125.65,
+    126.97
+   ],
+   "gain": -0.9,
+   "gap": 0.28
+  },
+  {
+   "k": 63,
+   "text": "il examine votre toiture,",
+   "t0": 17.758,
+   "t1": 19.156,
+   "raw": [
+    126.97,
+    128.37
+   ],
+   "gain": -1.5,
+   "gap": 0.06
+  },
+  {
+   "k": 64,
+   "text": "il prend des photos,",
+   "t0": 19.296,
+   "t1": 20.464,
+   "raw": [
+    128.64,
+    129.81
+   ],
+   "gain": 0.5,
+   "gap": 0.14
+  },
+  {
+   "k": 65,
+   "text": "puis il vous donne un prix clair,",
+   "t0": 20.524,
+   "t1": 21.839,
+   "raw": [
+    129.82,
+    131.14
+   ],
+   "gain": 0.7,
+   "gap": 0.06
+  },
+  {
+   "k": 66,
+   "text": "le jour même",
+   "t0": 21.939,
+   "t1": 22.93,
+   "raw": [
+    131.24,
+    132.24
+   ],
+   "gain": -1.3,
+   "gap": 0.1
+  },
+  {
+   "k": 67,
+   "text": "ou sous 24 à 48 heures.",
+   "t0": 22.99,
+   "t1": 24.492,
+   "raw": [
+    132.24,
+    133.75
+   ],
+   "gain": 3.2,
+   "gap": 0.06
+  },
+  {
+   "k": 68,
+   "text": "Nettoyage avec brossage,",
+   "t0": 24.852,
+   "t1": 26.399,
+   "raw": [
+    134.07,
+    135.62
+   ],
+   "gain": -2.9,
+   "gap": 0.36
+  },
+  {
+   "k": 69,
+   "text": "gouttières et traitement DALEP :",
+   "t0": 26.459,
+   "t1": 28.003,
+   "raw": [
+    135.62,
+    137.17
+   ],
+   "gain": -1.2,
+   "gap": 0.06
+  },
+  {
+   "k": 70,
+   "text": "à partir de 12 euros du mètre carré.",
+   "t0": 28.123,
+   "t1": 30.041,
+   "raw": [
+    137.26,
+    139.18
+   ],
+   "gain": 0.8,
+   "gap": 0.12
+  },
+  {
+   "k": 75,
+   "text": "Réactif,",
+   "t0": 30.401,
+   "t1": 31.148,
+   "raw": [
+    142.68,
+    143.43
+   ],
+   "gain": -1.3,
+   "gap": 0.36
+  },
+  {
+   "k": 76,
+   "text": "ponctuel,",
+   "t0": 31.348,
+   "t1": 32.435,
+   "raw": [
+    143.43,
+    144.52
+   ],
+   "gain": -0.1,
+   "gap": 0.2
+  },
+  {
+   "k": 77,
+   "text": "sérieux,",
+   "t0": 32.635,
+   "t1": 33.337,
+   "raw": [
+    144.52,
+    145.23
+   ],
+   "gain": -0.7,
+   "gap": 0.2
+  },
+  {
+   "k": 78,
+   "text": "et assuré en décennale.",
+   "t0": 33.397,
+   "t1": 34.694,
+   "raw": [
+    145.23,
+    146.53
+   ],
+   "gain": 3.2,
+   "gap": 0.06
+  },
+  {
+   "k": 81,
+   "text": "Mickaël travaille dans un rayon de 40 kilomètres autour de Verneuil-sur-Seine.",
+   "t0": 34.974,
+   "t1": 38.521,
+   "raw": [
+    154.52,
+    158.07
+   ],
+   "gain": 3.1,
+   "gap": 0.28
+  },
+  {
+   "k": 82,
+   "text": "Remplissez le formulaire ci-dessous,",
+   "t0": 38.941,
+   "t1": 40.627,
+   "raw": [
+    158.07,
+    159.76
+   ],
+   "gain": 2.7,
+   "gap": 0.42
+  },
+  {
+   "k": 87,
+   "text": "et il vous dit ce que votre toit demande vraiment.",
+   "t0": 40.767,
+   "t1": 42.684,
+   "raw": [
+    171.43,
+    173.35
+   ],
+   "gain": -0.2,
+   "gap": 0.14
+  }
+ ]
+}

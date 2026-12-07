@@ -1,0 +1,16 @@
+--- mot 8 « sur » (2.84 s) attendu : le nettoyeur haute pression sur votre toit, arrêtez tout
+    entier : Si le nettoyeur haute pression sur votre toit, arrêtez tout de suite.
+    avant  : C'est le nettoyeur, haute pression sur le nettoyeur.
+    après  : sur votre toit, arrêtez tout
+--- mot 45 « abîme » (12.94 s) attendu : Sauf que le jet abîme la surface des tuiles,
+    entier : Sauf que le jet abîme la surface des tuiles
+    avant  : Sauf que le jet abîme la piste.
+    après  : J'ai abîme la surface des tuiles
+--- mot 94 « d'expérience, » (28.19 s) attendu : tout avec 20 ans d'expérience, de père en fils.
+    entier : Le tout avec 20 ans d'expérience de père en fils.
+    avant  : Le tout avec 20 ans d'expérience.
+    après  : Tant d'expériences de père en fils.
+--- mot 107 « sur » (32.42 s) attendu : 15 % de remise sur le démoussage, avec devis
+    entier : 15% de remise sur le démoussage avec devis
+    avant  : 15% de remise sur le site.
+    après  : sur le démoussage avec devis

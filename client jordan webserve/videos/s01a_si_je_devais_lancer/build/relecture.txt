@@ -1,0 +1,5 @@
+Relecture de la voix (kit/reprises_fines.py, 2026-10-20) — 2 alertes, toutes deux fausses :
+ 19.47 « parce que | que trouver »   bout coupé au milieu de « que » ; extrait 18,9-21,2 : « vérifier. Parce que trouver un bon produit, c'est facile » (un seul « que »)
+ 36.23 « la situation | situation »  extrait 35,7-38,0 : « On regarde la situation, tes blocages et les » (un seul « situation »)
+Raccords : chaque morceau est un passage entier (plusieurs secondes de silence avant et après dans le rush) ; aucun mot rogné.
+Fin prolongée (outils/fin_respire.py, 2026-10-20) : silence ajouté après la dernière syllabe, aucune coupe dans la parole -> relecture inchangée.

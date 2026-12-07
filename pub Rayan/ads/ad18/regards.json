@@ -1,0 +1,112 @@
+{
+ "fins": [
+  {
+   "morceau": "S4",
+   "rush_in": 100.85,
+   "src": "DJI_20261118001655_0033_D.MP4",
+   "gel": 1,
+   "t": 20.933,
+   "coupe": 20.967,
+   "dernier_mot": "leads.",
+   "pendant_mot": false
+  },
+  {
+   "morceau": "S7",
+   "rush_in": 150.99,
+   "src": "DJI_20261118001655_0033_D.MP4",
+   "gel": 2,
+   "t": 32.2,
+   "coupe": 32.267,
+   "dernier_mot": "secrète.",
+   "pendant_mot": false
+  },
+  {
+   "morceau": "S9",
+   "rush_in": 198.92,
+   "src": "DJI_20261118001655_0033_D.MP4",
+   "gel": 8,
+   "t": 38.367,
+   "coupe": 38.633,
+   "dernier_mot": "tout.",
+   "pendant_mot": false
+  },
+  {
+   "morceau": "S13",
+   "rush_in": 350.52,
+   "src": "DJI_20261118001655_0033_D.MP4",
+   "gel": 5,
+   "t": 62.333,
+   "coupe": 62.5,
+   "dernier_mot": "live.",
+   "pendant_mot": false
+  },
+  {
+   "morceau": "S14",
+   "rush_in": 375.28,
+   "src": "DJI_20261118001655_0033_D.MP4",
+   "gel": 2,
+   "t": 67.767,
+   "coupe": 67.833,
+   "dernier_mot": "directement.",
+   "pendant_mot": false
+  },
+  {
+   "morceau": "S18",
+   "rush_in": 442.15,
+   "src": "DJI_20261118001655_0033_D.MP4",
+   "gel": 10,
+   "t": 84.967,
+   "coupe": 85.3,
+   "dernier_mot": "pas.",
+   "pendant_mot": true
+  },
+  {
+   "morceau": "S19",
+   "rush_in": 450.78,
+   "src": "DJI_20261118001655_0033_D.MP4",
+   "gel": 6,
+   "t": 87.2,
+   "coupe": 87.4,
+   "dernier_mot": "chance.",
+   "pendant_mot": false
+  },
+  {
+   "morceau": "S21",
+   "rush_in": 462.46,
+   "src": "DJI_20261118001655_0033_D.MP4",
+   "gel": 6,
+   "t": 93.867,
+   "coupe": 94.067,
+   "dernier_mot": "avis.",
+   "pendant_mot": false
+  }
+ ],
+ "debuts": [
+  {
+   "morceau": "S7",
+   "rush_in": 150.99,
+   "src": "DJI_20261118001655_0033_D.MP4",
+   "gel_debut": 5,
+   "t": 28.767,
+   "premier_mot": "Et",
+   "pendant_mot": true
+  },
+  {
+   "morceau": "S16",
+   "rush_in": 405.37,
+   "src": "DJI_20261118001655_0033_D.MP4",
+   "gel_debut": 1,
+   "t": 72.5,
+   "premier_mot": "On",
+   "pendant_mot": false
+  }
+ ],
+ "milieux": [
+  {
+   "t0": 96.133,
+   "t1": 96.333,
+   "dx_moy": -0.18,
+   "mots": "tu lis"
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "dur": 67.309,
+ "decoupe": "exacte",
+ "segments": [
+  {
+   "k": 128,
+   "text": "Installation électrique, borne de recharge ou mise en conformité de tableau en Haute-Savoie ?",
+   "t0": 0.25,
+   "t1": 4.137,
+   "raw": [
+    287.78,
+    291.67
+   ],
+   "gain": -0.7,
+   "gap": 0.25
+  },
+  {
+   "k": 129,
+   "text": "Voici comment choisir un électricien sans mauvaise surprise.",
+   "t0": 4.317,
+   "t1": 6.804,
+   "raw": [
+    291.67,
+    294.16
+   ],
+   "gain": 0.0,
+   "gap": 0.18
+  },
+  {
+   "k": 130,
+   "text": "Un devis flou, du matériel douteux,",
+   "t0": 7.224,
+   "t1": 8.946,
+   "raw": [
+    294.56,
+    296.29
+   ],
+   "gain": -0.1,
+   "gap": 0.42
+  },
+  {
+   "k": 131,
+   "text": "personne à appeler après le chantier :",
+   "t0": 9.086,
+   "t1": 10.493,
+   "raw": [
+    296.73,
+    298.14
+   ],
+   "gain": -1.0,
+   "gap": 0.14
+  },
+  {
+   "k": 132,
+   "text": "voilà ce qui fait peur à la plupart des clients,",
+   "t0": 10.713,
+   "t1": 12.697,
+   "raw": [
+    298.51,
+    300.5
+   ],
+   "gain": -0.2,
+   "gap": 0.22
+  },
+  {
+   "k": 134,
+   "text": "et ils ont raison.",
+   "t0": 12.837,
+   "t1": 13.983,
+   "raw": [
+    302.37,
+    303.52
+   ],
+   "gain": 0.1,
+   "gap": 0.14
+  },
+  {
+   "k": 135,
+   "text": "Voltancre, c'est l'association de deux électrotechniciens qui ont 30 ans de métier,",
+   "t0": 14.403,
+   "t1": 18.11,
+   "raw": [
+    303.52,
+    307.23
+   ],
+   "gain": 0.9,
+   "gap": 0.42
+  },
+  {
+   "k": 136,
+   "text": "des habilitations reconnues,",
+   "t0": 18.17,
+   "t1": 19.614,
+   "raw": [
+    307.23,
+    308.68
+   ],
+   "gain": 0.2,
+   "gap": 0.06
+  },
+  {
+   "k": 137,
+   "text": "du matériel aux normes,",
+   "t0": 19.674,
+   "t1": 20.838,
+   "raw": [
+    308.68,
+    309.85
+   ],
+   "gain": -1.4,
+   "gap": 0.06
+  },
+  {
+   "k": 138,
+   "text": "la garantie décennale et un vrai service après-vente.",
+   "t0": 20.898,
+   "t1": 23.352,
+   "raw": [
+    309.85,
+    312.31
+   ],
+   "gain": 0.6,
+   "gap": 0.06
+  },
+  {
+   "k": 139,
+   "text": "Un devis instantané,",
+   "t0": 23.632,
+   "t1": 24.87,
+   "raw": [
+    312.82,
+    314.06
+   ],
+   "gain": -1.9,
+   "gap": 0.28
+  },
+  {
+   "k": 140,
+   "text": "un chantier en 2 jours pour une borne.",
+   "t0": 24.93,
+   "t1": 26.647,
+   "raw": [
+    314.06,
+    315.78
+   ],
+   "gain": 1.2,
+   "gap": 0.06
+  },
+  {
+   "k": 141,
+   "text": "Votre projet est défini ?",
+   "t0": 27.067,
+   "t1": 28.362,
+   "raw": [
+    316.98,
+    318.28
+   ],
+   "gain": -0.9,
+   "gap": 0.42
+  },
+  {
+   "k": 142,
+   "text": "Cliquez sur « En savoir plus » et recevez votre devis.",
+   "t0": 28.542,
+   "t1": 30.887,
+   "raw": [
+    318.28,
+    320.63
+   ],
+   "gain": 1.1,
+   "gap": 0.18
+  },
+  {
+   "k": 143,
+   "text": "« On verra ça en cours de chantier » :",
+   "t0": 31.307,
+   "t1": 32.65,
+   "raw": [
+    321.88,
+    323.23
+   ],
+   "gain": -0.2,
+   "gap": 0.42
+  },
+  {
+   "k": 146,
+   "text": "c'est la phrase qui fait grimper les factures.",
+   "t0": 32.87,
+   "t1": 35.008,
+   "raw": [
+    326.9,
+    329.04
+   ],
+   "gain": 1.9,
+   "gap": 0.22
+  },
+  {
+   "k": 148,
+   "text": "Un bon électricien chiffre tout dès le départ et reste joignable ensuite.",
+   "t0": 35.288,
+   "t1": 38.452,
+   "raw": [
+    331.07,
+    334.24
+   ],
+   "gain": 0.6,
+   "gap": 0.28
+  },
+  {
+   "k": 149,
+   "text": "Devis instantané, clair et complet.",
+   "t0": 38.872,
+   "t1": 40.79,
+   "raw": [
+    334.5,
+    336.43
+   ],
+   "gain": -1.1,
+   "gap": 0.42
+  },
+  {
+   "k": 150,
+   "text": "Installation de bornes IRVE,",
+   "t0": 41.07,
+   "t1": 43.114,
+   "raw": [
+    337.41,
+    339.46
+   ],
+   "gain": -1.2,
+   "gap": 0.28
+  },
+  {
+   "k": 153,
+   "text": "remise en conformité de tableau, réfection d'installation complète.",
+   "t0": 43.254,
+   "t1": 46.339,
+   "raw": [
+    345.91,
+    349.0
+   ],
+   "gain": -0.8,
+   "gap": 0.14
+  },
+  {
+   "k": 154,
+   "text": "Matériel conforme aux normes françaises et européennes.",
+   "t0": 46.619,
+   "t1": 49.248,
+   "raw": [
+    349.44,
+    352.07
+   ],
+   "gain": 0.2,
+   "gap": 0.28
+  },
+  {
+   "k": 155,
+   "text": "Service après-vente",
+   "t0": 49.428,
+   "t1": 50.516,
+   "raw": [
+    352.07,
+    353.16
+   ],
+   "gain": -0.6,
+   "gap": 0.18
+  },
+  {
+   "k": 156,
+   "text": "et contrat de maintenance.",
+   "t0": 50.576,
+   "t1": 51.574,
+   "raw": [
+    353.16,
+    354.16
+   ],
+   "gain": 3.2,
+   "gap": 0.06
+  },
+  {
+   "k": 157,
+   "text": "Garantie décennale.",
+   "t0": 51.754,
+   "t1": 53.015,
+   "raw": [
+    354.16,
+    355.43
+   ],
+   "gain": 1.7,
+   "gap": 0.18
+  },
+  {
+   "k": 161,
+   "text": "Particuliers, régies et PME dans le Genevois et en Haute-Savoie.",
+   "t0": 53.435,
+   "t1": 56.402,
+   "raw": [
+    364.56,
+    367.53
+   ],
+   "gain": -1.0,
+   "gap": 0.42
+  },
+  {
+   "k": 162,
+   "text": "Pas pour vous si vous cherchez uniquement le prix le plus bas.",
+   "t0": 56.682,
+   "t1": 58.824,
+   "raw": [
+    367.96,
+    370.11
+   ],
+   "gain": 1.5,
+   "gap": 0.28
+  },
+  {
+   "k": 163,
+   "text": "Cliquez sur « En savoir plus » :",
+   "t0": 59.244,
+   "t1": 60.485,
+   "raw": [
+    370.36,
+    371.61
+   ],
+   "gain": 0.8,
+   "gap": 0.42
+  },
+  {
+   "k": 164,
+   "text": "devis instantané.",
+   "t0": 60.605,
+   "t1": 61.519,
+   "raw": [
+    371.65,
+    372.57
+   ],
+   "gain": 3.1,
+   "gap": 0.12
+  },
+  {
+   "k": 165,
+   "text": "Une installation faite proprement aujourd'hui, c'est un tableau aux normes et une recharge fiable pour des années.",
+   "t0": 61.799,
+   "t1": 66.238,
+   "raw": [
+    372.97,
+    377.41
+   ],
+   "gain": -0.0,
+   "gap": 0.28
+  }
+ ]
+}

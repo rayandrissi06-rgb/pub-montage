@@ -1,0 +1,31 @@
+{
+ "nom": "TGC JF Toiture",
+ "couleurs": {
+  "nuit": "#111213",
+  "nuit2": "#222426",
+  "or": "#d0201a",
+  "orf": "#a3150f",
+  "orpale": "#f7dcd9",
+  "toile": "#f4f3f1",
+  "alerte": "#e8641c"
+ },
+ "transition": "toit",
+ "zone": "toiture · bouches-du-rhône",
+ "logos": {
+  "coin_clair": "logo_mark_light.png",
+  "coin_sombre": "logo_mark_dark.png",
+  "grand_clair": "logo_full_light.png",
+  "grand_sombre": "logo_full_dark.png",
+  "marque_clair": "logo_mark_light.png",
+  "marque_sombre": "logo_mark_dark.png"
+ },
+ "coin": {
+  "w": 300,
+  "left": 70,
+  "top": 306
+ },
+ "grand_w": 640,
+ "fin_w": 470,
+ "fin_zdy": 395,
+ "css": "style.css"
+}

@@ -1,0 +1,222 @@
+{
+ "Canggu 5.m4a|FIN|148.250": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.5,
+  "ecart": 0.08,
+  "elan": [
+   148.3,
+   149.86
+  ],
+  "pause": 0.3,
+  "garde": "Propriétaire",
+  "retire_seul": "Un devis de toiture à moitié prix.",
+  "contexte": "propriétaire un devis de toiture à moitié prix vous de revenir",
+  "verdict": "ok"
+ },
+ "Canggu 5.m4a|FIN|173.560": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -24.0,
+  "ecart": 0.18,
+  "elan": [
+   173.71,
+   174.01
+  ],
+  "verdict": "ok"
+ },
+ "Canggu 5.m4a|FIN|192.210": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.6,
+  "ecart": 0.2,
+  "elan": [
+   192.38,
+   193.02
+  ],
+  "pause": 0.28,
+  "garde": "Réactif",
+  "retire_seul": "Optuel",
+  "contexte": "Réactif, actuel, sérieux.",
+  "verdict": "coupé"
+ },
+ "Canggu 5.m4a|FIN|187.170": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.4,
+  "ecart": 0.04,
+  "elan": [
+   187.18,
+   188.74
+  ],
+  "pause": 0.22,
+  "garde": "réactif, ponctuel et",
+  "retire_seul": "Sérieux et assuré en décennal.",
+  "contexte": "réactif, ponctuel, sérieux et assuré en décennale.",
+  "verdict": "coupé"
+ },
+ "Canggu 5.m4a|DÉBUT|193.130": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.0,
+  "ecart": 0.21,
+  "elan": [
+   192.38,
+   192.95
+  ],
+  "pause": 0.27,
+  "garde": "Sérieux et assuré en dessin.",
+  "retire_seul": "Optuel",
+  "contexte": "Effectif, ponctuel, sérieux et assuré en dessin. | 2e : Réactif, ponctuel, sérieux et assuré en dessin.",
+  "verdict": "ok"
+ },
+ "Canggu 5.m4a|DÉBUT|207.570": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -19.7,
+  "ecart": 0.2,
+  "elan": [
+   207.2,
+   207.4
+  ],
+  "verdict": "ok"
+ },
+ "my_voix_AB.wav|FIN|148.250": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.5,
+  "ecart": 0.08,
+  "elan": [
+   148.3,
+   149.86
+  ],
+  "pause": 0.3,
+  "garde": "Propriétaire",
+  "retire_seul": "Un devis de toiture à moitié prix.",
+  "contexte": "propriétaire un devis de toiture à moitié prix vous de revenir",
+  "verdict": "ok"
+ },
+ "my_voix_AB.wav|FIN|165.340": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.5,
+  "ecart": 0.29,
+  "elan": [
+   165.6,
+   167.16
+  ],
+  "pause": 0.42,
+  "garde": "ou des suppléments qui arrivent après.",
+  "retire_seul": "C'est pour ça que Michel de M1",
+  "contexte": "ou des suppléments qui arrivent après. C'est pour ça que Michel, de MYRénovation,",
+  "verdict": "ok"
+ },
+ "my_voix_AB.wav|DÉBUT|168.250": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.2,
+  "ecart": 0.12,
+  "elan": [
+   166.6,
+   168.16
+  ],
+  "pause": 0.22,
+  "garde": "Fais les choses autrement.",
+  "retire_seul": "de MYRénovation.",
+  "contexte": "C'est pour ça que Michel de MYRénovation fait les choses autrement.",
+  "verdict": "coupé"
+ },
+ "my_voix_AB.wav|FIN|173.560": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -24.0,
+  "ecart": 0.18,
+  "elan": [
+   173.71,
+   174.01
+  ],
+  "verdict": "ok"
+ },
+ "my_voix_SA.wav|FIN|128.370": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -20.4,
+  "ecart": 0.08,
+  "elan": [
+   128.42,
+   128.66
+  ],
+  "verdict": "ok"
+ },
+ "my_voix_SA.wav|DÉBUT|128.640": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -20.4,
+  "ecart": 0.18,
+  "elan": [
+   128.35,
+   128.49
+  ],
+  "verdict": "ok"
+ },
+ "my_voix_SA.wav|DÉBUT|142.680": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.5,
+  "ecart": 0.26,
+  "elan": [
+   140.89,
+   142.45
+  ],
+  "pause": 0.32,
+  "garde": "Réactif, ponctuel",
+  "retire_seul": "sérieux",
+  "contexte": "ponctuel, sérieux, non, réactif, ponctuel",
+  "verdict": "ok"
+ },
+ "my_voix_SA.wav|FIN|159.800": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.0,
+  "ecart": 0.01,
+  "elan": [
+   159.78,
+   161.34
+  ],
+  "pause": 0.16,
+  "garde": "Remplissez le formulaire ci-dessous.",
+  "retire_seul": "Et il vous dit ce que votre...",
+  "contexte": "Remplissez le formulaire ci-dessous et il vous dit ce que votre...",
+  "verdict": "ok"
+ },
+ "my_voix_SA.wav|FIN|159.760": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.0,
+  "ecart": 0.05,
+  "elan": [
+   159.78,
+   161.34
+  ],
+  "pause": 0.16,
+  "garde": "Remplissez le formulaire ci-dessous.",
+  "retire_seul": "Et il vous dit ce que votre...",
+  "contexte": "Remplissez le formulaire ci-dessous et il vous dit ce que votre...",
+  "verdict": "ok"
+ }
+}

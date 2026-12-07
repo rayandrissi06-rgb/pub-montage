@@ -1,0 +1,310 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "frames": 828
+  }
+ ],
+ "shots": [
+  {
+   "f": [
+    0,
+    51
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/stock/mixkit_241.mp4",
+   "look": "stock",
+   "c0": [
+    0.24,
+    0.45,
+    1.05
+   ],
+   "c1": [
+    0.24,
+    0.42,
+    1.15
+   ],
+   "in": 1.0
+  },
+  {
+   "f": [
+    51,
+    150
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/stock/mixkit_4737.mp4",
+   "look": "stock",
+   "c0": [
+    0.55,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.55,
+    0.45,
+    1.05
+   ],
+   "blur": 8,
+   "dark": 0.12,
+   "tr": {
+    "kind": "iris",
+    "n": 12
+   },
+   "in": 0.0
+  },
+  {
+   "f": [
+    150,
+    180
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/gatrenov/GhattRenov Assets/20260310_133108.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.48,
+    1.06
+   ],
+   "tr": {
+    "kind": "whip",
+    "dir": "u",
+    "h": 4
+   }
+  },
+  {
+   "f": [
+    180,
+    275
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/gatrenov/GhattRenov Assets/20260310_133108.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.48,
+    1.06
+   ],
+   "c1": [
+    0.5,
+    0.48,
+    1.1
+   ],
+   "blur": 8,
+   "dark": 0.1,
+   "tr": {
+    "kind": "xf",
+    "n": 6
+   }
+  },
+  {
+   "f": [
+    275,
+    300
+   ],
+   "src": "blank",
+   "look": "none",
+   "color": "#15283d",
+   "tr": {
+    "kind": "whip",
+    "dir": "u",
+    "h": 4
+   },
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    300,
+    380
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/gatrenov/GhattRenov Assets/20260327_181402.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.08
+   ]
+  },
+  {
+   "f": [
+    380,
+    410
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/gatrenov/GhattRenov Assets/20260403_124536.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.03
+   ],
+   "blur": 5,
+   "dark": 0.08,
+   "tr": {
+    "kind": "whip",
+    "dir": "u",
+    "h": 4
+   }
+  },
+  {
+   "f": [
+    410,
+    436
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/gatrenov/GhattRenov Assets/20260403_124618.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.03
+   ],
+   "blur": 5,
+   "dark": 0.08
+  },
+  {
+   "f": [
+    436,
+    473
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/gatrenov/GhattRenov Assets/20251119_182255.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.03
+   ],
+   "blur": 5,
+   "dark": 0.08
+  },
+  {
+   "f": [
+    473,
+    543
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/gatrenov/GhattRenov Assets/20260526_172545.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "blur": 5,
+   "dark": 0.08
+  },
+  {
+   "f": [
+    543,
+    586
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/stock/mixkit_25595.mp4",
+   "look": "stock",
+   "tr": {
+    "kind": "whip",
+    "dir": "u",
+    "h": 4
+   },
+   "in": 0.0
+  },
+  {
+   "f": [
+    586,
+    637
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/stock/mixkit_4348.mp4",
+   "look": "stock",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.53,
+    0.5,
+    1.06
+   ],
+   "tr": {
+    "kind": "whip",
+    "dir": "l",
+    "h": 4
+   },
+   "in": 0.0
+  },
+  {
+   "f": [
+    637,
+    709
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/gatrenov/GhattRenov Assets/20251213_151509.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "blur": 8,
+   "dark": 0.1,
+   "tr": {
+    "kind": "whip",
+    "dir": "u",
+    "h": 4
+   }
+  },
+  {
+   "f": [
+    709,
+    828
+   ],
+   "src": "blank",
+   "look": "none",
+   "color": "#adc2e2",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.06
+   ]
+  }
+ ]
+}

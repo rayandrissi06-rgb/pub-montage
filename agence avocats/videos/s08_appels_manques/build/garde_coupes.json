@@ -1,0 +1,54 @@
+{
+ "micro_cale.wav|FIN|1651.453": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -22.8,
+  "ecart": 0.21,
+  "elan": [
+   1651.63,
+   1651.73
+  ],
+  "verdict": "ok"
+ },
+ "micro_cale.wav|DÉBUT|1651.920": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -23.0,
+  "ecart": 0.25,
+  "elan": [
+   1651.63,
+   1651.7
+  ],
+  "verdict": "ok"
+ },
+ "micro_cale.wav|FIN|1748.353": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -29.6,
+  "ecart": 0.27,
+  "elan": [
+   1748.59,
+   1748.71
+  ],
+  "verdict": "ok"
+ },
+ "micro_cale.wav|DÉBUT|1745.687": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -16.3,
+  "ecart": 0.07,
+  "elan": [
+   1745.47,
+   1745.65
+  ],
+  "pause": 0.143,
+  "garde": "Nous n'accompagnons que cinq avocats.",
+  "retire_seul": "Non.",
+  "contexte": "que cinq... Non, nous n'accompagnons que cinq avocats.",
+  "verdict": "ok"
+ }
+}

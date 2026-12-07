@@ -1,0 +1,46 @@
+[
+ {
+  "rush": "0023",
+  "cote": "DÉBUT",
+  "t": 105.62,
+  "note": "2e prise « mais plutôt de la gratitude… » : vrai silence 105,56-105,66 (-31/-40) avant ; ce qui s'arrête avant = la 1re prise, retirée (profil du rush, 05/11)"
+ },
+ {
+  "rush": "0023",
+  "cote": "FIN",
+  "t": 114.613,
+  "note": "« …tous ces bienfaits, » : vrai silence 114,52-114,60 ; la reprise abandonnée « Qui tous les jours… » commence après (profil du rush, 05/11)"
+ },
+ {
+  "rush": "0023",
+  "cote": "FIN",
+  "t": 124.187,
+  "note": "« …plus heureux » : -35 dB à la coupe (124,08-124,18), le « que » de la 1re prise commence à 124,20 (profil du rush, 05/11)"
+ },
+ {
+  "rush": "0024",
+  "cote": "DÉBUT",
+  "t": 5.83,
+  "note": "0024 « que celui qui a tout… » : coupe dans le silence après « …ne s'en rend pas compte » (1re prise) ; « que » entendu par texte_attendu (profil du rush, 05/11)"
+ },
+ {
+  "rush": "0023",
+  "cote": "FIN",
+  "t": 108.553,
+  "note": "« …pour ces bienfaits-là. » : ce qui reprend 0,04 s après = la 1re prise abandonnée « C'est-à-dire que qui… » (108,63), retirée (05/11)"
+ },
+ {
+  "rush": "0023",
+  "cote": "DÉBUT",
+  "t": 111.48,
+  "note": "2e prise « C'est-à-dire que quelqu'un qui n'a rien… » : ce qui s'arrête 0,17 s avant = la fin de la 1re prise (« …conscience de tout »), retirée (05/11)"
+ },
+ {
+  "rush": "0023",
+  "cote": "FIN",
+  "t": 124.1,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "« heureux » fini à 124,00 (voyelle voisée 123,72-123,98), silence -40/-45 dB 124,02-124,12, coupe à 124,10 avant le souffle du mot suivant retiré (124,14) ; texte : « Mais il sera plus heureux | que celui qui a tout » (autre prise)"
+ }
+]

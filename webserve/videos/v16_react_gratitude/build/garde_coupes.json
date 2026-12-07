@@ -1,0 +1,110 @@
+{
+ "DJI_20261102153458_0023_D.MP4|FIN|108.553": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.5,
+  "ecart": 0.08,
+  "elan": [
+   108.6,
+   109.87
+  ],
+  "pause": 0.343,
+  "garde": "que tu expliques. Explique bien, c'est bien fait là.",
+  "retire_seul": "C'est l'équipe qui t'a réuni.",
+  "contexte": "explique ce que tu expliques | 2e : expliquer bien fait là c'est à dire qu'il n'a rien attention",
+  "verdict": "ok"
+ },
+ "DJI_20261102153458_0023_D.MP4|DÉBUT|105.620": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.7,
+  "ecart": 0.23,
+  "elan": [
+   103.86,
+   105.42
+  ],
+  "pause": 0.28,
+  "garde": "mais plutôt de la gratitude que tu...",
+  "retire_seul": "mais plutôt de la gratitude",
+  "contexte": "mais plutôt de la gratitude.",
+  "verdict": "ok"
+ },
+ "DJI_20261102153458_0023_D.MP4|FIN|114.613": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.7,
+  "ecart": 0.13,
+  "elan": [
+   114.71,
+   116.27
+  ],
+  "pause": 0.333,
+  "garde": "et qui a confiance en ses bienfaits.",
+  "retire_seul": "tous les jours et les jours de la vie de la vie.",
+  "contexte": "qui a conscience et qui sait bien faire. Tous les jours, il y a de la gratitude dans ce que je fais. | 2e : et qui a conscience et qui tous les jours et tous les jours de la gratitude en fait...",
+  "verdict": "ok"
+ },
+ "DJI_20261102153458_0023_D.MP4|FIN|124.167": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.7,
+  "ecart": 0.02,
+  "elan": [
+   124.16,
+   125.38
+  ],
+  "pause": 0.167,
+  "garde": "Merci, merci, merci, merci.",
+  "retire_seul": "J'ai envie de faire ça.",
+  "contexte": "Merci, merci, merci, merci.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102153458_0023_D.MP4|FIN|124.133": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.8,
+  "ecart": 0.06,
+  "elan": [
+   124.16,
+   125.38
+  ],
+  "pause": 0.173,
+  "garde": "Merci, merci, merci, merci.",
+  "retire_seul": "J'ai envie de faire ça.",
+  "contexte": "Sous-titres par Jérémy Diaz",
+  "verdict": "indécis"
+ },
+ "DJI_20261102153458_0023_D.MP4|FIN|124.100": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.8,
+  "ecart": 0.09,
+  "elan": [
+   124.16,
+   125.38
+  ],
+  "pause": 0.17,
+  "garde": "Merci, merci, merci.",
+  "retire_seul": "J'ai envie de faire ça.",
+  "contexte": "Non mais si, mais il sera, mais il sera. 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0",
+  "verdict": "indécis"
+ },
+ "DJI_20261102153458_0023_D.MP4|FIN|68.983": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -30.2,
+  "ecart": 0.12,
+  "elan": [
+   69.07,
+   69.18
+  ],
+  "verdict": "ok"
+ }
+}

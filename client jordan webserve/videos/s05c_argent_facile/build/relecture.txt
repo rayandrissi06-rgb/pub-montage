@@ -1,0 +1,4 @@
+Relecture de la voix (kit/reprises_fines.py, 2026-10-20) — alerte du corps du script 5, fausse :
+ « sur ton site | ton site est disponible… » (invention de Whisper sur un bout) ; extrait isolé (s05a 10,6-13,6) : « Tu peux très bien passer des semaines sur ton site et ne rien vendre. »
+Affichage corrigé : « ça n'est une autre » -> « c'en est une autre ».
+Fin prolongée (outils/fin_respire.py, 2026-10-20) : silence ajouté après la dernière syllabe, aucune coupe dans la parole -> relecture inchangée.

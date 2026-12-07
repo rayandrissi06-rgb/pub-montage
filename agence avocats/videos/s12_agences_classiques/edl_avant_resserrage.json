@@ -1,0 +1,38 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2673.82,
+   "frames": 92,
+   "text": "Avocat, voici ce que les agences classiques ne vous diront jamais."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2679.17,
+   "frames": 391,
+   "text": "Ce que les agences classiques ne vous diront pas : elles vendent les leads, et ce qui se passe après, ce n'est plus leur problème. Vous recevez une liste de noms, vous appelez, certains ne répondent pas, d'autres n'ont aucun budget, d'autres ne savent même pas ce qu'ils veulent."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2696.69,
+   "frames": 765,
+   "text": "Notre approche est à l'opposé : nous prenons en charge tout le parcours, de la génération à la qualification, en passant par la vérification du besoin et du budget, et nous nous engageons sur un nombre défini de dossiers qualifiés, pas de simples contacts. Si ce n'est pas atteint, notre garantie s'applique. Maître Daniel a connu l'autre modèle, avant de venir nous voir. Cliquez ci-dessous pour voir si vous êtes éligible. 5 avocats par trimestre."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    1248
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  }
+ ]
+}

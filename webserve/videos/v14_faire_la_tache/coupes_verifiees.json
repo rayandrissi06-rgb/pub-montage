@@ -1,0 +1,26 @@
+[
+ {
+  "rush": "0020",
+  "cote": "FIN",
+  "t": 37.47,
+  "note": "écoute auto : « Parce que t'as pas fait le truc, t'as pas fait le truc. » / avec le bout voisin « parce que t'as pas fait le truc sur le truc. »"
+ },
+ {
+  "rush": "0020",
+  "cote": "DÉBUT",
+  "t": 45.31,
+  "note": "écoute auto : « Fais le truc, va faire le truc. » / avec le bout voisin « le truc le truc les tests et c'est ce que je fais le truc va faire le truc »"
+ },
+ {
+  "rush": "0020",
+  "cote": "DÉBUT",
+  "t": 82.42,
+  "note": "écoute auto : « La seule façon de le faire, c'est de faire... » / avec le bout voisin « La seule façon de le faire, c'est de faire. »"
+ },
+ {
+  "rush": "0020",
+  "cote": "FIN",
+  "t": 85.653,
+  "note": "fin de vidéo dans le silence (-65 dB) ; le son à 85,19-85,34 s est un souffle 24 dB sous la voix (atténué par le débruitage), gardé pour ne pas finir sec — profil 10 ms, 04/11"
+ }
+]

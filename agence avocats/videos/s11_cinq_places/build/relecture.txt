@@ -1,0 +1,9 @@
+dérush : accroche reconstituée (« Avocat indépendant, » 41:40 + « il ne reste plus que 5 places ce trimestre » 42:03, la 1re prise avalant « ce trimestre ») ; « notre équipe… » redit -> 2e départ
+« Cliquez ci-dessus » (Whisper) : formants identiques au « ci-dessous » reconnu du script 8 -> affiché « ci-dessous » ; « compte taxe » = « le contact » (bout isolé)
+doublons 2,96 s : répétition du script (« ce trimestre. Ce trimestre, nous ouvrons »)
+passe coupes : ressaut 29,27 recollé ; 6 bornes rendues ; « …des dossiers » : fin rendue +0,10 s (coupée, Whisper entendait « des aussi… » ; réécoute après : « des dossiers. Et tout est garanti »)
+texte complet : « compte taxe » / « dessus » = homophones déjà tranchés ; doublons 0
+
+2026-11-05 : nouvelle chaîne de voix (agence avocats/voix_chaine.txt), montage inchangé ; reprises_fines relancé : 1 alerte(s) nouvelle(s), écoutées isolément (outils/reentendre.py) : toutes fausses (reprises_verifiees.json).
+
+2026-11-14 : voix v3 (videos/s11_cinq_places/voix_chaine.txt : compresseur doux et continu calé sur la voix isolée de la réf), montage inchangé ; reprises_fines relancé : 1 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json) ; masquage par la musique : aucun.

@@ -1,0 +1,5 @@
+Relecture de la voix (kit/reprises_fines.py, 2026-10-20) — 2 alertes, fausses (même corps que la version A, vérifié à l'écoute isolée) :
+ 18.17 « parce que | que trouver »   un seul « que » (extrait isolé : « vérifier. Parce que trouver un bon produit, c'est facile »)
+ 34.93 « la situation | situation »  un seul « situation » (« On regarde la situation, tes blocages et les »)
+Accroche « Tu ne sais pas quoi vendre… Regarde comment on va organiser ton démarrage » : passage entier, aucune alerte.
+Fin prolongée (outils/fin_respire.py, 2026-10-20) : silence ajouté après la dernière syllabe, aucune coupe dans la parole -> relecture inchangée.

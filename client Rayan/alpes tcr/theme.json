@@ -1,0 +1,31 @@
+{
+ "nom": "Alpes TCR",
+ "couleurs": {
+  "nuit": "#152027",
+  "nuit2": "#24323b",
+  "or": "#2e8bc0",
+  "orf": "#1d6a96",
+  "orpale": "#d6ebf7",
+  "toile": "#f3f4f2",
+  "alerte": "#d8372b"
+ },
+ "transition": "pente",
+ "zone": "grenoble · chambéry · annecy · lyon",
+ "logos": {
+  "coin_clair": "logo_coin_light.png",
+  "coin_sombre": "logo_full_dark.png",
+  "grand_clair": "logo_full_light.png",
+  "grand_sombre": "logo_full_dark.png",
+  "marque_clair": "logo_mark_light.png",
+  "marque_sombre": "logo_mark_dark.png"
+ },
+ "coin": {
+  "w": 300,
+  "left": 72,
+  "top": 306
+ },
+ "grand_w": 760,
+ "fin_w": 640,
+ "fin_zdy": 200,
+ "css": "style.css"
+}

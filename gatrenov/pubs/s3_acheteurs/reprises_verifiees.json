@@ -1,0 +1,9 @@
+{
+ "_methode": "écoute isolée (Whisper large-v3 sur l'extrait seul, plusieurs découpes) de l'enregistrement brut et de la voix montée, 2026-11-02",
+ "« un bien à rénover » entendu « un bien rénové » (m79 et m93)": "PRONONCIATION : le « à » est avalé dans les 3 prises (m77, m79, m93 : même profil, « bien »->« ré » 0,10-0,12 s) ; aucune prise meilleure ; dit à l'utilisateur",
+ "relecture m85 « De Hitler »": "FAUX : en contexte 12,6-17,9 = « un interlocuteur, un devis clair, la garantie décennale… »",
+ "reprises_fines m83 REPRISE « a | a z le p »": "FAUX : « de A à Z » ; 9,1-12,7 propre",
+ "reprises_fines m80 m81 m94 (mots en plus)": "FAUX : inventions sur les bouts courts ; 6,0-8,9 et 21,2-23,6 propres",
+ "texte_attendu MANQUANT ghattrenov / acheteurs recents": "FAUX : prononciation du nom, singulier / pluriel",
+ "choix des prises": "dernières bonnes prises : accroche m75 + m76 ; « Un bien à rénover ? Cliquez… » m79-m81 ; corps m83-m87 ; pour qui m93 ; fin m94-m95"
+}

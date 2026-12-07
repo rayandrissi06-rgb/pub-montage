@@ -1,0 +1,6 @@
+[
+ {"t": 42.6, "verdict": "corrigé", "note": "« en vidéo » -> « en visio » : 3 écoutes isolées sur 3 (voix montée 41,3-44,6 et 42,2-43,2 ; rush 47,6-49,6) ; texte affiché corrigé"},
+ {"t": 22.94, "verdict": "faux", "note": "relecture « A la peur » : la voix entière est entendue « Elle a peur de se tromper » (2 contre 1)"},
+ {"t": 39.38, "verdict": "faux", "note": "relecture « Vous savez » : « Et vous savez enfin quoi faire » entendu dans la voix entière"},
+ {"t": 32.04, "verdict": "faux", "note": "nom de l'avocate écrit « Shaib Idoussi » par Whisper : Maître Chaib Hidouci (barreau de Paris)"}
+]

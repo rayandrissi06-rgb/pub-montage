@@ -1,0 +1,319 @@
+{
+ "DJI_20261102163157_0066_D.MP4|DÉBUT|73.600": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 4.2,
+  "ecart": 0.25,
+  "elan": [
+   72.45,
+   73.38
+  ],
+  "pause": 0.39,
+  "garde": "Ça dégage parfait.",
+  "retire_seul": "La ligue à cimage.",
+  "contexte": "La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch... La légace est ma ch",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163157_0066_D.MP4|FIN|80.267": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.9,
+  "ecart": 0.04,
+  "elan": [
+   80.28,
+   81.67
+  ],
+  "pause": 0.347,
+  "garde": "C'est pas que la ville...",
+  "retire_seul": "C'est pas qu'elle est live.",
+  "contexte": "c'est pas que la ILA il va en avoir 6-9 ans",
+  "verdict": "ok"
+ },
+ "DJI_20261102163157_0066_D.MP4|DÉBUT|81.640": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.0,
+  "ecart": 0.05,
+  "elan": [
+   80.24,
+   81.62
+  ],
+  "pause": 0.11,
+  "garde": "C'est le 19 novembre.",
+  "retire_seul": "C'est pas qu'elle est là, il doit y avoir...",
+  "contexte": "Il sait pas quel âge il a, il est 19 ans.",
+  "verdict": "coupé",
+  "cheval": "19"
+ },
+ "DJI_20261102163157_0066_D.MP4|FIN|93.197": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.8,
+  "ecart": 0.15,
+  "elan": [
+   93.32,
+   93.7
+  ],
+  "pause": 0.417,
+  "garde": "Moral, moral, justement.",
+  "retire_seul": "Bac, bac.",
+  "contexte": "Moral, justement. Par.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163157_0066_D.MP4|FIN|130.760": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -31.9,
+  "ecart": 0.04,
+  "elan": [
+   130.77,
+   130.89
+  ],
+  "verdict": "ok"
+ },
+ "DJI_20261102163157_0066_D.MP4|FIN|152.507": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.6,
+  "ecart": 0.22,
+  "elan": [
+   152.7,
+   153.71
+  ],
+  "pause": 0.287,
+  "garde": "plus d'argent, c'est l'entourage.",
+  "retire_seul": "Non, il n'en est moins.",
+  "contexte": "plus d'argent, c'est l'entourage. Énormément.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163157_0066_D.MP4|DÉBUT|73.567": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 4.3,
+  "ecart": 0.22,
+  "elan": [
+   72.45,
+   73.38
+  ],
+  "pause": 0.393,
+  "garde": "C'est à l'égard de l'énergie. Parfait.",
+  "retire_seul": "La ligue à cimage.",
+  "contexte": "La légace est parfait.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163157_0066_D.MP4|DÉBUT|73.633": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 4.2,
+  "ecart": 0.28,
+  "elan": [
+   72.45,
+   73.38
+  ],
+  "pause": 0.387,
+  "garde": "Ça a l'égard de l'imagination. Parfait.",
+  "retire_seul": "La ligue à cimage.",
+  "contexte": "La légasse est parfait.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163157_0066_D.MP4|DÉBUT|73.533": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 4.4,
+  "ecart": 0.18,
+  "elan": [
+   72.46,
+   73.38
+  ],
+  "pause": 0.387,
+  "garde": "Ça a l'égard de l'imagine. Parfait.",
+  "retire_seul": "La légalité, M. le Maître.",
+  "contexte": "La légasse est ma sphère.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163157_0066_D.MP4|DÉBUT|81.607": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.1,
+  "ecart": 0.02,
+  "elan": [
+   80.24,
+   81.62
+  ],
+  "pause": 0.113,
+  "garde": "C'est le 6 novembre.",
+  "retire_seul": "C'est pas qu'elle est là, il doit y avoir...",
+  "contexte": "Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il a... Il",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163157_0066_D.MP4|DÉBUT|81.673": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.1,
+  "ecart": 0.08,
+  "elan": [
+   80.24,
+   81.62
+  ],
+  "pause": 0.107,
+  "garde": "Le 19 novembre, il s'est écrit.",
+  "retire_seul": "C'est pas qu'elle est là, il doit y avoir...",
+  "contexte": "Il a... Il a... C'est pas qu'elle est là, il est là... Il a... Il a... Il a... C'est pas qu'elle est là, il est là...",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163157_0066_D.MP4|FIN|93.163": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.8,
+  "ecart": 0.19,
+  "elan": [
+   93.32,
+   93.7
+  ],
+  "pause": 0.423,
+  "garde": "Moral, moral, justement.",
+  "retire_seul": "Bac, bac.",
+  "contexte": "Morale, justement. Par.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163157_0066_D.MP4|FIN|93.230": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.8,
+  "ecart": 0.12,
+  "elan": [
+   93.32,
+   93.7
+  ],
+  "pause": 0.42,
+  "garde": "Moral, moral, justement.",
+  "retire_seul": "Bac, bac.",
+  "contexte": "moral justement par",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163157_0066_D.MP4|FIN|93.130": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.8,
+  "ecart": 0.22,
+  "elan": [
+   93.32,
+   93.7
+  ],
+  "pause": 0.42,
+  "garde": "moral moral justement justement",
+  "retire_seul": "Bac, bac.",
+  "contexte": "Moral, justement. Par.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163157_0066_D.MP4|FIN|93.263": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.9,
+  "ecart": 0.09,
+  "elan": [
+   93.32,
+   93.7
+  ],
+  "pause": 0.423,
+  "garde": "morale, justement.",
+  "retire_seul": "Bac, bac.",
+  "contexte": "Moral, justement. Par.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163157_0066_D.MP4|FIN|93.097": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.8,
+  "ecart": 0.25,
+  "elan": [
+   93.32,
+   93.7
+  ],
+  "pause": 0.417,
+  "garde": "sont morales, justement.",
+  "retire_seul": "Bac, bac.",
+  "contexte": "Moral, justement.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163157_0066_D.MP4|FIN|93.297": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.0,
+  "ecart": 0.05,
+  "elan": [
+   93.32,
+   93.7
+  ],
+  "pause": 0.417,
+  "garde": "morale, morale, justement.",
+  "retire_seul": "Bac, bac.",
+  "contexte": "morale justement justement par part",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163157_0066_D.MP4|FIN|152.473": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.6,
+  "ecart": 0.26,
+  "elan": [
+   152.7,
+   153.71
+  ],
+  "pause": 0.293,
+  "garde": "plus d'argent, c'est l'entourage.",
+  "retire_seul": "Non, il n'en est moins.",
+  "contexte": "plus d'argent, c'est l'entourage. Énormément.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163157_0066_D.MP4|FIN|152.540": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.6,
+  "ecart": 0.19,
+  "elan": [
+   152.7,
+   153.72
+  ],
+  "pause": 0.29,
+  "garde": "plus d'argent, c'est l'entourage.",
+  "retire_seul": "Non, énormément.",
+  "contexte": "plus d'argent, c'est l'entourage. Énormément.",
+  "verdict": "ok"
+ },
+ "DJI_20261102163157_0066_D.MP4|DÉBUT|80.000": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.5,
+  "ecart": 0.04,
+  "elan": [
+   79.41,
+   79.99
+  ],
+  "pause": 0.35,
+  "garde": "C'est pas qu'elle est là, il doit y avoir...",
+  "retire_seul": "Il a...",
+  "contexte": "C'est pas que les gilets, il doit y avoir.",
+  "verdict": "coupé"
+ }
+}

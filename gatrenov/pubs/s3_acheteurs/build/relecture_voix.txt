@@ -1,0 +1,31 @@
+  0.25-  1.52 [m75] Vous venez d'acheter en Île-de-France ?
+               entendu : Vous venez d'acheter en Ile-de-France ?
+  1.77-  4.64 [m76] Chaque mois de travaux en trop, c'est un loyer et votre crédit en même temps.
+               entendu : Chaque mois de travaux en trop, c'est un loyer et votre crédit en même temps.
+  5.04-  5.80 [m79] Un bien à rénover ?
+               entendu : Un bien rénové ?
+  6.06-  7.22 [m80] Cliquez sur « En savoir plus » :
+               entendu : Cliquez sur En savoir plus.
+  7.44-  8.80 [m81] estimation gratuite sous 48 heures.
+               entendu : Estimation gratuite sous 48 heures.
+  9.22- 12.53 [m83] GhattRenov gère votre rénovation de A à Z depuis plus de 20 ans :
+               entendu : GatRénov gère votre rénovation de A à Z depuis plus de 20 ans.
+ 12.75- 13.58 [m84] un interlocuteur,
+               entendu : Un interlocuteur.
+ 13.70- 14.38 [m85] un devis clair,
+               entendu : De Hitler.
+               >>> texte différent (0.43)
+               >>> début ? « un » / entendu « de »
+               >>> fin ? « clair » / entendu « hitler »
+ 14.52- 17.14 [m86] la garantie décennale et une équipe joignable 7 jours sur 7
+               entendu : La garantie décennale et une équipe jouable 7 jours sur 7.
+ 17.24- 17.82 [m87] après livraison.
+               entendu : Après livraison.
+ 18.18- 21.05 [m93] Acheteurs récents ou sous compromis en Île-de-France avec un bien à rénover ?
+               entendu : Acheteur récent ou sous compromis en Ile-de-France avec un bien rénové ?
+ 21.29- 23.47 [m94] Cliquez sur « En savoir plus », décrivez votre bien :
+               entendu : Cliquez sur En savoir plus, décrivez votre bien.
+ 23.69- 26.05 [m95] estimation gratuite sous 48 heures, avant même d'avoir les clés.
+               entendu : Estimation gratuite sous 48 heures avant même d'avoir les clés.
+
+1 morceau(x) signalé(s) — chacun vérifié à part (outils/ecouter.py) avant le rendu.

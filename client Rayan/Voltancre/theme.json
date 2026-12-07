@@ -1,0 +1,31 @@
+{
+ "nom": "Voltancre",
+ "couleurs": {
+  "nuit": "#14171b",
+  "nuit2": "#252a30",
+  "or": "#f5901e",
+  "orf": "#c8700f",
+  "orpale": "#fde6c8",
+  "toile": "#f1f2f3",
+  "alerte": "#d8372b"
+ },
+ "transition": "chevron",
+ "zone": "haute-savoie · genevois",
+ "logos": {
+  "coin_clair": "logo_coin_light.png",
+  "coin_sombre": "logo_nom_dark.png",
+  "grand_clair": "logo_full_light.png",
+  "grand_sombre": "logo_full_dark.png",
+  "marque_clair": "logo_mark_light.png",
+  "marque_sombre": "logo_mark_dark.png"
+ },
+ "coin": {
+  "w": 300,
+  "left": 72,
+  "top": 306
+ },
+ "grand_w": 520,
+ "fin_w": 340,
+ "fin_zdy": 425,
+ "css": "style.css"
+}

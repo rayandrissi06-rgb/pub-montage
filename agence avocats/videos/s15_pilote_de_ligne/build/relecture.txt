@@ -1,0 +1,10 @@
+2.06-2.30 REPRISE/DOUBLON « merci » : faux — Whisper invente « merci » dans le souffle ; bout 1.6-2.9 isolé = « dans la prospection. » seul
+5.42-6.75 DOUBLON « plus » : faux — « pas non plus » | « plus les valises » se chevauchent ; 5.6-7.0 isolé = un seul « plus »
+dérush : « Votre cabinet fonctionne. Parle(pareil) » (1re prise) retiré, 2e prise gardée ; « la plus haute », « pas la prospection », « nous les contactons » entendus entiers
+mots : « les budgets » et « les dossiers » sont bien dits (écoute isolée) ; sous-titre « Garantis » -> « Garanti » (homophone, CORRECTIONS)
+reprises : « merci » ×1 et « plus » ×1 faux (écoute isolée) ; aucune coupe hors silence, aucun mot étiré
+passe coupes : ressaut 13,47 recollé (0,16 s de pause rendue) ; « !! » début 4,73 tranché au profil (coupe à -74 dB, rien de perdu) ; passe 2 propre, 0 doublement, texte 127/127 (garanti/garantis = homophone)
+
+2026-11-05 : nouvelle chaîne de voix (agence avocats/voix_chaine.txt), montage inchangé ; reprises_fines relancé : 1 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json).
+
+2026-11-14 : voix v3 (videos/s15_pilote_de_ligne/voix_chaine.txt : compresseur doux et continu calé sur la voix isolée de la réf), montage inchangé ; reprises_fines relancé : 2 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json) ; masquage par la musique : aucun.

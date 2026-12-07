@@ -1,0 +1,497 @@
+{
+"1030": {
+"title": "Small sci fi glitch",
+"dur": 1.72,
+"onset": 0.26,
+"peak": 0.82,
+"end": 1.61,
+"centroid": 7880,
+"peak_db": 0.7
+},
+"1111": {
+"title": "Mouse hard clicking",
+"dur": 1.23,
+"onset": 0.02,
+"peak": 0.02,
+"end": 0.41,
+"centroid": 9666,
+"peak_db": 3.3
+},
+"1116": {
+"title": "Single classic click",
+"dur": 0.23,
+"onset": 0.11,
+"peak": 0.11,
+"end": 0.16,
+"centroid": 11209,
+"peak_db": -1.6
+},
+"1143": {
+"title": "Cinematic whoosh deep impact",
+"dur": 4.06,
+"onset": 0.22,
+"peak": 0.55,
+"end": 1.72,
+"centroid": 276,
+"peak_db": 2.1
+},
+"1144": {
+"title": "Short space stutter intro riser",
+"dur": 6.54,
+"onset": 0.53,
+"peak": 6.24,
+"end": 6.54,
+"centroid": 683,
+"peak_db": 0.5
+},
+"1430": {
+"title": "Camera shutter hard click",
+"dur": 0.63,
+"onset": 0.11,
+"peak": 0.14,
+"end": 0.54,
+"centroid": 6903,
+"peak_db": -0.3
+},
+"1432": {
+"title": "Camera digital shutter",
+"dur": 1.51,
+"onset": 0.0,
+"peak": 0.3,
+"end": 0.34,
+"centroid": 6588,
+"peak_db": 2.2
+},
+"1433": {
+"title": "Camera lens shutter",
+"dur": 1.42,
+"onset": 0.0,
+"peak": 0.02,
+"end": 0.27,
+"centroid": 7016,
+"peak_db": 2.2
+},
+"1464": {
+"title": "Quick swoosh accent",
+"dur": 1.1,
+"onset": 0.01,
+"peak": 0.11,
+"end": 0.29,
+"centroid": 1202,
+"peak_db": -1.2
+},
+"1472": {
+"title": "Quick hit swoosh",
+"dur": 1.03,
+"onset": 0.17,
+"peak": 0.24,
+"end": 0.76,
+"centroid": 2693,
+"peak_db": 2.7
+},
+"1487": {
+"title": "Dagger woosh",
+"dur": 0.28,
+"onset": 0.04,
+"peak": 0.13,
+"end": 0.27,
+"centroid": 6691,
+"peak_db": -1.7
+},
+"1490": {
+"title": "Fast whoosh transition",
+"dur": 1.76,
+"onset": 0.24,
+"peak": 0.72,
+"end": 0.76,
+"centroid": 5138,
+"peak_db": -2.9
+},
+"1492": {
+"title": "Cinematic whoosh fast transition",
+"dur": 1.33,
+"onset": 0.22,
+"peak": 1.07,
+"end": 1.29,
+"centroid": 4813,
+"peak_db": 0.4
+},
+"174": {
+"title": "Fast sweep transition",
+"dur": 1.0,
+"onset": 0.25,
+"peak": 0.51,
+"end": 0.79,
+"centroid": 7226,
+"peak_db": -3.2
+},
+"1936": {
+"title": "Magical coin win",
+"dur": 2.61,
+"onset": 0.0,
+"peak": 0.16,
+"end": 2.0,
+"centroid": 4198,
+"peak_db": -1.4
+},
+"1989": {
+"title": "Money bag drop",
+"dur": 1.22,
+"onset": 0.1,
+"peak": 0.11,
+"end": 0.43,
+"centroid": 10333,
+"peak_db": 2.1
+},
+"1993": {
+"title": "Clinking coins",
+"dur": 1.02,
+"onset": 0.03,
+"peak": 0.08,
+"end": 0.74,
+"centroid": 12208,
+"peak_db": 1.1
+},
+"1999": {
+"title": "Gold coin prize",
+"dur": 1.96,
+"onset": 0.0,
+"peak": 0.17,
+"end": 1.42,
+"centroid": 9894,
+"peak_db": 1.0
+},
+"2003": {
+"title": "Coins sound",
+"dur": 1.1,
+"onset": 0.02,
+"peak": 0.2,
+"end": 0.38,
+"centroid": 12092,
+"peak_db": -1.1
+},
+"2017": {
+"title": "Winning swoosh",
+"dur": 1.51,
+"onset": 0.0,
+"peak": 0.06,
+"end": 0.75,
+"centroid": 4399,
+"peak_db": 1.1
+},
+"2150": {
+"title": "Impact of a blow",
+"dur": 0.59,
+"onset": 0.11,
+"peak": 0.18,
+"end": 0.49,
+"centroid": 6208,
+"peak_db": 0.6
+},
+"2182": {
+"title": "Wood hard hit",
+"dur": 0.42,
+"onset": 0.05,
+"peak": 0.05,
+"end": 0.3,
+"centroid": 2061,
+"peak_db": 1.0
+},
+"2299": {
+"title": "Short bass hit",
+"dur": 1.1,
+"onset": 0.06,
+"peak": 0.08,
+"end": 0.9,
+"centroid": 131,
+"peak_db": 2.7
+},
+"2301": {
+"title": "Quick bass switch",
+"dur": 2.0,
+"onset": 0.13,
+"peak": 0.34,
+"end": 1.34,
+"centroid": 1194,
+"peak_db": -9.2
+},
+"2303": {
+"title": "Futuristic bass hit",
+"dur": 2.75,
+"onset": 0.02,
+"peak": 0.24,
+"end": 1.15,
+"centroid": 1295,
+"peak_db": -1.4
+},
+"2354": {
+"title": "Message pop alert",
+"dur": 1.06,
+"onset": 0.05,
+"peak": 0.05,
+"end": 0.08,
+"centroid": 980,
+"peak_db": -2.8
+},
+"2356": {
+"title": "Dry pop up notification alert",
+"dur": 0.3,
+"onset": 0.03,
+"peak": 0.13,
+"end": 0.29,
+"centroid": 3273,
+"peak_db": -2.1
+},
+"2357": {
+"title": "Bubble pop up alert notification",
+"dur": 0.38,
+"onset": 0.01,
+"peak": 0.04,
+"end": 0.32,
+"centroid": 7926,
+"peak_db": -2.2
+},
+"2358": {
+"title": "Long pop",
+"dur": 0.48,
+"onset": 0.03,
+"peak": 0.03,
+"end": 0.44,
+"centroid": 4486,
+"peak_db": 0.9
+},
+"2364": {
+"title": "Hard pop click",
+"dur": 1.17,
+"onset": 0.0,
+"peak": 0.04,
+"end": 0.09,
+"centroid": 3696,
+"peak_db": 2.9
+},
+"2604": {
+"title": "Deep air woosh",
+"dur": 2.98,
+"onset": 0.04,
+"peak": 0.45,
+"end": 2.43,
+"centroid": 493,
+"peak_db": 2.7
+},
+"2605": {
+"title": "Quick air woosh",
+"dur": 1.51,
+"onset": 0.01,
+"peak": 0.24,
+"end": 1.13,
+"centroid": 914,
+"peak_db": 2.7
+},
+"2618": {
+"title": "User interface zoom in",
+"dur": 0.66,
+"onset": 0.1,
+"peak": 0.42,
+"end": 0.59,
+"centroid": 10921,
+"peak_db": -11.9
+},
+"2622": {
+"title": "In and out zoom sound",
+"dur": 1.25,
+"onset": 0.04,
+"peak": 0.18,
+"end": 0.87,
+"centroid": 7755,
+"peak_db": -0.6
+},
+"2625": {
+"title": "Fast air zoom",
+"dur": 1.28,
+"onset": 0.08,
+"peak": 0.47,
+"end": 0.77,
+"centroid": 3231,
+"peak_db": -1.7
+},
+"2627": {
+"title": "Fast swipe zoom",
+"dur": 1.06,
+"onset": 0.08,
+"peak": 0.26,
+"end": 0.61,
+"centroid": 2883,
+"peak_db": -0.1
+},
+"2633": {
+"title": "Sweeping sparkle presentation intro",
+"dur": 3.0,
+"onset": 0.21,
+"peak": 0.91,
+"end": 2.35,
+"centroid": 3235,
+"peak_db": 1.0
+},
+"2637": {
+"title": "Fast air transition sweep",
+"dur": 0.95,
+"onset": 0.28,
+"peak": 0.48,
+"end": 0.73,
+"centroid": 8128,
+"peak_db": -2.5
+},
+"2638": {
+"title": "Magic transition sweep presentation",
+"dur": 3.94,
+"onset": 0.49,
+"peak": 1.3,
+"end": 2.89,
+"centroid": 6564,
+"peak_db": -1.6
+},
+"2669": {
+"title": "Short sci-fi swell",
+"dur": 2.91,
+"onset": 0.13,
+"peak": 0.31,
+"end": 2.55,
+"centroid": 12017,
+"peak_db": -2.4
+},
+"2865": {
+"title": "Success software tone",
+"dur": 1.62,
+"onset": 0.0,
+"peak": 0.26,
+"end": 1.27,
+"centroid": 2540,
+"peak_db": 2.4
+},
+"2870": {
+"title": "Correct answer tone",
+"dur": 1.96,
+"onset": 0.0,
+"peak": 0.02,
+"end": 0.71,
+"centroid": 4132,
+"peak_db": 0.7
+},
+"2902": {
+"title": "Movie impact intro presentation",
+"dur": 5.99,
+"onset": 0.05,
+"peak": 1.17,
+"end": 4.92,
+"centroid": 2428,
+"peak_db": 1.9
+},
+"2908": {
+"title": "Movie trailer epic impact",
+"dur": 4.87,
+"onset": 0.03,
+"peak": 0.98,
+"end": 2.94,
+"centroid": 2597,
+"peak_db": 2.0
+},
+"2950": {
+"title": "Intro text glitch",
+"dur": 4.59,
+"onset": 0.11,
+"peak": 1.32,
+"end": 3.56,
+"centroid": 4235,
+"peak_db": 0.7
+},
+"2951": {
+"title": "Digital glitch break",
+"dur": 1.07,
+"onset": 0.0,
+"peak": 0.01,
+"end": 0.57,
+"centroid": 2616,
+"peak_db": 1.9
+},
+"2997": {
+"title": "Clear mouse clicks",
+"dur": 1.05,
+"onset": 0.0,
+"peak": 0.0,
+"end": 0.23,
+"centroid": 8318,
+"peak_db": -0.9
+},
+"3005": {
+"title": "Explainer video pops whoosh light pop",
+"dur": 0.18,
+"onset": 0.01,
+"peak": 0.02,
+"end": 0.16,
+"centroid": 4838,
+"peak_db": 1.0
+},
+"3060": {
+"title": "Sparkle hybrid transition",
+"dur": 1.25,
+"onset": 0.08,
+"peak": 0.24,
+"end": 1.12,
+"centroid": 8082,
+"peak_db": -7.5
+},
+"3115": {
+"title": "Fast transitions swoosh",
+"dur": 0.57,
+"onset": 0.07,
+"peak": 0.11,
+"end": 0.27,
+"centroid": 7789,
+"peak_db": -2.6
+},
+"563": {
+"title": "Drum deep impact",
+"dur": 5.5,
+"onset": 0.15,
+"peak": 0.16,
+"end": 1.98,
+"centroid": 1321,
+"peak_db": 1.9
+},
+"772": {
+"title": "Quick zoom impact",
+"dur": 1.22,
+"onset": 0.08,
+"peak": 0.51,
+"end": 0.67,
+"centroid": 4057,
+"peak_db": 2.0
+},
+"790": {
+"title": "Cinematic trailer riser",
+"dur": 2.58,
+"onset": 0.94,
+"peak": 2.53,
+"end": 2.57,
+"centroid": 1543,
+"peak_db": -5.4
+},
+"951": {
+"title": "Positive notification",
+"dur": 2.8,
+"onset": 0.05,
+"peak": 0.18,
+"end": 1.75,
+"centroid": 2897,
+"peak_db": -0.6
+},
+"957": {
+"title": "Correct positive notification",
+"dur": 1.88,
+"onset": 0.04,
+"peak": 0.21,
+"end": 0.87,
+"centroid": 3403,
+"peak_db": -0.7
+}
+}

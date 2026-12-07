@@ -1,0 +1,17 @@
+[
+ {
+  "t": 2.06,
+  "verdict": "faux",
+  "note": "2.06-2.30 REPRISE/DOUBLON « merci » : faux — Whisper invente « merci » dans le souffle ; bout 1.6-2.9 isolé = « dans la prospection. » seul"
+ },
+ {
+  "t": 5.42,
+  "verdict": "faux",
+  "note": "5.42-6.75 DOUBLON « plus » : faux — « pas non plus » | « plus les valises » se chevauchent ; 5.6-7.0 isolé = un seul « plus »"
+ },
+ {
+  "t": 3.04,
+  "verdict": "faux",
+  "note": "2026-11-14, voix v3 : 3.04-4.57 DOUBLON « pas » : faux — « de ligne ne vend pas » | « pas lui même » se chevauchent (bouts de reprises_fines) ; rush micro_cale 2953.17-2955.18 (morceau S2 d'un seul tenant) : bout isolé = « Un pilote de ligne ne vend pas lui-même les billets. » ; 2e fenêtre depuis 2954.10 = « ne vend pas lui-même les billets. », « pas » au même instant (2954.24-2954.40) ; profil : une syllabe de 0,16 s puis occlusion (-58 dB à 2954.36) avant « lui »"
+ }
+]

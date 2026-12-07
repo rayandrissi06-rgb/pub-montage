@@ -1,0 +1,352 @@
+{
+ "DJI_20261102163832_0067_D-015.MP4|FIN|135.573": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -22.4,
+  "ecart": 0.19,
+  "elan": [
+   135.73,
+   135.83
+  ],
+  "verdict": "ok"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|DÉBUT|156.770": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -2.1,
+  "ecart": 0.06,
+  "elan": [
+   156.25,
+   156.74
+  ],
+  "pause": 0.12,
+  "garde": "et qui sont plus loin que toi.",
+  "retire_seul": "Et qui, et qui ?",
+  "contexte": "Et qui sont plus loin que toi.",
+  "verdict": "ok"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|FIN|164.547": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 5.3,
+  "ecart": 0.07,
+  "elan": [
+   164.59,
+   164.98
+  ],
+  "pause": 0.347,
+  "garde": "forcément, du JDAB.",
+  "retire_seul": "et...",
+  "contexte": "forcément, du JTAB.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|FIN|180.323": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.1,
+  "ecart": 0.16,
+  "elan": [
+   180.45,
+   180.79
+  ],
+  "pause": 0.173,
+  "garde": "comme ça, du jour au jour sur le téléphone.",
+  "retire_seul": "Ça... ça...",
+  "contexte": "ça comme ça des jours sur les fonds des fonds",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|DÉBUT|181.567": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.7,
+  "ecart": 0.19,
+  "elan": [
+   180.86,
+   181.41
+  ],
+  "pause": 0.293,
+  "garde": "Ça te donne exactement le même pouvoir.",
+  "retire_seul": "C'est...",
+  "contexte": "ça te donne exactement le même pouvoir.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|FIN|192.657": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -1.5,
+  "ecart": 0.17,
+  "elan": [
+   192.8,
+   194.05
+  ],
+  "pause": 0.277,
+  "garde": "Là c'est un peu plus puissant.",
+  "retire_seul": "Plus puissant, pardon.",
+  "contexte": "Là c'est un peu plus puissant.",
+  "verdict": "ok"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|DÉBUT|204.660": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -9.5,
+  "ecart": 0.08,
+  "elan": [
+   204.51,
+   204.61
+  ],
+  "pause": 0.19,
+  "garde": "30 minutes, ok ?",
+  "retire_seul": "Merci.",
+  "contexte": "30 tickets sur une semaine.",
+  "verdict": "indécis"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|DÉBUT|211.760": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -6.8,
+  "ecart": 0.0,
+  "elan": [
+   211.61,
+   211.79
+  ],
+  "pause": 0.0,
+  "garde": "Je peux aller voir les acteurs ?",
+  "retire_seul": "Et tu...",
+  "contexte": "Et tu peux aller voir les deux acteurs ?",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|DÉBUT|94.447": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -6.3,
+  "ecart": 0.0,
+  "elan": [
+   93.53,
+   94.48
+  ],
+  "pause": 0.003,
+  "garde": "Ce sont tes meilleurs amis. Je vais t'expliquer.",
+  "retire_seul": "...",
+  "contexte": "sont tes meilleurs amis",
+  "verdict": "indécis"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|DÉBUT|94.413": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -6.6,
+  "ecart": 0.0,
+  "elan": [
+   93.53,
+   94.44
+  ],
+  "pause": -0.003,
+  "garde": "Ce sont tes meilleurs amis.",
+  "retire_seul": "...",
+  "contexte": "sont tes meilleurs amis",
+  "verdict": "indécis"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|DÉBUT|94.380": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -6.7,
+  "ecart": 0.0,
+  "elan": [
+   93.53,
+   94.41
+  ],
+  "pause": -0.0,
+  "garde": "Ce sont tes meilleurs amis.",
+  "retire_seul": "euh...",
+  "contexte": "sont tes meilleurs amis",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|FIN|164.513": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 5.3,
+  "ecart": 0.11,
+  "elan": [
+   164.59,
+   164.98
+  ],
+  "pause": 0.303,
+  "garde": "forcément j'étais abonné à eux",
+  "retire_seul": "et...",
+  "contexte": "forcément, j'étais abonné à eux. | 2e : forcément de vous abonner à eux et et et et et et et et et et et et et et et et et et et et et et et et et et",
+  "verdict": "ok"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|FIN|180.290": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.1,
+  "ecart": 0.19,
+  "elan": [
+   180.45,
+   180.79
+  ],
+  "pause": 0.2,
+  "garde": "comme ça tous les jours sur le téléphone.",
+  "retire_seul": "Ça... ça...",
+  "contexte": "Comme ça, tous les jours sur le téléphone, ça s'explique.",
+  "verdict": "ok"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|DÉBUT|181.533": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.7,
+  "ecart": 0.15,
+  "elan": [
+   180.86,
+   181.41
+  ],
+  "pause": 0.287,
+  "garde": "Ça te donne le temps de voir.",
+  "retire_seul": "C'est...",
+  "contexte": "ça te donne exactement le même pouvoir.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|DÉBUT|181.600": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.7,
+  "ecart": 0.22,
+  "elan": [
+   180.86,
+   181.41
+  ],
+  "pause": 0.29,
+  "garde": "Ça te donne le même pouvoir.",
+  "retire_seul": "C'est...",
+  "contexte": "ça te donne exactement le même pouvoir.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|DÉBUT|181.500": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.3,
+  "ecart": 0.12,
+  "elan": [
+   180.86,
+   181.41
+  ],
+  "pause": 0.29,
+  "garde": "ça te donne tant le même pouvoir",
+  "retire_seul": "C'est...",
+  "contexte": "ça te donne exactement le même pouvoir.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|DÉBUT|181.633": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.5,
+  "ecart": 0.2,
+  "elan": [
+   180.86,
+   181.46
+  ],
+  "pause": 0.237,
+  "garde": "Ça te donne le temps, le pouvoir.",
+  "retire_seul": "C'est...",
+  "contexte": "ça te donne exactement le même pouvoir.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|DÉBUT|181.467": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.4,
+  "ecart": 0.09,
+  "elan": [
+   180.86,
+   181.41
+  ],
+  "pause": 0.293,
+  "garde": "ça te donne exactement le même pouvoir",
+  "retire_seul": "C'est...",
+  "contexte": "ça te donne exactement le même pouvoir.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|DÉBUT|204.627": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -9.6,
+  "ecart": 0.05,
+  "elan": [
+   204.51,
+   204.61
+  ],
+  "pause": 0.193,
+  "garde": "30 minutes.",
+  "retire_seul": "Merci.",
+  "contexte": "30 tickets sur une",
+  "verdict": "indécis"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|DÉBUT|204.693": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -9.3,
+  "ecart": 0.11,
+  "elan": [
+   204.51,
+   204.61
+  ],
+  "pause": 0.187,
+  "garde": "30 minutes, ok, tout le monde s'est rendu.",
+  "retire_seul": "Merci.",
+  "contexte": " | 2e : tu me leur donnais 30 minutes.",
+  "verdict": "ok"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|DÉBUT|211.793": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -7.0,
+  "ecart": 0.01,
+  "elan": [
+   211.61,
+   211.81
+  ],
+  "pause": 0.047,
+  "garde": "Tu peux aller voir les acteurs.",
+  "retire_seul": "Et tu...",
+  "contexte": "Et tu peux aller voir les deux acteurs.",
+  "verdict": "coupé",
+  "cheval": "les"
+ },
+ "DJI_20261102163832_0067_D-015.MP4|DÉBUT|211.827": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -6.8,
+  "ecart": 0.05,
+  "elan": [
+   211.61,
+   211.81
+  ],
+  "pause": 0.053,
+  "garde": "Je peux aller voir les acteurs ?",
+  "retire_seul": "Et tu...",
+  "contexte": "Et tu peux aller voir les deux acteurs ?",
+  "verdict": "coupé",
+  "cheval": "les"
+ }
+}

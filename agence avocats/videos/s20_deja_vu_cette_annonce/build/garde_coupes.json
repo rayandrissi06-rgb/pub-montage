@@ -1,0 +1,26 @@
+{
+ "micro_cale.wav|DÉBUT|3810.070": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -17.9,
+  "ecart": 0.28,
+  "elan": [
+   3809.72,
+   3809.82
+  ],
+  "verdict": "ok"
+ },
+ "micro_cale.wav|FIN|3831.387": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -23.7,
+  "ecart": 0.27,
+  "elan": [
+   3831.63,
+   3831.74
+  ],
+  "verdict": "ok"
+ }
+}

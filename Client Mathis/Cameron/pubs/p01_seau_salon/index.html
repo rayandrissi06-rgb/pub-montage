@@ -1,0 +1,151 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=1080, height=1920"/>
+<link rel="preload" href="assets/mona-sans.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="preload" href="assets/martian-mono-cote.woff2" as="font" type="font/woff2" crossorigin/>
+<script src="assets/gsap.min.js"></script>
+<script>window.THEME = {"nom": "PRO&TOIT", "zone": "couverture · manche", "transition": "toit", "bouton": "En savoir plus", "grand_w": 560, "fin_w": 440, "fin_zdy": 245, "grand_h": 256, "nuit": "#141617", "nuit2": "#26292b", "or": "#12a19b", "orf": "#0b6d68", "orpale": "#cdeeea", "toile": "#f3f4f2", "alerte": "#e0461f"};</script>
+<script src="assets/motion.js"></script>
+<style>
+/* Diagonales Rénovation — pubs Meta 9:16 en motion design (voix off + b-rolls + cartes).
+   Couleurs du logo (bleu nuit, or) et du site (toile, encre, vermillon pour l'alerte seulement) ; polices du site
+   (Mona Sans lourde élargie pour les titres et sous-titres, Martian Mono pour les cotes). Le pan coupé (un angle coupé à 45°)
+   et le chevron du « D » sont les signatures. */
+@font-face { font-family: "Mona"; src: url("assets/mona-sans.woff2") format("woff2"); font-weight: 400 800; font-stretch: 100% 112.5%; font-display: block; }
+@font-face { font-family: "Martian"; src: url("assets/martian-mono-cote.woff2") format("woff2"); font-weight: 500; font-display: block; }
+:root {
+  --nuit: #1a2340; --nuit-2: #26305a; --or: #c6a860; --or-fonce: #8a6f2f; --or-pale: #efe6cf;
+  --toile: #f1f2f2; --papier: #ffffff; --encre: #0f1114; --encre-2: #464b53; --encre-3: #61666f; --filet: #dcdfe3;
+  --alerte: #d23c1c; --alerte-pale: #fbe3dc; --ok: #2f7d55;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0e1013; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #0e1013; font-family: "Mona", "Helvetica Neue", Arial, sans-serif; }
+#camwrap { position: absolute; inset: 0; transform-origin: 50% 46%; }
+#cam { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+#scrim { position: absolute; left: 0; right: 0; top: 900px; height: 1020px; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(14, 18, 36, 0) 0%, rgba(14, 18, 36, 0.38) 42%, rgba(14, 18, 36, 0.58) 100%); }
+#fontwarm { position: absolute; left: -9999px; top: 0; opacity: 0.01; }
+/* voile du haut sur les vidéos et les photos (sous les cartes) : le logo d'angle reste lisible sur un mur blanc */
+#topscrim { position: absolute; left: 0; right: 0; top: 0; height: 560px; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(14, 18, 36, 0.46) 0%, rgba(14, 18, 36, 0.24) 40%, rgba(14, 18, 36, 0) 100%); }
+
+/* ---------- logo d'angle (v3 : « faire apparaître le logo de l'entreprise dans un angle ») ----------
+   le vrai logo mis à l'horizontale (le « D » à gauche du nom, kit_diag/img/logo_h_*.png) : clair sur les images, bleu nuit sur les
+   cartes, masqué sur le grand logo et le carton de fin */
+#brand { position: absolute; left: 66px; top: 244px; width: 290px; height: 90px; pointer-events: none; }
+#brand img { position: absolute; left: 0; top: 0; width: 290px; height: auto; }
+#brand .lt { filter: drop-shadow(0 2px 10px rgba(8, 12, 28, 0.55)); }
+
+/* ---------- sous-titres sur les b-rolls ---------- */
+.cap { position: absolute; left: 70px; right: 70px; top: 1150px; display: flex; flex-direction: column; align-items: center; opacity: 0; }
+.cap .l1, .cap .l2 { display: flex; flex-wrap: wrap; justify-content: center; text-align: center; color: #fff; text-transform: uppercase;
+  font-weight: 800; font-stretch: 110%; letter-spacing: -0.005em; text-shadow: 0 3px 16px rgba(8, 12, 28, 0.55), 0 1px 3px rgba(8, 12, 28, 0.5); }
+.cap .l1 { font-size: 52px; line-height: 1.08; gap: 0 0.26em; }
+.cap .l2 { font-size: 92px; line-height: 1.02; gap: 0 0.22em; margin-top: 4px; }
+.cap .w { display: inline-block; opacity: 0; will-change: transform, opacity; }
+.cap .bx { position: relative; isolation: isolate; z-index: 0; display: inline-block; padding: 2px 26px 0 18px; color: var(--nuit); text-shadow: none; opacity: 0; }
+.cap .bx .fond { position: absolute; inset: -2px 0 -4px 0; background: var(--or); transform-origin: 0 50%;
+  clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%); z-index: -1; }
+.cap .bx .tx { position: relative; }
+
+/* ---------- monde des cartes : la toile et la grille de plan ---------- */
+#cardbg { position: absolute; inset: 0; background-color: var(--toile); opacity: 0;
+  background-image:
+    linear-gradient(to right, rgba(26, 35, 64, 0.075) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 35, 64, 0.075) 1px, transparent 1px),
+    linear-gradient(to right, rgba(26, 35, 64, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 35, 64, 0.035) 1px, transparent 1px);
+  background-size: 240px 240px, 240px 240px, 60px 60px, 60px 60px; background-position: 60px 0, 0 40px, 60px 0, 0 40px; }
+/* v3 (« un peu plus haut de gamme ») : halo or en haut à droite, ombre bleu nuit en bas à gauche — de la profondeur sur la toile */
+#cardbg::before { content: ""; position: absolute; inset: 0;
+  background: radial-gradient(1000px 820px at 100% 0%, rgba(198, 168, 96, 0.17), rgba(198, 168, 96, 0) 70%),
+              radial-gradient(1100px 1000px at 0% 100%, rgba(26, 35, 64, 0.075), rgba(26, 35, 64, 0) 70%); }
+.card { position: absolute; inset: 0; opacity: 0; visibility: hidden; }
+.card .cam { position: absolute; inset: 0; transform-origin: 50% 52%; }
+.dark { background: var(--nuit); }
+.lab { position: absolute; left: 90px; font-family: "Martian", ui-monospace, monospace; font-size: 30px; color: var(--or-fonce); letter-spacing: 0; white-space: nowrap; }
+.dark .lab, .lab.clair { color: var(--or); }
+.ttl { position: absolute; left: 90px; right: 90px; color: var(--nuit); text-transform: uppercase; font-weight: 800; font-stretch: 110%;
+  font-size: 96px; line-height: 0.98; letter-spacing: -0.012em; }
+.ttl.pb { color: #2a2e35; }
+.ttl.centre { text-align: center; }
+.ttl .row { display: flex; flex-wrap: wrap; gap: 0 0.22em; }
+.ttl.centre .row { justify-content: center; }
+.ttl .w { display: inline-block; opacity: 0; }
+.ttl .bx { position: relative; isolation: isolate; z-index: 0; display: inline-block; padding: 4px 16px 0; color: var(--nuit); }
+.ttl .bx .fond { position: absolute; inset: -2px 0 -6px 0; background: var(--or); transform-origin: 0 50%; z-index: -1;
+  clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%); }
+.ttl .bx .tx { position: relative; }
+.ttl .alerte { color: var(--alerte); }
+.dark .ttl { color: #fff; }
+.sub { position: absolute; left: 90px; right: 90px; font-weight: 600; font-stretch: 104%; font-size: 42px; line-height: 1.18; color: var(--encre-2); }
+.mono { font-family: "Martian", ui-monospace, monospace; }
+
+/* pièces communes */
+.panneau { position: absolute; background: var(--papier); border-radius: 22px; box-shadow: 0 2px 6px rgba(15, 17, 20, 0.07), 0 30px 60px -24px rgba(15, 17, 20, 0.32);
+  clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 0 100%); }
+.photo { position: absolute; overflow: hidden; border-radius: 22px; background: #ccc;
+  clip-path: polygon(0 0, calc(100% - 40px) 0, 100% 40px, 100% 100%, 0 100%); box-shadow: 0 30px 70px -26px rgba(15, 17, 20, 0.45); }
+.photo img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 50%; }
+.puce { position: absolute; display: flex; align-items: center; gap: 14px; height: 74px; padding: 0 28px 0 18px; border-radius: 14px; background: var(--papier);
+  font-weight: 700; font-stretch: 106%; font-size: 34px; color: var(--nuit); box-shadow: 0 16px 36px -18px rgba(15, 17, 20, 0.35);
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%); white-space: nowrap; }
+.puce .ic { width: 46px; height: 46px; flex: none; }
+.puce.nuit { background: var(--nuit); color: #fff; }
+.puce.grand { height: 100px; padding: 0 36px 0 24px; font-size: 46px; gap: 18px; }
+.puce.grand .ic { width: 62px; height: 62px; }
+.puce.or { background: var(--or); color: var(--nuit); }
+.pin { position: absolute; display: flex; align-items: center; gap: 12px; height: 70px; padding: 0 26px 0 16px; border-radius: 12px; background: var(--nuit);
+  color: #fff; font-family: "Martian", ui-monospace, monospace; font-size: 30px; white-space: nowrap; opacity: 0;
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%); box-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.5); }
+.pin .dot { width: 18px; height: 18px; border-radius: 50%; background: var(--or); flex: none; }
+svg.trait { position: absolute; overflow: visible; }
+svg.trait * { vector-effect: non-scaling-stroke; }
+.chk { stroke: var(--or); }
+.bouton { position: absolute; display: flex; align-items: center; justify-content: center; gap: 18px; height: 128px; padding: 0 56px; border-radius: 22px;
+  background: var(--nuit); color: #fff; font-weight: 800; font-stretch: 108%; font-size: 52px; white-space: nowrap;
+  clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 0 100%); box-shadow: 0 26px 50px -20px rgba(26, 35, 64, 0.65); }
+.bouton .fl { width: 58px; height: 58px; border-radius: 12px; background: var(--or); display: flex; align-items: center; justify-content: center; }
+.curseur { position: absolute; width: 92px; height: 92px; opacity: 0; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35)); }
+.onde { position: absolute; width: 60px; height: 60px; border-radius: 50%; border: 5px solid var(--or); opacity: 0; }
+
+/* transition chevron (le « D ») */
+#wipes { position: absolute; inset: 0; pointer-events: none; }
+.wipe { position: absolute; top: 0; left: 0; height: 1920px; opacity: 0; }
+.flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+
+/* ---------- thème du client : PRO&TOIT (theme.json) ---------- */
+:root { --nuit: #141617; --nuit-2: #26292b; --or: #12a19b; --or-fonce: #0b6d68; --or-pale: #cdeeea; --toile: #f3f4f2; --alerte: #e0461f; }
+#cardbg { background-image:
+    linear-gradient(to right, rgba(20, 22, 23, 0.07) 1px, transparent 1px), linear-gradient(to bottom, rgba(20, 22, 23, 0.07) 1px, transparent 1px),
+    linear-gradient(to right, rgba(20, 22, 23, 0.032) 1px, transparent 1px), linear-gradient(to bottom, rgba(20, 22, 23, 0.032) 1px, transparent 1px); }
+#cardbg::before { background: radial-gradient(1000px 820px at 100% 0%, rgba(18, 161, 155, 0.16), rgba(18, 161, 155, 0) 70%),
+              radial-gradient(1100px 1000px at 0% 100%, rgba(20, 22, 23, 0.07), rgba(20, 22, 23, 0) 70%); }
+#scrim { background: linear-gradient(to bottom, rgba(12, 12, 14, 0) 0%, rgba(12, 12, 14, 0.36) 42%, rgba(12, 12, 14, 0.58) 100%); }
+#topscrim { background: linear-gradient(to bottom, rgba(12, 12, 14, 0.46) 0%, rgba(12, 12, 14, 0.22) 40%, rgba(12, 12, 14, 0) 100%); }
+#brand { left: 72px; top: 306px; width: 300px; }
+#brand img { width: 300px; }
+
+/* ---------- style propre au client (style.css) ---------- */
+/* PRO&TOIT (Cameron, couvreur dans la Manche, client de Mathis, 14/11) — logo fourni : noir + turquoise #12a19b (outils/logo_protoit.py).
+   Texte FONCÉ sur les boîtes turquoise (contraste 5,8 ; blanc = 3,2), comme le logo (lettres noires à côté du turquoise).
+   Zone sûre Meta (guide du 04/11) : sous-titres ancrés par le bas, comme Maykael / Voltancre / BT Services. */
+.cap { top: auto !important; bottom: 670px; }
+
+</style></head>
+<body>
+<div id="root" data-composition-id="root" data-start="0" data-duration="46.9900" data-width="1080" data-height="1920" data-fps="30">
+  <div id="camwrap"><video id="cam" class="clip" src="assets/cam.mp4" muted playsinline preload="auto" data-start="0" data-duration="46.9900" data-track-index="0" data-has-audio="false"></video></div>
+  <audio id="mix" class="clip" src="assets/mix.wav" data-start="0" data-duration="46.9900" data-track-index="1" data-volume="1"></audio>
+  <div id="scrim"></div>
+  <div id="topscrim"></div>
+  <div id="fontwarm"><span style="font-weight:800;font-stretch:110%">A</span><span style="font-weight:600">a</span><span style="font-family:Martian">a</span></div>
+</div>
+<script>
+  if (typeof gsap === "undefined" || typeof DIAG === "undefined") { document.body.innerHTML = '<div style="position:absolute;inset:0;background:#f00;color:#fff;font-size:90px;padding:80px">GSAP / DIAG ABSENT : RENDU INVALIDE</div>'; }
+  window.__timelines = window.__timelines || {};
+  window.THEME = {"nom": "PRO&TOIT", "zone": "couverture · manche", "transition": "toit", "bouton": "En savoir plus", "grand_w": 560, "fin_w": 440, "fin_zdy": 245, "grand_h": 256, "nuit": "#141617", "nuit2": "#26292b", "or": "#12a19b", "orf": "#0b6d68", "orpale": "#cdeeea", "toile": "#f3f4f2", "alerte": "#e0461f"};
+  window.SPEC = {"dur": 46.99, "caps": [{"t0": 0.27, "t1": 1.4, "hard": true, "box": true, "bigSize": 65, "smallSize": 52, "top": 1150, "small": [{"w": "Il", "t": 0.27, "k": 0}, {"w": "est", "t": 0.31, "k": 1}], "big": [{"w": "3", "t": 0.35, "k": 2, "b": 1}, {"w": "heures", "t": 0.53, "k": 3, "b": 1}, {"w": "du", "t": 0.71, "k": 4, "b": 0}, {"w": "matin,", "t": 0.81, "k": 5, "b": 1}]}, {"t0": 1.426, "t1": 2.152, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "il", "t": 1.426, "k": 6}], "big": [{"w": "pleut,", "t": 1.466, "k": 7, "b": 1}]}, {"t0": 2.152, "t1": 2.962, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "et", "t": 2.152, "k": 8}, {"w": "vous", "t": 2.192, "k": 9}, {"w": "écoutez", "t": 2.242, "k": 10}, {"w": "une", "t": 2.602, "k": 11}], "big": [{"w": "goutte", "t": 2.682, "k": 12, "b": 1}]}, {"t0": 2.962, "t1": 4.067, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "tomber", "t": 2.962, "k": 13}, {"w": "dans", "t": 3.182, "k": 14}, {"w": "un", "t": 3.262, "k": 15}], "big": [{"w": "seau.", "t": 3.422, "k": 16, "b": 1}]}, {"t0": 4.117, "t1": 4.907, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Vous", "t": 4.117, "k": 17}, {"w": "avez", "t": 4.157, "k": 18}, {"w": "posé", "t": 4.267, "k": 19}, {"w": "le", "t": 4.587, "k": 20}], "big": [{"w": "seau", "t": 4.627, "k": 21, "b": 1}]}, {"t0": 4.907, "t1": 6.2, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "avant", "t": 4.907, "k": 22}, {"w": "d'aller", "t": 5.117, "k": 23}, {"w": "vous", "t": 5.347, "k": 24}], "big": [{"w": "coucher,", "t": 5.467, "k": 25, "b": 1}]}, {"t0": 6.245, "t1": 7.255, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "en", "t": 6.245, "k": 26}, {"w": "vous", "t": 6.285, "k": 27}, {"w": "disant", "t": 6.355, "k": 28}, {"w": "que", "t": 6.615, "k": 29}, {"w": "vous", "t": 6.715, "k": 30}], "big": [{"w": "regarderiez", "t": 6.795, "k": 31, "b": 1}]}, {"t0": 7.255, "t1": 8.167, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "ça", "t": 7.255, "k": 32}], "big": [{"w": "demain.", "t": 7.435, "k": 33, "b": 1}]}, {"t0": 8.201, "t1": 8.943, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Puis", "t": 8.201, "k": 34}], "big": [{"w": "demain", "t": 8.241, "k": 35, "b": 1}]}, {"t0": 8.943, "t1": 10.333, "hard": true, "box": true, "bigSize": 65, "smallSize": 52, "top": 1150, "small": [{"w": "devient", "t": 8.943, "k": 36}, {"w": "la", "t": 9.143, "k": 37}], "big": [{"w": "semaine", "t": 9.243, "k": 38, "b": 1}, {"w": "prochaine.", "t": 9.423, "k": 39, "b": 1}]}, {"t0": 10.378, "t1": 10.858, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Pendant", "t": 10.378, "k": 40}, {"w": "ce", "t": 10.538, "k": 41}], "big": [{"w": "temps,", "t": 10.578, "k": 42, "b": 1}]}, {"t0": 10.858, "t1": 12.267, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "l'eau", "t": 10.858, "k": 43}, {"w": "passe", "t": 11.098, "k": 44}, {"w": "dans", "t": 11.318, "k": 45}], "big": [{"w": "l'isolation,", "t": 11.438, "k": 46, "b": 1}]}, {"t0": 12.295, "t1": 13.733, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "atteint", "t": 12.295, "k": 47}, {"w": "la", "t": 12.465, "k": 48}], "big": [{"w": "charpente,", "t": 12.505, "k": 49, "b": 1}]}, {"t0": 13.79, "t1": 14.22, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "et", "t": 13.79, "k": 50}, {"w": "ce", "t": 13.83, "k": 51}, {"w": "qui", "t": 13.87, "k": 52}], "big": [{"w": "aurait", "t": 14.0, "k": 53, "b": 1}]}, {"t0": 14.22, "t1": 15.566, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "été", "t": 14.22, "k": 54}, {"w": "une", "t": 14.44, "k": 55}], "big": [{"w": "réparation", "t": 14.52, "k": 56, "b": 1}]}, {"t0": 15.566, "t1": 17.333, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "devient", "t": 15.566, "k": 57}, {"w": "une", "t": 15.726, "k": 58}], "big": [{"w": "rénovation.", "t": 15.866, "k": 59, "b": 1}]}, {"t0": 19.449, "t1": 20.019, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "voit", "t": 19.449, "k": 64}, {"w": "cette", "t": 19.559, "k": 65}], "big": [{"w": "histoire", "t": 19.699, "k": 66, "b": 1}]}, {"t0": 20.019, "t1": 21.185, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "depuis", "t": 20.019, "k": 67}], "big": [{"w": "20", "t": 20.299, "k": 68, "b": 1}, {"w": "ans,", "t": 20.679, "k": 69, "b": 0}]}, {"t0": 21.185, "t1": 22.5, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "de", "t": 21.185, "k": 70}, {"w": "père", "t": 21.265, "k": 71}, {"w": "en", "t": 21.977, "k": 72}], "big": [{"w": "fils.", "t": 22.017, "k": 73, "b": 1}]}, {"t0": 22.5, "t1": 23.227, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Et", "t": 22.5, "k": 74}, {"w": "elle", "t": 22.677, "k": 75}], "big": [{"w": "commence", "t": 22.867, "k": 76, "b": 1}]}, {"t0": 23.227, "t1": 23.807, "hard": false, "box": false, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "presque", "t": 23.227, "k": 77}], "big": [{"w": "toujours", "t": 23.367, "k": 78, "b": 0}]}, {"t0": 23.807, "t1": 25.027, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "par", "t": 23.807, "k": 79}, {"w": "une", "t": 24.247, "k": 80}, {"w": "petite", "t": 24.407, "k": 81}], "big": [{"w": "fuite", "t": 24.647, "k": 82, "b": 1}]}, {"t0": 25.027, "t1": 26.333, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "qu'on", "t": 25.027, "k": 83}, {"w": "a", "t": 25.207, "k": 84}, {"w": "laissée", "t": 25.267, "k": 85}], "big": [{"w": "attendre.", "t": 25.487, "k": 86, "b": 1}]}, {"t0": 26.364, "t1": 27.277, "hard": false, "box": false, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Chez", "t": 26.364, "k": 87}], "big": [{"w": "lui,", "t": 26.534, "k": 88, "b": 0}]}, {"t0": 27.277, "t1": 27.707, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "on", "t": 27.277, "k": 89}, {"w": "ne", "t": 27.317, "k": 90}, {"w": "vous", "t": 27.357, "k": 91}], "big": [{"w": "vend", "t": 27.507, "k": 92, "b": 1}]}, {"t0": 27.707, "t1": 29.3, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "pas", "t": 27.707, "k": 93}, {"w": "une", "t": 27.827, "k": 94}, {"w": "toiture", "t": 27.947, "k": 95}], "big": [{"w": "neuve :", "t": 28.187, "k": 96, "b": 1}]}, {"t0": 29.329, "t1": 30.359, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "on", "t": 29.329, "k": 97}, {"w": "cherche", "t": 29.369, "k": 98}, {"w": "d'abord", "t": 29.559, "k": 99}], "big": [{"w": "d'où", "t": 29.859, "k": 100, "b": 1}]}, {"t0": 30.359, "t1": 31.479, "hard": false, "box": true, "bigSize": 47, "smallSize": 52, "top": 1150, "small": [], "big": [{"w": "vient", "t": 30.359, "k": 101, "b": 1}, {"w": "l'eau,", "t": 30.479, "k": 102, "b": 1}, {"w": "et", "t": 30.659, "k": 103, "b": 0}, {"w": "on", "t": 30.849, "k": 104, "b": 0}, {"w": "répare", "t": 31.009, "k": 105, "b": 1}]}, {"t0": 31.479, "t1": 32.6, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "ce", "t": 31.479, "k": 106}, {"w": "qui", "t": 31.559, "k": 107}, {"w": "doit", "t": 31.659, "k": 108}], "big": [{"w": "l'être.", "t": 31.799, "k": 109, "b": 1}]}, {"t0": 32.642, "t1": 34.651, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Intervention", "t": 32.642, "k": 110}], "big": [{"w": "rapide,", "t": 33.082, "k": 111, "b": 1}]}, {"t0": 34.651, "t1": 36.148, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "assurance", "t": 34.651, "k": 112}], "big": [{"w": "décennale,", "t": 34.951, "k": 113, "b": 1}]}, {"t0": 36.148, "t1": 36.618, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [], "big": [{"w": "déplacement", "t": 36.148, "k": 114, "b": 1}]}, {"t0": 36.618, "t1": 38.467, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "et", "t": 36.618, "k": 115}, {"w": "devis", "t": 36.898, "k": 116}], "big": [{"w": "gratuits.", "t": 37.158, "k": 117, "b": 1}]}, {"t0": 38.491, "t1": 40.087, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Autour", "t": 38.491, "k": 118}, {"w": "de", "t": 38.801, "k": 119}], "big": [{"w": "Saint-Lô,", "t": 39.041, "k": 120, "b": 1}]}, {"t0": 40.087, "t1": 40.981, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [], "big": [{"w": "Granville,", "t": 40.087, "k": 121, "b": 1}]}, {"t0": 40.981, "t1": 41.994, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [], "big": [{"w": "Cherbourg", "t": 40.981, "k": 122, "b": 1}]}, {"t0": 41.994, "t1": 43.133, "hard": true, "box": true, "bigSize": 78, "smallSize": 52, "top": 1150, "small": [{"w": "et", "t": 41.994, "k": 123}], "big": [{"w": "Isigny-sur-Mer,", "t": 42.044, "k": 124, "b": 1}]}], "cards": [{"kind": "logo", "id": "cd8", "t0": 17.3333, "t1": 19.4, "exit": false, "dark": true, "title": {"top": 520, "size": 96, "rows": [{"words": [{"w": "Cameron,", "t": 17.361, "b": 1, "a": 0}, {"w": "couvreur", "t": 17.994, "b": 0, "a": 0}], "size": 84}]}, "tlogo": 18.294, "ly": 760}, {"kind": "fin", "id": "cd15", "t0": 43.1333, "t1": 46.99, "exit": false, "title": {"top": 700, "size": 96, "rows": [{"words": [{"w": "remplissez", "t": 43.18, "b": 0, "a": 0}, {"w": "le", "t": 43.71, "b": 0, "a": 0}, {"w": "formulaire", "t": 43.81, "b": 1, "a": 0}, {"w": "ci-dessous", "t": 44.23, "b": 0, "a": 0}], "size": 64}, {"words": [{"w": "avant", "t": 44.61, "b": 0, "a": 0}, {"w": "que", "t": 44.85, "b": 0, "a": 0}, {"w": "le", "t": 45.07, "b": 0, "a": 0}, {"w": "seau", "t": 45.19, "b": 0, "a": 0}, {"w": "ne", "t": 45.33, "b": 0, "a": 0}, {"w": "soit", "t": 45.43, "b": 0, "a": 0}, {"w": "plein.", "t": 45.53, "b": 0, "a": 0}], "size": 56}]}, "tlogo": 43.13, "tbtn": 43.81, "tclick": 44.410000000000004, "by": 1120, "ly": 380, "btn": "Remplir le formulaire"}], "runs": [{"t0": 17.3333, "t1": 19.4}, {"t0": 43.1333, "t1": 46.99}], "wipes": [{"t": 4.0667, "d": 0.5}, {"t": 10.3333, "d": 0.5}, {"t": 17.3333, "d": 0.5}, {"t": 22.5, "d": 0.5}, {"t": 26.3333, "d": 0.5}, {"t": 32.6, "d": 0.5}, {"t": 38.4667, "d": 0.5}, {"t": 43.1333, "d": 0.5}], "punches": [{"t": 1.4, "s": 1.05, "d": 0.3}, {"t": 6.2, "s": 1.05, "d": 0.3}, {"t": 8.1667, "s": 1.05, "d": 0.3}, {"t": 12.2667, "s": 1.05, "d": 0.3}, {"t": 13.7333, "s": 1.05, "d": 0.3}, {"t": 29.3, "s": 1.05, "d": 0.3}], "overlays": [{"kind": "chip", "text": "20 ans · de père en fils", "t0": 20.299, "t1": 22.5, "x": 110, "y": 760, "cls": "or grand", "xo": 0.0}, {"kind": "chip", "text": "Intervention rapide", "t0": 32.6, "t1": 34.6, "x": 110, "y": 760, "cls": "or grand", "ic": "check", "xo": 0.2}, {"kind": "chip", "text": "Assurance décennale", "t0": 34.6, "t1": 36.1, "x": 110, "y": 760, "cls": "or grand", "ic": "check", "xo": 0.2}, {"kind": "chip", "text": "Devis gratuit", "t0": 37.158, "t1": 38.467, "x": 110, "y": 760, "cls": "or grand", "ic": "check", "xo": 0.0}, {"kind": "pin", "text": "manche", "t0": 38.467, "t1": 43.133, "x": 72, "y": 470, "xo": 0.0}], "flashes": []};
+  window.__timelines["root"] = DIAG.build(window.SPEC);
+</script>
+</body></html>

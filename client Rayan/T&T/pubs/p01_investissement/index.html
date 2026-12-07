@@ -1,0 +1,145 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=1080, height=1920"/>
+<link rel="preload" href="assets/mona-sans.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="preload" href="assets/martian-mono-cote.woff2" as="font" type="font/woff2" crossorigin/>
+<script src="assets/gsap.min.js"></script>
+<script>window.THEME = {"nom": "T&T Construction", "zone": "occitanie", "transition": "pente", "grand_w": 420, "fin_w": 360, "fin_zdy": 470, "grand_h": 497, "nuit": "#1d1d1d", "nuit2": "#2e2e2e", "or": "#ec6a1c", "orf": "#b8480b", "orpale": "#fde2cf", "toile": "#f3f2f0", "alerte": "#c01818"};</script>
+<script src="assets/motion.js"></script>
+<style>
+/* Diagonales Rénovation — pubs Meta 9:16 en motion design (voix off + b-rolls + cartes).
+   Couleurs du logo (bleu nuit, or) et du site (toile, encre, vermillon pour l'alerte seulement) ; polices du site
+   (Mona Sans lourde élargie pour les titres et sous-titres, Martian Mono pour les cotes). Le pan coupé (un angle coupé à 45°)
+   et le chevron du « D » sont les signatures. */
+@font-face { font-family: "Mona"; src: url("assets/mona-sans.woff2") format("woff2"); font-weight: 400 800; font-stretch: 100% 112.5%; font-display: block; }
+@font-face { font-family: "Martian"; src: url("assets/martian-mono-cote.woff2") format("woff2"); font-weight: 500; font-display: block; }
+:root {
+  --nuit: #1a2340; --nuit-2: #26305a; --or: #c6a860; --or-fonce: #8a6f2f; --or-pale: #efe6cf;
+  --toile: #f1f2f2; --papier: #ffffff; --encre: #0f1114; --encre-2: #464b53; --encre-3: #61666f; --filet: #dcdfe3;
+  --alerte: #d23c1c; --alerte-pale: #fbe3dc; --ok: #2f7d55;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0e1013; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #0e1013; font-family: "Mona", "Helvetica Neue", Arial, sans-serif; }
+#camwrap { position: absolute; inset: 0; transform-origin: 50% 46%; }
+#cam { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+#scrim { position: absolute; left: 0; right: 0; top: 900px; height: 1020px; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(14, 18, 36, 0) 0%, rgba(14, 18, 36, 0.38) 42%, rgba(14, 18, 36, 0.58) 100%); }
+#fontwarm { position: absolute; left: -9999px; top: 0; opacity: 0.01; }
+/* voile du haut sur les vidéos et les photos (sous les cartes) : le logo d'angle reste lisible sur un mur blanc */
+#topscrim { position: absolute; left: 0; right: 0; top: 0; height: 560px; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(14, 18, 36, 0.46) 0%, rgba(14, 18, 36, 0.24) 40%, rgba(14, 18, 36, 0) 100%); }
+
+/* ---------- logo d'angle (v3 : « faire apparaître le logo de l'entreprise dans un angle ») ----------
+   le vrai logo mis à l'horizontale (le « D » à gauche du nom, kit_diag/img/logo_h_*.png) : clair sur les images, bleu nuit sur les
+   cartes, masqué sur le grand logo et le carton de fin */
+#brand { position: absolute; left: 66px; top: 244px; width: 290px; height: 90px; pointer-events: none; }
+#brand img { position: absolute; left: 0; top: 0; width: 290px; height: auto; }
+#brand .lt { filter: drop-shadow(0 2px 10px rgba(8, 12, 28, 0.55)); }
+
+/* ---------- sous-titres sur les b-rolls ---------- */
+.cap { position: absolute; left: 70px; right: 70px; top: 1150px; display: flex; flex-direction: column; align-items: center; opacity: 0; }
+.cap .l1, .cap .l2 { display: flex; flex-wrap: wrap; justify-content: center; text-align: center; color: #fff; text-transform: uppercase;
+  font-weight: 800; font-stretch: 110%; letter-spacing: -0.005em; text-shadow: 0 3px 16px rgba(8, 12, 28, 0.55), 0 1px 3px rgba(8, 12, 28, 0.5); }
+.cap .l1 { font-size: 52px; line-height: 1.08; gap: 0 0.26em; }
+.cap .l2 { font-size: 92px; line-height: 1.02; gap: 0 0.22em; margin-top: 4px; }
+.cap .w { display: inline-block; opacity: 0; will-change: transform, opacity; }
+.cap .bx { position: relative; isolation: isolate; z-index: 0; display: inline-block; padding: 2px 26px 0 18px; color: var(--nuit); text-shadow: none; opacity: 0; }
+.cap .bx .fond { position: absolute; inset: -2px 0 -4px 0; background: var(--or); transform-origin: 0 50%;
+  clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%); z-index: -1; }
+.cap .bx .tx { position: relative; }
+
+/* ---------- monde des cartes : la toile et la grille de plan ---------- */
+#cardbg { position: absolute; inset: 0; background-color: var(--toile); opacity: 0;
+  background-image:
+    linear-gradient(to right, rgba(26, 35, 64, 0.075) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 35, 64, 0.075) 1px, transparent 1px),
+    linear-gradient(to right, rgba(26, 35, 64, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 35, 64, 0.035) 1px, transparent 1px);
+  background-size: 240px 240px, 240px 240px, 60px 60px, 60px 60px; background-position: 60px 0, 0 40px, 60px 0, 0 40px; }
+/* v3 (« un peu plus haut de gamme ») : halo or en haut à droite, ombre bleu nuit en bas à gauche — de la profondeur sur la toile */
+#cardbg::before { content: ""; position: absolute; inset: 0;
+  background: radial-gradient(1000px 820px at 100% 0%, rgba(198, 168, 96, 0.17), rgba(198, 168, 96, 0) 70%),
+              radial-gradient(1100px 1000px at 0% 100%, rgba(26, 35, 64, 0.075), rgba(26, 35, 64, 0) 70%); }
+.card { position: absolute; inset: 0; opacity: 0; visibility: hidden; }
+.card .cam { position: absolute; inset: 0; transform-origin: 50% 52%; }
+.dark { background: var(--nuit); }
+.lab { position: absolute; left: 90px; font-family: "Martian", ui-monospace, monospace; font-size: 30px; color: var(--or-fonce); letter-spacing: 0; white-space: nowrap; }
+.dark .lab, .lab.clair { color: var(--or); }
+.ttl { position: absolute; left: 90px; right: 90px; color: var(--nuit); text-transform: uppercase; font-weight: 800; font-stretch: 110%;
+  font-size: 96px; line-height: 0.98; letter-spacing: -0.012em; }
+.ttl.pb { color: #2a2e35; }
+.ttl.centre { text-align: center; }
+.ttl .row { display: flex; flex-wrap: wrap; gap: 0 0.22em; }
+.ttl.centre .row { justify-content: center; }
+.ttl .w { display: inline-block; opacity: 0; }
+.ttl .bx { position: relative; isolation: isolate; z-index: 0; display: inline-block; padding: 4px 16px 0; color: var(--nuit); }
+.ttl .bx .fond { position: absolute; inset: -2px 0 -6px 0; background: var(--or); transform-origin: 0 50%; z-index: -1;
+  clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%); }
+.ttl .bx .tx { position: relative; }
+.ttl .alerte { color: var(--alerte); }
+.dark .ttl { color: #fff; }
+.sub { position: absolute; left: 90px; right: 90px; font-weight: 600; font-stretch: 104%; font-size: 42px; line-height: 1.18; color: var(--encre-2); }
+.mono { font-family: "Martian", ui-monospace, monospace; }
+
+/* pièces communes */
+.panneau { position: absolute; background: var(--papier); border-radius: 22px; box-shadow: 0 2px 6px rgba(15, 17, 20, 0.07), 0 30px 60px -24px rgba(15, 17, 20, 0.32);
+  clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 0 100%); }
+.photo { position: absolute; overflow: hidden; border-radius: 22px; background: #ccc;
+  clip-path: polygon(0 0, calc(100% - 40px) 0, 100% 40px, 100% 100%, 0 100%); box-shadow: 0 30px 70px -26px rgba(15, 17, 20, 0.45); }
+.photo img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 50%; }
+.puce { position: absolute; display: flex; align-items: center; gap: 14px; height: 74px; padding: 0 28px 0 18px; border-radius: 14px; background: var(--papier);
+  font-weight: 700; font-stretch: 106%; font-size: 34px; color: var(--nuit); box-shadow: 0 16px 36px -18px rgba(15, 17, 20, 0.35);
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%); white-space: nowrap; }
+.puce .ic { width: 46px; height: 46px; flex: none; }
+.puce.nuit { background: var(--nuit); color: #fff; }
+.puce.grand { height: 100px; padding: 0 36px 0 24px; font-size: 46px; gap: 18px; }
+.puce.grand .ic { width: 62px; height: 62px; }
+.puce.or { background: var(--or); color: var(--nuit); }
+.pin { position: absolute; display: flex; align-items: center; gap: 12px; height: 70px; padding: 0 26px 0 16px; border-radius: 12px; background: var(--nuit);
+  color: #fff; font-family: "Martian", ui-monospace, monospace; font-size: 30px; white-space: nowrap; opacity: 0;
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%); box-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.5); }
+.pin .dot { width: 18px; height: 18px; border-radius: 50%; background: var(--or); flex: none; }
+svg.trait { position: absolute; overflow: visible; }
+svg.trait * { vector-effect: non-scaling-stroke; }
+.chk { stroke: var(--or); }
+.bouton { position: absolute; display: flex; align-items: center; justify-content: center; gap: 18px; height: 128px; padding: 0 56px; border-radius: 22px;
+  background: var(--nuit); color: #fff; font-weight: 800; font-stretch: 108%; font-size: 52px; white-space: nowrap;
+  clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 0 100%); box-shadow: 0 26px 50px -20px rgba(26, 35, 64, 0.65); }
+.bouton .fl { width: 58px; height: 58px; border-radius: 12px; background: var(--or); display: flex; align-items: center; justify-content: center; }
+.curseur { position: absolute; width: 92px; height: 92px; opacity: 0; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35)); }
+.onde { position: absolute; width: 60px; height: 60px; border-radius: 50%; border: 5px solid var(--or); opacity: 0; }
+
+/* transition chevron (le « D ») */
+#wipes { position: absolute; inset: 0; pointer-events: none; }
+.wipe { position: absolute; top: 0; left: 0; height: 1920px; opacity: 0; }
+.flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+
+/* ---------- thème du client : T&T Construction (theme.json) ---------- */
+:root { --nuit: #1d1d1d; --nuit-2: #2e2e2e; --or: #ec6a1c; --or-fonce: #b8480b; --or-pale: #fde2cf; --toile: #f3f2f0; --alerte: #c01818; }
+#cardbg { background-image:
+    linear-gradient(to right, rgba(29, 29, 29, 0.07) 1px, transparent 1px), linear-gradient(to bottom, rgba(29, 29, 29, 0.07) 1px, transparent 1px),
+    linear-gradient(to right, rgba(29, 29, 29, 0.032) 1px, transparent 1px), linear-gradient(to bottom, rgba(29, 29, 29, 0.032) 1px, transparent 1px); }
+#cardbg::before { background: radial-gradient(1000px 820px at 100% 0%, rgba(236, 106, 28, 0.16), rgba(236, 106, 28, 0) 70%),
+              radial-gradient(1100px 1000px at 0% 100%, rgba(29, 29, 29, 0.07), rgba(29, 29, 29, 0) 70%); }
+#scrim { background: linear-gradient(to bottom, rgba(12, 12, 14, 0) 0%, rgba(12, 12, 14, 0.36) 42%, rgba(12, 12, 14, 0.58) 100%); }
+#topscrim { background: linear-gradient(to bottom, rgba(12, 12, 14, 0.46) 0%, rgba(12, 12, 14, 0.22) 40%, rgba(12, 12, 14, 0) 100%); }
+#brand { left: 72px; top: 232px; width: 104px; }
+#brand img { width: 104px; }
+
+</style></head>
+<body>
+<div id="root" data-composition-id="root" data-start="0" data-duration="65.7900" data-width="1080" data-height="1920" data-fps="30">
+  <div id="camwrap"><video id="cam" class="clip" src="assets/cam.mp4" muted playsinline preload="auto" data-start="0" data-duration="65.7900" data-track-index="0" data-has-audio="false"></video></div>
+  <audio id="mix" class="clip" src="assets/mix.wav" data-start="0" data-duration="65.7900" data-track-index="1" data-volume="1"></audio>
+  <div id="scrim"></div>
+  <div id="topscrim"></div>
+  <div id="fontwarm"><span style="font-weight:800;font-stretch:110%">A</span><span style="font-weight:600">a</span><span style="font-family:Martian">a</span></div>
+</div>
+<script>
+  if (typeof gsap === "undefined" || typeof DIAG === "undefined") { document.body.innerHTML = '<div style="position:absolute;inset:0;background:#f00;color:#fff;font-size:90px;padding:80px">GSAP / DIAG ABSENT : RENDU INVALIDE</div>'; }
+  window.__timelines = window.__timelines || {};
+  window.THEME = {"nom": "T&T Construction", "zone": "occitanie", "transition": "pente", "grand_w": 420, "fin_w": 360, "fin_zdy": 470, "grand_h": 497, "nuit": "#1d1d1d", "nuit2": "#2e2e2e", "or": "#ec6a1c", "orf": "#b8480b", "orpale": "#fde2cf", "toile": "#f3f2f0", "alerte": "#c01818"};
+  window.SPEC = {"dur": 65.79, "caps": [{"t0": 0.06, "t1": 0.85, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Si", "t": 0.06, "k": 0}, {"w": "vous", "t": 0.11, "k": 1}, {"w": "êtes", "t": 0.21, "k": 2}], "big": [{"w": "propriétaire", "t": 0.33, "k": 3, "b": 1}]}, {"t0": 0.85, "t1": 1.433, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "en", "t": 0.85, "k": 4}], "big": [{"w": "Occitanie", "t": 0.89, "k": 5, "b": 1}]}, {"t0": 1.433, "t1": 3.2, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "et", "t": 1.4333, "k": 6}, {"w": "que", "t": 1.59, "k": 7}, {"w": "vous", "t": 1.67, "k": 8}, {"w": "pensez", "t": 1.79, "k": 9}, {"w": "à", "t": 2.19, "k": 10}], "big": [{"w": "rénover,", "t": 2.19, "k": 11, "b": 1}]}, {"t0": 3.2, "t1": 4.667, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "voici", "t": 3.2, "k": 12}, {"w": "ce", "t": 3.37, "k": 13}, {"w": "qui", "t": 3.45, "k": 14}, {"w": "fait", "t": 3.53, "k": 15}, {"w": "toute", "t": 3.67, "k": 16}, {"w": "la", "t": 3.87, "k": 17}], "big": [{"w": "différence :", "t": 4.03, "k": 18, "b": 1}]}, {"t0": 7.81, "t1": 9.633, "hard": true, "box": false, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "À", "t": 7.81, "k": 26}, {"w": "condition", "t": 8.12, "k": 27}, {"w": "que", "t": 8.44, "k": 28}, {"w": "ce", "t": 8.6, "k": 29}, {"w": "soit", "t": 8.64, "k": 30}], "big": [{"w": "bien", "t": 8.8, "k": 31, "b": 0}, {"w": "fait.", "t": 8.94, "k": 32, "b": 0}]}, {"t0": 24.69, "t1": 26.167, "hard": true, "box": true, "bigSize": 92, "smallSize": 48, "top": 1150, "small": [{"w": "Et", "t": 24.69, "k": 87}, {"w": "quand", "t": 24.72, "k": 88}, {"w": "en", "t": 24.84, "k": 89}, {"w": "plus", "t": 24.92, "k": 90}, {"w": "le", "t": 25.14, "k": 91}, {"w": "chantier", "t": 25.32, "k": 92}], "big": [{"w": "traîne,", "t": 25.66, "k": 93, "b": 1}]}, {"t0": 37.59, "t1": 38.82, "hard": false, "box": true, "bigSize": 56, "smallSize": 52, "top": 1150, "small": [{"w": "Un", "t": 37.59, "k": 135}, {"w": "seul", "t": 37.62, "k": 136}], "big": [{"w": "conducteur", "t": 37.86, "k": 137, "b": 1}, {"w": "de", "t": 38.32, "k": 138, "b": 0}, {"w": "travaux", "t": 38.4, "k": 139, "b": 1}]}, {"t0": 38.82, "t1": 40.1, "hard": true, "box": false, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "du", "t": 38.82, "k": 140}, {"w": "début", "t": 38.98, "k": 141}, {"w": "à", "t": 39.34, "k": 142}, {"w": "la", "t": 39.5, "k": 143}], "big": [{"w": "fin.", "t": 39.54, "k": 144, "b": 0}]}, {"t0": 41.83, "t1": 43.11, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Parce", "t": 41.83, "k": 148}, {"w": "qu'une", "t": 42.15, "k": 149}, {"w": "belle", "t": 42.31, "k": 150}], "big": [{"w": "rénovation,", "t": 42.49, "k": 151, "b": 1}]}, {"t0": 43.11, "t1": 44.933, "hard": true, "box": true, "bigSize": 84, "smallSize": 52, "top": 1150, "small": [{"w": "ce", "t": 43.11, "k": 152}, {"w": "n'est", "t": 43.59, "k": 153}, {"w": "pas", "t": 43.69, "k": 154}, {"w": "seulement", "t": 43.75, "k": 155}, {"w": "de", "t": 43.97, "k": 156}], "big": [{"w": "beaux", "t": 44.13, "k": 157, "b": 1}, {"w": "travaux.", "t": 44.27, "k": 158, "b": 1}]}, {"t0": 52.833, "t1": 54.1, "hard": false, "box": true, "bigSize": 92, "smallSize": 50, "top": 1150, "small": [{"w": "la", "t": 52.8333, "k": 189}, {"w": "rénovation", "t": 52.92, "k": 190}, {"w": "d'un", "t": 53.42, "k": 191}, {"w": "des", "t": 53.58, "k": 192}, {"w": "plus", "t": 53.66, "k": 193}], "big": [{"w": "grands", "t": 53.82, "k": 194, "b": 1}]}, {"t0": 54.1, "t1": 55.58, "hard": false, "box": true, "bigSize": 51, "smallSize": 52, "top": 1150, "small": [{"w": "centres", "t": 54.1, "k": 195}], "big": [{"w": "hospitaliers", "t": 54.44, "k": 196, "b": 1}, {"w": "de", "t": 55.0, "k": 197, "b": 0}, {"w": "France,", "t": 55.1, "k": 198, "b": 1}]}, {"t0": 55.58, "t1": 56.9, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "en", "t": 55.58, "k": 199}, {"w": "site", "t": 55.92, "k": 200}], "big": [{"w": "occupé,", "t": 56.14, "k": 201, "b": 1}]}, {"t0": 56.95, "t1": 58.633, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "sans", "t": 56.95, "k": 202}, {"w": "jamais", "t": 57.08, "k": 203}, {"w": "lâcher", "t": 57.42, "k": 204}, {"w": "un", "t": 57.82, "k": 205}], "big": [{"w": "rendez-vous.", "t": 57.86, "k": 206, "b": 1}]}], "cards": [{"kind": "duo", "id": "cd2", "t0": 4.6667, "t1": 7.7667, "exit": false, "title": {"top": 440, "size": 96, "rows": [{"words": [{"w": "rénover,", "t": 4.71, "b": 0, "a": 0}, {"w": "c'est", "t": 5.65, "b": 0, "a": 0}, {"w": "un", "t": 5.78, "b": 0, "a": 0}, {"w": "investissement,", "t": 5.9, "b": 1, "a": 0}], "size": 72}, {"words": [{"w": "pas", "t": 6.89, "b": 0, "a": 0}, {"w": "une", "t": 6.92, "b": 0, "a": 0}, {"w": "dépense.", "t": 7.02, "b": 0, "a": 0}], "size": 80}]}, "items": [{"text": "investissement", "ic": "valeur", "ok": true, "x": 90, "y": 880, "t": 5.78, "tmark": 6.0}, {"text": "dépense", "ic": "euro", "ok": false, "x": 560, "y": 880, "t": 6.89, "tmark": 7.02}]}, {"kind": "finitions", "id": "cd4", "t0": 9.6333, "t1": 12.6, "exit": true, "title": {"top": 440, "size": 96, "rows": [{"words": [{"w": "Car", "t": 9.66, "b": 0, "a": 0}, {"w": "une", "t": 9.71, "b": 0, "a": 0}, {"w": "rénovation", "t": 9.81, "b": 0, "a": 0}, {"w": "mal", "t": 10.29, "b": 0, "a": 0}, {"w": "pensée,", "t": 10.43, "b": 0, "a": 0}], "size": 64}, {"words": [{"w": "ce", "t": 10.93, "b": 0, "a": 0}, {"w": "sont", "t": 11.37, "b": 0, "a": 0}, {"w": "des", "t": 11.55, "b": 0, "a": 0}, {"w": "finitions", "t": 11.65, "b": 0, "a": 0}, {"w": "bâclées,", "t": 12.05, "b": 0, "a": 1}], "size": 80}]}, "tgrid": 9.71, "tbad": 11.65, "py": 820}, {"kind": "fissure", "id": "cd5", "t0": 12.6, "t1": 14.1333, "exit": true, "title": {"top": 440, "size": 96, "rows": [{"words": [{"w": "des", "t": 12.63, "b": 0, "a": 0}, {"w": "matériaux", "t": 12.95, "b": 0, "a": 0}, {"w": "qui", "t": 13.39, "b": 0, "a": 0}, {"w": "ne", "t": 13.49, "b": 0, "a": 0}, {"w": "tiennent", "t": 13.57, "b": 0, "a": 1}, {"w": "pas,", "t": 13.87, "b": 0, "a": 1}], "size": 84}]}, "twall": 12.63, "tcrack": 13.39, "py": 860}, {"kind": "courbe", "id": "cd6", "t0": 14.1333, "t1": 17.8, "exit": false, "title": {"top": 440, "size": 96, "rows": [{"words": [{"w": "et", "t": 14.19, "b": 0, "a": 0}, {"w": "un", "t": 14.63, "b": 0, "a": 0}, {"w": "bien", "t": 14.73, "b": 0, "a": 0}, {"w": "qui", "t": 14.93, "b": 0, "a": 0}, {"w": "ne", "t": 15.07, "b": 0, "a": 0}, {"w": "prend", "t": 15.17, "b": 0, "a": 0}, {"w": "presque", "t": 15.33, "b": 0, "a": 0}, {"w": "pas", "t": 15.67, "b": 0, "a": 0}, {"w": "de", "t": 15.89, "b": 0, "a": 0}, {"w": "valeur", "t": 15.95, "b": 0, "a": 1}], "size": 60}, {"words": [{"w": "malgré", "t": 16.21, "b": 0, "a": 0}, {"w": "le", "t": 16.67, "b": 0, "a": 0}, {"w": "budget", "t": 16.75, "b": 0, "a": 0}, {"w": "engagé.", "t": 16.97, "b": 0, "a": 0}], "size": 64}]}, "tpan": 14.19, "tline": 15.33, "tbars": 16.67, "py": 880, "lineText": "valeur du bien", "barText": "budget engagé"}, {"kind": "courbe", "id": "cd7", "t0": 17.8, "t1": 21.3333, "exit": true, "mode": "monte", "title": {"top": 440, "size": 96, "rows": [{"words": [{"w": "Si", "t": 17.83, "b": 0, "a": 0}, {"w": "vous", "t": 17.9, "b": 0, "a": 0}, {"w": "avez", "t": 18.0, "b": 0, "a": 0}, {"w": "un", "t": 18.2, "b": 0, "a": 0}, {"w": "projet", "t": 18.32, "b": 0, "a": 0}], "size": 56}, {"words": [{"w": "et", "t": 18.62, "b": 0, "a": 0}, {"w": "que", "t": 18.92, "b": 0, "a": 0}, {"w": "vous", "t": 19.0, "b": 0, "a": 0}, {"w": "voulez", "t": 19.14, "b": 0, "a": 0}, {"w": "qu'il", "t": 19.38, "b": 0, "a": 0}, {"w": "valorise", "t": 19.54, "b": 1, "a": 0}, {"w": "vraiment", "t": 19.96, "b": 0, "a": 0}, {"w": "votre", "t": 20.2, "b": 0, "a": 0}, {"w": "bien,", "t": 20.46, "b": 0, "a": 0}], "size": 60}]}, "tpan": 17.83, "tbars": 18.0, "tline": 19.38, "py": 880, "lineText": "valeur du bien", "barText": "votre projet"}, {"kind": "cta", "id": "cd8", "t0": 21.3333, "t1": 24.6667, "exit": false, "title": {"top": 440, "size": 96, "rows": [{"words": [{"w": "cliquez", "t": 21.39, "b": 0, "a": 0}, {"w": "sur", "t": 21.6, "b": 0, "a": 0}], "size": 84}, {"words": [{"w": "et", "t": 22.75, "b": 0, "a": 0}, {"w": "demandez", "t": 23.07, "b": 0, "a": 0}, {"w": "votre", "t": 23.53, "b": 0, "a": 0}, {"w": "devis", "t": 23.65, "b": 0, "a": 0}, {"w": "gratuit.", "t": 24.01, "b": 1, "a": 0}], "size": 60}]}, "tbtn": 22.14, "tclick": 22.44, "tdoc": 23.53, "tstamp": 24.01, "by": 760}, {"kind": "facture", "id": "cd10", "t0": 26.1667, "t1": 27.7, "exit": true, "title": {"top": 440, "size": 96, "rows": [{"words": [{"w": "que", "t": 26.14, "b": 0, "a": 0}, {"w": "le", "t": 26.38, "b": 0, "a": 0}, {"w": "devis", "t": 26.5, "b": 0, "a": 0}, {"w": "grimpe", "t": 26.8, "b": 0, "a": 1}], "size": 84}, {"words": [{"w": "en", "t": 27.14, "b": 0, "a": 0}, {"w": "cours", "t": 27.16, "b": 0, "a": 0}, {"w": "de", "t": 27.34, "b": 0, "a": 0}, {"w": "route", "t": 27.44, "b": 0, "a": 0}], "size": 64}]}, "tdoc": 26.14, "tadd": 26.8, "py": 760}, {"kind": "metiers", "id": "cd11", "t0": 27.7, "t1": 30.0, "exit": true, "mode": "chaos", "title": {"top": 440, "size": 96, "rows": [{"words": [{"w": "et", "t": 27.66, "b": 0, "a": 0}, {"w": "que", "t": 27.86, "b": 0, "a": 0}, {"w": "les", "t": 27.98, "b": 0, "a": 0}, {"w": "corps", "t": 28.14, "b": 0, "a": 0}, {"w": "de", "t": 28.28, "b": 0, "a": 0}, {"w": "métier", "t": 28.36, "b": 0, "a": 0}], "size": 64}, {"words": [{"w": "ne", "t": 28.68, "b": 0, "a": 0}, {"w": "se", "t": 28.76, "b": 0, "a": 0}, {"w": "coordonnent", "t": 28.88, "b": 0, "a": 1}, {"w": "pas,", "t": 29.34, "b": 0, "a": 0}], "size": 72}]}, "tin": 27.86, "tlink": 28.28, "tbreak": 28.88, "cy": 1160}, {"kind": "duo", "id": "cd12", "t0": 30.0, "t1": 32.4333, "exit": false, "title": {"top": 440, "size": 96, "rows": [{"words": [{"w": "vous", "t": 30.05, "b": 0, "a": 0}, {"w": "payez", "t": 30.06, "b": 0, "a": 0}, {"w": "deux", "t": 30.38, "b": 1, "a": 0}, {"w": "fois :", "t": 30.54, "b": 1, "a": 0}], "size": 96}]}, "items": [{"text": "argent", "ic": "euro", "ok": false, "x": 90, "y": 880, "t": 30.74, "tmark": 30.84}, {"text": "tranquillité", "ic": "personne", "ok": false, "x": 560, "y": 880, "t": 31.56, "tmark": 31.6}]}, {"kind": "logo", "id": "cd13", "t0": 32.4333, "t1": 33.5667, "exit": true, "dark": true, "tlogo": 32.58, "ly": 560}, {"kind": "chiffre", "id": "cd14", "t0": 33.5667, "t1": 36.1333, "exit": true, "title": {"top": 440, "size": 96, "rows": [{"words": [{"w": "vous", "t": 33.62, "b": 0, "a": 0}, {"w": "avez", "t": 33.88, "b": 0, "a": 0}, {"w": "un", "t": 34.08, "b": 0, "a": 0}, {"w": "devis", "t": 34.22, "b": 1, "a": 0}, {"w": "clair", "t": 34.48, "b": 1, "a": 0}], "size": 72}]}, "to": 48, "unit": "h", "ring": true, "tnum": 35.03, "dnum": 0.55, "cy": 1100}, {"kind": "sceau", "id": "cd15", "t0": 36.1333, "t1": 37.5333, "exit": false, "title": {"top": 440, "size": 96, "rows": [{"words": [{"w": "La", "t": 36.18, "b": 0, "a": 0}, {"w": "garantie", "t": 36.25, "b": 0, "a": 0}, {"w": "décennale.", "t": 36.73, "b": 1, "a": 0}], "size": 84}]}, "tseal": 36.25, "cy": 1100, "ring": "GARANTIE DÉCENNALE · T&T CONSTRUCTION ·", "mid": "DÉCENNALE", "icon": "bouclier", "msize": 50}, {"kind": "metiers", "id": "cd17", "t0": 40.1, "t1": 41.8, "exit": false, "mode": "hub", "title": {"top": 440, "size": 96, "rows": [{"words": [{"w": "Un", "t": 40.15, "b": 0, "a": 0}, {"w": "interlocuteur", "t": 40.2, "b": 1, "a": 0}, {"w": "unique.", "t": 41.17, "b": 0, "a": 0}], "size": 96}]}, "tin": 40.15, "thub": 40.2, "cy": 1160}, {"kind": "frise", "id": "cd19", "t0": 44.9333, "t1": 47.2, "exit": false, "title": {"top": 440, "size": 96, "rows": [{"words": [{"w": "C'est", "t": 44.96, "b": 0, "a": 0}, {"w": "un", "t": 45.07, "b": 0, "a": 0}, {"w": "chantier", "t": 45.15, "b": 0, "a": 0}, {"w": "maîtrisé", "t": 45.63, "b": 1, "a": 0}], "size": 72}, {"words": [{"w": "de", "t": 46.19, "b": 0, "a": 0}, {"w": "bout", "t": 46.27, "b": 0, "a": 0}, {"w": "en", "t": 46.45, "b": 0, "a": 0}, {"w": "bout.", "t": 46.59, "b": 0, "a": 0}], "size": 96}]}, "a": "1er jour", "b": "livraison", "ica": "calendrier", "icb": "cle", "ta": 45.15, "tb": 46.59, "fy": 1080}, {"kind": "jalons", "id": "cd20", "t0": 47.2, "t1": 52.8333, "exit": false, "title": {"top": 440, "size": 96, "rows": [{"words": [{"w": "Notre", "t": 47.25, "b": 0, "a": 0}, {"w": "conducteur", "t": 47.34, "b": 1, "a": 0}, {"w": "de", "t": 47.82, "b": 0, "a": 0}, {"w": "travaux", "t": 47.88, "b": 0, "a": 0}], "size": 72}]}, "py": 760, "step": 250, "items": [{"ic": "personne", "big": "18 ans", "small": "a démarré", "t": 48.76}, {"ic": "grue", "big": "15 M€", "small": "chantier de 15 millions d'euros", "t": 50.12}, {"ic": "hopital", "big": "7 ans", "small": "a piloté la rénovation", "t": 52.22}]}, {"kind": "calendrier", "id": "cd23", "t0": 58.6333, "t1": 60.8333, "exit": true, "title": {"top": 440, "size": 96, "rows": [{"words": [{"w": "On", "t": 58.67, "b": 0, "a": 0}, {"w": "ne", "t": 58.95, "b": 0, "a": 0}, {"w": "prend", "t": 59.01, "b": 0, "a": 0}, {"w": "plus", "t": 59.15, "b": 0, "a": 0}, {"w": "que", "t": 59.31, "b": 0, "a": 0}, {"w": "3", "t": 59.43, "b": 1, "a": 0}, {"w": "chantiers", "t": 59.71, "b": 1, "a": 0}], "size": 64}, {"words": [{"w": "ce", "t": 60.13, "b": 0, "a": 0}, {"w": "mois-ci.", "t": 60.25, "b": 0, "a": 0}], "size": 84}]}, "tcal": 58.95, "tslots": 59.43, "slots": [[0, 2], [1, 4], [2, 1]], "tfull": 60.25, "py": 900}, {"kind": "fin", "id": "cd24", "t0": 60.8333, "t1": 65.79, "exit": false, "title": {"top": 820, "size": 96, "rows": [{"words": [{"w": "Cliquez", "t": 60.86, "b": 0, "a": 0}, {"w": "sur", "t": 61.09, "b": 0, "a": 0}], "size": 64}]}, "title2": {"top": 1150, "size": 96, "rows": [{"words": [{"w": "et", "t": 62.78, "b": 0, "a": 0}, {"w": "réclamez", "t": 62.83, "b": 0, "a": 0}, {"w": "votre", "t": 63.19, "b": 0, "a": 0}, {"w": "devis", "t": 63.31, "b": 0, "a": 0}, {"w": "gratuit", "t": 63.69, "b": 1, "a": 0}], "size": 52}, {"words": [{"w": "dès", "t": 64.34, "b": 0, "a": 0}, {"w": "maintenant.", "t": 64.51, "b": 0, "a": 0}], "size": 64}]}, "tlogo": 60.76, "tbtn": 61.64, "tclick": 61.94, "by": 950, "ly": 300}], "runs": [{"t0": 4.6667, "t1": 7.7667}, {"t0": 9.6333, "t1": 24.6667}, {"t0": 26.1667, "t1": 37.5333}, {"t0": 40.1, "t1": 41.8}, {"t0": 44.9333, "t1": 52.8333}, {"t0": 58.6333, "t1": 65.79}], "wipes": [{"t": 9.6333, "d": 0.5}, {"t": 17.8, "d": 0.5}, {"t": 24.6667, "d": 0.5}, {"t": 32.4333, "d": 0.5}, {"t": 41.8, "d": 0.5}, {"t": 47.2, "d": 0.5}, {"t": 58.6333, "d": 0.5}], "punches": [{"t": 1.4333, "s": 1.05, "d": 0.3}, {"t": 56.9, "s": 1.05, "d": 0.3}], "overlays": [{"kind": "pin", "text": "occitanie", "t0": 0.06, "t1": 1.413, "x": 72, "y": 378}], "flashes": []};
+  window.__timelines["root"] = DIAG.build(window.SPEC);
+</script>
+</body></html>

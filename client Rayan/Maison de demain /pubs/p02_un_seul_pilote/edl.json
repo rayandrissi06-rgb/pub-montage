@@ -1,0 +1,196 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "frames": 2531
+  }
+ ],
+ "shots": [
+  {
+   "f": [
+    0,
+    105
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/stock/mixkit_4648.mp4",
+   "look": "stock",
+   "in": 2.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    105,
+    202
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/stock/mixkit_600.mp4",
+   "look": "stock",
+   "in": 3.0,
+   "c0": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.45,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    202,
+    368
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    368,
+    490
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/stock/mixkit_39803.mp4",
+   "look": "stock",
+   "in": 3.0,
+   "c0": [
+    0.5,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.45,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    490,
+    564
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/stock/mixkit_10452.mp4",
+   "look": "stock",
+   "in": 3.5,
+   "c0": [
+    0.4,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.4,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    564,
+    1107
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    1107,
+    1177
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/Maison de demain /Les Maisons De Demain Assets/video - realisation en cours ,_.mov",
+   "look": "chantier",
+   "in": 11.0,
+   "c0": [
+    0.5,
+    0.36,
+    1.62
+   ],
+   "c1": [
+    0.5,
+    0.36,
+    1.7
+   ]
+  },
+  {
+   "f": [
+    1177,
+    1806
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    1806,
+    1852
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/Maison de demain /Les Maisons De Demain Assets/terrasse et espaces verts sur eguilles (1).jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.55,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    1852,
+    1961
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/Maison de demain /Les Maisons De Demain Assets/terrasse (2).jpg",
+   "look": "photo",
+   "xf": 6,
+   "c0": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.48,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    1961,
+    2330
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    2330,
+    2411
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/Maison de demain /Les Maisons De Demain Assets/chantier marignane , coulage de la dalle_.mov",
+   "look": "chantier",
+   "in": 6.4,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    2411,
+    2531
+   ],
+   "src": "blank"
+  }
+ ]
+}

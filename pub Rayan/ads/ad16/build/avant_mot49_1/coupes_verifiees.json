@@ -1,0 +1,14 @@
+[
+ {
+  "rush": "0011",
+  "cote": "FIN",
+  "t": 119.263,
+  "note": "07/11 (retour : « à 49 s il coupe un mot ») : la coupe à 119,22 tranchait le « z » final d'« entreprise » (fricative 119,19-119,27, mesurée au timbre : >4 kHz 0,7-0,9) ; « il » démarre à 119,27 sans silence (enchaîné). Fin à 119,263 + fondu de 35 ms (fondu_fin) ; la reprise « il vous manque… » démarre 0,10 s plus tôt (124,42, silence) : ~0,16 s de respiration à la virgule"
+ },
+ {
+  "rush": "0017",
+  "cote": "FIN",
+  "t": 6.603,
+  "note": "07/11, blanc resserré après « …pour une maison, » (liste lue) : fins_de_mots demande +0,18 s, mais ce qui suit la coupe n'est pas la traîne du mot : palier RÉGULIER de souffle à -34/-38 dB sous la voix (33,37-33,53 de l'ancienne voix montée), puis silence < -40. Respiration ≠ traîne (règle fins de mots) ; masqué de ~20 dB par la musique (13 dB sous la voix). Rendre 0,18 s remettait le blanc de 0,33 s signalé par l'utilisateur."
+ }
+]

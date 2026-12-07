@@ -1,0 +1,206 @@
+{
+ "Canggu 5.m4a|FIN|237.960": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.3,
+  "ecart": 0.05,
+  "elan": [
+   237.98,
+   239.54
+  ],
+  "pause": 0.35,
+  "garde": "Propriétaire",
+  "retire_seul": "Si un artisan vous a déjà fait attendre",
+  "contexte": "Propriétaire, si un artisan vous a déjà fait attendre un devis pendant",
+  "verdict": "ok"
+ },
+ "Canggu 5.m4a|FIN|287.840": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.5,
+  "ecart": 0.09,
+  "elan": [
+   287.9,
+   289.41
+  ],
+  "pause": 0.13,
+  "garde": "Chez MY Rénovation",
+  "retire_seul": "On ne vous fait pas de grands programmes.",
+  "contexte": "Chez MYRénovation, on ne vous fait pas de courant de programme.",
+  "verdict": "ok"
+ },
+ "Canggu 5.m4a|DÉBUT|290.220": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -18.4,
+  "ecart": 0.15,
+  "elan": [
+   289.93,
+   290.1
+  ],
+  "verdict": "ok"
+ },
+ "Canggu 5.m4a|FIN|311.850": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.4,
+  "ecart": 0.06,
+  "elan": [
+   311.88,
+   313.44
+  ],
+  "pause": 0.41,
+  "garde": "Michel est assuré en décennale.",
+  "retire_seul": "Il reste dans un rayon de 40 km.",
+  "contexte": "Michel est assuré en décennale et il reste dans un rayon de 40 km.",
+  "verdict": "ok"
+ },
+ "Canggu 5.m4a|FIN|328.580": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.6,
+  "ecart": 0.21,
+  "elan": [
+   328.76,
+   330.32
+  ],
+  "pause": 0.41,
+  "garde": "Un oeil sur scène pour être ponctuel.",
+  "retire_seul": "Remplissez le formulaire ci-dessous en cliquant sur le bouton.",
+  "contexte": "Un œil sur scène pour être ponctuel. Remplissez le formulaire ci-dessous en 30 secondes.",
+  "verdict": "ok"
+ },
+ "my_voix_AB.wav|FIN|237.960": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.3,
+  "ecart": 0.05,
+  "elan": [
+   237.98,
+   239.54
+  ],
+  "pause": 0.35,
+  "garde": "Propriétaire",
+  "retire_seul": "Si un artisan vous a déjà fait attendre",
+  "contexte": "Propriétaire, si un artisan vous a déjà fait attendre un devis pendant",
+  "verdict": "ok"
+ },
+ "my_voix_AB.wav|FIN|287.880": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.5,
+  "ecart": 0.05,
+  "elan": [
+   287.9,
+   289.41
+  ],
+  "pause": 0.13,
+  "garde": "Chez MY Rénovation",
+  "retire_seul": "On ne vous fait pas de grands programmes.",
+  "contexte": "Chez MYRénovation, on ne vous fait pas de courant de programme.",
+  "verdict": "ok"
+ },
+ "my_voix_AB.wav|DÉBUT|290.220": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -18.4,
+  "ecart": 0.15,
+  "elan": [
+   289.93,
+   290.1
+  ],
+  "verdict": "ok"
+ },
+ "my_voix_AB.wav|FIN|297.830": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.7,
+  "ecart": 0.04,
+  "elan": [
+   297.84,
+   299.4
+  ],
+  "pause": 0.28,
+  "garde": "Quand vous remplissez le formulaire,",
+  "retire_seul": "C'est Michel lui-même qui vous rappelle.",
+  "contexte": "Quand vous remplissez le formulaire, c'est Michel lui-même qui vous rappelle. Il se dépeint.",
+  "verdict": "ok"
+ },
+ "my_voix_AB.wav|DÉBUT|299.560": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.2,
+  "ecart": 0.22,
+  "elan": [
+   297.83,
+   299.37
+  ],
+  "pause": 0.29,
+  "garde": "Il se déplace. Il examine la",
+  "retire_seul": "C'est Michel lui-même qui vous rappelle.",
+  "contexte": "Le formulaire, c'est Michel lui-même qui vous rappelle. Il se déplace, il examine la",
+  "verdict": "ok"
+ },
+ "my_voix_SA.wav|FIN|180.840": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.0,
+  "ecart": 0.04,
+  "elan": [
+   180.85,
+   182.41
+  ],
+  "pause": 0.35,
+  "garde": "Propriétaire",
+  "retire_seul": "Si un artisan vous a déjà fait attendre",
+  "contexte": "propriétaire si un artisan vous a déjà fait attendre un devis pendant deux",
+  "verdict": "ok"
+ },
+ "my_voix_SA.wav|DÉBUT|188.740": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -25.6,
+  "ecart": 0.25,
+  "elan": [
+   188.39,
+   188.52
+  ],
+  "verdict": "ok"
+ },
+ "my_voix_SA.wav|FIN|229.610": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -22.0,
+  "ecart": 0.03,
+  "elan": [
+   229.61,
+   229.78
+  ],
+  "verdict": "ok"
+ },
+ "my_voix_SA.wav|FIN|206.920": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -24.1,
+  "ecart": 0.09,
+  "elan": [
+   206.98,
+   207.15
+  ],
+  "verdict": "ok"
+ }
+}

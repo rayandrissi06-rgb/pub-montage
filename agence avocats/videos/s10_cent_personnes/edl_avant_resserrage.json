@@ -1,0 +1,66 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2406.95,
+   "frames": 123,
+   "text": "Avocat, sur 100 personnes qui recherchent un avocat, combien signeront vraiment ?"
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2412.07,
+   "frames": 123,
+   "text": "Sur 100 personnes qui cherchent un avocat, combien ont vraiment un projet concret ?"
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2419.77,
+   "frames": 60,
+   "text": "Combien ont le budget pour payer des honoraires ?"
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2422.31,
+   "frames": 127,
+   "text": "Très peu. Et pourtant, la plupart des avocats passent leur temps à répondre à tout le monde."
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2430.16,
+   "frames": 253,
+   "text": "Notre travail, c'est de faire le tri avant tout. Nous générons les prospects, nous les contactons, nous qualifions leurs demandes, nous vérifions le besoin et le budget,"
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2443.75,
+   "frames": 91,
+   "text": "puis nous ne vous transmettons que ceux qui sont réellement prêts à avancer."
+  },
+  {
+   "id": "S7",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2447.38,
+   "frames": 360,
+   "text": "Maître Daniel a repris des soirées entières depuis qu'il ne répond plus aux curieux. Le volume de dossiers qualifiés est garanti chaque mois. Cliquez ci-dessous pour voir si vous êtes éligible. Seulement 5 places par trimestre."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    1137
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  }
+ ]
+}

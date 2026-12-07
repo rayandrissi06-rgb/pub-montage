@@ -1,0 +1,1739 @@
+[
+{
+"i": 0,
+"w": "Vous",
+"s": 0.18,
+"e": 0.27,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 1,
+"w": "avez",
+"s": 0.27,
+"e": 0.43,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 2,
+"w": "passé",
+"s": 0.43,
+"e": 0.63,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 3,
+"w": "des",
+"s": 0.63,
+"e": 0.81,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 4,
+"w": "heures",
+"s": 0.81,
+"e": 1.01,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 5,
+"w": "sur",
+"s": 1.01,
+"e": 1.13,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 6,
+"w": "internet",
+"s": 1.13,
+"e": 1.35,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 7,
+"w": "à",
+"s": 1.35,
+"e": 1.53,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 8,
+"w": "chercher",
+"s": 1.53,
+"e": 1.71,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 9,
+"w": "la",
+"s": 1.71,
+"e": 1.85,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 10,
+"w": "bonne",
+"s": 1.85,
+"e": 1.95,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 11,
+"w": "démarche.",
+"s": 1.95,
+"e": 2.39,
+"seg": 0,
+"end": true,
+"comma": false
+},
+{
+"i": 12,
+"w": "Lisez",
+"s": 2.43,
+"e": 2.79,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 13,
+"w": "ceci.",
+"s": 2.79,
+"e": 3.18,
+"seg": 0,
+"end": true,
+"comma": false
+},
+{
+"i": 14,
+"w": "Prenons",
+"s": 3.519,
+"e": 3.669,
+"seg": 1,
+"end": false,
+"comma": false
+},
+{
+"i": 15,
+"w": "une",
+"s": 3.669,
+"e": 3.729,
+"seg": 1,
+"end": false,
+"comma": false
+},
+{
+"i": 16,
+"w": "situation",
+"s": 3.729,
+"e": 3.949,
+"seg": 1,
+"end": false,
+"comma": false
+},
+{
+"i": 17,
+"w": "que",
+"s": 3.949,
+"e": 4.169,
+"seg": 1,
+"end": false,
+"comma": false
+},
+{
+"i": 18,
+"w": "beaucoup",
+"s": 4.169,
+"e": 4.389,
+"seg": 1,
+"end": false,
+"comma": false
+},
+{
+"i": 19,
+"w": "de",
+"s": 4.389,
+"e": 4.509,
+"seg": 1,
+"end": false,
+"comma": false
+},
+{
+"i": 20,
+"w": "personnes",
+"s": 4.509,
+"e": 4.669,
+"seg": 1,
+"end": false,
+"comma": false
+},
+{
+"i": 21,
+"w": "connaissent.",
+"s": 4.669,
+"e": 5.139,
+"seg": 1,
+"end": true,
+"comma": false
+},
+{
+"i": 22,
+"w": "Samira",
+"s": 5.464,
+"e": 5.794,
+"seg": 2,
+"end": false,
+"comma": false
+},
+{
+"i": 23,
+"w": "vit",
+"s": 5.794,
+"e": 5.914,
+"seg": 2,
+"end": false,
+"comma": false
+},
+{
+"i": 24,
+"w": "en",
+"s": 5.914,
+"e": 6.034,
+"seg": 2,
+"end": false,
+"comma": false
+},
+{
+"i": 25,
+"w": "Île-de-France",
+"s": 6.034,
+"e": 6.414,
+"seg": 2,
+"end": false,
+"comma": false
+},
+{
+"i": 26,
+"w": "depuis",
+"s": 6.414,
+"e": 6.574,
+"seg": 2,
+"end": false,
+"comma": false
+},
+{
+"i": 27,
+"w": "plusieurs",
+"s": 6.574,
+"e": 6.814,
+"seg": 2,
+"end": false,
+"comma": false
+},
+{
+"i": 28,
+"w": "années.",
+"s": 6.814,
+"e": 7.194,
+"seg": 2,
+"end": true,
+"comma": false
+},
+{
+"i": 29,
+"w": "Elle",
+"s": 7.516,
+"e": 7.556,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 30,
+"w": "veut",
+"s": 7.556,
+"e": 7.656,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 31,
+"w": "déposer",
+"s": 7.656,
+"e": 7.996,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 32,
+"w": "une",
+"s": 7.996,
+"e": 8.036,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 33,
+"w": "demande",
+"s": 8.036,
+"e": 8.236,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 34,
+"w": "pour",
+"s": 8.236,
+"e": 8.416,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 35,
+"w": "son",
+"s": 8.416,
+"e": 8.536,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 36,
+"w": "titre",
+"s": 8.536,
+"e": 8.696,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 37,
+"w": "de",
+"s": 8.696,
+"e": 8.876,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 38,
+"w": "séjour,",
+"s": 8.876,
+"e": 9.176,
+"seg": 3,
+"end": false,
+"comma": true
+},
+{
+"i": 39,
+"w": "mais",
+"s": 9.176,
+"e": 9.396,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 40,
+"w": "elle",
+"s": 9.396,
+"e": 9.436,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 41,
+"w": "ne",
+"s": 9.436,
+"e": 9.536,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 42,
+"w": "sait",
+"s": 9.536,
+"e": 9.656,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 43,
+"w": "pas",
+"s": 9.656,
+"e": 9.816,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 44,
+"w": "par",
+"s": 9.816,
+"e": 9.976,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 45,
+"w": "où",
+"s": 9.976,
+"e": 10.076,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 46,
+"w": "commencer.",
+"s": 10.076,
+"e": 10.566,
+"seg": 3,
+"end": true,
+"comma": false
+},
+{
+"i": 47,
+"w": "Alors,",
+"s": 10.888,
+"e": 11.008,
+"seg": 4,
+"end": false,
+"comma": true
+},
+{
+"i": 48,
+"w": "elle",
+"s": 11.008,
+"e": 11.228,
+"seg": 4,
+"end": false,
+"comma": false
+},
+{
+"i": 49,
+"w": "fait",
+"s": 11.228,
+"e": 11.388,
+"seg": 4,
+"end": false,
+"comma": false
+},
+{
+"i": 50,
+"w": "comme",
+"s": 11.388,
+"e": 11.508,
+"seg": 4,
+"end": false,
+"comma": false
+},
+{
+"i": 51,
+"w": "tout",
+"s": 11.508,
+"e": 11.628,
+"seg": 4,
+"end": false,
+"comma": false
+},
+{
+"i": 52,
+"w": "le",
+"s": 11.628,
+"e": 11.708,
+"seg": 4,
+"end": false,
+"comma": false
+},
+{
+"i": 53,
+"w": "monde :",
+"s": 11.708,
+"e": 11.848,
+"seg": 4,
+"end": true,
+"comma": false
+},
+{
+"i": 54,
+"w": "elle",
+"s": 11.928,
+"e": 12.098,
+"seg": 4,
+"end": false,
+"comma": false
+},
+{
+"i": 55,
+"w": "cherche",
+"s": 12.098,
+"e": 12.348,
+"seg": 4,
+"end": false,
+"comma": false
+},
+{
+"i": 56,
+"w": "en",
+"s": 12.348,
+"e": 12.468,
+"seg": 4,
+"end": false,
+"comma": false
+},
+{
+"i": 57,
+"w": "ligne.",
+"s": 12.468,
+"e": 12.888,
+"seg": 4,
+"end": true,
+"comma": false
+},
+{
+"i": 58,
+"w": "Un",
+"s": 13.197,
+"e": 13.237,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 59,
+"w": "article",
+"s": 13.237,
+"e": 13.547,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 60,
+"w": "lui",
+"s": 13.547,
+"e": 13.687,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 61,
+"w": "dit",
+"s": 13.687,
+"e": 13.787,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 62,
+"w": "de",
+"s": 13.787,
+"e": 13.827,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 63,
+"w": "rassembler",
+"s": 13.827,
+"e": 14.247,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 64,
+"w": "certains",
+"s": 14.247,
+"e": 14.387,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 65,
+"w": "documents.",
+"s": 14.387,
+"e": 14.687,
+"seg": 5,
+"end": true,
+"comma": false
+},
+{
+"i": 66,
+"w": "Une",
+"s": 14.847,
+"e": 15.027,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 67,
+"w": "vidéo",
+"s": 15.027,
+"e": 15.647,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 68,
+"w": "lui",
+"s": 15.788,
+"e": 15.878,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 69,
+"w": "en",
+"s": 15.878,
+"e": 15.938,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 70,
+"w": "demande",
+"s": 15.938,
+"e": 16.158,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 71,
+"w": "d'autres.",
+"s": 16.158,
+"e": 16.518,
+"seg": 6,
+"end": true,
+"comma": false
+},
+{
+"i": 72,
+"w": "Un",
+"s": 16.772,
+"e": 16.812,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 73,
+"w": "groupe",
+"s": 16.812,
+"e": 16.922,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 74,
+"w": "de",
+"s": 16.922,
+"e": 17.042,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 75,
+"w": "discussion",
+"s": 17.042,
+"e": 17.322,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 76,
+"w": "lui",
+"s": 17.322,
+"e": 17.522,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 77,
+"w": "explique",
+"s": 17.522,
+"e": 17.862,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 78,
+"w": "qu'il",
+"s": 17.862,
+"e": 17.942,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 79,
+"w": "vaut",
+"s": 17.942,
+"e": 18.122,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 80,
+"w": "mieux",
+"s": 18.122,
+"e": 18.202,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 81,
+"w": "attendre.",
+"s": 18.202,
+"e": 18.602,
+"seg": 7,
+"end": true,
+"comma": false
+},
+{
+"i": 82,
+"w": "Un",
+"s": 18.939,
+"e": 18.999,
+"seg": 8,
+"end": false,
+"comma": false
+},
+{
+"i": 83,
+"w": "autre,",
+"s": 18.999,
+"e": 19.349,
+"seg": 8,
+"end": false,
+"comma": true
+},
+{
+"i": 84,
+"w": "qu'il",
+"s": 19.549,
+"e": 19.589,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 85,
+"w": "faut",
+"s": 19.589,
+"e": 19.749,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 86,
+"w": "déposer",
+"s": 19.749,
+"e": 20.189,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 87,
+"w": "tout",
+"s": 20.189,
+"e": 20.309,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 88,
+"w": "de",
+"s": 20.309,
+"e": 20.409,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 89,
+"w": "suite.",
+"s": 20.409,
+"e": 20.719,
+"seg": 9,
+"end": true,
+"comma": false
+},
+{
+"i": 90,
+"w": "Trois",
+"s": 21.155,
+"e": 21.265,
+"seg": 10,
+"end": false,
+"comma": false
+},
+{
+"i": 91,
+"w": "mois",
+"s": 21.265,
+"e": 21.345,
+"seg": 10,
+"end": false,
+"comma": false
+},
+{
+"i": 92,
+"w": "plus",
+"s": 21.345,
+"e": 21.465,
+"seg": 10,
+"end": false,
+"comma": false
+},
+{
+"i": 93,
+"w": "tard,",
+"s": 21.465,
+"e": 21.665,
+"seg": 10,
+"end": false,
+"comma": true
+},
+{
+"i": 94,
+"w": "elle",
+"s": 21.725,
+"e": 21.845,
+"seg": 10,
+"end": false,
+"comma": false
+},
+{
+"i": 95,
+"w": "n'a",
+"s": 21.845,
+"e": 21.925,
+"seg": 10,
+"end": false,
+"comma": false
+},
+{
+"i": 96,
+"w": "toujours",
+"s": 21.925,
+"e": 22.045,
+"seg": 10,
+"end": false,
+"comma": false
+},
+{
+"i": 97,
+"w": "rien",
+"s": 22.045,
+"e": 22.205,
+"seg": 10,
+"end": false,
+"comma": false
+},
+{
+"i": 98,
+"w": "déposé.",
+"s": 22.205,
+"e": 22.685,
+"seg": 10,
+"end": true,
+"comma": false
+},
+{
+"i": 99,
+"w": "Elle",
+"s": 22.962,
+"e": 23.002,
+"seg": 11,
+"end": false,
+"comma": false
+},
+{
+"i": 100,
+"w": "a",
+"s": 23.002,
+"e": 22.982,
+"seg": 11,
+"end": false,
+"comma": false
+},
+{
+"i": 101,
+"w": "peur",
+"s": 23.042,
+"e": 23.222,
+"seg": 11,
+"end": false,
+"comma": false
+},
+{
+"i": 102,
+"w": "de",
+"s": 23.222,
+"e": 23.302,
+"seg": 11,
+"end": false,
+"comma": false
+},
+{
+"i": 103,
+"w": "se",
+"s": 23.302,
+"e": 23.422,
+"seg": 11,
+"end": false,
+"comma": false
+},
+{
+"i": 104,
+"w": "tromper.",
+"s": 23.422,
+"e": 23.762,
+"seg": 11,
+"end": true,
+"comma": false
+},
+{
+"i": 105,
+"w": "Peur",
+"s": 24.078,
+"e": 24.188,
+"seg": 12,
+"end": false,
+"comma": false
+},
+{
+"i": 106,
+"w": "qu'une",
+"s": 24.188,
+"e": 24.308,
+"seg": 12,
+"end": false,
+"comma": false
+},
+{
+"i": 107,
+"w": "erreur",
+"s": 24.308,
+"e": 24.648,
+"seg": 12,
+"end": false,
+"comma": false
+},
+{
+"i": 108,
+"w": "ferme",
+"s": 24.648,
+"e": 24.968,
+"seg": 12,
+"end": false,
+"comma": false
+},
+{
+"i": 109,
+"w": "la",
+"s": 24.968,
+"e": 25.008,
+"seg": 12,
+"end": false,
+"comma": false
+},
+{
+"i": 110,
+"w": "porte,",
+"s": 25.008,
+"e": 25.228,
+"seg": 12,
+"end": false,
+"comma": true
+},
+{
+"i": 111,
+"w": "peur",
+"s": 25.348,
+"e": 25.548,
+"seg": 12,
+"end": false,
+"comma": false
+},
+{
+"i": 112,
+"w": "de",
+"s": 25.548,
+"e": 25.688,
+"seg": 12,
+"end": false,
+"comma": false
+},
+{
+"i": 113,
+"w": "perdre",
+"s": 25.688,
+"e": 25.928,
+"seg": 12,
+"end": false,
+"comma": false
+},
+{
+"i": 114,
+"w": "du",
+"s": 25.928,
+"e": 26.128,
+"seg": 12,
+"end": false,
+"comma": false
+},
+{
+"i": 115,
+"w": "temps.",
+"s": 26.128,
+"e": 26.418,
+"seg": 12,
+"end": true,
+"comma": false
+},
+{
+"i": 116,
+"w": "Le",
+"s": 26.826,
+"e": 26.866,
+"seg": 13,
+"end": false,
+"comma": false
+},
+{
+"i": 117,
+"w": "problème ?",
+"s": 26.866,
+"e": 27.406,
+"seg": 13,
+"end": true,
+"comma": false
+},
+{
+"i": 118,
+"w": "Ce",
+"s": 27.683,
+"e": 27.723,
+"seg": 14,
+"end": false,
+"comma": false
+},
+{
+"i": 119,
+"w": "n'est",
+"s": 27.723,
+"e": 27.853,
+"seg": 14,
+"end": false,
+"comma": false
+},
+{
+"i": 120,
+"w": "pas",
+"s": 27.853,
+"e": 27.893,
+"seg": 14,
+"end": false,
+"comma": false
+},
+{
+"i": 121,
+"w": "le",
+"s": 27.893,
+"e": 27.993,
+"seg": 14,
+"end": false,
+"comma": false
+},
+{
+"i": 122,
+"w": "manque",
+"s": 27.993,
+"e": 28.173,
+"seg": 14,
+"end": false,
+"comma": false
+},
+{
+"i": 123,
+"w": "d'informations.",
+"s": 28.173,
+"e": 28.803,
+"seg": 14,
+"end": true,
+"comma": false
+},
+{
+"i": 124,
+"w": "C'est",
+"s": 29.114,
+"e": 29.204,
+"seg": 15,
+"end": false,
+"comma": false
+},
+{
+"i": 125,
+"w": "qu'aucune",
+"s": 29.204,
+"e": 29.464,
+"seg": 15,
+"end": false,
+"comma": false
+},
+{
+"i": 126,
+"w": "ne",
+"s": 29.464,
+"e": 29.544,
+"seg": 15,
+"end": false,
+"comma": false
+},
+{
+"i": 127,
+"w": "s'applique",
+"s": 29.544,
+"e": 29.864,
+"seg": 15,
+"end": false,
+"comma": false
+},
+{
+"i": 128,
+"w": "vraiment",
+"s": 29.864,
+"e": 30.104,
+"seg": 15,
+"end": false,
+"comma": false
+},
+{
+"i": 129,
+"w": "à",
+"s": 30.104,
+"e": 30.364,
+"seg": 15,
+"end": false,
+"comma": false
+},
+{
+"i": 130,
+"w": "sa",
+"s": 30.364,
+"e": 30.564,
+"seg": 15,
+"end": false,
+"comma": false
+},
+{
+"i": 131,
+"w": "situation.",
+"s": 30.564,
+"e": 31.104,
+"seg": 15,
+"end": true,
+"comma": false
+},
+{
+"i": 132,
+"w": "Avec",
+"s": 31.594,
+"e": 31.684,
+"seg": 16,
+"end": false,
+"comma": false
+},
+{
+"i": 133,
+"w": "Maître",
+"s": 31.684,
+"e": 32.024,
+"seg": 16,
+"end": false,
+"comma": false
+},
+{
+"i": 134,
+"w": "Chaib",
+"s": 32.024,
+"e": 32.412,
+"seg": 16,
+"end": false,
+"comma": false
+},
+{
+"i": 135,
+"w": "Hidouci,",
+"s": 32.412,
+"e": 32.954,
+"seg": 16,
+"end": false,
+"comma": true
+},
+{
+"i": 136,
+"w": "une",
+"s": 33.143,
+"e": 33.183,
+"seg": 17,
+"end": false,
+"comma": false
+},
+{
+"i": 137,
+"w": "consultation",
+"s": 33.183,
+"e": 33.533,
+"seg": 17,
+"end": false,
+"comma": false
+},
+{
+"i": 138,
+"w": "de",
+"s": 33.533,
+"e": 33.733,
+"seg": 17,
+"end": false,
+"comma": false
+},
+{
+"i": 139,
+"w": "30",
+"s": 33.733,
+"e": 33.913,
+"seg": 17,
+"end": false,
+"comma": false
+},
+{
+"i": 140,
+"w": "minutes",
+"s": 33.913,
+"e": 34.113,
+"seg": 17,
+"end": false,
+"comma": false
+},
+{
+"i": 141,
+"w": "suffit",
+"s": 34.113,
+"e": 34.583,
+"seg": 17,
+"end": false,
+"comma": false
+},
+{
+"i": 142,
+"w": "pour",
+"s": 34.747,
+"e": 34.787,
+"seg": 18,
+"end": false,
+"comma": false
+},
+{
+"i": 143,
+"w": "poser",
+"s": 34.787,
+"e": 35.037,
+"seg": 18,
+"end": false,
+"comma": false
+},
+{
+"i": 144,
+"w": "votre",
+"s": 35.037,
+"e": 35.197,
+"seg": 18,
+"end": false,
+"comma": false
+},
+{
+"i": 145,
+"w": "cas",
+"s": 35.197,
+"e": 35.397,
+"seg": 18,
+"end": false,
+"comma": false
+},
+{
+"i": 146,
+"w": "sur",
+"s": 35.397,
+"e": 35.537,
+"seg": 18,
+"end": false,
+"comma": false
+},
+{
+"i": 147,
+"w": "la",
+"s": 35.537,
+"e": 35.617,
+"seg": 18,
+"end": false,
+"comma": false
+},
+{
+"i": 148,
+"w": "table.",
+"s": 35.617,
+"e": 35.927,
+"seg": 18,
+"end": true,
+"comma": false
+},
+{
+"i": 149,
+"w": "Vous",
+"s": 36.256,
+"e": 36.296,
+"seg": 19,
+"end": false,
+"comma": false
+},
+{
+"i": 150,
+"w": "expliquez",
+"s": 36.296,
+"e": 36.676,
+"seg": 19,
+"end": false,
+"comma": false
+},
+{
+"i": 151,
+"w": "votre",
+"s": 36.676,
+"e": 36.796,
+"seg": 19,
+"end": false,
+"comma": false
+},
+{
+"i": 152,
+"w": "parcours,",
+"s": 36.796,
+"e": 37.256,
+"seg": 19,
+"end": false,
+"comma": true
+},
+{
+"i": 153,
+"w": "elle",
+"s": 37.256,
+"e": 37.356,
+"seg": 19,
+"end": false,
+"comma": false
+},
+{
+"i": 154,
+"w": "vous",
+"s": 37.356,
+"e": 37.496,
+"seg": 19,
+"end": false,
+"comma": false
+},
+{
+"i": 155,
+"w": "répond",
+"s": 37.496,
+"e": 37.716,
+"seg": 19,
+"end": false,
+"comma": false
+},
+{
+"i": 156,
+"w": "précisément,",
+"s": 37.716,
+"e": 38.376,
+"seg": 19,
+"end": false,
+"comma": true
+},
+{
+"i": 157,
+"w": "sans",
+"s": 38.396,
+"e": 38.546,
+"seg": 19,
+"end": false,
+"comma": false
+},
+{
+"i": 158,
+"w": "jargon.",
+"s": 38.546,
+"e": 39.116,
+"seg": 19,
+"end": true,
+"comma": false
+},
+{
+"i": 159,
+"w": "Et",
+"s": 39.413,
+"e": 39.453,
+"seg": 20,
+"end": false,
+"comma": false
+},
+{
+"i": 160,
+"w": "vous",
+"s": 39.453,
+"e": 39.443,
+"seg": 20,
+"end": false,
+"comma": false
+},
+{
+"i": 161,
+"w": "savez",
+"s": 39.493,
+"e": 39.643,
+"seg": 20,
+"end": false,
+"comma": false
+},
+{
+"i": 162,
+"w": "enfin",
+"s": 39.643,
+"e": 39.823,
+"seg": 20,
+"end": false,
+"comma": false
+},
+{
+"i": 163,
+"w": "quoi",
+"s": 39.823,
+"e": 40.023,
+"seg": 20,
+"end": false,
+"comma": false
+},
+{
+"i": 164,
+"w": "faire,",
+"s": 40.023,
+"e": 40.413,
+"seg": 20,
+"end": false,
+"comma": true
+},
+{
+"i": 165,
+"w": "et",
+"s": 40.597,
+"e": 40.637,
+"seg": 21,
+"end": false,
+"comma": false
+},
+{
+"i": 166,
+"w": "dans",
+"s": 40.637,
+"e": 40.667,
+"seg": 21,
+"end": false,
+"comma": false
+},
+{
+"i": 167,
+"w": "quel",
+"s": 40.677,
+"e": 40.827,
+"seg": 21,
+"end": false,
+"comma": false
+},
+{
+"i": 168,
+"w": "ordre.",
+"s": 40.827,
+"e": 41.137,
+"seg": 21,
+"end": true,
+"comma": false
+},
+{
+"i": 169,
+"w": "Consultation",
+"s": 41.466,
+"e": 41.756,
+"seg": 22,
+"end": false,
+"comma": false
+},
+{
+"i": 170,
+"w": "à",
+"s": 41.756,
+"e": 41.956,
+"seg": 22,
+"end": false,
+"comma": false
+},
+{
+"i": 171,
+"w": "120",
+"s": 41.956,
+"e": 42.176,
+"seg": 22,
+"end": false,
+"comma": false
+},
+{
+"i": 172,
+"w": "euros,",
+"s": 42.176,
+"e": 42.416,
+"seg": 22,
+"end": false,
+"comma": true
+},
+{
+"i": 173,
+"w": "en",
+"s": 42.416,
+"e": 42.596,
+"seg": 22,
+"end": false,
+"comma": false
+},
+{
+"i": 174,
+"w": "visio,",
+"s": 42.596,
+"e": 43.056,
+"seg": 22,
+"end": false,
+"comma": true
+},
+{
+"i": 175,
+"w": "par",
+"s": 43.242,
+"e": 43.282,
+"seg": 23,
+"end": false,
+"comma": false
+},
+{
+"i": 176,
+"w": "téléphone",
+"s": 43.282,
+"e": 43.572,
+"seg": 23,
+"end": false,
+"comma": false
+},
+{
+"i": 177,
+"w": "ou",
+"s": 43.572,
+"e": 43.912,
+"seg": 23,
+"end": false,
+"comma": false
+},
+{
+"i": 178,
+"w": "au",
+"s": 43.912,
+"e": 43.992,
+"seg": 23,
+"end": false,
+"comma": false
+},
+{
+"i": 179,
+"w": "cabinet.",
+"s": 43.992,
+"e": 44.492,
+"seg": 23,
+"end": true,
+"comma": false
+},
+{
+"i": 180,
+"w": "Du",
+"s": 44.737,
+"e": 44.777,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 181,
+"w": "lundi",
+"s": 44.777,
+"e": 45.107,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 182,
+"w": "au",
+"s": 45.107,
+"e": 45.147,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 183,
+"w": "vendredi,",
+"s": 45.147,
+"e": 45.627,
+"seg": 24,
+"end": false,
+"comma": true
+},
+{
+"i": 184,
+"w": "sauf",
+"s": 45.627,
+"e": 46.047,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 185,
+"w": "le",
+"s": 46.047,
+"e": 46.087,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 186,
+"w": "mercredi.",
+"s": 46.087,
+"e": 46.537,
+"seg": 24,
+"end": true,
+"comma": false
+},
+{
+"i": 187,
+"w": "Cliquez",
+"s": 46.853,
+"e": 47.023,
+"seg": 25,
+"end": false,
+"comma": false
+},
+{
+"i": 188,
+"w": "ci-dessous",
+"s": 47.023,
+"e": 47.633,
+"seg": 25,
+"end": false,
+"comma": false
+},
+{
+"i": 189,
+"w": "pour",
+"s": 47.763,
+"e": 47.803,
+"seg": 26,
+"end": false,
+"comma": false
+},
+{
+"i": 190,
+"w": "choisir",
+"s": 47.803,
+"e": 48.173,
+"seg": 26,
+"end": false,
+"comma": false
+},
+{
+"i": 191,
+"w": "votre",
+"s": 48.173,
+"e": 48.273,
+"seg": 26,
+"end": false,
+"comma": false
+},
+{
+"i": 192,
+"w": "créneau.",
+"s": 48.273,
+"e": 48.733,
+"seg": 26,
+"end": true,
+"comma": false
+}
+]

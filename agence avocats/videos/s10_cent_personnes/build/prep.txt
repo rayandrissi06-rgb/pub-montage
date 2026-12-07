@@ -1,0 +1,26 @@
+s10_cent_personnes (script agence, accroche s10)
+agence avocats/videos/s10_cent_personnes : 37.90 s -> 35.37 s (2.53 s de blanc en moins, 14 morceaux)
+  pause de 0.42 s dans la prise S1 (micro_cale 2409.48) ramenée à 0.24 s
+  pause de 0.52 s dans la prise S4 (micro_cale 2422.72) ramenée à 0.24 s
+  pause de 0.49 s dans la prise S5 (micro_cale 2432.23) ramenée à 0.24 s
+  pause de 0.42 s dans la prise S5 (micro_cale 2435.00) ramenée à 0.24 s
+  pause de 0.75 s dans la prise S7 (micro_cale 2450.98) ramenée à 0.24 s
+  pause de 0.95 s dans la prise S7 (micro_cale 2454.13) ramenée à 0.24 s
+  pause de 0.48 s dans la prise S7 (micro_cale 2457.15) ramenée à 0.24 s
+  S7 (micro_cale) : 0.17 s de blanc retirées aux bords
+
+COUPES (voix juste à côté ; > voix-20 dB = à corriger) :
+s10_cent_personnes                 14 morceaux, 0 coupe(s) hors silence
+TOTAL 0
+
+MOTS ÉTIRÉS (reprise cachée ? écouter le profil + bouts isolés) : aucun
+
+MOTS :
+0:Avocat.@0.07 1:Sur@0.47 2:100@0.70 3:personnes@1.07 4:qui@1.53 5:recherchent@1.63 6:un@1.97 7:avocat,@1.97 8:combien@2.50 9:signeront@2.93 10:vraiment?@3.40 11:Sur@3.97 12:100@4.00 13:personnes@4.23 14:qui@4.60 15:cherchent@4.77 16:un@5.07 17:avocat,@5.10 18:combien@5.53 19:ont@5.80 20:vraiment@5.97 21:un@6.30 22:projet@6.90 23:concret?@7.37 24:Combien@8.07 25:ont@8.40 26:le@8.50 27:budget@8.67 28:pour@8.90 29:payer@9.10 30:des@9.27 31:honoraires?@9.40 32:Très@10.10 33:peu.@10.23 34:Et@10.57 35:pourtant,@10.70 36:la@11.20 37:plupart@11.37 38:des@11.60 39:avocats@11.77 40:passent@12.13 41:leur@12.50 42:temps@12.60 43:à@12.83 44:répondre@13.10 45:à@13.33 46:tout@13.53 47:le@13.60 48:monde.@13.70 49:Notre@14.00 50:travail,@14.13 51:c'est@14.63 52:de@14.97 53:faire@15.00 54:le@15.20 55:tri@15.30 56:avant@15.47 57:tout.@15.70 58:Nous@16.07 59:générons@16.27 60:les@16.70 61:prospects,@16.77 62:nous@17.37 63:les@17.80 64:contactons,@17.93 65:nous@18.57 66:qualifions@18.80 67:leurs@19.37 68:demandes,@19.43 69:nous@20.00 70:vérifions@20.20 71:le@20.73 72:besoin@20.80 73:et@21.10 74:le@21.33 75:budget.@21.43 76:Puis,@22.00 77:nous@22.03 78:ne@22.40 79:vous@22.50 80:transmettons@22.70 81:que@23.20 82:ceux@23.33 83:qui@23.57 84:sont@23.70 85:réellement@23.90 86:prêts@24.27 87:à@24.50 88:avancer.@24.57 89:Maître@25.07 90:Daniel@25.27 91:a@25.53 92:repris@25.80 93:des@26.13 94:soirées@26.23 95:entières@26.70 96:depuis@27.07 97:qu'il@27.43 98:ne@27.63 99:répond@27.73 100:plus@27.93 101:aux@28.13 102:curieux.@28.13 103:Le@28.73 104:volume@28.87 105:de@29.20 106:dossiers@29.37 107:qualifiés@29.80 108:est@30.20 109:garanti@30.33 110:chaque@30.70 111:mois.@30.97 112:Cliquez@31.37 113:ci-dessous@31.67 114:pour@32.13 115:voir@32.23 116:si@32.47 117:vous@32.73 118:êtes@32.83 119:éligible.@33.10 120:Seulement@33.77 121:5@34.03 122:places@34.20 123:par@34.43 124:trimestre.@34.60
+
+contrôle voix : tous les mots sont au niveau de Rayan 
+contrôle rushes : chaque morceau est au niveau de Rayan 
+
+REPRISES :
+ 14.94- 15.54 [m5] « c'est de faire » | « faire le tri »  >>> DOUBLON « faire »
+-> agence avocats/videos/s10_cent_personnes/assets/voice.reprises.txt (1 signalés)

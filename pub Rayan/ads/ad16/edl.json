@@ -1,0 +1,408 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "pub Rayan/Rush/DJI_20261106171430_0011_D.MP4",
+   "in": 25.81,
+   "frames": 168,
+   "text": "Je parlais récemment avec Benjamin, donc un de mes clients, partenaire, que j'accompagne dans la construction de maisons du coup dans les Bouches-du-Rhône."
+  },
+  {
+   "id": "S2",
+   "src": "pub Rayan/Rush/DJI_20261106171430_0011_D.MP4",
+   "in": 33.66,
+   "frames": 68,
+   "text": "Et il m'a dit quelque chose de très intéressant."
+  },
+  {
+   "id": "S3",
+   "src": "pub Rayan/Rush/DJI_20261106171430_0011_D.MP4",
+   "in": 50.58,
+   "frames": 188,
+   "text": "Il m'a dit : Ryan, depuis que mon business ne dépend plus du bouche-à-oreille, je dors beaucoup mieux la nuit, j'ai moins d'anxiété,"
+  },
+  {
+   "id": "S4'",
+   "src": "pub Rayan/Rush/DJI_20261106171430_0011_D.MP4",
+   "in": 60.6433,
+   "frames": 131,
+   "text": "moins de stress et surtout ses mois sur toute l'année sont beaucoup plus prévisibles."
+  },
+  {
+   "id": "S5",
+   "src": "pub Rayan/Rush/DJI_20261106171430_0011_D.MP4",
+   "in": 78.04,
+   "frames": 174,
+   "text": "Et franchement, c'est à ce moment-là que je me suis rendu compte que le service que je proposais, que je vendais, était bien plus profond que ce que je pensais."
+  },
+  {
+   "id": "S6",
+   "src": "pub Rayan/Rush/DJI_20261106171430_0011_D.MP4",
+   "in": 95.96,
+   "frames": 97,
+   "text": "Bon je vais quand même vous montrer quelques projets qu'on a pu générer du coup pour Benjamin."
+  },
+  {
+   "id": "S7'",
+   "src": "pub Rayan/Rush/DJI_20261106172456_0017_D.MP4",
+   "in": 0.9033,
+   "frames": 18,
+   "text": "Donc voilà. Aperçu de tarif pour une maison, construire une maison, surélévation, construire une maison, construire une maison, 100 m² de rez-de-chaussée, une maison de 6 mètres par 6, 100 m² de maison, extension, projet de maison, appartement, et comme ça il y en a plus d'une trentaine."
+  },
+  {
+   "id": "S7'",
+   "src": "pub Rayan/Rush/DJI_20261106172456_0017_D.MP4",
+   "in": 1.8033,
+   "frames": 144,
+   "text": "Donc voilà. Aperçu de tarif pour une maison, construire une maison, surélévation, construire une maison, construire une maison, 100 m² de rez-de-chaussée, une maison de 6 mètres par 6, 100 m² de maison, extension, projet de maison, appartement, et comme ça il y en a plus d'une trentaine."
+  },
+  {
+   "id": "S7'",
+   "src": "pub Rayan/Rush/DJI_20261106172456_0017_D.MP4",
+   "in": 6.87,
+   "frames": 119,
+   "text": "Donc voilà. Aperçu de tarif pour une maison, construire une maison, surélévation, construire une maison, construire une maison, 100 m² de rez-de-chaussée, une maison de 6 mètres par 6, 100 m² de maison, extension, projet de maison, appartement, et comme ça il y en a plus d'une trentaine."
+  },
+  {
+   "id": "S7'",
+   "src": "pub Rayan/Rush/DJI_20261106172456_0017_D.MP4",
+   "in": 11.1033,
+   "frames": 133,
+   "text": "Donc voilà. Aperçu de tarif pour une maison, construire une maison, surélévation, construire une maison, construire une maison, 100 m² de rez-de-chaussée, une maison de 6 mètres par 6, 100 m² de maison, extension, projet de maison, appartement, et comme ça il y en a plus d'une trentaine."
+  },
+  {
+   "id": "S8",
+   "src": "pub Rayan/Rush/DJI_20261106171430_0011_D.MP4",
+   "in": 107.09,
+   "frames": 142,
+   "text": "Et du coup, si vous, aujourd'hui, vous vous sentez comme Benjamin, que vous ne voulez pas simplement survivre,"
+  },
+  {
+   "id": "S9",
+   "src": "pub Rayan/Rush/DJI_20261106171430_0011_D.MP4",
+   "in": 116.53,
+   "frames": 92,
+   "text": "mais que vous cherchez réellement à faire grandir votre entreprise,",
+   "fondu_fin": 0.04
+  },
+  {
+   "id": "S10",
+   "src": "pub Rayan/Rush/DJI_20261106171430_0011_D.MP4",
+   "in": 124.4867,
+   "frames": 114,
+   "text": "il vous manque peut-être simplement un vrai système pour atteindre vos objectifs."
+  },
+  {
+   "id": "S11",
+   "src": "pub Rayan/Rush/DJI_20261106171430_0011_D.MP4",
+   "in": 143.42,
+   "frames": 216,
+   "text": "Remplissez le formulaire juste en dessous et je vous appellerai personnellement pour vous expliquer comment on fonctionne et comment est-ce qu'on pourrait vous apporter des chantiers."
+  }
+ ],
+ "grade": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+ "grades": {
+  "0078": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0079": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0080": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0087": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0088": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0090": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0091": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0082": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+  "0081": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+  "0084": "curves=all='0/0 0.15/0.03 0.33/0.27 0.50/0.56 0.74/0.84 0.93/0.98 1/1',eq=saturation=1.18,colorbalance=rs=0.02:gs=-0.01:bs=-0.02:rm=0.01:gm=-0.03:bm=0.02:rh=-0.01:gh=-0.02:bh=0.01,vignette=PI/5.4",
+  "0085": "curves=all='0/0 0.15/0.03 0.33/0.27 0.50/0.56 0.74/0.84 0.93/0.98 1/1',eq=saturation=1.18,colorbalance=rs=0.02:gs=-0.01:bs=-0.02:rm=0.01:gm=-0.03:bm=0.02:rh=-0.01:gh=-0.02:bh=0.01,vignette=PI/5.4",
+  "0093": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0095": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0096": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0097": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0010": "colorchannelmixer=rr=1.02:gg=0.982,eq=contrast=1.04",
+  "0011": "colorchannelmixer=rr=1.02:gg=0.982,eq=contrast=1.04",
+  "0012": "colorchannelmixer=rr=1.02:gg=0.982,eq=contrast=1.04",
+  "0013": "colorchannelmixer=rr=1.02:gg=0.982,eq=contrast=1.04",
+  "0014": "colorchannelmixer=rr=1.02:gg=0.982,eq=contrast=1.04",
+  "0015": "colorchannelmixer=rr=1.02:gg=0.982,eq=contrast=1.04",
+  "0016": "colorchannelmixer=rr=1.02:gg=0.982,eq=contrast=1.04",
+  "0017": "eq=contrast=1.03,unsharp=5:5:0.4:5:5:0.0",
+  "0018": "eq=contrast=1.03,unsharp=5:5:0.4:5:5:0.0",
+  "0019": "eq=contrast=1.03,unsharp=5:5:0.4:5:5:0.0"
+ },
+ "shots": [
+  {
+   "type": "cam",
+   "f": [
+    0,
+    81
+   ],
+   "zoom": 0.66
+  },
+  {
+   "type": "cam",
+   "f": [
+    81,
+    168
+   ],
+   "zoom": 0.78
+  },
+  {
+   "type": "cam",
+   "f": [
+    168,
+    236
+   ],
+   "zoom": 0.85
+  },
+  {
+   "type": "cam",
+   "f": [
+    236,
+    332
+   ],
+   "zoom": 0.68
+  },
+  {
+   "type": "cam",
+   "f": [
+    332,
+    424
+   ],
+   "zoom": 0.78
+  },
+  {
+   "type": "cam",
+   "f": [
+    424,
+    555
+   ],
+   "zoom": 0.7
+  },
+  {
+   "type": "cam",
+   "f": [
+    555,
+    606
+   ],
+   "zoom": 0.72
+  },
+  {
+   "type": "cam",
+   "f": [
+    606,
+    729
+   ],
+   "zoom": 0.7
+  },
+  {
+   "type": "cam",
+   "f": [
+    729,
+    750
+   ],
+   "zoom": 0.66
+  },
+  {
+   "type": "cam",
+   "f": [
+    750,
+    826
+   ],
+   "zoom": 0.8
+  },
+  {
+   "type": "broll",
+   "f": [
+    826,
+    844
+   ],
+   "src": "pub Rayan/Rush/DJI_20261106172456_0017_D.MP4",
+   "in": 0.9033
+  },
+  {
+   "type": "broll",
+   "f": [
+    844,
+    988
+   ],
+   "src": "pub Rayan/Rush/DJI_20261106172456_0017_D.MP4",
+   "in": 1.8033,
+   "broll_crop": [
+    64,
+    114,
+    1600,
+    2844
+   ]
+  },
+  {
+   "type": "broll",
+   "f": [
+    988,
+    1107
+   ],
+   "src": "pub Rayan/Rush/DJI_20261106172456_0017_D.MP4",
+   "in": 6.87
+  },
+  {
+   "type": "broll",
+   "f": [
+    1107,
+    1240
+   ],
+   "src": "pub Rayan/Rush/DJI_20261106172456_0017_D.MP4",
+   "in": 11.1033,
+   "broll_crop": [
+    64,
+    114,
+    1600,
+    2844
+   ]
+  },
+  {
+   "type": "cam",
+   "f": [
+    1240,
+    1311
+   ],
+   "zoom": 0.7
+  },
+  {
+   "type": "cam",
+   "f": [
+    1311,
+    1382
+   ],
+   "zoom": 0.62
+  },
+  {
+   "type": "cam",
+   "f": [
+    1382,
+    1474
+   ],
+   "zoom": 0.76
+  },
+  {
+   "type": "cam",
+   "f": [
+    1474,
+    1588
+   ],
+   "zoom": 0.68
+  },
+  {
+   "type": "cam",
+   "f": [
+    1588,
+    1644
+   ],
+   "zoom": 0.62
+  },
+  {
+   "type": "cam",
+   "f": [
+    1644,
+    1804
+   ],
+   "zoom": 0.62,
+   "gel": 21
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   60.13333333333333,
+   0.0
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert",
+ "retouches": [
+  {
+   "coupe": 49.733,
+   "mots_retires": [],
+   "recale": false
+  },
+  "07/11 v3 : « entreprise » rogné à 49 s (fin à 119,263 = dans le « pr ») -> S9 +10 images (fin 119,597, fondu 40 ms), S10 +2 images au début"
+ ],
+ "timemap_resserrage": [
+  [
+   0.01,
+   5.5767,
+   0.0
+  ],
+  [
+   5.5767,
+   7.8433,
+   5.6
+  ],
+  [
+   7.8433,
+   14.1433,
+   7.8666
+  ],
+  [
+   14.1433,
+   18.5433,
+   14.1666
+  ],
+  [
+   18.5433,
+   24.3433,
+   18.5666
+  ],
+  [
+   24.3433,
+   27.6433,
+   24.3666
+  ],
+  [
+   27.6433,
+   42.31,
+   27.6666
+  ],
+  [
+   42.31,
+   47.0433,
+   42.3333
+  ],
+  [
+   47.0433,
+   49.8433,
+   47.0666
+  ],
+  [
+   49.8433,
+   53.61,
+   49.7666
+  ],
+  [
+   53.61,
+   60.11,
+   53.5333
+  ]
+ ],
+ "cut_eps": 0.004,
+ "gel_fin": 21,
+ "blancs_retires": [
+  [
+   37.6,
+   37.9
+  ],
+  [
+   33.4,
+   33.667
+  ],
+  [
+   28.267,
+   28.6
+  ],
+  [
+   27.6,
+   27.7
+  ],
+  [
+   14.133,
+   14.2
+  ]
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "pub Rayan/Rush/ancien rush/DJI_20261008152220_0084_D.MP4",
+   "in": 35.38,
+   "frames": 84,
+   "text": "Si vous êtes constructeur de maison, j'ai une question à vous poser."
+  },
+  {
+   "id": "S2",
+   "src": "pub Rayan/Rush/ancien rush/DJI_20261008152220_0084_D.MP4",
+   "in": 38.31,
+   "frames": 61,
+   "text": "Combien de chantiers signez-vous chaque mois ?"
+  },
+  {
+   "id": "S3",
+   "src": "pub Rayan/Rush/ancien rush/DJI_20261008152419_0085_D.MP4",
+   "in": 0.34,
+   "frames": 121,
+   "text": "Pour la plupart des entreprises du bâtiment, la réponse varie d'un mois à l'autre."
+  },
+  {
+   "id": "S4",
+   "src": "pub Rayan/Rush/ancien rush/DJI_20261008152419_0085_D.MP4",
+   "in": 7.52,
+   "frames": 73,
+   "text": "Et c'est exactement ça le vrai problème."
+  },
+  {
+   "id": "S5",
+   "src": "pub Rayan/Rush/ancien rush/DJI_20261008152419_0085_D.MP4",
+   "in": 119.01,
+   "frames": 136,
+   "text": "Nous avons mis en place un système qui apporte directement des demandes de construction neuve dans votre agenda."
+  },
+  {
+   "id": "S6",
+   "src": "pub Rayan/Rush/ancien rush/DJI_20261008152419_0085_D.MP4",
+   "in": 133.85,
+   "frames": 285,
+   "text": "Chez T&T Construction, on a apporté 5 demandes de construction de maison neuve et 8 demandes de rénovation complète en moins d'un mois de campagne pour seulement 400 euros de budget publicitaire investi."
+  },
+  {
+   "id": "S7",
+   "src": "pub Rayan/Rush/ancien rush/DJI_20261008152419_0085_D.MP4",
+   "in": 152.48,
+   "frames": 111,
+   "text": "Chez New Home, sur la Côte d'Azur, nous avons généré plus d'un million d'euros de demandes de projets."
+  },
+  {
+   "id": "S8",
+   "src": "pub Rayan/Rush/ancien rush/DJI_20261008151157_0082_D.MP4",
+   "in": 377.9,
+   "frames": 116,
+   "text": "Cliquez sur En savoir plus et on regarde ensemble quel chantier on pourrait vous apporter."
+  }
+ ],
+ "grade": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+ "shots": [
+  {
+   "f": [
+    0,
+    40
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "crop": [
+    391,
+    1202,
+    1052,
+    1870
+   ]
+  },
+  {
+   "f": [
+    40,
+    84
+   ],
+   "type": "cam",
+   "zoom": 1.18,
+   "crop": [
+    483,
+    1441,
+    892,
+    1586
+   ]
+  },
+  {
+   "f": [
+    84,
+    145
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "crop": [
+    393,
+    1202,
+    1052,
+    1870
+   ]
+  },
+  {
+   "f": [
+    145,
+    266
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "note": "sous la carte graphique",
+   "crop": [
+    343,
+    1372,
+    956,
+    1700
+   ]
+  },
+  {
+   "f": [
+    266,
+    339
+   ],
+   "type": "cam",
+   "zoom": 1.28,
+   "crop": [
+    413,
+    1496,
+    822,
+    1460
+   ]
+  },
+  {
+   "f": [
+    339,
+    475
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "note": "sous la carte agenda",
+   "crop": [
+    419,
+    1369,
+    956,
+    1700
+   ]
+  },
+  {
+   "f": [
+    475,
+    507
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "crop": [
+    303,
+    1202,
+    1052,
+    1870
+   ]
+  },
+  {
+   "f": [
+    507,
+    679
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "note": "sous la carte T&T",
+   "crop": [
+    385,
+    1372,
+    956,
+    1700
+   ]
+  },
+  {
+   "f": [
+    679,
+    760
+   ],
+   "type": "cam",
+   "zoom": 1.22,
+   "crop": [
+    431,
+    1484,
+    862,
+    1532
+   ]
+  },
+  {
+   "f": [
+    760,
+    871
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "note": "sous la carte New Home",
+   "crop": [
+    441,
+    1372,
+    956,
+    1700
+   ]
+  },
+  {
+   "f": [
+    871,
+    923
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "crop": [
+    427,
+    1167,
+    1052,
+    1870
+   ]
+  },
+  {
+   "f": [
+    923,
+    987
+   ],
+   "type": "cam",
+   "zoom": 1.16,
+   "crop": [
+    498,
+    1257,
+    906,
+    1612
+   ]
+  }
+ ],
+ "grades": {
+  "0084": "curves=all='0/0 0.15/0.03 0.33/0.27 0.50/0.56 0.74/0.84 0.93/0.98 1/1',eq=saturation=1.18,colorbalance=rs=0.02:gs=-0.01:bs=-0.02:rm=0.01:gm=-0.03:bm=0.02:rh=-0.01:gh=-0.02:bh=0.01,vignette=PI/5.4",
+  "0085": "curves=all='0/0 0.15/0.03 0.33/0.27 0.50/0.56 0.74/0.84 0.93/0.98 1/1',eq=saturation=1.18,colorbalance=rs=0.02:gs=-0.01:bs=-0.02:rm=0.01:gm=-0.03:bm=0.02:rh=-0.01:gh=-0.02:bh=0.01,vignette=PI/5.4"
+ },
+ "timemap": [
+  [
+   0.0,
+   2.8,
+   0.0
+  ],
+  [
+   2.8,
+   4.8333,
+   2.8
+  ],
+  [
+   4.8333,
+   8.8667,
+   4.8333
+  ],
+  [
+   8.8867,
+   11.32,
+   8.8667
+  ],
+  [
+   11.3333,
+   15.8667,
+   11.3
+  ],
+  [
+   15.8667,
+   25.3667,
+   15.8333
+  ],
+  [
+   25.3667,
+   29.0667,
+   25.3333
+  ],
+  [
+   29.0767,
+   32.9433,
+   29.0333
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert"
+}

@@ -1,0 +1,23 @@
+{
+ "_note": "webserve, vidéos tablette (comme « webseve valeur tablette/travail/sync/calage.json ») : temps caméra (DJI) = temps tablette (enregistrement d'écran) + L. L'enregistrement d'écran de l'iPad est MUET (-91 dB) : calage par l'image (kit_tab/caler_main.py = -2,667 s, net ; caler_lueur.py = +2,5 s, ambigu, faux), contrôle visuel aux débuts d'écriture (kit_tab/verifier.py --debuts : travail/sync/verif_0046.jpg, stylo posé pour L entre -3,1 et -2,2 à 5 moments sur 5 ; +2,5 = main en l'air). Contenu cohérent : le cercle est dessiné pendant « On va faire un camembert », « Marketing » écrit pendant « dans mon marketing ».",
+ "0046": {
+  "tab": "rush/ScreenRecording_10-19-2026 17-40-02_1.MP4",
+  "L": -2.67,
+  "verifie": "verifier.py --debuts : -2,67 bon à 66,4 / 71,9 / 118,1 / 158,4 / 193,8 s (tablette)"
+ },
+ "0018": {
+  "tab": "rush/ScreenRecording_11-02-2026 22-13-14_1.mp4",
+  "L": 239.3,
+  "verifie": "04/11 : lum.py donnait 98 (faux : main pas éclairée, lampes allumées). Recalé sur ce qu'il dit en écrivant : « 2 heures… 30 » (343,5) <-> « 2h30 » écrit à 104,3 ; « une heure… 30 » <-> « 1h30 » (124,2) ; « 15 minutes » <-> « 15min » (127,1) ; « tes 4 heures » (391,6) <-> cercle autour de « 4h » (151,4) : 239,0-240,2. verif_0018c.jpg : tête baissée, stylo en bas, à 8 débuts sur 8 pour 238,3-239,5 (240,1 : il relève la tête à 141,9). L'iPad est hors champ."
+ },
+ "0060": {
+  "tab": "rush/ScreenRecording_11-02-2026 23-15-35_1.mp4",
+  "L": 31.0,
+  "verifie": "04/11 : lum.py donnait 55,6 (faux). Ellipses « bien et pas cher » / « bien et rapide » / « rapide et pas cher » (tab 7,6 / 12,0 / 16,4) <-> 39,0 / 42,9 / 47,2 ; « un truc pas cher » (98,5) <-> trait sur PAS CHER (67,5). verif_0060b.jpg : stylo posé sur l'iPad (visible) à 4 débuts sur 4 pour 30,6-31,4 ; 55,6 : il gesticule."
+ },
+ "0067": {
+  "tab": "rush/ScreenRecording_11-02-2026 23-39-54_1.mp4",
+  "L": 78.8,
+  "verifie": "04/11 : lum.py donnait 55,8 (faux). « Instagram » (99,0-99,9, dit bas) <-> « Insta » (19,4-21,6) ; « YouTube » (102,8) <-> 22,3-26,2 ; « plus gros… les acteurs » (110,6-113) <-> « 5 plus gros acteurs » (31,3-36,5) ; « suggestions » (128,0) <-> 51,1-53,7 : 77-79,2. verif_0067c.jpg : tête baissée à 9 débuts sur 9 pour 78,2-79,4 ; 77,6 : main levée / regard caméra à 3 débuts."
+ }
+}

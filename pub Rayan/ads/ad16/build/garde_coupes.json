@@ -1,0 +1,30 @@
+{
+ "DJI_20261106171430_0011_D.MP4|FIN|119.597": {
+  "v": 5,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.6,
+  "ecart": 0.06,
+  "elan": [
+   119.63,
+   121.19
+  ],
+  "pause": 0.107,
+  "garde": "Grandir votre entreprise.",
+  "retire_seul": "Il vous manque simplement un second.",
+  "contexte": "Grandir votre entreprise, il vous manque peut-être simplement un système.",
+  "verdict": "ok"
+ },
+ "DJI_20261106171430_0011_D.MP4|FIN|150.620": {
+  "v": 5,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -50.3,
+  "ecart": 0.24,
+  "elan": [
+   150.83,
+   150.9
+  ],
+  "verdict": "ok"
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "dur": 40.135,
+ "decoupe": "exacte",
+ "segments": [
+  {
+   "k": 172,
+   "text": "Sortez devant chez vous et regardez votre toit pendant 10 secondes.",
+   "t0": 0.25,
+   "t1": 2.935,
+   "raw": [
+    312.79,
+    315.48
+   ],
+   "gain": -1.1,
+   "gap": 0.25
+  },
+  {
+   "k": 175,
+   "text": "Voici ce qu'il faut chercher.",
+   "t0": 3.215,
+   "t1": 4.363,
+   "raw": [
+    318.36,
+    319.51
+   ],
+   "gain": 1.3,
+   "gap": 0.28
+  },
+  {
+   "k": 174,
+   "text": "Une tuile",
+   "t0": 4.543,
+   "t1": 4.968,
+   "raw": [
+    317.37,
+    317.8
+   ],
+   "gain": -0.4,
+   "gap": 0.18
+  },
+  {
+   "k": 176,
+   "text": "qui a glissé.",
+   "t0": 4.968,
+   "t1": 5.645,
+   "raw": [
+    319.99,
+    320.67
+   ],
+   "gain": 2.5,
+   "gap": 0.0
+  },
+  {
+   "k": 177,
+   "text": "Une zone verte ou noircie.",
+   "t0": 5.925,
+   "t1": 7.363,
+   "raw": [
+    320.99,
+    322.43
+   ],
+   "gain": -1.1,
+   "gap": 0.28
+  },
+  {
+   "k": 178,
+   "text": "Une gouttière qui penche, ou un solin qui se décolle.",
+   "t0": 7.583,
+   "t1": 10.04,
+   "raw": [
+    322.65,
+    325.11
+   ],
+   "gain": 0.5,
+   "gap": 0.22
+  },
+  {
+   "k": 179,
+   "text": "Ce ne sont pas des détails :",
+   "t0": 10.22,
+   "t1": 11.588,
+   "raw": [
+    325.27,
+    326.64
+   ],
+   "gain": 0.2,
+   "gap": 0.18
+  },
+  {
+   "k": 180,
+   "text": "ce sont les premiers signes d'une infiltration à venir,",
+   "t0": 11.708,
+   "t1": 14.173,
+   "raw": [
+    326.64,
+    329.11
+   ],
+   "gain": 0.2,
+   "gap": 0.12
+  },
+  {
+   "k": 181,
+   "text": "et ils sont visibles de la rue.",
+   "t0": 14.233,
+   "t1": 15.609,
+   "raw": [
+    329.13,
+    330.51
+   ],
+   "gain": -0.2,
+   "gap": 0.06
+  },
+  {
+   "k": 182,
+   "text": "Cameron, couvreur chez PRO&TOIT depuis 20 ans, de père en fils, vous le dit :",
+   "t0": 16.029,
+   "t1": 19.984,
+   "raw": [
+    330.92,
+    334.88
+   ],
+   "gain": -0.7,
+   "gap": 0.42
+  },
+  {
+   "k": 183,
+   "text": "plus on repère tôt,",
+   "t0": 20.204,
+   "t1": 21.459,
+   "raw": [
+    335.4,
+    336.66
+   ],
+   "gain": -0.6,
+   "gap": 0.22
+  },
+  {
+   "k": 184,
+   "text": "moins ça coûte.",
+   "t0": 21.519,
+   "t1": 22.463,
+   "raw": [
+    336.66,
+    337.61
+   ],
+   "gain": 1.1,
+   "gap": 0.06
+  },
+  {
+   "k": 185,
+   "text": "Si vous avez vu l'un de ces signes,",
+   "t0": 22.743,
+   "t1": 24.078,
+   "raw": [
+    338.21,
+    339.55
+   ],
+   "gain": -1.2,
+   "gap": 0.28
+  },
+  {
+   "k": 117,
+   "text": "il se déplace gratuitement,",
+   "t0": 24.138,
+   "t1": 25.936,
+   "raw": [
+    212.44,
+    214.24
+   ],
+   "gain": 0.9,
+   "gap": 0.06
+  },
+  {
+   "k": 186,
+   "text": "examine votre toiture,",
+   "t0": 26.076,
+   "t1": 27.492,
+   "raw": [
+    340.93,
+    342.35
+   ],
+   "gain": 0.2,
+   "gap": 0.14
+  },
+  {
+   "k": 187,
+   "text": "et vous remet un devis gratuit, clair",
+   "t0": 27.552,
+   "t1": 29.667,
+   "raw": [
+    342.35,
+    344.47
+   ],
+   "gain": 0.1,
+   "gap": 0.06
+  },
+  {
+   "k": 188,
+   "text": "et détaillé.",
+   "t0": 29.727,
+   "t1": 30.333,
+   "raw": [
+    344.47,
+    345.08
+   ],
+   "gain": 3.2,
+   "gap": 0.06
+  },
+  {
+   "k": 190,
+   "text": "Assuré en décennale et intervention rapide.",
+   "t0": 30.613,
+   "t1": 32.74,
+   "raw": [
+    347.52,
+    349.65
+   ],
+   "gain": -0.3,
+   "gap": 0.28
+  },
+  {
+   "k": 191,
+   "text": "Autour de Saint-Lô,",
+   "t0": 33.16,
+   "t1": 34.463,
+   "raw": [
+    349.65,
+    350.96
+   ],
+   "gain": 1.6,
+   "gap": 0.42
+  },
+  {
+   "k": 192,
+   "text": "Granville,",
+   "t0": 34.523,
+   "t1": 35.33,
+   "raw": [
+    350.96,
+    351.77
+   ],
+   "gain": -1.3,
+   "gap": 0.06
+  },
+  {
+   "k": 130,
+   "text": "Cherbourg",
+   "t0": 35.39,
+   "t1": 36.228,
+   "raw": [
+    229.33,
+    230.17
+   ],
+   "gain": 0.5,
+   "gap": 0.06
+  },
+  {
+   "k": 131,
+   "text": "et Isigny-sur-Mer,",
+   "t0": 36.288,
+   "t1": 37.495,
+   "raw": [
+    230.17,
+    231.38
+   ],
+   "gain": -0.7,
+   "gap": 0.06
+  },
+  {
+   "k": 195,
+   "text": "remplissez le formulaire ci-dessous.",
+   "t0": 37.635,
+   "t1": 39.116,
+   "raw": [
+    357.38,
+    358.87
+   ],
+   "gain": 0.0,
+   "gap": 0.14
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "dur": 26.403,
+ "segments": [
+  {
+   "k": 75,
+   "text": "Vous venez d'acheter en Île-de-France ?",
+   "t0": 0.25,
+   "t1": 1.516,
+   "raw": [
+    177.7,
+    179.05
+   ],
+   "gain": -2.6,
+   "gap": 0.25
+  },
+  {
+   "k": 76,
+   "text": "Chaque mois de travaux en trop, c'est un loyer et votre crédit en même temps.",
+   "t0": 1.77,
+   "t1": 4.645,
+   "raw": [
+    179.32,
+    182.39
+   ],
+   "gain": -1.4,
+   "gap": 0.255
+  },
+  {
+   "k": 79,
+   "text": "Un bien à rénover ?",
+   "t0": 5.045,
+   "t1": 5.796,
+   "raw": [
+    186.51,
+    187.32
+   ],
+   "gain": -2.7,
+   "gap": 0.4
+  },
+  {
+   "k": 80,
+   "text": "Cliquez sur « En savoir plus » :",
+   "t0": 6.06,
+   "t1": 7.218,
+   "raw": [
+    187.6,
+    188.84
+   ],
+   "gain": 1.2,
+   "gap": 0.264
+  },
+  {
+   "k": 81,
+   "text": "estimation gratuite sous 48 heures.",
+   "t0": 7.438,
+   "t1": 8.799,
+   "raw": [
+    189.16,
+    190.62
+   ],
+   "gain": 2.0,
+   "gap": 0.22
+  },
+  {
+   "k": 83,
+   "text": "GhattRenov gère votre rénovation de A à Z depuis plus de 20 ans :",
+   "t0": 9.219,
+   "t1": 12.531,
+   "raw": [
+    193.01,
+    196.55
+   ],
+   "gain": -0.7,
+   "gap": 0.42
+  },
+  {
+   "k": 84,
+   "text": "un interlocuteur,",
+   "t0": 12.751,
+   "t1": 13.582,
+   "raw": [
+    196.87,
+    197.78
+   ],
+   "gain": -1.8,
+   "gap": 0.22
+  },
+  {
+   "k": 85,
+   "text": "un devis clair,",
+   "t0": 13.695,
+   "t1": 14.384,
+   "raw": [
+    197.9,
+    198.65
+   ],
+   "gain": 0.1,
+   "gap": 0.113
+  },
+  {
+   "k": 86,
+   "text": "la garantie décennale et une équipe joignable 7 jours sur 7",
+   "t0": 14.524,
+   "t1": 17.142,
+   "raw": [
+    198.89,
+    201.7
+   ],
+   "gain": 1.6,
+   "gap": 0.14
+  },
+  {
+   "k": 87,
+   "text": "après livraison.",
+   "t0": 17.242,
+   "t1": 17.817,
+   "raw": [
+    201.93,
+    202.56
+   ],
+   "gain": 5.0,
+   "gap": 0.1
+  },
+  {
+   "k": 93,
+   "text": "Acheteurs récents ou sous compromis en Île-de-France avec un bien à rénover ?",
+   "t0": 18.177,
+   "t1": 21.046,
+   "raw": [
+    214.99,
+    218.05
+   ],
+   "gain": 0.0,
+   "gap": 0.36
+  },
+  {
+   "k": 94,
+   "text": "Cliquez sur « En savoir plus », décrivez votre bien :",
+   "t0": 21.291,
+   "t1": 23.474,
+   "raw": [
+    218.31,
+    220.65
+   ],
+   "gain": 1.7,
+   "gap": 0.245
+  },
+  {
+   "k": 95,
+   "text": "estimation gratuite sous 48 heures, avant même d'avoir les clés.",
+   "t0": 23.694,
+   "t1": 26.053,
+   "raw": [
+    220.95,
+    223.48
+   ],
+   "gain": -0.3,
+   "gap": 0.22
+  }
+ ]
+}

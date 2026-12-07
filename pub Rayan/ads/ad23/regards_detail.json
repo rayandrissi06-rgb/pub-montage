@@ -1,0 +1,102 @@
+[
+ {
+  "t0": 2.7,
+  "t1": 3.3,
+  "morceau": "S1",
+  "sens": "droite",
+  "silence": false,
+  "mots": "concurrents reçoivent aussi.",
+  "i0": 8,
+  "i1": 10
+ },
+ {
+  "t0": 3.5,
+  "t1": 3.9,
+  "morceau": "S1",
+  "sens": "bas",
+  "silence": false,
+  "mots": "Vous",
+  "i0": 11,
+  "i1": 11
+ },
+ {
+  "t0": 9.9,
+  "t1": 10.8,
+  "morceau": "S2",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Il faut arrêter",
+  "i0": 33,
+  "i1": 35
+ },
+ {
+  "t0": 21.3,
+  "t1": 21.5,
+  "morceau": "S5",
+  "sens": "droite",
+  "silence": false,
+  "mots": "ne partagez",
+  "i0": 67,
+  "i1": 68
+ },
+ {
+  "t0": 21.9,
+  "t1": 22.2,
+  "morceau": "S5",
+  "sens": "droite",
+  "silence": false,
+  "mots": "plus rien",
+  "i0": 69,
+  "i1": 70
+ },
+ {
+  "t0": 25.6,
+  "t1": 26.2,
+  "morceau": "S5",
+  "sens": "droite",
+  "silence": false,
+  "mots": "qui vous appartient",
+  "i0": 80,
+  "i1": 82
+ },
+ {
+  "t0": 34.1,
+  "t1": 34.3,
+  "morceau": "S6",
+  "sens": "bas",
+  "silence": false,
+  "mots": "Je",
+  "i0": 113,
+  "i1": 113
+ },
+ {
+  "t0": 34.5,
+  "t1": 35.2,
+  "morceau": "S8",
+  "sens": "droite",
+  "silence": false,
+  "mots": "appelle personnellement",
+  "i0": 115,
+  "i1": 116
+ },
+ {
+  "t0": 37.0,
+  "t1": 37.2,
+  "morceau": "S8",
+  "sens": "droite",
+  "silence": false,
+  "mots": "implémenter ce système",
+  "i0": 120,
+  "i1": 122
+ },
+ {
+  "t0": 40.7,
+  "t1": 40.8,
+  "morceau": "S8",
+  "sens": "gauche",
+  "silence": true,
+  "mots": "",
+  "i0": null,
+  "i1": null
+ }
+]

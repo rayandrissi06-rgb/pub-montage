@@ -1,0 +1,195 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3836.81,
+   "frames": 212,
+   "text": "Installateur RGE, combien de chantiers CEE pourriez-vous signer par mois avec un flux régulier de demandes qualifiées ? Thomas, premier devis signé en 48 heures. Julien, des rendez-vous qualifiés chaque matin. Sofiane, lancement en cours. Nous construisons ce flux directement dans votre entreprise. Nous n'ouvrons que 4 places ce mois-ci. Cliquez sur En savoir plus."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3844.29,
+   "frames": 83,
+   "text": "Installateur RGE, combien de chantiers CEE pourriez-vous signer par mois avec un flux régulier de demandes qualifiées ? Thomas, premier devis signé en 48 heures. Julien, des rendez-vous qualifiés chaque matin. Sofiane, lancement en cours. Nous construisons ce flux directement dans votre entreprise. Nous n'ouvrons que 4 places ce mois-ci. Cliquez sur En savoir plus."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3847.27,
+   "frames": 77,
+   "text": "Installateur RGE, combien de chantiers CEE pourriez-vous signer par mois avec un flux régulier de demandes qualifiées ? Thomas, premier devis signé en 48 heures. Julien, des rendez-vous qualifiés chaque matin. Sofiane, lancement en cours. Nous construisons ce flux directement dans votre entreprise. Nous n'ouvrons que 4 places ce mois-ci. Cliquez sur En savoir plus."
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3849.98,
+   "frames": 58,
+   "text": "Installateur RGE, combien de chantiers CEE pourriez-vous signer par mois avec un flux régulier de demandes qualifiées ? Thomas, premier devis signé en 48 heures. Julien, des rendez-vous qualifiés chaque matin. Sofiane, lancement en cours. Nous construisons ce flux directement dans votre entreprise. Nous n'ouvrons que 4 places ce mois-ci. Cliquez sur En savoir plus."
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3852.23,
+   "frames": 90,
+   "text": "Installateur RGE, combien de chantiers CEE pourriez-vous signer par mois avec un flux régulier de demandes qualifiées ? Thomas, premier devis signé en 48 heures. Julien, des rendez-vous qualifiés chaque matin. Sofiane, lancement en cours. Nous construisons ce flux directement dans votre entreprise. Nous n'ouvrons que 4 places ce mois-ci. Cliquez sur En savoir plus."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3855.51,
+   "frames": 127,
+   "text": "Installateur RGE, combien de chantiers CEE pourriez-vous signer par mois avec un flux régulier de demandes qualifiées ? Thomas, premier devis signé en 48 heures. Julien, des rendez-vous qualifiés chaque matin. Sofiane, lancement en cours. Nous construisons ce flux directement dans votre entreprise. Nous n'ouvrons que 4 places ce mois-ci. Cliquez sur En savoir plus."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    210
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    107,
+    146,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    210,
+    212
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    212,
+    295
+   ],
+   "type": "cam",
+   "cam": 3,
+   "zoom": 1.1,
+   "angle": "C",
+   "crop": [
+    43,
+    71,
+    980,
+    1744
+   ]
+  },
+  {
+   "f": [
+    295,
+    372
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    372,
+    430
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    108,
+    152,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    430,
+    520
+   ],
+   "type": "cam",
+   "cam": 3,
+   "zoom": 1.1,
+   "angle": "C",
+   "crop": [
+    44,
+    67,
+    980,
+    1744
+   ]
+  },
+  {
+   "f": [
+    520,
+    647
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   7.0667,
+   0.0
+  ],
+  [
+   7.48,
+   10.2467,
+   7.0667
+  ],
+  [
+   10.46,
+   13.0267,
+   9.8333
+  ],
+  [
+   13.17,
+   15.1033,
+   12.4
+  ],
+  [
+   15.42,
+   18.42,
+   14.3333
+  ],
+  [
+   18.7,
+   22.4667,
+   17.3333
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert"
+}

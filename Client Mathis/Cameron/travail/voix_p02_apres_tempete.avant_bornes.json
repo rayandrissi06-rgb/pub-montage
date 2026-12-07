@@ -1,0 +1,125 @@
+{
+ "src": "Client Mathis/Cameron/voix off/Script Cameron.m4a",
+ "morceaux": "Client Mathis/Cameron/travail/voix/Script Cameron.json",
+ "tempo": 1.0,
+ "_note": "voix enregistrée par l utilisateur (14/11 18:20, « Script Cameron.m4a » : scripts 1 à 5 à la suite, le 5 bis pas enregistré) ; dernière bonne prise de chaque phrase ; script 2 ; « couvreur » (choix forcé +5 à +16 contre « coureur »), PRO&TOIT dit « pro et toit »",
+ "keep": [
+  [
+   94,
+   "Après chaque tempête, les inconnus sonnent chez vous pour réparer votre toit.",
+   {
+    "_note": "« les » dit (choix forcé −4,8) ; « réparer votre toit » 4 transcriptions sur 4 ; « sonnent » mâché (2 contre 2) ; la prise 89 dit « PRÉparer » (−10,4) : écartée"
+   }
+  ],
+  [
+   95,
+   "Faites attention."
+  ],
+  [
+   96,
+   "Le vent est tombé,"
+  ],
+  [
+   97,
+   "les tuiles sont par terre,"
+  ],
+  [
+   98,
+   "et quelqu'un se présente à votre porte en disant qu'il passait par là et qu'il a vu votre toit."
+  ],
+  [
+   100,
+   "Il propose de monter tout de suite,"
+  ],
+  [
+   101,
+   "pour un prix donné sur le pas de la porte."
+  ],
+  [
+   102,
+   "C'est ce qui arrive trop souvent après un coup de vent."
+  ],
+  [
+   106,
+   "Cameron, lui, est couvreur chez PRO&TOIT",
+   {
+    "gap": 0.42
+   }
+  ],
+  [
+   110,
+   "depuis 20 ans, de père en fils,"
+  ],
+  [
+   111,
+   "assuré en décennale,"
+  ],
+  [
+   115,
+   "et il travaille dans votre région,"
+  ],
+  [
+   116,
+   "pas de passage."
+  ],
+  [
+   117,
+   "Il se déplace gratuitement,"
+  ],
+  [
+   118,
+   "examine la toiture,"
+  ],
+  [
+   120,
+   "et vous remet un devis détaillé étape par étape :"
+  ],
+  [
+   121,
+   "description des travaux,"
+  ],
+  [
+   122,
+   "mise en place du chantier,"
+  ],
+  [
+   123,
+   "prix,"
+  ],
+  [
+   124,
+   "et garanties."
+  ],
+  [
+   127,
+   "Vous savez à qui vous avez affaire."
+  ],
+  [
+   128,
+   "Autour de Saint-Lô,",
+   {
+    "gap": 0.42
+   }
+  ],
+  [
+   129,
+   "Granville,"
+  ],
+  [
+   130,
+   "Cherbourg"
+  ],
+  [
+   131,
+   "et Isigny-sur-Mer,"
+  ],
+  [
+   137,
+   "remplissez le formulaire ci-dessous,"
+  ],
+  [
+   138,
+   "et c'est vous qui choisissez d'appeler."
+  ]
+ ]
+}

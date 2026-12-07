@@ -1,0 +1,30 @@
+{
+ "nom": "Les Maisons de Demain",
+ "couleurs": {
+  "nuit": "#1c1c1f",
+  "nuit2": "#2c2c31",
+  "or": "#fdc002",
+  "orf": "#8f6a00",
+  "orpale": "#fcefc2",
+  "toile": "#f4f3ef",
+  "alerte": "#d23c1c"
+ },
+ "transition": "toit",
+ "zone": "bouches-du-rhône",
+ "logos": {
+  "coin_clair": "logo_full_light.png",
+  "coin_sombre": "logo_full_dark.png",
+  "grand_clair": "logo_full_light.png",
+  "grand_sombre": "logo_full_dark.png",
+  "marque_clair": "logo_mark_light.png",
+  "marque_sombre": "logo_mark_dark.png"
+ },
+ "coin": {
+  "w": 420,
+  "left": 60,
+  "top": 236
+ },
+ "grand_w": 760,
+ "fin_w": 640,
+ "fin_zdy": 250
+}

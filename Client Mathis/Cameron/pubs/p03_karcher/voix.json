@@ -1,0 +1,19 @@
+{"src": "Client Mathis/Cameron/voix off/Script Cameron.m4a", "morceaux": "Client Mathis/Cameron/travail/voix/Script Cameron.json", "tempo": 1.0, "_note": "voix enregistrée par l utilisateur (14/11 18:20, « Script Cameron.m4a » : scripts 1 à 5 à la suite, le 5 bis pas enregistré) ; dernière bonne prise de chaque phrase ; script 3 ; « couvreur » (choix forcé +5 à +16 contre « coureur »), PRO&TOIT dit « pro et toit »", "keep": [
+  [142, "Propriétaire,", {"a": 249.1, "b": 250.01}],
+  [143, "si vous passez le nettoyeur haute pression sur votre toit, arrêtez tout de suite.", {"a": 250.01, "b": 253.45}],
+  [144, "C'est le réflexe de beaucoup de monde :", {"a": 253.45, "b": 255.39}],
+  [146, "la mousse arrive,", {"a": 256.38, "b": 257.78}],
+  [148, "on monte avec le nettoyeur haute pression et on projette jusqu'à ce que ça devienne propre.", {"a": 261.34, "b": 264.83}],
+  [149, "Sauf que le jet abîme la surface des tuiles,", {"a": 265.4, "b": 267.28}],
+  [150, "et les rend plus poreuses,", {"a": 267.28, "b": 268.69}],
+  [154, "donc la mousse revient vite,", {"_note": "« Donc » DIT au début de la prise (attaque 272,49 après un silence pur 272,15-272,48) : la 1re transcription l'avait sauté ; montage : choix forcé « donc » −8,0 (a priori retiré), large + medium « Donc la mousse revient vite » ; « plus » pas dit (−7,8 / −9,0)", "a": 272.42, "b": 273.52}],
+  [155, "et l'eau s'infiltre plus facilement.", {"a": 273.81, "b": 275.28}],
+  [156, "Cameron, couvreur chez PRO&TOIT, fait autrement :", {"gap": 0.42, "a": 275.59, "b": 278.02}],
+  [158, "brossage et démoussage avec un produit professionnel fabriqué en France,", {"b_fixe": 282.49, "_note": "garde-fou 14/11 : fin à 282,52 = 40 ms avant la reprise du son (« Puis » refait en 160) ; profil débruité : « France » éteint 282,43, creux -59 dB 282,47-282,49 -> fin 282,49", "a": 279.17, "b": 282.49}],
+  [160, "puis contrôle des tuiles et de la zinguerie.", {"a": 284.9, "b": 286.61}],
+  [161, "Le tout avec 20 ans d'expérience, de père en fils.", {"a": 286.61, "b": 289.87}],
+  [163, "Et en ce moment, 15 % de remise sur le démoussage, avec devis et déplacement gratuits.", {"a": 291.52, "b": 296.18}],
+  [164, "Autour de Saint-Lô,", {"gap": 0.42, "a": 296.51, "b": 297.6}],
+  [165, "Granville, Cherbourg et Isigny-sur-Mer,", {"a": 297.6, "b": 300.12}],
+  [168, "remplissez le formulaire ci-dessous.", {"a": 305.09, "b": 306.93}]
+]}

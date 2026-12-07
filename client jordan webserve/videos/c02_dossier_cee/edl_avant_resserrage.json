@@ -1,0 +1,31 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3008.03,
+   "frames": 779,
+   "text": "Un dossier CEE ne se signe pas tout seul. Il faut d'abord un client. Thomas, installateur RGE, a signé son premier devis en 48 heures après avoir lancé son système d'acquisition. Julien reçoit chaque matin des rendez-vous qualifiés pour des travaux éligibles aux primes CEE. Sofiane, lui, vient de nous rejoindre, il nous fait confiance et ses campagnes arrivent. Prospects, relance, qualification, agenda, on s'occupe de tout."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3094.04,
+   "frames": 130,
+   "text": "On ouvre 4 places ce mois-ci. Clique sur En savoir plus si ça t'intéresse."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    909
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0
+  }
+ ]
+}

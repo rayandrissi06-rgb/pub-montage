@@ -1,0 +1,26 @@
+{
+ "DJI_20261114164418_0027_D.MP4|DÉBUT|78.340": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -28.3,
+  "ecart": 0.24,
+  "elan": [
+   78.04,
+   78.13
+  ],
+  "verdict": "ok"
+ },
+ "DJI_20261114164418_0027_D.MP4|FIN|178.393": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -65.7,
+  "ecart": 0.0,
+  "elan": [
+   178.36,
+   178.43
+  ],
+  "verdict": "ok"
+ }
+}

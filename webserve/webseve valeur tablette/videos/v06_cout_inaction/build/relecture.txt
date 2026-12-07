@@ -1,0 +1,10 @@
+Relecture V06 (2026-10-20) — alertes écoutées, contrôle de texte complet (texte_attendu.py), spectre aux points douteux
+- ERREUR CORRIGÉE : la 1re phrase finissait au vrai silence AVANT « physiques » (18,60-19,0 s : attaque en « f », « z » au milieu) :
+  morceau rallongé jusqu'au vrai silence 19,397 ; le « et… » murmuré qui suit (avant la reprise « Et ça… ») est rendu muet (gain -60 dB).
+- « on va dire » (138,22-138,66) : bien présent (début du morceau au silence 138,16).
+- « entre les deux, ok ? L'espace » : « ok » collé à « deux » (aucun vrai silence) : gardé, sous-titré.
+- « qui close du deal, très très très high ticket » : « deal » collé, gardé, sous-titré.
+- « VS la situation rêvée » (dit bas, +9 dB) : entendu dans la retranscription complète.
+- reprises_fines : 6 signalés (« merci », « donc », « il y a ») = hallucinations sur passages bas ; écoutés.
+- sous-titres : FAST, coût d'inaction (« dénaction », « coup », « d'une action »), rêvée (« réelle », « que vous avez »), gap
+  (« gamme »), « je veux que tu sois à l'écoute » (« je vais vous le soirer »), « question inverse », « tu l'as », kilos, nombres.

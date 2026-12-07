@@ -1,0 +1,158 @@
+{
+ "DJI_20261102170210_0072_D.MP4|FIN|6.317": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -11.1,
+  "ecart": 0.12,
+  "elan": [
+   6.41,
+   6.67
+  ],
+  "verdict": "ok"
+ },
+ "DJI_20261102170210_0072_D.MP4|DÉBUT|10.100": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 4.3,
+  "ecart": 0.27,
+  "elan": [
+   8.3,
+   9.86
+  ],
+  "pause": 0.33,
+  "garde": "Investissez dans votre cerveau.",
+  "retire_seul": "A l'aisticide à vous.",
+  "contexte": "investissez dans votre cerveau | 2e : investissez dans votre cerveau.",
+  "verdict": "ok"
+ },
+ "DJI_20261102170210_0072_D.MP4|DÉBUT|23.460": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.7,
+  "ecart": 0.21,
+  "elan": [
+   22.09,
+   23.28
+  ],
+  "pause": 0.27,
+  "garde": "On apporte l'appartement, mais tu vas mettre un temps à payer.",
+  "retire_seul": "ton appartement te...",
+  "contexte": "manque de monde en appartement de l'appartement mais tu vas dans la piste",
+  "verdict": "ok"
+ },
+ "DJI_20261102170210_0072_D.MP4|FIN|44.253": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.8,
+  "ecart": 0.13,
+  "elan": [
+   44.35,
+   45.35
+  ],
+  "pause": 0.243,
+  "garde": "point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point",
+  "retire_seul": "Et en fait, je suis psy.",
+  "contexte": "point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point, point",
+  "verdict": "coupé"
+ },
+ "DJI_20261102170210_0072_D.MP4|FIN|49.537": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.9,
+  "ecart": 0.28,
+  "elan": [
+   49.79,
+   50.66
+  ],
+  "pause": 0.387,
+  "garde": "par mois, cinq mois plus tard.",
+  "retire_seul": "C'est ce que je veux dire.",
+  "contexte": "par mois, cinq mois plus tard. C'est ce que je veux dire.",
+  "verdict": "ok"
+ },
+ "DJI_20261102170210_0072_D.MP4|FIN|64.763": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.4,
+  "ecart": 0.11,
+  "elan": [
+   64.84,
+   66.0
+  ],
+  "pause": 0.323,
+  "garde": "C'est tout un sale, tout un sale, d'accord ?",
+  "retire_seul": "Et tu ferais mieux d'investir.",
+  "contexte": "c'est ton cerveau et tu ferais mieux d'investir tout",
+  "verdict": "indécis"
+ },
+ "DJI_20261102170210_0072_D.MP4|FIN|44.220": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.9,
+  "ecart": 0.16,
+  "elan": [
+   44.35,
+   45.35
+  ],
+  "pause": 0.24,
+  "garde": "Moi, je lui donne ses connaissances.",
+  "retire_seul": "Et en fait, je suis psy.",
+  "contexte": "Moi, je lui donne ses connaissances et en fait je le psis.",
+  "verdict": "ok"
+ },
+ "DJI_20261102170210_0072_D.MP4|FIN|64.730": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.7,
+  "ecart": 0.14,
+  "elan": [
+   64.84,
+   66.0
+  ],
+  "pause": 0.32,
+  "garde": "C'est tout un saut, tout un saut, d'accord ?",
+  "retire_seul": "Et tu ferais mieux d'investir.",
+  "contexte": "c'est ton cerveau et tu ferais mieux d'investir tout",
+  "verdict": "indécis"
+ },
+ "DJI_20261102170210_0072_D.MP4|FIN|64.797": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.3,
+  "ecart": 0.07,
+  "elan": [
+   64.84,
+   66.0
+  ],
+  "pause": 0.317,
+  "garde": "C'est tout ça, tout ça, d'accord ?",
+  "retire_seul": "Et tu ferais mieux d'investir.",
+  "contexte": "c'est ton cerveau et tu ferais mieux d'investir tout",
+  "verdict": "coupé"
+ },
+ "DJI_20261102170210_0072_D.MP4|FIN|64.697": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.5,
+  "ecart": 0.17,
+  "elan": [
+   64.84,
+   66.0
+  ],
+  "pause": 0.327,
+  "garde": "C'est tout ça, tout ça, d'accord, d'accord ?",
+  "retire_seul": "Et tu ferais mieux d'investir.",
+  "contexte": "C'est ton cercle, d'accord ? Et tu ferais mieux d'investir tout",
+  "verdict": "ok"
+ }
+}

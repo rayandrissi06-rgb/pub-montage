@@ -1,0 +1,255 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3008.03,
+   "frames": 108,
+   "text": "Un dossier CEE ne se signe pas tout seul. Il faut d'abord un client. Thomas, installateur RGE, a signé son premier devis en 48 heures après avoir lancé son système d'acquisition. Julien reçoit chaque matin des rendez-vous qualifiés pour des travaux éligibles aux primes CEE. Sofiane, lui, vient de nous rejoindre, il nous fait confiance et ses campagnes arrivent. Prospects, relance, qualification, agenda, on s'occupe de tout."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3012.17,
+   "frames": 189,
+   "text": "Un dossier CEE ne se signe pas tout seul. Il faut d'abord un client. Thomas, installateur RGE, a signé son premier devis en 48 heures après avoir lancé son système d'acquisition. Julien reçoit chaque matin des rendez-vous qualifiés pour des travaux éligibles aux primes CEE. Sofiane, lui, vient de nous rejoindre, il nous fait confiance et ses campagnes arrivent. Prospects, relance, qualification, agenda, on s'occupe de tout."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3018.73,
+   "frames": 167,
+   "text": "Un dossier CEE ne se signe pas tout seul. Il faut d'abord un client. Thomas, installateur RGE, a signé son premier devis en 48 heures après avoir lancé son système d'acquisition. Julien reçoit chaque matin des rendez-vous qualifiés pour des travaux éligibles aux primes CEE. Sofiane, lui, vient de nous rejoindre, il nous fait confiance et ses campagnes arrivent. Prospects, relance, qualification, agenda, on s'occupe de tout."
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3024.58,
+   "frames": 108,
+   "text": "Un dossier CEE ne se signe pas tout seul. Il faut d'abord un client. Thomas, installateur RGE, a signé son premier devis en 48 heures après avoir lancé son système d'acquisition. Julien reçoit chaque matin des rendez-vous qualifiés pour des travaux éligibles aux primes CEE. Sofiane, lui, vient de nous rejoindre, il nous fait confiance et ses campagnes arrivent. Prospects, relance, qualification, agenda, on s'occupe de tout."
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3030.29,
+   "frames": 111,
+   "text": "Un dossier CEE ne se signe pas tout seul. Il faut d'abord un client. Thomas, installateur RGE, a signé son premier devis en 48 heures après avoir lancé son système d'acquisition. Julien reçoit chaque matin des rendez-vous qualifiés pour des travaux éligibles aux primes CEE. Sofiane, lui, vient de nous rejoindre, il nous fait confiance et ses campagnes arrivent. Prospects, relance, qualification, agenda, on s'occupe de tout."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3094.04,
+   "frames": 55,
+   "text": "On ouvre 4 places ce mois-ci. Clique sur En savoir plus si ça t'intéresse."
+  },
+  {
+   "id": "S7",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3096.07,
+   "frames": 80,
+   "text": "On ouvre 4 places ce mois-ci. Clique sur En savoir plus si ça t'intéresse."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    108
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    109,
+    153,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    108,
+    110
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    110,
+    159
+   ],
+   "type": "cam",
+   "cam": 3,
+   "zoom": 1.1,
+   "angle": "C",
+   "crop": [
+    40,
+    72,
+    980,
+    1744
+   ]
+  },
+  {
+   "f": [
+    159,
+    297
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    297,
+    388
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    108,
+    150,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    388,
+    464
+   ],
+   "type": "cam",
+   "cam": 3,
+   "zoom": 1.1,
+   "angle": "C",
+   "crop": [
+    43,
+    70,
+    980,
+    1744
+   ]
+  },
+  {
+   "f": [
+    464,
+    572
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    572,
+    683
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    108,
+    154,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    683,
+    738
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    738,
+    818
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    114,
+    153,
+    870,
+    1548
+   ]
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   3.6,
+   0.0
+  ],
+  [
+   4.14,
+   10.44,
+   3.6
+  ],
+  [
+   10.7,
+   16.2667,
+   9.9
+  ],
+  [
+   16.55,
+   20.15,
+   15.4667
+  ],
+  [
+   22.26,
+   25.96,
+   19.0667
+  ],
+  [
+   25.9667,
+   27.8,
+   22.7667
+  ],
+  [
+   27.9967,
+   30.2967,
+   24.6
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert"
+}

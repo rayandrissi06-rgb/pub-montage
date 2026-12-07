@@ -1,0 +1,31 @@
+s20_deja_vu_cette_annonce (script agence, accroche s20)
+agence avocats/videos/s20_deja_vu_cette_annonce : 39.77 s -> 33.63 s (6.13 s de blanc en moins, 17 morceaux)
+  pause de 0.59 s dans la prise S1 (micro_cale 3712.92) ramenée à 0.24 s
+  pause de 0.70 s dans la prise S2 (micro_cale 3795.87) ramenée à 0.24 s
+  pause de 0.77 s dans la prise S2 (micro_cale 3797.42) ramenée à 0.24 s
+  pause de 0.97 s dans la prise S2 (micro_cale 3802.24) ramenée à 0.24 s
+  pause de 0.81 s dans la prise S2 (micro_cale 3804.10) ramenée à 0.24 s
+  pause de 0.42 s dans la prise S2 (micro_cale 3807.67) ramenée à 0.24 s
+  pause de 1.11 s dans la prise S2 (micro_cale 3809.07) ramenée à 0.24 s
+  pause de 0.72 s dans la prise S3 (micro_cale 3817.89) ramenée à 0.24 s
+  pause de 0.41 s dans la prise S3 (micro_cale 3819.83) ramenée à 0.24 s
+  pause de 0.40 s dans la prise S3 (micro_cale 3820.82) ramenée à 0.24 s
+  pause de 0.87 s dans la prise S3 (micro_cale 3824.17) ramenée à 0.24 s
+  pause de 0.90 s dans la prise S4 (micro_cale 3831.25) ramenée à 0.24 s
+  pause de 0.49 s dans la prise S4 (micro_cale 3833.19) ramenée à 0.24 s
+  S4 (micro_cale) : 0.17 s de blanc retirées aux bords
+
+COUPES (voix juste à côté ; > voix-20 dB = à corriger) :
+s20_deja_vu_cette_annonce          17 morceaux, 0 coupe(s) hors silence
+TOTAL 0
+
+MOTS ÉTIRÉS (reprise cachée ? écouter le profil + bouts isolés) : aucun
+
+MOTS :
+0:Avocat,@0.07 1:vous@0.47 2:avez@0.67 3:déjà@0.90 4:vu@1.50 5:cette@1.77 6:annonce@1.90 7:plusieurs@2.23 8:fois.@2.33 9:Voici@3.07 10:pourquoi.@3.27 11:Vous@3.80 12:vous@3.83 13:posez@4.00 14:sûrement@4.33 15:trois@4.63 16:questions.@4.90 17:Est-ce@5.50 18:que@5.77 19:ça@5.83 20:marche@5.93 21:vraiment?@6.13 22:Maître@6.60 23:Daniel@6.97 24:se@7.20 25:l'est@7.57 26:demandé@7.73 27:aussi@7.97 28:et@8.27 29:il@8.70 30:reçoit@8.87 31:aujourd'hui@9.13 32:des@9.47 33:dossiers@9.57 34:qualifiés@9.87 35:chaque@10.30 36:mois.@10.47 37:Est-ce@10.90 38:que@11.20 39:c'est@11.23 40:risqué?@11.43 41:Non,@12.17 42:parce@12.40 43:que@12.60 44:nous@12.80 45:nous@12.97 46:engageons@13.03 47:sur@13.43 48:un@13.60 49:nombre@13.73 50:défini@13.90 51:de@14.37 52:dossiers@14.47 53:avec@14.87 54:une@15.30 55:garantie.@15.60 56:Et@16.27 57:est-ce@16.40 58:que@16.63 59:ça@16.67 60:va@16.80 61:me@16.93 62:prendre@17.00 63:du@17.17 64:temps?@17.30 65:Non,@17.80 66:parce@18.07 67:que@18.37 68:notre@18.57 69:équipe@18.70 70:s'occupe@19.03 71:de@19.37 72:tout.@19.47 73:Génération@19.93 74:des@20.40 75:prospects,@20.57 76:contacts,@21.20 77:qualifications,@22.00 78:vérification@23.23 79:du@23.63 80:besoin@23.93 81:et@24.27 82:du@24.57 83:budget.@24.73 84:Il@25.33 85:ne@25.43 86:reste@25.53 87:plus@25.73 88:qu'une@25.93 89:question.@26.07 90:Y@26.60 91:a-t-il@26.63 92:encore@26.90 93:une@27.03 94:place@27.17 95:pour@27.40 96:vous@27.63 97:ce@27.80 98:trimestre?@27.93 99:Nous@28.63 100:n'en@28.77 101:ouvrons@28.97 102:que@29.23 103:5.@29.33 104:Donc@30.03 105:cliquez@30.13 106:ci-dessous@30.43 107:pour@30.83 108:voir@30.93 109:si@31.13 110:vous@31.27 111:êtes@31.37 112:éligible@31.50 113:et@31.97 114:notre@32.13 115:équipe@32.27 116:vous@32.57 117:contactera.@32.67
+
+ATTENTION mots faibles (voix de l'équipe ?) : [('Vous', 4.13), ('vous', 38.5), ('contactera.', 38.62)]
+contrôle rushes : chaque morceau est au niveau de Rayan 
+
+REPRISES :
+-> agence avocats/videos/s20_deja_vu_cette_annonce/assets/voice.reprises.txt (0 signalés)

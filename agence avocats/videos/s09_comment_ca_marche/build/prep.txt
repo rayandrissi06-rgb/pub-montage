@@ -1,0 +1,26 @@
+s09_comment_ca_marche (script agence, accroche s09)
+agence avocats/videos/s09_comment_ca_marche : 36.90 s -> 34.77 s (2.13 s de blanc en moins, 14 morceaux)
+  pause de 0.48 s dans la prise S3 (micro_cale 2319.16) ramenée à 0.24 s
+  pause de 0.58 s dans la prise S7 (micro_cale 2372.14) ramenée à 0.24 s
+  S7 (micro_cale) : 0.03 s de blanc retirées aux bords
+  S8 (micro_cale) : 0.05 s de blanc retirées aux bords
+  pause de 0.79 s dans la prise S9 (micro_cale 2383.02) ramenée à 0.24 s
+  pause de 0.73 s dans la prise S9 (micro_cale 2385.20) ramenée à 0.24 s
+  pause de 0.51 s dans la prise S9 (micro_cale 2387.99) ramenée à 0.24 s
+  S9 (micro_cale) : 0.17 s de blanc retirées aux bords
+
+COUPES (voix juste à côté ; > voix-20 dB = à corriger) :
+s09_comment_ca_marche              14 morceaux, 1 coupe(s) hors silence
+   S9 début à 2372.45 : -59 dB (voix -36) « Étape 5 : nous vous trans »
+TOTAL 1
+
+MOTS ÉTIRÉS (reprise cachée ? écouter le profil + bouts isolés) : aucun
+
+MOTS :
+0:Avocats@0.07 1:indépendants,@0.33 2:voici@1.03 3:exactement@1.27 4:comment@1.63 5:nous@2.23 6:vous@2.40 7:apportons@2.57 8:des@2.97 9:dossiers.@3.07 10:Vous@3.50 11:voulez@3.53 12:savoir@3.70 13:ce@3.90 14:qui@4.10 15:se@4.13 16:passe@4.23 17:concrètement,@4.37 18:une@4.93 19:fois@5.23 20:que@5.47 21:vous@5.57 22:êtes@5.70 23:avec@5.87 24:nous?@6.07 25:Étape@6.47 26:1.@6.77 27:Nous@6.97 28:générons@7.20 29:des@7.60 30:prospects@7.70 31:ciblés@7.97 32:sur@8.63 33:votre@8.90 34:spécialité@9.23 35:et@9.53 36:votre@9.70 37:zone.@9.90 38:Étape@10.37 39:2.@10.70 40:Nous@10.87 41:les@11.23 42:contactons@11.40 43:directement.@11.83 44:Étape@12.63 45:3,@12.87 46:nous@13.20 47:qualifions@13.37 48:chaque@13.83 49:demande@13.97 50:en@14.27 51:posant@14.63 52:les@14.97 53:bonnes@15.03 54:questions.@15.27 55:Étape@15.73 56:4,@16.13 57:nous@16.53 58:vérifions@16.70 59:le@17.17 60:besoin@17.30 61:réel@17.63 62:et@18.00 63:le@18.03 64:budget@18.10 65:disponible.@18.37 66:Étape@19.03 67:5,@19.30 68:nous@19.63 69:vous@19.87 70:transmettons@20.00 71:uniquement@20.43 72:les@20.90 73:dossiers@21.00 74:qui@21.30 75:passent@21.40 76:tous@21.73 77:ces@21.83 78:filtres.@22.37 79:Vous@22.97 80:n'intervenez@23.00 81:qu'à@23.50 82:la@23.67 83:fin@23.70 84:pour@23.97 85:faire@24.23 86:ce@24.40 87:que@24.50 88:vous@24.60 89:faites@24.73 90:le@24.87 91:mieux.@25.00 92:Nous@25.43 93:nous@25.47 94:engageons@25.57 95:sur@26.03 96:un@26.17 97:nombre@26.30 98:défini@26.50 99:de@27.07 100:dossiers@27.17 101:chaque@27.47 102:mois,@27.63 103:avec@27.90 104:une@28.33 105:garantie.@28.50 106:C'est@29.20 107:ce@29.37 108:que@29.43 109:vit@29.53 110:Maître@29.67 111:Daniel@29.97 112:aujourd'hui.@30.20 113:Donc@30.83 114:cliquez@30.97 115:ci-dessous@31.30 116:pour@31.77 117:voir@31.87 118:si@32.07 119:vous@32.23 120:êtes@32.33 121:éligible.@32.57 122:5@33.13 123:avocats@33.23 124:par@33.87 125:trimestre.@34.20
+
+ATTENTION mots faibles (voix de l'équipe ?) : [('votre', 9.133), ('Nous', 26.097), ('chaque', 28.147), ('mois,', 28.287), ('trimestre.', 36.15)]
+contrôle rushes : chaque morceau est au niveau de Rayan 
+
+REPRISES :
+-> agence avocats/videos/s09_comment_ca_marche/assets/voice.reprises.txt (0 signalés)

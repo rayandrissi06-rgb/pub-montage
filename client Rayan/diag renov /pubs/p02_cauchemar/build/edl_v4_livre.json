@@ -1,0 +1,719 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "frames": 2339
+  }
+ ],
+ "shots": [
+  {
+   "f": [
+    0,
+    60
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /Diagonale Rénovation Assets 2/Chantier Quai Augustins/20260216_094405.mp4",
+   "look": "chantier",
+   "in": 16.5,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    60,
+    97
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /broll/mixkit_4145.mp4",
+   "look": "stock",
+   "in": 2.0,
+   "c0": [
+    0.84,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.82,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    97,
+    145
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /broll/mixkit_4504.mp4",
+   "look": "stock",
+   "in": 2.5,
+   "c0": [
+    0.6,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.6,
+    0.45,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    145,
+    186
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /broll/mixkit_10452.mp4",
+   "look": "stock",
+   "in": 0.5,
+   "c0": [
+    0.4,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.4,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    186,
+    220
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /broll/mixkit_28902.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    220,
+    278
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /broll/mixkit_4508.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.5,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.45,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    278,
+    353
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /Diagonale Rénovation Assets 2/Chantier Quai Augustins/20260318_100014.mp4",
+   "look": "chantier",
+   "in": 8.3,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    353,
+    447
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    447,
+    496
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /broll/mixkit_4737.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.6,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.6,
+    0.45,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    496,
+    535
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /broll/mixkit_4534.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.45,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    535,
+    594
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /broll/mixkit_4714.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.62,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.62,
+    0.45,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    594,
+    681
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /broll/mixkit_4701.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.6,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.6,
+    0.45,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    681,
+    731
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /broll/mixkit_25592.mp4",
+   "look": "stock",
+   "in": 4.0,
+   "c0": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.45,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    731,
+    772
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    772,
+    858
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /Diagonale Rénovation Assets/Chantier Quai Augustins/20260128_115029.mp4",
+   "look": "chantier",
+   "in": 56.5,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    858,
+    959
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /Diagonale Rénovation Assets 2/Chantier Quai Augustins/20260216_094405.mp4",
+   "look": "chantier",
+   "in": 40.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    959,
+    987
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /Diagonale Rénovation Assets/Chantier Quai Augustins/20260211_103044.mp4",
+   "look": "chantier",
+   "in": 66.5,
+   "c0": [
+    0.44,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.44,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    987,
+    1048
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /Diagonale Rénovation Assets 3/Cuisine_.mp4",
+   "look": "chantier",
+   "xf": 6,
+   "in": 6.2,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    1048,
+    1099
+   ],
+   "src": "client Rayan/diag renov /Diagonale Rénovation Assets 3/SERGENT/Images HD Sergent/Legendre-001.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    1099,
+    1135
+   ],
+   "src": "client Rayan/diag renov /Diagonale Rénovation Assets 3/LEROY_3/20250523_Ruedelaroquette_WEB res/RuedelaRoquette_0013.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    1135,
+    1233
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /Diagonale Rénovation Assets 2/Chantier Quai Augustins/20260318_100014.mp4",
+   "look": "chantier",
+   "in": 31.0,
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    1233,
+    1320
+   ],
+   "src": "client Rayan/diag renov /travail/augustins_zip/20260318_PASHEV_Quai_Augustins75006_WEB/Quai_Augustins_0028.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.47,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    1320,
+    1354
+   ],
+   "src": "client Rayan/diag renov /Diagonale Rénovation Assets 3/Appart paris 15 Théâtre/27.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    1354,
+    1436
+   ],
+   "src": "client Rayan/diag renov /Diagonale Rénovation Assets 3/LASSANCE/LASSANCE_FULLSIZE/RueGanneron_0021.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    1436,
+    1463
+   ],
+   "src": "client Rayan/diag renov /Diagonale Rénovation Assets 3/LASSANCE/LASSANCE_FULLSIZE/RueGanneron_0001.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    1463,
+    1483
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /Diagonale Rénovation Assets 3/Chifflier/Vidéo de Plamen(1).mp4",
+   "look": "chantier",
+   "xf": 6,
+   "in": 0.5,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    1483,
+    1499
+   ],
+   "src": "client Rayan/diag renov /Diagonale Rénovation Assets 3/LEROY_4/Roquette_4_WEB/Roquett_4-0001.jpg",
+   "look": "photo",
+   "xf": 6,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    1499,
+    1534
+   ],
+   "src": "client Rayan/diag renov /Diagonale Rénovation Assets 3/Maison 94/19.jpg",
+   "look": "photo",
+   "xf": 6,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.48,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    1534,
+    1617
+   ],
+   "src": "client Rayan/diag renov /Diagonale Rénovation Assets 3/Halter Berhault/FdT_WEB/Temple_003.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.6,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.58,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    1617,
+    1667
+   ],
+   "src": "client Rayan/diag renov /Diagonale Rénovation Assets 3/Halter Berhault/FdT_WEB/Temple_005.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.47,
+    1.08
+   ]
+  },
+  {
+   "f": [
+    1667,
+    1744
+   ],
+   "src": "client Rayan/diag renov /Diagonale Rénovation Assets 3/Halter Berhault/Avant /numérisé_20260906-1953-76.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    1744,
+    1803
+   ],
+   "src": "client Rayan/diag renov /travail/augustins_zip/20260318_PASHEV_Quai_Augustins75006_WEB/Quai_Augustins_0027.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.42,
+    1.08
+   ]
+  },
+  {
+   "f": [
+    1803,
+    1844
+   ],
+   "src": "client Rayan/diag renov /travail/augustins_zip/20260318_PASHEV_Quai_Augustins75006_WEB/Quai_Augustins_0032.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    1844,
+    1929
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /broll/mixkit_4329.mp4",
+   "look": "stock",
+   "in": 2.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    1929,
+    2001
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /broll/mixkit_4348.mp4",
+   "look": "stock",
+   "in": 3.0,
+   "c0": [
+    0.55,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.55,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    2001,
+    2033
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /Diagonale Rénovation Assets 3/Chifflier/Vidéo de Plamen(3).mp4",
+   "look": "chantier",
+   "in": 40.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    2033,
+    2084
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /Diagonale Rénovation Assets 3/Chifflier/Vidéo de Plamen.mp4",
+   "look": "chantier",
+   "in": 2.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    2084,
+    2144
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/diag renov /Diagonale Rénovation Assets 3/Chifflier/Vidéo de Plamen(1).mp4",
+   "look": "chantier",
+   "in": 27.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    2144,
+    2226
+   ],
+   "src": "client Rayan/diag renov /Diagonale Rénovation Assets 3/SUFFREN/20230605_120 Av.Suffren_FULLRES/Arbib_Av.Suffren-001.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    2226,
+    2339
+   ],
+   "src": "blank"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{"src": "Client Mathis/Maykael/travail/my_voix_AB.wav", "morceaux": "Client Mathis/Maykael/travail/my_voix_AB.json", "tempo": 1.0, "_note": "voix enregistrée par l utilisateur : A = « Canggu 5.m4a » (13/11 02:08, 3 scripts, prénom dit « Michel ») + B = « Mimpi Grocery.m4a » (13/11 02:31, les 8 phrases au prénom redites « Mickaël ») ; source = travail/my_voix_AB.wav (A + 2 s + B, outils/fusion_ab.py ; morceaux B = 183-204) ; dernière bonne prise de chaque phrase ; prénom affiché « Mickaël » (son orthographe) ; temps = fichier décodé en entier (les mesures par -ss sur le m4a tombent ~40 ms trop tôt) ; script 3. 202 : « qui vous APPELLE » (redit ainsi dans les 2 prises : choix forcé -4,7 / -5,7 contre témoin « rappelle » 151 +14 / +8,7) -> affiché « appelle ». Fin : dernière prise 181 + 182 (« ci-dessous… en 30 secondes »).", "keep": [
+  [125, "Propriétaire,"],
+  [135, "si un artisan vous a déjà fait attendre un devis pendant des semaines, écoutez-moi 30 secondes."],
+  [144, "Chez M.Y Rénovation,", {"gap": 0.42, "b_fixe": 287.885, "_note": "« Rénovation » fini ~287,83 ; silence -51/-61 287,85-287,92 ; « on » à 287,93 ; suite = 146"}],
+  [146, "on ne vous fait pas de grandes promesses,"],
+  [147, "on vous fait un engagement :"],
+  [150, "quand vous remplissez le formulaire,"],
+  [202, "c'est Mickaël lui-même qui vous appelle."],
+  [152, "Il se déplace,"],
+  [153, "il examine la toiture, et vous recevez un devis sous 24 à 48 heures."],
+  [154, "Couverture,", {"gap": 0.36}],
+  [155, "peinture,"],
+  [156, "nettoyage et traitement de toiture, avec des produits professionnels uniquement."],
+  [204, "Mickaël est assuré en décennale,", {"gap": 0.36}],
+  [162, "et il reste dans un rayon de 40 kilomètres autour de Verneuil-sur-Seine pour être ponctuel.", {"b_fixe": 328.45, "_note": "« ponctuel » fini 328,38 ; silence -50/-60 jusqu'à 328,49 puis inspiration et « Remplissez » (163) : la borne d'origine 328,58 était dans l'inspiration"}],
+  [181, "Remplissez le formulaire ci-dessous", {"gap": 0.42, "a_fixe": 375.20}],
+  [182, "en 30 secondes.", {"gap": 0.24}]
+]}

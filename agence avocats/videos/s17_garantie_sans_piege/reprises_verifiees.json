@@ -1,0 +1,17 @@
+[
+ {
+  "t": 4.22,
+  "verdict": "faux",
+  "note": "4.18-4.89 DOUBLON « question » : faux — 3.5-5.5 isolé = « La première question est toujours la même » (un seul)"
+ },
+ {
+  "t": 33.31,
+  "verdict": "faux",
+  "note": "31.81-32.37 REPRISE/DOUBLON « merci » : faux — 30.6-33.4 isolé = « Nous accompagnons que 5 avocats par trimestre. » ; 2e fenêtre 31.6 = fin de « accompagnons »"
+ },
+ {
+  "t": 18.83,
+  "verdict": "faux",
+  "note": "18.73-20.52 DOUBLON « que » : faux — profil : « parce » 20.02-20.10, « que » faible 20.12-20.14, creux, « notre » 20.24 : place pour un seul « que » ; la 2e fenêtre (20.1) reconstruit « parce que » d'un fragment"
+ }
+]

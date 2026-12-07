@@ -1,0 +1,330 @@
+{
+ "Canggu 5.m4a|FIN|26.400": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.0,
+  "ecart": 0.04,
+  "elan": [
+   26.41,
+   27.46
+  ],
+  "pause": 0.29,
+  "garde": "Propriétaire",
+  "retire_seul": "Si vous voulez traiter votre temps,",
+  "contexte": "propriétaire si vous voulez traiter votre toiture pas cher",
+  "verdict": "ok"
+ },
+ "Canggu 5.m4a|DÉBUT|25.530": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -24.6,
+  "ecart": 0.24,
+  "elan": [
+   25.2,
+   25.32
+  ],
+  "verdict": "ok"
+ },
+ "Canggu 5.m4a|FIN|60.360": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 4.1,
+  "ecart": 0.05,
+  "elan": [
+   60.38,
+   61.28
+  ],
+  "pause": 0.32,
+  "garde": "Un client a appelé Michel.",
+  "retire_seul": "Coureur avec",
+  "contexte": "Un client a appelé Michel. Couvreur avait...",
+  "verdict": "ok"
+ },
+ "Canggu 5.m4a|FIN|72.420": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.6,
+  "ecart": 0.04,
+  "elan": [
+   72.43,
+   73.99
+  ],
+  "pause": 0.27,
+  "garde": "Couvreur à verneuil sur scène",
+  "retire_seul": "Pour lui demander un traitement de toiture,",
+  "contexte": "Couvreur à vernis sur scène pour lui demander un traitement de toiture pas cher.",
+  "verdict": "ok"
+ },
+ "Canggu 5.m4a|FIN|90.310": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.9,
+  "ecart": 0.06,
+  "elan": [
+   90.34,
+   91.73
+  ],
+  "pause": 0.39,
+  "garde": "sur pas cher à l'eau de Javel",
+  "retire_seul": "Michel a refusé.",
+  "contexte": "Sur Pachère, à Lodjavel, Michel a refusé. | pause de 0.39 s",
+  "verdict": "ok"
+ },
+ "Canggu 5.m4a|FIN|99.040": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.3,
+  "ecart": 0.11,
+  "elan": [
+   99.12,
+   100.02
+  ],
+  "pause": 0.4,
+  "garde": "Tout Javel abîme les tuiles.",
+  "retire_seul": "Et le client aurait...",
+  "contexte": "Le javel abîme les tuiles et le client...",
+  "verdict": "ok"
+ },
+ "Canggu 5.m4a|FIN|108.120": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.8,
+  "ecart": 0.19,
+  "elan": [
+   108.28,
+   109.84
+  ],
+  "pause": 0.23,
+  "garde": "du produit professionnel d'Alep.",
+  "retire_seul": "Et il est agréé pour ça.",
+  "contexte": "du produit professionnel d'Alep et il est agréé pour ça.",
+  "verdict": "ok"
+ },
+ "Canggu 5.m4a|FIN|133.240": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -3.2,
+  "ecart": 0.05,
+  "elan": [
+   133.26,
+   133.61
+  ],
+  "pause": 0.29,
+  "garde": "Si vous voulez un travail fait proprement,",
+  "retire_seul": "Vous êtes...",
+  "contexte": "Si vous voulez un travail fait proprement, vous êtes exactement...",
+  "verdict": "ok"
+ },
+ "my_voix_AB.wav|FIN|26.230": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.0,
+  "ecart": 0.21,
+  "elan": [
+   26.41,
+   27.46
+  ],
+  "pause": 0.29,
+  "garde": "Propriétaire",
+  "retire_seul": "Si vous voulez traiter votre temps,",
+  "contexte": "propriétaire si vous voulez traiter votre toiture",
+  "verdict": "ok"
+ },
+ "my_voix_AB.wav|DÉBUT|25.530": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -24.6,
+  "ecart": 0.24,
+  "elan": [
+   25.2,
+   25.32
+  ],
+  "verdict": "ok"
+ },
+ "my_voix_AB.wav|FIN|72.420": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.6,
+  "ecart": 0.04,
+  "elan": [
+   72.43,
+   73.99
+  ],
+  "pause": 0.27,
+  "garde": "Couvreur à verneuil sur scène",
+  "retire_seul": "Pour lui demander un traitement de toiture,",
+  "contexte": "Couvreur à vernis sur scène pour lui demander un traitement de toiture pas cher.",
+  "verdict": "ok"
+ },
+ "my_voix_AB.wav|FIN|90.100": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.2,
+  "ecart": 0.27,
+  "elan": [
+   90.34,
+   91.73
+  ],
+  "pause": 0.39,
+  "garde": "Une toiture pas cher à l'eau de Javel.",
+  "retire_seul": "Michel a refusé.",
+  "contexte": "Le toiture pas cher à l'eau de Javel. Michel a refusé.",
+  "verdict": "ok"
+ },
+ "my_voix_AB.wav|FIN|99.040": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.2,
+  "ecart": 0.11,
+  "elan": [
+   99.12,
+   100.02
+  ],
+  "pause": 0.4,
+  "garde": "Tout Javel abîme les tuiles.",
+  "retire_seul": "Et le client aurait...",
+  "contexte": "Le javel abîme les tuiles et le client...",
+  "verdict": "ok"
+ },
+ "my_voix_AB.wav|FIN|105.480": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.2,
+  "ecart": 0.07,
+  "elan": [
+   105.52,
+   107.08
+  ],
+  "pause": 0.36,
+  "garde": "Chez MYC Rénovation.",
+  "retire_seul": "Michel n'utilise que du produit profond.",
+  "contexte": "Chez MY Rénovation, Michel n'utilise que du produit professionnel.",
+  "verdict": "ok"
+ },
+ "my_voix_AB.wav|FIN|133.240": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -3.2,
+  "ecart": 0.05,
+  "elan": [
+   133.26,
+   133.61
+  ],
+  "pause": 0.29,
+  "garde": "Si vous voulez un travail fait proprement,",
+  "retire_seul": "Vous êtes...",
+  "contexte": "Si vous voulez un travail fait proprement, vous êtes exactement...",
+  "verdict": "ok"
+ },
+ "my_voix_SA.wav|FIN|58.100": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.7,
+  "ecart": 0.05,
+  "elan": [
+   58.12,
+   59.68
+  ],
+  "pause": 0.1,
+  "garde": "Ré pour ça. Ensuite...",
+  "retire_seul": "Il s'occupe de tout. Brossage",
+  "contexte": "Ré pour ça. Ensuite, il s'occupe de tout. Brossage de la toiture.",
+  "verdict": "ok"
+ },
+ "my_voix_SA.wav|DÉBUT|68.820": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -9.6,
+  "ecart": 0.24,
+  "elan": [
+   68.44,
+   68.61
+  ],
+  "pause": 0.32,
+  "garde": "Il s'occupe de tout. Brossage de l'eau.",
+  "retire_seul": "Ok.",
+  "contexte": "il s'occupe de tout brossage de l'eau",
+  "verdict": "coupé"
+ },
+ "my_voix_SA.wav|FIN|89.210": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.9,
+  "ecart": 0.02,
+  "elan": [
+   89.2,
+   90.76
+  ],
+  "pause": 0.46,
+  "garde": "Client que Mickaël va rencontrer.",
+  "retire_seul": "Remplissez le formulaire ci-dessous.",
+  "contexte": "...client que Mickaël va rencontrer. Remplissez le formulaire ci-dessous et il vous...",
+  "verdict": "ok"
+ },
+ "my_voix_SA.wav|FIN|159.800": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.0,
+  "ecart": 0.01,
+  "elan": [
+   159.78,
+   161.34
+  ],
+  "pause": 0.16,
+  "garde": "Remplissez le formulaire ci-dessous.",
+  "retire_seul": "Et il vous dit ce que votre...",
+  "contexte": "Remplissez le formulaire ci-dessous et il vous dit ce que votre...",
+  "verdict": "ok"
+ },
+ "my_voix_SA.wav|DÉBUT|157.810": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.2,
+  "ecart": 0.08,
+  "elan": [
+   156.2,
+   157.76
+  ],
+  "pause": 0.37,
+  "garde": "remplissez le formulaire ci-dessous",
+  "retire_seul": "kilomètres autour de Verneuil-sur-Seine.",
+  "contexte": "40 km autour de Verneuil-sur-Seine. Remplissez le formulaire ci-dessous.",
+  "verdict": "ok"
+ },
+ "my_voix_SA.wav|FIN|159.760": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.0,
+  "ecart": 0.05,
+  "elan": [
+   159.78,
+   161.34
+  ],
+  "pause": 0.16,
+  "garde": "Remplissez le formulaire ci-dessous.",
+  "retire_seul": "Et il vous dit ce que votre...",
+  "contexte": "Remplissez le formulaire ci-dessous et il vous dit ce que votre...",
+  "verdict": "ok"
+ }
+}

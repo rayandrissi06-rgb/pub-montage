@@ -1,0 +1,20 @@
+{"src": "client Rayan/tgc jf toiture/voix off/jf_voix_scripts_2-4.m4a", "morceaux": "client Rayan/tgc jf toiture/travail/voix/jf_voix_scripts_2-4.json", "tempo": 1.0, "_note": "voix enregistrée par l'utilisateur (06/11 02:18, Téléchargements « The Wabi 6.m4a » -> voix off/jf_voix_scripts_2-4.m4a : scripts 2, 3, 4 à la suite) ; script 4 « Entretien préventif » ; dernière bonne prise de chaque phrase ; doutes : travail/ecoute_doutes.txt", "keep": [
+  [74, "Votre toit est vert ou noirci ?"],
+  [75, "Il se dégrade en silence."],
+  [76, "Regardez votre tuile de plus près.", {"gap": 0.42, "_prov": "entendu « votre suite » / « votre huile » : à réenregistrer si possible (« vos tuiles »)"}],
+  [77, "Cette mousse n'est pas juste moche :"],
+  [78, "elle retient l'humidité toute l'année."],
+  [79, "Résultat,", {"gap": 0.42}],
+  [80, "votre tuile s'abîme,"],
+  [81, "l'eau s'infiltre plus facilement,"],
+  [84, "et un jour, vous vous retrouvez avec une réfection complète à financer,", {"_prov": "dit « réflexion » (les 2 prises) : à réenregistrer (06/11)"}],
+  [88, "alors qu'un simple traitement aurait suffi."],
+  [89, "Chez TGC JF Toiture, on nettoie,", {"gap": 0.42, "a_fixe": 211.78, "_note_a": "fins_morceaux 06/11 : son faible (-40 dB) avant « Chez » dès 211,76 : début gardé"}],
+  [90, "on démousse et on applique un traitement hydrofuge."],
+  [99, "On vérifie aussi l'état des tuiles, des solins et de la zinguerie,"],
+  [100, "pour repérer les petits défauts avant qu'ils ne coûtent cher."],
+  [102, "Un entretien régulier coûte bien moins cher qu'une rénovation,", {"gap": 0.42}],
+  [106, "et il prolonge la durée de vie de votre toiture."],
+  [108, "Demandez votre diagnostic gratuit dans le formulaire ci-dessous,", {"gap": 0.42, "b_fixe": 261.04, "_note": "la suite de la prise (« et on vous dit… ce dont vous… ») est inachevée : coupée au creux après « ci-dessous »"}],
+  [111, "et on vous dit exactement ce dont votre toit a besoin."]
+]}

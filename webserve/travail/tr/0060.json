@@ -1,0 +1,1829 @@
+{
+ "text": " Tu peux avoir... Tu peux avoir qui ? Tu peux avoir quelque chose de bien et de pas cher, mais je peux t'assurer que ce ne sera pas rapide. Tu peux avoir quelque chose de bien et de rapide, mais je peux t'assurer que ce ne sera pas pas cher. Tu peux avoir enfin quelque chose de rapide et de pas cher, mais ce ne sera pas bien. Et ça, c'est une psychologie que tu peux utiliser en vente quand ton prospect est hyper focus à avoir quelque chose de pas cher, à se produire un service qui n'est pas cher ? Tu peux tout simplement lui demander, est-ce que pour vous aujourd'hui le plus important c'est d'avoir quelque chose de pas cher ou quelque chose de bien et de rapide par rapport à votre objectif ? Parce que si vous voulez un truc pas cher, il n'y a pas de souci. Mais alors, il faudra faire un sacrifice soit sur la qualité, soit sur la vitesse. Alors, du coup, vous choisissez quelque chose de pas cher. alors du coup vous choisissez quelque chose de pas cher ou quelque chose de bien et rapide. A vous de me dire.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 8.08,
+   "end": 9.12,
+   "text": " Tu peux avoir...",
+   "tokens": [
+    50365,
+    7836,
+    14844,
+    10853,
+    485,
+    50815
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.6666367394583566,
+   "compression_ratio": 1.0588235294117647,
+   "no_speech_prob": 0.051747877150774,
+   "words": [
+    {
+     "word": " Tu",
+     "start": 8.08,
+     "end": 8.54,
+     "probability": 0.80322265625
+    },
+    {
+     "word": " peux",
+     "start": 8.54,
+     "end": 8.74,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " avoir...",
+     "start": 8.74,
+     "end": 9.12,
+     "probability": 0.6591796875
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 11.200000000000001,
+   "end": 12.38,
+   "text": " Tu peux avoir qui ?",
+   "tokens": [
+    50815,
+    7836,
+    14844,
+    10853,
+    1956,
+    2506,
+    50981
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.6666367394583566,
+   "compression_ratio": 1.0588235294117647,
+   "no_speech_prob": 0.051747877150774,
+   "words": [
+    {
+     "word": " Tu",
+     "start": 11.200000000000001,
+     "end": 11.66,
+     "probability": 0.93505859375
+    },
+    {
+     "word": " peux",
+     "start": 11.66,
+     "end": 11.9,
+     "probability": 0.998046875
+    },
+    {
+     "word": " avoir",
+     "start": 11.9,
+     "end": 12.06,
+     "probability": 0.97607421875
+    },
+    {
+     "word": " qui",
+     "start": 12.06,
+     "end": 12.28,
+     "probability": 0.53857421875
+    },
+    {
+     "word": " ?",
+     "start": 12.28,
+     "end": 12.38,
+     "probability": 0.5380859375
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 3000,
+   "start": 34.38,
+   "end": 39.96,
+   "text": " Tu peux avoir quelque chose de bien et de pas cher,",
+   "tokens": [
+    50365,
+    7836,
+    14844,
+    10853,
+    14448,
+    5111,
+    368,
+    3610,
+    1030,
+    368,
+    1736,
+    12085,
+    11,
+    50869
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13621082484165084,
+   "compression_ratio": 2.2516129032258063,
+   "no_speech_prob": 0.02709953486919403,
+   "words": [
+    {
+     "word": " Tu",
+     "start": 34.38,
+     "end": 34.74,
+     "probability": 0.87890625
+    },
+    {
+     "word": " peux",
+     "start": 34.74,
+     "end": 34.9,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " avoir",
+     "start": 34.9,
+     "end": 35.12,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " quelque",
+     "start": 35.12,
+     "end": 37.04,
+     "probability": 0.91455078125
+    },
+    {
+     "word": " chose",
+     "start": 37.04,
+     "end": 38.78,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 38.78,
+     "end": 39.02,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " bien",
+     "start": 39.02,
+     "end": 39.2,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " et",
+     "start": 39.2,
+     "end": 39.46,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " de",
+     "start": 39.46,
+     "end": 39.56,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 39.56,
+     "end": 39.76,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " cher,",
+     "start": 39.76,
+     "end": 39.96,
+     "probability": 0.99853515625
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 3000,
+   "start": 40.08,
+   "end": 41.64,
+   "text": " mais je peux t'assurer que ce ne sera pas rapide.",
+   "tokens": [
+    50878,
+    2420,
+    1506,
+    14844,
+    256,
+    6,
+    640,
+    9858,
+    631,
+    1769,
+    408,
+    15021,
+    1736,
+    5099,
+    482,
+    13,
+    50951
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13621082484165084,
+   "compression_ratio": 2.2516129032258063,
+   "no_speech_prob": 0.02709953486919403,
+   "words": [
+    {
+     "word": " mais",
+     "start": 40.08,
+     "end": 40.26,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " je",
+     "start": 40.26,
+     "end": 40.36,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " peux",
+     "start": 40.36,
+     "end": 40.48,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " t",
+     "start": 40.48,
+     "end": 40.58,
+     "probability": 0.99951171875
+    },
+    {
+     "word": "'assurer",
+     "start": 40.58,
+     "end": 40.92,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 40.92,
+     "end": 41.04,
+     "probability": 1.0
+    },
+    {
+     "word": " ce",
+     "start": 41.04,
+     "end": 41.08,
+     "probability": 0.98876953125
+    },
+    {
+     "word": " ne",
+     "start": 41.08,
+     "end": 41.2,
+     "probability": 0.97412109375
+    },
+    {
+     "word": " sera",
+     "start": 41.2,
+     "end": 41.24,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 41.24,
+     "end": 41.4,
+     "probability": 1.0
+    },
+    {
+     "word": " rapide.",
+     "start": 41.4,
+     "end": 41.64,
+     "probability": 0.97900390625
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 3000,
+   "start": 41.76,
+   "end": 44.16,
+   "text": " Tu peux avoir quelque chose de bien et de rapide,",
+   "tokens": [
+    50964,
+    7836,
+    14844,
+    10853,
+    14448,
+    5111,
+    368,
+    3610,
+    1030,
+    368,
+    5099,
+    482,
+    11,
+    51074
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13621082484165084,
+   "compression_ratio": 2.2516129032258063,
+   "no_speech_prob": 0.02709953486919403,
+   "words": [
+    {
+     "word": " Tu",
+     "start": 41.76,
+     "end": 42.12,
+     "probability": 0.97265625
+    },
+    {
+     "word": " peux",
+     "start": 42.12,
+     "end": 42.26,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " avoir",
+     "start": 42.26,
+     "end": 42.38,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " quelque",
+     "start": 42.38,
+     "end": 42.58,
+     "probability": 0.80712890625
+    },
+    {
+     "word": " chose",
+     "start": 42.58,
+     "end": 42.84,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 42.84,
+     "end": 42.98,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " bien",
+     "start": 42.98,
+     "end": 43.22,
+     "probability": 0.998046875
+    },
+    {
+     "word": " et",
+     "start": 43.22,
+     "end": 43.58,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " de",
+     "start": 43.58,
+     "end": 43.7,
+     "probability": 1.0
+    },
+    {
+     "word": " rapide,",
+     "start": 43.7,
+     "end": 44.16,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 3000,
+   "start": 44.16,
+   "end": 46.22,
+   "text": " mais je peux t'assurer que ce ne sera pas pas cher.",
+   "tokens": [
+    51091,
+    2420,
+    1506,
+    14844,
+    256,
+    6,
+    640,
+    9858,
+    631,
+    1769,
+    408,
+    15021,
+    1736,
+    1736,
+    12085,
+    13,
+    51181
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13621082484165084,
+   "compression_ratio": 2.2516129032258063,
+   "no_speech_prob": 0.02709953486919403,
+   "words": [
+    {
+     "word": " mais",
+     "start": 44.16,
+     "end": 44.54,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " je",
+     "start": 44.54,
+     "end": 44.66,
+     "probability": 1.0
+    },
+    {
+     "word": " peux",
+     "start": 44.66,
+     "end": 44.78,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " t",
+     "start": 44.78,
+     "end": 44.9,
+     "probability": 1.0
+    },
+    {
+     "word": "'assurer",
+     "start": 44.9,
+     "end": 45.22,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 45.22,
+     "end": 45.38,
+     "probability": 1.0
+    },
+    {
+     "word": " ce",
+     "start": 45.38,
+     "end": 45.42,
+     "probability": 1.0
+    },
+    {
+     "word": " ne",
+     "start": 45.42,
+     "end": 45.52,
+     "probability": 1.0
+    },
+    {
+     "word": " sera",
+     "start": 45.52,
+     "end": 45.56,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 45.56,
+     "end": 45.78,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 45.78,
+     "end": 46.0,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " cher.",
+     "start": 46.0,
+     "end": 46.22,
+     "probability": 0.998046875
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 3000,
+   "start": 46.38,
+   "end": 48.96,
+   "text": " Tu peux avoir enfin quelque chose de rapide et de pas cher,",
+   "tokens": [
+    51202,
+    7836,
+    14844,
+    10853,
+    25059,
+    14448,
+    5111,
+    368,
+    5099,
+    482,
+    1030,
+    368,
+    1736,
+    12085,
+    11,
+    51317
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13621082484165084,
+   "compression_ratio": 2.2516129032258063,
+   "no_speech_prob": 0.02709953486919403,
+   "words": [
+    {
+     "word": " Tu",
+     "start": 46.38,
+     "end": 46.74,
+     "probability": 0.998046875
+    },
+    {
+     "word": " peux",
+     "start": 46.74,
+     "end": 46.84,
+     "probability": 1.0
+    },
+    {
+     "word": " avoir",
+     "start": 46.84,
+     "end": 47.02,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " enfin",
+     "start": 47.02,
+     "end": 47.26,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " quelque",
+     "start": 47.26,
+     "end": 47.46,
+     "probability": 1.0
+    },
+    {
+     "word": " chose",
+     "start": 47.46,
+     "end": 47.66,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 47.66,
+     "end": 47.8,
+     "probability": 1.0
+    },
+    {
+     "word": " rapide",
+     "start": 47.8,
+     "end": 48.24,
+     "probability": 1.0
+    },
+    {
+     "word": " et",
+     "start": 48.24,
+     "end": 48.44,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 48.44,
+     "end": 48.5,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " pas",
+     "start": 48.5,
+     "end": 48.72,
+     "probability": 1.0
+    },
+    {
+     "word": " cher,",
+     "start": 48.72,
+     "end": 48.96,
+     "probability": 0.99853515625
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 3000,
+   "start": 49.06,
+   "end": 50.2,
+   "text": " mais ce ne sera pas bien.",
+   "tokens": [
+    51343,
+    2420,
+    1769,
+    408,
+    15021,
+    1736,
+    3610,
+    13,
+    51379
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13621082484165084,
+   "compression_ratio": 2.2516129032258063,
+   "no_speech_prob": 0.02709953486919403,
+   "words": [
+    {
+     "word": " mais",
+     "start": 49.06,
+     "end": 49.52,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " ce",
+     "start": 49.52,
+     "end": 49.6,
+     "probability": 0.5419921875
+    },
+    {
+     "word": " ne",
+     "start": 49.6,
+     "end": 49.74,
+     "probability": 1.0
+    },
+    {
+     "word": " sera",
+     "start": 49.74,
+     "end": 49.86,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 49.86,
+     "end": 50.0,
+     "probability": 1.0
+    },
+    {
+     "word": " bien.",
+     "start": 50.0,
+     "end": 50.2,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "seek": 3000,
+   "start": 50.9,
+   "end": 53.78,
+   "text": " Et ça, c'est une psychologie que tu peux utiliser en vente",
+   "tokens": [
+    51427,
+    3790,
+    2788,
+    11,
+    269,
+    6,
+    377,
+    2251,
+    4681,
+    20121,
+    631,
+    2604,
+    14844,
+    34535,
+    465,
+    371,
+    1576,
+    51558
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13621082484165084,
+   "compression_ratio": 2.2516129032258063,
+   "no_speech_prob": 0.02709953486919403,
+   "words": [
+    {
+     "word": " Et",
+     "start": 50.9,
+     "end": 51.26,
+     "probability": 0.96435546875
+    },
+    {
+     "word": " ça,",
+     "start": 51.26,
+     "end": 51.4,
+     "probability": 0.97802734375
+    },
+    {
+     "word": " c",
+     "start": 51.46,
+     "end": 51.66,
+     "probability": 1.0
+    },
+    {
+     "word": "'est",
+     "start": 51.66,
+     "end": 51.72,
+     "probability": 1.0
+    },
+    {
+     "word": " une",
+     "start": 51.72,
+     "end": 51.8,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " psychologie",
+     "start": 51.8,
+     "end": 52.18,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " que",
+     "start": 52.18,
+     "end": 52.34,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " tu",
+     "start": 52.34,
+     "end": 52.44,
+     "probability": 1.0
+    },
+    {
+     "word": " peux",
+     "start": 52.44,
+     "end": 52.6,
+     "probability": 1.0
+    },
+    {
+     "word": " utiliser",
+     "start": 52.6,
+     "end": 53.06,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " en",
+     "start": 53.06,
+     "end": 53.56,
+     "probability": 0.98583984375
+    },
+    {
+     "word": " vente",
+     "start": 53.56,
+     "end": 53.78,
+     "probability": 0.94970703125
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "seek": 5378,
+   "start": 53.78,
+   "end": 61.02,
+   "text": " quand ton prospect est hyper focus à avoir quelque chose de pas cher,",
+   "tokens": [
+    50365,
+    6932,
+    2952,
+    15005,
+    871,
+    9848,
+    1879,
+    1531,
+    10853,
+    14448,
+    5111,
+    368,
+    1736,
+    12085,
+    11,
+    50732
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2109822772798084,
+   "compression_ratio": 1.6544502617801047,
+   "no_speech_prob": 0.0071161300875246525,
+   "words": [
+    {
+     "word": " quand",
+     "start": 53.78,
+     "end": 54.14,
+     "probability": 0.86865234375
+    },
+    {
+     "word": " ton",
+     "start": 54.14,
+     "end": 54.34,
+     "probability": 0.98583984375
+    },
+    {
+     "word": " prospect",
+     "start": 54.34,
+     "end": 54.8,
+     "probability": 0.998046875
+    },
+    {
+     "word": " est",
+     "start": 54.8,
+     "end": 56.92,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " hyper",
+     "start": 56.92,
+     "end": 58.96,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " focus",
+     "start": 58.96,
+     "end": 59.34,
+     "probability": 0.97216796875
+    },
+    {
+     "word": " à",
+     "start": 59.34,
+     "end": 59.86,
+     "probability": 0.994140625
+    },
+    {
+     "word": " avoir",
+     "start": 59.86,
+     "end": 60.14,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " quelque",
+     "start": 60.14,
+     "end": 60.3,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " chose",
+     "start": 60.3,
+     "end": 60.54,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 60.54,
+     "end": 60.68,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " pas",
+     "start": 60.68,
+     "end": 60.8,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " cher,",
+     "start": 60.8,
+     "end": 61.02,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "seek": 5378,
+   "start": 61.12,
+   "end": 63.22,
+   "text": " à se produire un service qui n'est pas cher ?",
+   "tokens": [
+    50738,
+    1531,
+    369,
+    1082,
+    621,
+    517,
+    2643,
+    1956,
+    297,
+    6,
+    377,
+    1736,
+    12085,
+    2506,
+    50815
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2109822772798084,
+   "compression_ratio": 1.6544502617801047,
+   "no_speech_prob": 0.0071161300875246525,
+   "words": [
+    {
+     "word": " à",
+     "start": 61.12,
+     "end": 61.24,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " se",
+     "start": 61.24,
+     "end": 61.32,
+     "probability": 0.8291015625
+    },
+    {
+     "word": " produire",
+     "start": 61.32,
+     "end": 61.74,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " un",
+     "start": 61.74,
+     "end": 61.84,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " service",
+     "start": 61.84,
+     "end": 62.12,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " qui",
+     "start": 62.12,
+     "end": 62.28,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " n",
+     "start": 62.28,
+     "end": 62.34,
+     "probability": 0.56201171875
+    },
+    {
+     "word": "'est",
+     "start": 62.34,
+     "end": 62.34,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 62.34,
+     "end": 62.4,
+     "probability": 1.0
+    },
+    {
+     "word": " cher",
+     "start": 62.4,
+     "end": 62.62,
+     "probability": 1.0
+    },
+    {
+     "word": " ?",
+     "start": 62.62,
+     "end": 63.22,
+     "probability": 0.38232421875
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "seek": 5378,
+   "start": 68.91999999999999,
+   "end": 70.44,
+   "text": " Tu peux tout simplement lui demander,",
+   "tokens": [
+    51139,
+    7836,
+    14844,
+    3486,
+    24208,
+    8783,
+    39169,
+    11,
+    51205
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2109822772798084,
+   "compression_ratio": 1.6544502617801047,
+   "no_speech_prob": 0.0071161300875246525,
+   "words": [
+    {
+     "word": " Tu",
+     "start": 68.91999999999999,
+     "end": 69.32,
+     "probability": 0.9658203125
+    },
+    {
+     "word": " peux",
+     "start": 69.32,
+     "end": 69.48,
+     "probability": 1.0
+    },
+    {
+     "word": " tout",
+     "start": 69.48,
+     "end": 69.58,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " simplement",
+     "start": 69.58,
+     "end": 69.96,
+     "probability": 1.0
+    },
+    {
+     "word": " lui",
+     "start": 69.96,
+     "end": 70.16,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " demander,",
+     "start": 70.16,
+     "end": 70.44,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "seek": 5378,
+   "start": 70.58,
+   "end": 79.16,
+   "text": " est-ce que pour vous aujourd'hui le plus important c'est d'avoir quelque chose de pas cher",
+   "tokens": [
+    51214,
+    871,
+    12,
+    384,
+    631,
+    2016,
+    2630,
+    14023,
+    6,
+    10556,
+    476,
+    1804,
+    1021,
+    269,
+    6,
+    377,
+    274,
+    6,
+    17239,
+    14448,
+    5111,
+    368,
+    1736,
+    12085,
+    51640
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2109822772798084,
+   "compression_ratio": 1.6544502617801047,
+   "no_speech_prob": 0.0071161300875246525,
+   "words": [
+    {
+     "word": " est",
+     "start": 70.58,
+     "end": 70.78,
+     "probability": 0.978515625
+    },
+    {
+     "word": "-ce",
+     "start": 70.78,
+     "end": 70.9,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 70.9,
+     "end": 70.9,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " pour",
+     "start": 70.9,
+     "end": 71.12,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " vous",
+     "start": 71.12,
+     "end": 73.18,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " aujourd",
+     "start": 73.18,
+     "end": 73.36,
+     "probability": 0.75341796875
+    },
+    {
+     "word": "'hui",
+     "start": 73.36,
+     "end": 73.54,
+     "probability": 1.0
+    },
+    {
+     "word": " le",
+     "start": 73.54,
+     "end": 73.62,
+     "probability": 0.412841796875
+    },
+    {
+     "word": " plus",
+     "start": 73.62,
+     "end": 73.74,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " important",
+     "start": 73.74,
+     "end": 74.04,
+     "probability": 1.0
+    },
+    {
+     "word": " c",
+     "start": 74.04,
+     "end": 74.24,
+     "probability": 0.765625
+    },
+    {
+     "word": "'est",
+     "start": 74.24,
+     "end": 74.3,
+     "probability": 1.0
+    },
+    {
+     "word": " d",
+     "start": 74.3,
+     "end": 74.56,
+     "probability": 0.541015625
+    },
+    {
+     "word": "'avoir",
+     "start": 74.56,
+     "end": 78.38,
+     "probability": 1.0
+    },
+    {
+     "word": " quelque",
+     "start": 78.38,
+     "end": 78.54,
+     "probability": 1.0
+    },
+    {
+     "word": " chose",
+     "start": 78.54,
+     "end": 78.74,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 78.74,
+     "end": 78.86,
+     "probability": 1.0
+    },
+    {
+     "word": " pas",
+     "start": 78.86,
+     "end": 78.96,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " cher",
+     "start": 78.96,
+     "end": 79.16,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "seek": 5378,
+   "start": 79.16,
+   "end": 82.82,
+   "text": " ou quelque chose de bien et de rapide par rapport à votre objectif ?",
+   "tokens": [
+    51640,
+    2820,
+    14448,
+    5111,
+    368,
+    3610,
+    1030,
+    368,
+    5099,
+    482,
+    971,
+    18018,
+    1531,
+    10087,
+    2657,
+    351,
+    2506,
+    51815
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2109822772798084,
+   "compression_ratio": 1.6544502617801047,
+   "no_speech_prob": 0.0071161300875246525,
+   "words": [
+    {
+     "word": " ou",
+     "start": 79.16,
+     "end": 79.48,
+     "probability": 0.98193359375
+    },
+    {
+     "word": " quelque",
+     "start": 79.48,
+     "end": 79.78,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " chose",
+     "start": 79.78,
+     "end": 79.98,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 79.98,
+     "end": 80.2,
+     "probability": 1.0
+    },
+    {
+     "word": " bien",
+     "start": 80.2,
+     "end": 80.46,
+     "probability": 1.0
+    },
+    {
+     "word": " et",
+     "start": 80.46,
+     "end": 80.92,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " de",
+     "start": 80.92,
+     "end": 81.04,
+     "probability": 1.0
+    },
+    {
+     "word": " rapide",
+     "start": 81.04,
+     "end": 81.4,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " par",
+     "start": 81.4,
+     "end": 81.78,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " rapport",
+     "start": 81.78,
+     "end": 82.02,
+     "probability": 1.0
+    },
+    {
+     "word": " à",
+     "start": 82.02,
+     "end": 82.12,
+     "probability": 1.0
+    },
+    {
+     "word": " votre",
+     "start": 82.12,
+     "end": 82.22,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " objectif",
+     "start": 82.22,
+     "end": 82.7,
+     "probability": 1.0
+    },
+    {
+     "word": " ?",
+     "start": 82.7,
+     "end": 82.82,
+     "probability": 0.86572265625
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "seek": 8378,
+   "start": 92.69999999999999,
+   "end": 100.38,
+   "text": " Parce que si vous voulez un truc pas cher, il n'y a pas de souci.",
+   "tokens": [
+    50365,
+    20429,
+    631,
+    1511,
+    2630,
+    29072,
+    517,
+    14805,
+    1736,
+    12085,
+    11,
+    1930,
+    297,
+    6,
+    88,
+    257,
+    1736,
+    368,
+    6926,
+    537,
+    13,
+    51199
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2020053238165183,
+   "compression_ratio": 1.4246575342465753,
+   "no_speech_prob": 0.09297879785299301,
+   "words": [
+    {
+     "word": " Parce",
+     "start": 92.69999999999999,
+     "end": 93.02,
+     "probability": 0.53369140625
+    },
+    {
+     "word": " que",
+     "start": 93.02,
+     "end": 93.16,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " si",
+     "start": 93.16,
+     "end": 94.2,
+     "probability": 0.8525390625
+    },
+    {
+     "word": " vous",
+     "start": 94.2,
+     "end": 94.42,
+     "probability": 0.95458984375
+    },
+    {
+     "word": " voulez",
+     "start": 94.42,
+     "end": 96.02,
+     "probability": 0.97216796875
+    },
+    {
+     "word": " un",
+     "start": 96.02,
+     "end": 97.26,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " truc",
+     "start": 97.26,
+     "end": 97.42,
+     "probability": 0.998046875
+    },
+    {
+     "word": " pas",
+     "start": 97.42,
+     "end": 97.54,
+     "probability": 0.9609375
+    },
+    {
+     "word": " cher,",
+     "start": 97.54,
+     "end": 97.78,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " il",
+     "start": 97.9,
+     "end": 98.46,
+     "probability": 0.89404296875
+    },
+    {
+     "word": " n",
+     "start": 98.46,
+     "end": 98.5,
+     "probability": 0.984375
+    },
+    {
+     "word": "'y",
+     "start": 98.5,
+     "end": 99.9,
+     "probability": 1.0
+    },
+    {
+     "word": " a",
+     "start": 99.9,
+     "end": 99.96,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " pas",
+     "start": 99.96,
+     "end": 100.06,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " de",
+     "start": 100.06,
+     "end": 100.16,
+     "probability": 1.0
+    },
+    {
+     "word": " souci.",
+     "start": 100.16,
+     "end": 100.38,
+     "probability": 0.873046875
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "seek": 8378,
+   "start": 100.6,
+   "end": 103.88,
+   "text": " Mais alors, il faudra faire un sacrifice soit sur la qualité, soit sur la vitesse.",
+   "tokens": [
+    51220,
+    6313,
+    11246,
+    11,
+    1930,
+    38694,
+    424,
+    4865,
+    517,
+    11521,
+    12703,
+    1022,
+    635,
+    42106,
+    11,
+    12703,
+    1022,
+    635,
+    49573,
+    13,
+    51375
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2020053238165183,
+   "compression_ratio": 1.4246575342465753,
+   "no_speech_prob": 0.09297879785299301,
+   "words": [
+    {
+     "word": " Mais",
+     "start": 100.6,
+     "end": 100.92,
+     "probability": 0.93310546875
+    },
+    {
+     "word": " alors,",
+     "start": 100.92,
+     "end": 101.06,
+     "probability": 0.96337890625
+    },
+    {
+     "word": " il",
+     "start": 101.06,
+     "end": 101.16,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " faudra",
+     "start": 101.16,
+     "end": 101.3,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " faire",
+     "start": 101.3,
+     "end": 101.46,
+     "probability": 1.0
+    },
+    {
+     "word": " un",
+     "start": 101.46,
+     "end": 101.54,
+     "probability": 1.0
+    },
+    {
+     "word": " sacrifice",
+     "start": 101.54,
+     "end": 101.82,
+     "probability": 0.998046875
+    },
+    {
+     "word": " soit",
+     "start": 101.82,
+     "end": 102.14,
+     "probability": 0.89404296875
+    },
+    {
+     "word": " sur",
+     "start": 102.14,
+     "end": 102.3,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " la",
+     "start": 102.3,
+     "end": 102.4,
+     "probability": 1.0
+    },
+    {
+     "word": " qualité,",
+     "start": 102.4,
+     "end": 102.7,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " soit",
+     "start": 102.82,
+     "end": 103.32,
+     "probability": 1.0
+    },
+    {
+     "word": " sur",
+     "start": 103.32,
+     "end": 103.52,
+     "probability": 1.0
+    },
+    {
+     "word": " la",
+     "start": 103.52,
+     "end": 103.64,
+     "probability": 1.0
+    },
+    {
+     "word": " vitesse.",
+     "start": 103.64,
+     "end": 103.88,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "seek": 8378,
+   "start": 107.82,
+   "end": 110.48,
+   "text": " Alors, du coup, vous choisissez quelque chose de pas cher.",
+   "tokens": [
+    51565,
+    9946,
+    11,
+    1581,
+    8682,
+    11,
+    2630,
+    37827,
+    43033,
+    14448,
+    5111,
+    368,
+    1736,
+    12085,
+    13,
+    51706
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2020053238165183,
+   "compression_ratio": 1.4246575342465753,
+   "no_speech_prob": 0.09297879785299301,
+   "words": [
+    {
+     "word": " Alors,",
+     "start": 107.82,
+     "end": 108.14,
+     "probability": 0.97412109375
+    },
+    {
+     "word": " du",
+     "start": 108.16,
+     "end": 108.26,
+     "probability": 0.9462890625
+    },
+    {
+     "word": " coup,",
+     "start": 108.26,
+     "end": 108.38,
+     "probability": 1.0
+    },
+    {
+     "word": " vous",
+     "start": 108.44,
+     "end": 108.5,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " choisissez",
+     "start": 108.5,
+     "end": 108.8,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " quelque",
+     "start": 108.8,
+     "end": 109.88,
+     "probability": 0.98486328125
+    },
+    {
+     "word": " chose",
+     "start": 109.88,
+     "end": 110.06,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " de",
+     "start": 110.06,
+     "end": 110.16,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " pas",
+     "start": 110.16,
+     "end": 110.26,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " cher.",
+     "start": 110.26,
+     "end": 110.48,
+     "probability": 0.9951171875
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "seek": 11048,
+   "start": 110.48,
+   "end": 114.42,
+   "text": " alors du coup vous choisissez quelque chose de pas cher ou quelque chose de bien et rapide.",
+   "tokens": [
+    50365,
+    11246,
+    1581,
+    8682,
+    2630,
+    37827,
+    43033,
+    14448,
+    5111,
+    368,
+    1736,
+    12085,
+    2820,
+    14448,
+    5111,
+    368,
+    3610,
+    1030,
+    5099,
+    482,
+    13,
+    50560
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.37157692447785406,
+   "compression_ratio": 1.3095238095238095,
+   "no_speech_prob": 0.04690665751695633,
+   "words": [
+    {
+     "word": " alors",
+     "start": 110.48,
+     "end": 111.2,
+     "probability": 0.52001953125
+    },
+    {
+     "word": " du",
+     "start": 111.2,
+     "end": 111.38,
+     "probability": 0.58642578125
+    },
+    {
+     "word": " coup",
+     "start": 111.38,
+     "end": 111.46,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " vous",
+     "start": 111.46,
+     "end": 111.54,
+     "probability": 0.6357421875
+    },
+    {
+     "word": " choisissez",
+     "start": 111.54,
+     "end": 111.82,
+     "probability": 0.912109375
+    },
+    {
+     "word": " quelque",
+     "start": 111.82,
+     "end": 112.06,
+     "probability": 0.95703125
+    },
+    {
+     "word": " chose",
+     "start": 112.06,
+     "end": 112.24,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " de",
+     "start": 112.24,
+     "end": 112.34,
+     "probability": 0.97802734375
+    },
+    {
+     "word": " pas",
+     "start": 112.34,
+     "end": 112.44,
+     "probability": 0.98095703125
+    },
+    {
+     "word": " cher",
+     "start": 112.44,
+     "end": 112.62,
+     "probability": 0.9638671875
+    },
+    {
+     "word": " ou",
+     "start": 112.62,
+     "end": 113.0,
+     "probability": 0.888671875
+    },
+    {
+     "word": " quelque",
+     "start": 113.0,
+     "end": 113.18,
+     "probability": 0.974609375
+    },
+    {
+     "word": " chose",
+     "start": 113.18,
+     "end": 113.38,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " de",
+     "start": 113.38,
+     "end": 113.52,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " bien",
+     "start": 113.52,
+     "end": 113.74,
+     "probability": 0.990234375
+    },
+    {
+     "word": " et",
+     "start": 113.74,
+     "end": 113.94,
+     "probability": 0.96728515625
+    },
+    {
+     "word": " rapide.",
+     "start": 113.94,
+     "end": 114.42,
+     "probability": 0.9189453125
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "seek": 11048,
+   "start": 114.52,
+   "end": 115.16,
+   "text": " A vous de me dire.",
+   "tokens": [
+    50560,
+    316,
+    2630,
+    368,
+    385,
+    1264,
+    13,
+    50597
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.37157692447785406,
+   "compression_ratio": 1.3095238095238095,
+   "no_speech_prob": 0.04690665751695633,
+   "words": [
+    {
+     "word": " A",
+     "start": 114.52,
+     "end": 114.7,
+     "probability": 0.78271484375
+    },
+    {
+     "word": " vous",
+     "start": 114.7,
+     "end": 114.78,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " de",
+     "start": 114.78,
+     "end": 114.94,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " me",
+     "start": 114.94,
+     "end": 114.98,
+     "probability": 0.98193359375
+    },
+    {
+     "word": " dire.",
+     "start": 114.98,
+     "end": 115.16,
+     "probability": 0.8974609375
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

@@ -1,0 +1,4 @@
+/* M.Y Rénovation (Michael / Mayckael, couvreur à Verneuil-sur-Seine, 12/11) — jaune du logo et du site #ffe100 + noir. Texte FONCÉ
+   sur les boîtes jaunes (blanc sur jaune : illisible), comme Maisons de Demain / Voltancre (texte foncé par défaut du moteur).
+   Zone sûre Meta (guide du 04/11) : sous-titres ancrés par le bas, comme BT Services / JF Toiture / Voltancre. */
+.cap { top: auto !important; bottom: 670px; }

@@ -1,0 +1,811 @@
+/* Diagonales Rénovation — moteur d'animation (HyperFrames + GSAP, rendu image par image).
+   Tout le minutage vient de window.SPEC, écrit par kit_diag/compose.py à partir des mots de la voix : ce fichier ne fait que
+   dessiner et animer. Règles du moteur (pièges déjà rencontrés sur les autres pubs) :
+   - jamais tl.call() ni minuterie : tout est fonction du temps ; aucune boucle infinie, aucun Math.random ;
+   - tout fromTo après t = 0 porte immediateRender:false (sinon l'état de départ s'affiche avant l'heure) ;
+   - seules des transformations (x, y, scale, rotation), l'opacité, le flou et les attributs SVG sont animés. */
+(function () {
+  var W = 1080, H = 1920, NS = "http://www.w3.org/2000/svg";
+  var NUIT = "#1a2340", OR = "#c6a860", ORF = "#8a6f2f", ENCRE2 = "#464b53", ALERTE = "#d23c1c", FILET = "#c9ccd0";
+  var tl;
+
+  function el(tag, cls, parent, style, html) {
+    var e = document.createElement(tag); if (cls) e.className = cls;
+    if (style) for (var k in style) e.style[k] = style[k];
+    if (html !== undefined) e.innerHTML = html;
+    if (parent) parent.appendChild(e); return e;
+  }
+  function sv(tag, attrs, parent) {
+    var e = document.createElementNS(NS, tag);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e); return e;
+  }
+  function svgBox(parent, x, y, w, h, vb) {
+    return sv("svg", { "class": "trait", viewBox: vb || ("0 0 " + w + " " + h), width: w, height: h,
+      style: "left:" + x + "px;top:" + y + "px" }, parent);
+  }
+  /* fromTo sans rendu immédiat (sinon l'état de départ s'affiche avant l'heure)… MAIS la première animation d'un élément pose son
+     état de départ dès la construction : un élément qui arrive plus tard dans une carte est invisible jusqu'à son arrivée
+     (sinon il est visible dès l'ouverture de la carte, avant son animation — défaut vu sur la pub 01 v1). */
+  function F(target, from, to, t, noinit) {
+    to.immediateRender = false;
+    if (!noinit) {
+      var els = (target && target.length !== undefined && !target.nodeType) ? Array.prototype.slice.call(target) : [target];
+      if (els.length && els.every(function (e) { return e && !e.__fi; })) { gsap.set(target, from); els.forEach(function (e) { e.__fi = 1; }); }
+    }
+    return tl.fromTo(target, from, to, t);
+  }
+  function S(target, vals, t) { return tl.set(target, vals, t); }
+  /* arrivée « trop grand et flou, puis se pose » (méthode du film de lancement), sortie plus rapide */
+  function arrive(target, t, o) {
+    o = o || {};
+    F(target, { opacity: 0, scale: o.s0 || 1.18, x: o.x0 || 0, y: o.y0 || 0, filter: "blur(" + (o.b0 === undefined ? 10 : o.b0) + "px)" },
+      { opacity: 1, scale: 1, x: 0, y: 0, filter: "blur(0px)", duration: o.d || 0.32, ease: o.ease || "power3.out" }, t);
+  }
+  function leave(target, t, o) {
+    o = o || {};
+    F(target, { opacity: 1 }, { opacity: 0, y: o.y || -30, scale: o.s || 0.96, duration: o.d || 0.16, ease: "power2.in" }, t);
+  }
+  function draw(path, t, d, ease) {
+    path.setAttribute("pathLength", "1"); path.style.strokeDasharray = "1"; path.style.strokeDashoffset = "1";
+    F(path, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: d || 0.5, ease: ease || "power2.inOut" }, t);
+  }
+  function roll(node, v0, v1, t, d, fmt) {
+    var o = { v: v0 }; fmt = fmt || function (v) { return String(Math.round(v)); };
+    node.textContent = fmt(v0);
+    tl.fromTo(o, { v: v0 }, { v: v1, duration: d || 0.8, ease: "power2.out", immediateRender: false,
+      onUpdate: function () { node.textContent = fmt(o.v); } }, t);
+  }
+
+  /* ---------- icônes au trait (viewBox 64) ---------- */
+  var IC = {
+    plomberie: "M41 9a12 12 0 0 0-11.4 15.6L12.3 41.9a4.7 4.7 0 0 0 6.6 6.6l17.3-17.3A12 12 0 0 0 51.8 19.8l-7.2 7.2-6.2-1.2-1.2-6.2 7.2-7.2A12 12 0 0 0 41 9z",
+    electricite: "M37 6 15 36h15l-4 22 23-31H35z",
+    maconnerie: "M8 16h48v32H8zM8 32h48M24 16v16M40 16v16M16 32v16M32 32v16M48 32v16",
+    peinture: "M10 8h34v14H10zM44 15h8v14H29v9M25 38h8v20h-8z",
+    carrelage: "M9 9h46v46H9zM9 24.3h46M9 39.7h46M24.3 9v46M39.7 9v46",
+    menuiserie: "M8 38h31l15-15v-7H24zM39 38v8h15V23M14 30l4-4M22 30l4-4M30 30l4-4",
+    horloge: "M32 8a24 24 0 1 0 0.01 0zM32 18v15l10 7",
+    bouclier: "M32 6l21 8v16c0 14-9 23-21 28C20 53 11 44 11 30V14zM22 31l7 7 14-14",
+    calendrier: "M10 14h44v40H10zM10 26h44M21 8v12M43 8v12",
+    document: "M15 6h25l10 10v42H15zM40 6v10h10M22 28h20M22 36h20M22 44h12",
+    tel: "M20 6h24a4 4 0 0 1 4 4v44a4 4 0 0 1-4 4H20a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4zM28 50h8",
+    check: "M14 33l11 11 25-25",
+    croix: "M17 17l30 30M47 17 17 47",
+    epingle: "M32 58S49 41 49 26a17 17 0 0 0-34 0c0 15 17 32 17 32zM32 20a6 6 0 1 0 0.01 0z",
+    globe: "M32 8a24 24 0 1 0 0.01 0zM8 32h48M32 8c-8 8-8 40 0 48M32 8c8 8 8 40 0 48",
+    marteau: "M10 54 L33 31 M25 23 L38 10 L54 26 L41 39 Z M31 17 L47 33",
+    loupe: "M27 9a18 18 0 1 0 0.01 0zM40 40l15 15",
+    euro: "M45 17a17 17 0 1 0 0 30M11 28h24M11 36h24",
+    personne: "M32 10a10 10 0 1 0 0.01 0zM12 56c2-12 10-18 20-18s18 6 20 18",
+    alerte: "M32 8 58 54H6zM32 26v14M32 46v2",
+    sablier: "M16 6h32M16 58h32M20 6c0 14 24 18 24 26S20 44 20 58M44 6c0 14-24 18-24 26s24 12 24 26",
+    contrat: "M15 6h34v52H15zM22 18h20M22 26h20M22 34h12M24 48c4-4 6 2 10-2s6 0 8-2",
+    cle: "M22 30a12 12 0 1 0 0.01 0zM31 38l21 21M45 52l6-6M40 47l5-5",
+    poutre: "M8 22h48M8 30h48M8 22v8M56 22v8M32 30v26M24 56h16",
+    toit: "M6 44 32 18l26 26M14 36v20h36V36M26 56V44h12v12",
+    cuisine: "M8 28h48v28H8zM8 36h48M20 28V16h24v12M28 46h8",
+    bain: "M8 34h48v6c0 9-7 16-16 16H24C15 56 8 49 8 40zM14 34V14a6 6 0 0 1 12 0",
+    oeil: "M4 32s10-18 28-18 28 18 28 18-10 18-28 18S4 32 4 32zM32 24a8 8 0 1 0 0.01 0z",
+    eclair: "M37 6 15 36h15l-4 22 23-31H35z",
+    regle: "M6 44 44 6l14 14-38 38zM16 34l5 5M23 27l5 5M30 20l5 5M37 13l5 5"
+  };
+  function icon(parent, name, x, y, size, color, sw) {
+    var s = svgBox(parent, x, y, size, size, "0 0 64 64");
+    var p = sv("path", { d: IC[name], fill: "none", stroke: color || NUIT, "stroke-width": sw || 3.4, "stroke-linecap": "round", "stroke-linejoin": "round" }, s);
+    s._p = p; return s;
+  }
+
+  /* ---------- titres mot à mot (dans les cartes) ---------- */
+  /* rows : [[{w, t, b (boîte or), a (alerte)}]] ; le mot apparaît à son temps ; la boîte d'or se pose derrière lui */
+  function title(parent, spec, cls) {
+    if (!spec) return null;
+    var box = el("div", "ttl " + (cls || "") + (spec.cls ? " " + spec.cls : ""), parent, { top: spec.top + "px", fontSize: (spec.size || 96) + "px" });
+    if (spec.left !== undefined) box.style.left = spec.left + "px";
+    if (spec.right !== undefined) box.style.right = spec.right + "px";
+    spec.rows.forEach(function (row) {
+      var r = el("div", "row", box);
+      if (row.size) r.style.fontSize = row.size + "px";
+      (row.words || row).forEach(function (w) {
+        var s = el("span", "w", r);
+        if (w.b) {
+          s.classList.add("bx"); var f = el("span", "fond", s); el("span", "tx", s, null, w.w);
+          F(f, { scaleX: 0 }, { scaleX: 1, duration: 0.24, ease: "power3.out" }, w.t + 0.02);
+        } else s.innerHTML = w.w;
+        if (w.a) s.classList.add("alerte");
+        F(s, { opacity: 0, y: 34, scale: 1.1, filter: "blur(8px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.22, ease: "power3.out" }, w.t);
+      });
+    });
+    return box;
+  }
+  function label(parent, spec, clair) {
+    if (!spec) return null;
+    var l = el("div", "lab" + (clair ? " clair" : ""), parent, { top: spec.top + "px" }, "— " + spec.text);
+    if (spec.left !== undefined) l.style.left = spec.left + "px";
+    F(l, { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" }, spec.t);
+    return l;
+  }
+  function photo(parent, src, x, y, w, h, t, o) {
+    o = o || {};
+    var p = el("div", "photo", parent, { left: x + "px", top: y + "px", width: w + "px", height: h + "px" });
+    var im = el("img", null, p); im.src = src;
+    if (o.pos) im.style.objectPosition = o.pos;
+    arrive(p, t, { s0: o.s0 || 1.12, y0: o.y0 || 40, d: 0.4 });
+    F(im, { scale: o.z0 || 1.12 }, { scale: o.z1 || 1.0, duration: Math.max(0.6, (o.until || t + 3) - t), ease: "power1.out" }, t);
+    return p;
+  }
+  function puce(parent, txt, x, y, t, o) {
+    o = o || {};
+    var p = el("div", "puce" + (o.cls ? " " + o.cls : ""), parent, { left: x + "px", top: y + "px" });
+    if (o.ic) icon(p, o.ic, 0, 0, 46, o.icColor || (o.cls === "nuit" ? OR : NUIT), 4).style.position = "relative";
+    el("span", null, p, null, txt);
+    if (o.check) { var c = icon(p, "check", 0, 0, 44, OR, 6); c.style.position = "relative"; draw(c._p, (o.tcheck || t) + 0.12, 0.22, "power2.out"); }
+    arrive(p, t, { s0: 1.14, x0: o.x0 || 0, y0: o.y0 || 26, d: 0.3 });
+    return p;
+  }
+
+  /* ---------- sous-titres des b-rolls ---------- */
+  function captions(root, caps) {
+    caps.forEach(function (c, k) {
+      var box = el("div", "cap", root, { top: (c.top || 1150) + "px" });
+      [["l1", c.small], ["l2", c.big]].forEach(function (pair) {
+        if (!pair[1] || !pair[1].length) return;
+        var line = el("div", pair[0], box);
+        if (pair[0] === "l2" && c.bigSize) line.style.fontSize = c.bigSize + "px";
+        if (pair[0] === "l1" && c.smallSize) line.style.fontSize = c.smallSize + "px";
+        pair[1].forEach(function (w) {
+          var target;
+          if (pair[0] === "l2" && w.b) {             // une boîte d'or par mot fort (comme la référence), posée quand il est dit
+            var g = el("span", "bx", line); var f = el("span", "fond", g); var tx = el("span", "tx", g);
+            F(g, { opacity: 0 }, { opacity: 1, duration: 0.01 }, w.t);
+            F(f, { scaleX: 0 }, { scaleX: 1, duration: 0.22, ease: "power3.out" }, w.t);
+            target = el("span", "w", tx, null, w.w);
+          } else target = el("span", "w", line, null, w.w);
+          F(target, { opacity: 0, y: 26, scale: 1.12, filter: "blur(8px)" }, { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "power3.out" }, w.t);
+        });
+      });
+      S(box, { opacity: 1 }, c.t0);
+      if (c.hard) S(box, { opacity: 0 }, c.t1);
+      else F(box, { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "power1.in" }, c.t1 - 0.08);
+    });
+  }
+
+  /* ---------- transition chevron : le « D » de Diagonales traverse l'écran ---------- */
+  function wipes(root, list) {
+    var host = el("div", null, root); host.id = "wipes";
+    list.forEach(function (wp) {
+      var depth = 600, gold = 70, navyW = 1080 + depth + 120, total = navyW + gold * 2 + depth;
+      var s = sv("svg", { "class": "wipe", width: total, height: H, viewBox: "0 0 " + total + " " + H }, host);
+      // bande or (tête), bande bleu nuit, bande or (queue) : chevrons pointés vers la droite, comme le « D »
+      function chev(x0, w, fill) {
+        var m = H / 2;
+        return sv("path", { d: "M" + x0 + " 0 L" + (x0 + w) + " 0 L" + (x0 + w + depth) + " " + m + " L" + (x0 + w) + " " + H + " L" + x0 + " " + H + " L" + (x0 + depth) + " " + m + " Z", fill: fill }, s);
+      }
+      chev(0, gold, OR); chev(gold, navyW, NUIT); chev(gold + navyW, gold, OR);
+      var from = -(total), to = W + depth;
+      S(s, { opacity: 1 }, wp.t - wp.d / 2);
+      F(s, { x: from }, { x: to, duration: wp.d, ease: "power2.inOut" }, wp.t - wp.d / 2);
+      S(s, { opacity: 0 }, wp.t + wp.d / 2 + 0.02);
+    });
+  }
+
+  /* ---------- le monde des cartes ---------- */
+  function cardWorld(root, runs) {
+    var bg = el("div", null, root); bg.id = "cardbg";             // (le petit « D » des cartes est remplacé par le logo d'angle, v3)
+    runs.forEach(function (r) {
+      S(bg, { opacity: 1 }, r.t0); S(bg, { opacity: 0 }, r.t1);
+      F(bg, { backgroundPosition: "60px 0px, 0px 40px, 60px 0px, 0px 40px" },
+        { backgroundPosition: "60px -90px, 0px -50px, 60px -90px, 0px -50px", duration: r.t1 - r.t0, ease: "none" }, r.t0);
+    });
+    return bg;
+  }
+
+  /* logo d'angle, présent toute la pub : version claire sur les images, bleu nuit sur les cartes (runs = suites de cartes),
+     masqué pendant le grand logo (carte bleu nuit) et le carton de fin, qui portent déjà le logo en grand */
+  function brand(root, runs, cards) {
+    var b = el("div", null, root); b.id = "brand";
+    var lt = el("img", "lt", b); lt.src = "assets/logo_h_light.png";
+    var nv = el("img", "nv", b); nv.src = "assets/logo_h_navy.png";
+    gsap.set(lt, { opacity: 1 }); gsap.set(nv, { opacity: 0 }); gsap.set(b, { opacity: 1 });
+    runs.forEach(function (r) { S(lt, { opacity: 0 }, r.t0); S(nv, { opacity: 1 }, r.t0); S(lt, { opacity: 1 }, r.t1); S(nv, { opacity: 0 }, r.t1); });
+    cards.forEach(function (c) { if (c.dark || c.kind === "logo" || c.kind === "fin") { S(b, { opacity: 0 }, c.t0); S(b, { opacity: 1 }, c.t1); } });
+  }
+
+  function cardShell(root, c) {
+    var card = el("div", "card" + (c.dark ? " dark" : ""), root); card.id = c.id;
+    var cam = el("div", "cam", card);
+    S(card, { visibility: "inherit", opacity: 1 }, c.t0);
+    S(card, { visibility: "hidden", opacity: 0 }, c.t1);
+    F(cam, { scale: 1 }, { scale: c.zoom || 1.035, duration: c.t1 - c.t0, ease: "none" }, c.t0);
+    if (c.exit) F(cam, { opacity: 1, y: 0 }, { opacity: 0, y: -60, duration: 0.16, ease: "power2.in" }, c.t1 - 0.16);
+    return cam;
+  }
+
+  var CARDS = {};
+
+  /* typographique : étiquette + titre mot à mot (+ icône, + sous-ligne) */
+  CARDS.typo = function (c, cam) {
+    label(cam, c.label); title(cam, c.title, c.pb ? "pb" : "");
+    (c.icon ? [c.icon] : []).concat(c.icons || []).forEach(function (q) {
+      var ic = icon(cam, q.name, q.x === undefined ? 390 : q.x, q.y || 1060, q.size || 300, q.color || NUIT, q.sw || 2.6);
+      if (q.fill) ic._p.setAttribute("fill", q.fill);
+      if (q.move) { F(ic, { opacity: 0, x: q.move[0], y: q.move[1], scale: 1.2 }, { opacity: 1, x: 0, y: 0, scale: 1, duration: 0.45, ease: "power3.out" }, q.t); }
+      else draw(ic._p, q.t, q.d || 0.7);
+      if (q.tout) F(ic, { opacity: 1, x: 0 }, { opacity: 0, x: q.outx || -160, duration: 0.22, ease: "power2.in" }, q.tout);
+    });
+    if (c.sub) { var s = el("div", "sub", cam, { top: c.sub.top + "px" }, c.sub.text); F(s, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, c.sub.t); }
+    (c.chips || []).forEach(function (p) { puce(cam, p.text, p.x, p.y, p.t, p); });
+  };
+
+  /* la carte de Paris et de l'Île-de-France (contours officiels du site, scripts/zone.mjs) */
+  CARDS.carte = function (c, cam) {
+    label(cam, c.label); title(cam, c.title);
+    var host = el("div", null, cam, { position: "absolute", left: (c.mx || 40) + "px", top: (c.my || 820) + "px", width: (c.mw || 1000) + "px", height: (c.mh || 552) + "px" });
+    host.innerHTML = c.svg; var s = host.firstElementChild; s.setAttribute("width", c.mw || 1000); s.setAttribute("height", c.mh || 552);
+    var ctx = s.querySelectorAll(".ctx path"), zone = s.querySelectorAll(".zone path");
+    F(host, { opacity: 0, scale: 1.25, filter: "blur(8px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.5, ease: "power3.out" }, c.tmap);
+    zone.forEach(function (p, i) {
+      F(p, { fill: "#e7e9e5" }, { fill: c.zoneFill || NUIT, duration: 0.25, ease: "power1.out" }, c.tzone + (i % 24) * 0.018);
+    });
+    (c.pins || []).forEach(function (p) {
+      var pin = el("div", null, host, { position: "absolute", left: (p.x - 22) + "px", top: (p.y - 56) + "px", width: "44px", height: "56px" });
+      var ic = icon(pin, "epingle", 0, 0, 56, OR, 5.5); ic.style.left = "-6px"; ic._p.setAttribute("fill", OR); ic._p.setAttribute("stroke", NUIT); ic._p.setAttribute("stroke-width", "3");
+      F(pin, { opacity: 0, y: -60, scale: 0.6 }, { opacity: 1, y: 0, scale: 1, duration: 0.3, ease: "back.out(2)" }, p.t);
+      if (p.text) { var tg = el("div", "pin", host, { top: (p.y - 118) + "px" });
+        if (p.side === "l") tg.style.right = ((c.mw || 1000) - p.x + 40) + "px"; else tg.style.left = (p.x + 30) + "px";
+        el("span", "dot", tg); el("span", null, tg, null, p.text);
+        F(tg, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.26, ease: "power3.out" }, p.t + 0.12); }
+    });
+    (c.chips || []).forEach(function (p) { puce(cam, p.text, p.x, p.y, p.t, p); });
+  };
+
+  /* planning de chantier : les barres glissent, le retard s'allonge en rouge hachuré */
+  CARDS.planning = function (c, cam) {
+    label(cam, c.label); title(cam, c.title, "pb");
+    var pan = el("div", "panneau", cam, { left: "90px", top: (c.py || 820) + "px", width: "900px", height: "560px" });
+    arrive(pan, c.tpan, { s0: 1.1, y0: 40, d: 0.36 });
+    var rows = c.rows || ["démolition", "plomberie", "électricité", "peinture"];
+    var x0 = 230, colW = 140, top = 70;
+    for (var k = 0; k < 4; k++) { var cl = el("div", "mono", pan, { position: "absolute", left: (x0 + k * colW) + "px", top: "26px", fontSize: "22px", color: "#9aa0a8" }, "s" + (k + 1)); }
+    var gl = el("div", null, pan, { position: "absolute", left: (x0 + 4 * colW) + "px", top: "60px", width: "3px", height: "470px", background: NUIT, transformOrigin: "50% 0" });
+    el("div", "mono", pan, { position: "absolute", left: (x0 + 4 * colW - 70) + "px", top: "500px", fontSize: "20px", color: NUIT }, "livraison");
+    F(gl, { scaleY: 0 }, { scaleY: 1, duration: 0.3, ease: "power3.out" }, c.tpan + 0.2);
+    rows.forEach(function (name, i) {
+      var y = top + 40 + i * 104;
+      el("div", null, pan, { position: "absolute", left: "34px", top: (y + 6) + "px", fontSize: "30px", fontWeight: "700", fontStretch: "104%", color: ENCRE2 }, name);
+      var start = x0 + i * 90, len = 150;
+      var bar = el("div", null, pan, { position: "absolute", left: start + "px", top: y + "px", width: len + "px", height: "52px", borderRadius: "10px", background: NUIT, transformOrigin: "0 50%" });
+      F(bar, { scaleX: 0 }, { scaleX: 1, duration: 0.28, ease: "power3.out" }, c.tpan + 0.18 + i * 0.07);
+      // le retard : la barre glisse et une part hachurée rouge s'ajoute
+      var shift = (i + 1) * 24;
+      F(bar, { x: 0 }, { x: shift, duration: 0.5, ease: "power2.inOut" }, c.tslip + i * 0.06);
+      var late = el("div", null, pan, { position: "absolute", left: (start + len) + "px", top: y + "px", width: (shift + 30) + "px", height: "52px", borderRadius: "0 10px 10px 0",
+        background: "repeating-linear-gradient(135deg, rgba(210,60,28,0.9) 0 10px, rgba(210,60,28,0.55) 10px 20px)", transformOrigin: "0 50%" });
+      F(late, { scaleX: 0, x: 0 }, { scaleX: 1, x: shift - 30, duration: 0.5, ease: "power2.inOut" }, c.tslip + i * 0.06);
+    });
+    var tag = el("div", "puce", cam, { left: "560px", top: ((c.py || 820) + 520) + "px", background: ALERTE, color: "#fff" }, "retard");
+    arrive(tag, c.tslip + 0.35, { s0: 1.3, d: 0.26 });
+  };
+
+  /* le budget : la jauge dépasse le prévu et passe au rouge */
+  CARDS.budget = function (c, cam) {
+    label(cam, c.label); title(cam, c.title, "pb");
+    var x = c.bx || 340, y = c.by || 800, w = 400, h = 620;
+    var pan = el("div", "panneau", cam, { left: (x - 120) + "px", top: y + "px", width: (w + 240) + "px", height: (h + 60) + "px" });
+    arrive(pan, c.tpan, { s0: 1.1, y0: 40 });
+    var frame = el("div", null, pan, { position: "absolute", left: "120px", top: "30px", width: w + "px", height: h + "px", border: "4px solid " + NUIT, borderRadius: "16px", overflow: "hidden" });
+    var fill = el("div", null, frame, { position: "absolute", left: 0, right: 0, bottom: 0, height: "100%", background: NUIT, transformOrigin: "50% 100%" });
+    var line = el("div", null, pan, { position: "absolute", left: "70px", top: (30 + h * 0.36) + "px", width: (w + 100) + "px", height: "0", borderTop: "5px dashed " + OR });
+    el("div", "mono", pan, { position: "absolute", left: "36px", top: (30 + h * 0.36 - 44) + "px", fontSize: "24px", color: ORF }, "prévu");
+    F(fill, { scaleY: 0, backgroundColor: NUIT }, { scaleY: 0.6, duration: 0.45, ease: "power2.out" }, c.tpan + 0.15);
+    F(fill, { scaleY: 0.6 }, { scaleY: 0.97, duration: 0.7, ease: "power2.in" }, c.tover);
+    F(fill, { backgroundColor: NUIT }, { backgroundColor: ALERTE, duration: 0.3, ease: "none" }, c.tover + 0.25);
+    var e = icon(pan, "euro", 120 + w / 2 - 70, 30 + h * 0.62, 140, "#fff", 4.5);
+    F(e, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, c.tpan + 0.35);
+    var al = icon(cam, "alerte", x + w - 10, y - 40, 150, ALERTE, 4);
+    F(al, { opacity: 0, scale: 0.4, rotation: -12 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.3, ease: "back.out(2.4)" }, c.tover + 0.45);
+  };
+
+  /* les corps de métier : chaos (liens qui cassent), pile (empilés), hub (reliés au « D ») */
+  CARDS.metiers = function (c, cam) {
+    label(cam, c.label); title(cam, c.title, c.mode === "hub" ? "" : "pb");
+    var names = c.names || ["plomberie", "electricite", "maconnerie", "menuiserie", "peinture", "carrelage"];
+    var cx = 540, cy = c.cy || 1140, R = 300;
+    var nodes = names.map(function (n, i) {
+      var a = -Math.PI / 2 + i * 2 * Math.PI / names.length, x = cx + R * Math.cos(a), y = cy + R * Math.sin(a) * 0.92;
+      if (c.mode === "pile") { x = cx + ((i % 2) ? 34 : -34) + (i === 3 ? 18 : 0); y = cy + 300 - i * 118; }
+      var d = el("div", null, cam, { position: "absolute", left: (x - 76) + "px", top: (y - 76) + "px", width: "152px", height: "152px", borderRadius: "34px", background: "#fff",
+        boxShadow: "0 18px 40px -18px rgba(15,17,20,.38)", clipPath: "polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 0 100%)" });
+      icon(d, n, 26, 26, 100, NUIT, 3.6);
+      return { el: d, x: x, y: y };
+    });
+    if (c.mode === "file" || c.mode === "cote") {
+      var gap = c.mode === "file" ? 250 : 172;
+      nodes.forEach(function (n, i) {
+        var col = i % 3, row = Math.floor(i / 3);
+        n.x = cx + (col - 1) * gap; n.y = cy + (row - 0.5) * (c.mode === "file" ? 300 : 172);
+        n.el.style.left = (n.x - 76) + "px"; n.el.style.top = (n.y - 76) + "px";
+      });
+    }
+    var lines = svgBox(cam, 0, 0, W, H); lines.style.zIndex = 0; cam.insertBefore(lines, cam.firstChild);
+    if (c.mode === "file") {     // une succession d'artisans, chacun seul : ils arrivent l'un après l'autre, sans lien
+      nodes.forEach(function (n, i) {
+        F(n.el, { opacity: 0, x: 260, scale: 1.2 }, { opacity: 1, x: 0, scale: 1, duration: 0.3, ease: "power3.out" }, c.tin + i * 0.2);
+        var q = el("div", null, cam, { position: "absolute", left: (n.x + 40) + "px", top: (n.y - 110) + "px", fontSize: "64px", fontWeight: "800", color: ALERTE }, "?");
+        F(q, { opacity: 0, scale: 0.3, y: 20 }, { opacity: 1, scale: 1, y: 0, duration: 0.22, ease: "back.out(2.5)" }, c.tq + i * 0.08);
+      });
+      F(nodes.map(function (n) { return n.el; }), { opacity: 1 }, { opacity: 0.55, duration: 0.3 }, c.tq);
+      return;
+    }
+    if (c.mode === "cote") {     // juxtaposés sans être coordonnés : côte à côte, aucun lien, puis barrés
+      nodes.forEach(function (n, i) { arrive(n.el, c.tin + i * 0.09, { s0: 1.3, d: 0.28 }); });
+      if (c.tstrike) {
+        var sx2 = svgBox(cam, 220, cy - 260, 640, 520, "0 0 640 520");
+        var p2 = sv("path", { d: "M20 500 L620 20", stroke: ALERTE, "stroke-width": 24, "stroke-linecap": "round", fill: "none" }, sx2); draw(p2, c.tstrike, 0.22, "power3.out");
+        F(nodes.map(function (n) { return n.el; }), { opacity: 1 }, { opacity: 0.45, duration: 0.2 }, c.tstrike + 0.1);
+      }
+      return;
+    }
+    if (c.mode === "pile") {
+      nodes.forEach(function (n, i) {
+        F(n.el, { opacity: 0, y: -700, rotation: (i % 2 ? 8 : -8) }, { opacity: 1, y: 0, rotation: (i % 2 ? 3 : -4), duration: 0.34, ease: "power2.in" }, c.tin + i * 0.16);
+      });
+      var wob = nodes.map(function (n) { return n.el; });
+      F(wob, { rotation: function (i) { return i % 2 ? 3 : -4; } }, { rotation: function (i) { return i % 2 ? -5 : 6; }, duration: 0.5, ease: "sine.inOut" }, c.tin + names.length * 0.16 + 0.1);
+      if (c.tstrike) {
+        var sx = svgBox(cam, 250, cy - 260, 580, 640, "0 0 580 640");
+        var p = sv("path", { d: "M30 610 L550 30", stroke: ALERTE, "stroke-width": 24, "stroke-linecap": "round", fill: "none" }, sx); draw(p, c.tstrike, 0.22, "power3.out");
+        F(wob, { opacity: 1 }, { opacity: 0.45, duration: 0.2 }, c.tstrike + 0.1);
+      }
+      return;
+    }
+    nodes.forEach(function (n, i) { arrive(n.el, c.tin + i * 0.07, { s0: 1.3, d: 0.3 }); });
+    if (c.mode === "chaos") {
+      for (var i = 0; i < nodes.length; i++) {
+        var a = nodes[i], b = nodes[(i + 2) % nodes.length];
+        var p = sv("path", { d: "M" + a.x + " " + a.y + " L" + b.x + " " + b.y, stroke: FILET, "stroke-width": 5, "stroke-dasharray": "14 12", fill: "none" }, lines);
+        F(p, { opacity: 0 }, { opacity: 1, duration: 0.15 }, c.tlink + i * 0.06);
+        F(p, { stroke: FILET }, { stroke: ALERTE, opacity: 0.25, duration: 0.2 }, c.tbreak + i * 0.05);
+        var mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
+        var x = icon(cam, "croix", mx - 30, my - 30, 60, ALERTE, 7);
+        F(x, { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(3)" }, c.tbreak + i * 0.05);
+      }
+      F(nodes.map(function (n) { return n.el; }), { x: 0, y: 0 }, { x: function (i) { return [-26, 30, -18, 24, -30, 20][i % 6]; }, y: function (i) { return [18, -22, 26, -14, 20, -26][i % 6]; }, duration: 0.6, ease: "power2.out" }, c.tbreak);
+    } else {      // hub : tout passe par Diagonales
+      var hub = el("div", null, cam, { position: "absolute", left: (cx - 110) + "px", top: (cy - 110) + "px", width: "220px", height: "220px", borderRadius: "48px", background: NUIT,
+        boxShadow: "0 26px 50px -18px rgba(26,35,64,.6)", clipPath: "polygon(0 0, calc(100% - 36px) 0, 100% 36px, 100% 100%, 0 100%)" });
+      var im = el("img", null, hub, { position: "absolute", left: "48px", top: "50px", width: "124px" }); im.src = "assets/logo_d_light.png";
+      arrive(hub, c.thub, { s0: 1.4, d: 0.34 });
+      nodes.forEach(function (n, i) {
+        var p = sv("path", { d: "M" + cx + " " + cy + " L" + n.x + " " + n.y, stroke: OR, "stroke-width": 6, fill: "none", "stroke-linecap": "round" }, lines);
+        draw(p, c.thub + 0.15 + i * 0.06, 0.25, "power2.out");
+      });
+    }
+  };
+
+  /* appel à l'action : le bouton « En savoir plus » cliqué, puis le devis gratuit */
+  CARDS.cta = function (c, cam) {
+    label(cam, c.label); title(cam, c.title);
+    var by = c.by || 1000;
+    var b = el("div", "bouton", cam, { left: "50%", top: by + "px" });
+    b.style.marginLeft = "-340px"; b.style.width = "680px";
+    el("span", null, b, null, "En savoir plus");
+    var fl = el("span", "fl", b); var ic = icon(fl, "check", 0, 0, 40, NUIT, 0); ic.style.position = "relative";
+    ic._p.setAttribute("d", "M18 46 46 18M24 18h22v22"); ic._p.setAttribute("stroke-width", "7");
+    arrive(b, c.tbtn, { s0: 1.25, y0: 30, d: 0.34 });
+    var cur = el("div", "curseur", cam, { left: "640px", top: (by + 60) + "px" });
+    var cs = svgBox(cur, 0, 0, 92, 92, "0 0 64 64");
+    sv("path", { d: "M14 6 L14 50 L25 40 L33 58 L41 54 L33 37 L48 37 Z", fill: "#fff", stroke: NUIT, "stroke-width": 3.6, "stroke-linejoin": "round" }, cs);
+    F(cur, { opacity: 0, x: 220, y: 380 }, { opacity: 1, x: 0, y: 0, duration: 0.42, ease: "power3.out" }, c.tclick - 0.42);
+    F(cur, { scale: 1 }, { scale: 0.86, duration: 0.07, yoyo: true, repeat: 1, ease: "power1.inOut" }, c.tclick);
+    F(b, { scale: 1 }, { scale: 0.95, duration: 0.08, yoyo: true, repeat: 1, ease: "power1.inOut" }, c.tclick);
+    var on = el("div", "onde", cam, { left: (655 - 30) + "px", top: (by + 64 - 30) + "px" });
+    F(on, { opacity: 0.9, scale: 0.4 }, { opacity: 0, scale: 3.4, duration: 0.5, ease: "power2.out" }, c.tclick + 0.04, true);
+    if (c.tdoc) {
+      var doc = el("div", "panneau", cam, { left: "250px", top: (by + 210) + "px", width: "580px", height: "440px" });
+      arrive(doc, c.tdoc, { s0: 1.1, y0: 120, d: 0.4 });
+      el("div", null, doc, { position: "absolute", left: "44px", top: "40px", fontSize: "54px", fontWeight: "800", fontStretch: "110%", color: NUIT }, "DEVIS");
+      el("div", "mono", doc, { position: "absolute", left: "46px", top: "108px", fontSize: "22px", color: "#9aa0a8" }, "votre projet");
+      for (var i = 0; i < 4; i++) {
+        var ln = el("div", null, doc, { position: "absolute", left: "46px", top: (170 + i * 50) + "px", width: (420 - (i % 2) * 120) + "px", height: "16px", borderRadius: "8px", background: "#e4e6ea", transformOrigin: "0 50%" });
+        F(ln, { scaleX: 0 }, { scaleX: 1, duration: 0.25, ease: "power2.out" }, c.tdoc + 0.2 + i * 0.06);
+      }
+      var st = el("div", null, doc, { position: "absolute", left: "290px", top: "250px", padding: "10px 26px", border: "7px solid " + OR, borderRadius: "14px", color: ORF,
+        fontSize: "56px", fontWeight: "800", fontStretch: "110%", transform: "rotate(-9deg)" }, "GRATUIT");
+      F(st, { opacity: 0, scale: 2.2, rotation: -9 }, { opacity: 1, scale: 1, rotation: -9, duration: 0.22, ease: "power4.in" }, c.tstamp);
+    }
+  };
+
+  /* la facture qui s'alourdit */
+  CARDS.facture = function (c, cam) {
+    label(cam, c.label); title(cam, c.title, "pb");
+    var doc = el("div", "panneau", cam, { left: "170px", top: (c.py || 800) + "px", width: "740px", height: "720px" });
+    arrive(doc, c.tdoc, { s0: 1.1, y0: 60, d: 0.36 });
+    el("div", null, doc, { position: "absolute", left: "52px", top: "44px", fontSize: "58px", fontWeight: "800", fontStretch: "110%", color: NUIT }, "FACTURE");
+    var lines = c.lines || 6;
+    for (var i = 0; i < lines; i++) {
+      var y = 150 + i * 70, red = i >= 3;
+      var a = el("div", null, doc, { position: "absolute", left: "52px", top: y + "px", width: (300 - (i % 3) * 50) + "px", height: "18px", borderRadius: "9px", background: red ? "#f3c6bb" : "#e4e6ea", transformOrigin: "0 50%" });
+      var b = el("div", null, doc, { position: "absolute", right: "52px", top: y + "px", width: "120px", height: "18px", borderRadius: "9px", background: red ? ALERTE : "#cfd3d9", transformOrigin: "100% 50%" });
+      var t = red ? c.tadd + (i - 3) * 0.32 : c.tdoc + 0.2 + i * 0.07;
+      F([a, b], { scaleX: 0 }, { scaleX: 1, duration: 0.24, ease: "power2.out" }, t);
+      if (red) { var plus = el("div", null, doc, { position: "absolute", left: "8px", top: (y - 18) + "px", fontSize: "44px", fontWeight: "800", color: ALERTE }, "+");
+        F(plus, { opacity: 0, scale: 2 }, { opacity: 1, scale: 1, duration: 0.2, ease: "power3.out" }, t); }
+    }
+    var tot = el("div", null, doc, { position: "absolute", left: "52px", right: "52px", top: "600px", height: "76px", borderTop: "4px solid " + NUIT, display: "flex", alignItems: "center", justifyContent: "space-between",
+      fontSize: "40px", fontWeight: "800", fontStretch: "108%", color: NUIT }, "<span>TOTAL</span><span class='tv'></span>");
+    var bar = el("div", null, tot.querySelector(".tv"), { width: "180px", height: "26px", borderRadius: "13px", background: NUIT, transformOrigin: "100% 50%" });
+    F(bar, { scaleX: 0.6, backgroundColor: NUIT }, { scaleX: 1.6, backgroundColor: ALERTE, duration: 1.0, ease: "power2.in" }, c.tadd);
+    F(doc, { rotation: 0 }, { rotation: -2.5, duration: 1.2, ease: "power1.inOut" }, c.tadd);
+  };
+
+  /* le logo : monde bleu nuit, le « D » se pose, le nom arrive */
+  CARDS.logo = function (c, cam) {
+    var bg = el("div", null, cam, { position: "absolute", inset: "-120px", background: NUIT });
+    var g = el("div", null, cam, { position: "absolute", left: "50%", top: (c.ly || 640) + "px", width: "520px", marginLeft: "-260px" });
+    var im = el("img", null, g, { width: "520px", display: "block" }); im.src = "assets/logo_full_light.png";
+    F(g, { opacity: 0, scale: 1.6, filter: "blur(18px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.5, ease: "power3.out" }, c.tlogo);
+    if (c.title) title(cam, c.title, "centre");
+    var ln = el("div", null, cam, { position: "absolute", left: "390px", top: (c.ly || 640) + 720 + "px", width: "300px", height: "4px", background: OR, transformOrigin: "50% 50%" });
+    F(ln, { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: "power3.out" }, c.tlogo + 0.3);
+  };
+
+  /* le plan qui se dessine : plans, exécution, contraintes techniques… puis le premier coup de marteau */
+  CARDS.plan = function (c, cam) {
+    label(cam, c.label); title(cam, c.title);
+    var ox = 130, oy = c.py || 780, sw = 820, sh = 640;
+    var pan = el("div", "panneau", cam, { left: (ox - 40) + "px", top: (oy - 40) + "px", width: (sw + 80) + "px", height: (sh + 80) + "px" });
+    arrive(pan, c.tplan - 0.1, { s0: 1.06, d: 0.3, b0: 4 });
+    var s = svgBox(cam, ox, oy, sw, sh, "0 0 820 640");
+    var walls = ["M20 20 H800 V620 H20 Z", "M20 300 H360", "M440 300 H800", "M360 20 V180", "M360 250 V300", "M560 300 V620", "M200 300 V460", "M200 540 V620"];
+    walls.forEach(function (d, i) { var p = sv("path", { d: d, fill: "none", stroke: NUIT, "stroke-width": i ? 9 : 14, "stroke-linecap": "square" }, s); draw(p, c.tplan + i * 0.07, 0.4, "power2.out"); });
+    // portes (arcs) et fenêtres
+    ["M360 180 A70 70 0 0 1 430 250", "M200 460 A80 80 0 0 0 280 540"].forEach(function (d) { var p = sv("path", { d: d, fill: "none", stroke: NUIT, "stroke-width": 3, "stroke-dasharray": "6 6" }, s); F(p, { opacity: 0 }, { opacity: 1, duration: 0.3 }, c.tplan + 0.5); });
+    // 02 exécution : les cotes
+    if (c.texe) {
+      var cot = sv("g", {}, s);
+      [["M20 -6 H800", 410, -14, "8,20 m"], ["M826 20 V620", 0, 0, ""]].forEach(function () {});
+      var c1 = sv("path", { d: "M20 662 H800 M20 650 V674 M800 650 V674", stroke: ORF, "stroke-width": 3, fill: "none" }, cot);
+      var c2 = sv("path", { d: "M842 20 V620 M830 20 H854 M830 620 H854", stroke: ORF, "stroke-width": 3, fill: "none" }, cot);
+      draw(c1, c.texe, 0.4); draw(c2, c.texe + 0.1, 0.4);
+      var t1 = el("div", "mono", cam, { position: "absolute", left: (ox + 330) + "px", top: (oy + 684) + "px", fontSize: "26px", color: ORF }, c.cote1 || "8,10 m");
+      F(t1, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.25 }, c.texe + 0.3);
+      var hatch = sv("path", { d: "M380 40 L540 40 L540 280 L380 280 Z", fill: "rgba(198,168,96,0.18)", stroke: OR, "stroke-width": 3, "stroke-dasharray": "10 8" }, s);
+      F(hatch, { opacity: 0 }, { opacity: 1, duration: 0.3 }, c.texe + 0.2);
+    }
+    // 03 contraintes techniques : la poutre (mur porteur) et les réseaux
+    if (c.ttech) {
+      var beam = sv("path", { d: "M20 300 H800", stroke: OR, "stroke-width": 22, fill: "none", "stroke-linecap": "butt" }, s); draw(beam, c.ttech, 0.4, "power3.out");
+      var net = sv("path", { d: "M600 600 V420 H760 M600 420 V340", stroke: "#3b82c4", "stroke-width": 5, fill: "none", "stroke-dasharray": "14 10" }, s); draw(net, c.ttech + 0.2, 0.4);
+      var tg = el("div", "puce or", cam, { left: (ox + 470) + "px", top: (oy + 250) + "px", height: "60px", fontSize: "26px" }, "mur porteur");
+      arrive(tg, c.ttech + 0.25, { s0: 1.2, d: 0.26 });
+    }
+    (c.steps || []).forEach(function (st) { puce(cam, st.text, st.x, st.y, st.t, st); });
+    if (c.thammer) {
+      var hm = el("div", null, cam, { position: "absolute", left: "690px", top: (oy + 330) + "px", width: "260px", height: "260px", transformOrigin: "20% 90%" });
+      var hs = svgBox(hm, 0, 0, 260, 260, "0 0 64 64");
+      sv("path", { d: "M13 51l23-23", stroke: "#8a6f2f", "stroke-width": 6, "stroke-linecap": "round", fill: "none" }, hs);
+      sv("path", { d: "M30 13l9-7 19 19-7 9-8-8-6 6-11-11 6-6z", fill: NUIT, stroke: NUIT, "stroke-width": 2, "stroke-linejoin": "round" }, hs);
+      F(hm, { opacity: 0, rotation: 40, x: 120, y: -80 }, { opacity: 1, rotation: 40, x: 0, y: 0, duration: 0.25, ease: "power3.out" }, c.thammer - 0.45);
+      F(hm, { rotation: 40 }, { rotation: -18, duration: 0.16, ease: "power4.in" }, c.thammer - 0.16);
+      var sh2 = el("div", "onde", cam, { left: "690px", top: (oy + 540) + "px", borderColor: NUIT });
+      F(sh2, { opacity: 0.9, scale: 0.4 }, { opacity: 0, scale: 3, duration: 0.45, ease: "power2.out" }, c.thammer, true);
+      F(cam, { x: 0 }, { x: 10, duration: 0.05, yoyo: true, repeat: 3, ease: "none" }, c.thammer);
+    }
+  };
+
+  /* un chiffre qui roule (48 h, 10 ans, 20 ans…) dans son icône */
+  CARDS.chiffre = function (c, cam) {
+    label(cam, c.label); title(cam, c.title);
+    var cy = c.cy || 1080;
+    if (c.ring) {
+      var s = svgBox(cam, 540 - 290, cy - 290, 580, 580, "0 0 580 580");
+      sv("circle", { cx: 290, cy: 290, r: 260, fill: "none", stroke: "#dfe2e6", "stroke-width": 26 }, s);
+      var arc = sv("circle", { cx: 290, cy: 290, r: 260, fill: "none", stroke: OR, "stroke-width": 26, "stroke-linecap": "round", transform: "rotate(-90 290 290)" }, s);
+      draw(arc, c.tnum, c.dnum || 0.9, "power2.out");
+    }
+    if (c.icon) { var ic = icon(cam, c.icon, 540 - (c.isize || 520) / 2, cy - (c.isize || 520) / 2 - (c.iy || 0), c.isize || 520, c.iconColor || "#dfe2e6", c.isw || 2.2);
+      draw(ic._p, c.tnum - 0.2, 0.6); }
+    var box = el("div", null, cam, { position: "absolute", left: "0", right: "0", top: (cy - 150) + "px", textAlign: "center", color: NUIT, fontWeight: "800", fontStretch: "112%", fontSize: (c.nsize || 250) + "px", lineHeight: "1" });
+    var n = el("span", null, box); var u = el("span", null, box, { fontSize: ((c.nsize || 250) * 0.42) + "px", marginLeft: "18px", color: ORF }, c.unit || "");
+    roll(n, c.from || 0, c.to, c.tnum, c.dnum || 0.9);
+    arrive(box, c.tnum, { s0: 1.4, d: 0.3 });
+    [["below", cy + 330], ["above", cy - 420]].forEach(function (pr) {
+      var b = c[pr[0]]; if (!b) return;
+      var tx = el("div", null, cam, { position: "absolute", left: "0", right: "0", top: (b.top || pr[1]) + "px", textAlign: "center", color: NUIT, fontWeight: "800", fontStretch: "110%",
+        fontSize: (b.size || 72) + "px", textTransform: "uppercase" }, b.text);
+      arrive(tx, b.t, { s0: 1.2, y0: 30, d: 0.28 });
+    });
+    (c.chips || []).forEach(function (p) { puce(cam, p.text, p.x, p.y, p.t, p); });
+  };
+
+  /* le téléphone qui reçoit le compte rendu de chantier */
+  CARDS.tel = function (c, cam) {
+    label(cam, c.label); title(cam, c.title);
+    var ph = el("div", null, cam, { position: "absolute", left: "290px", top: (c.py || 720) + "px", width: "500px", height: "900px", borderRadius: "70px", background: "#0e1013", padding: "22px",
+      boxShadow: "0 40px 80px -30px rgba(15,17,20,.6)" });
+    var sc = el("div", null, ph, { position: "absolute", inset: "22px", borderRadius: "52px", background: "#eef0f2", overflow: "hidden" });
+    el("div", null, sc, { position: "absolute", left: "0", right: "0", top: "0", height: "120px", background: "#fff", borderBottom: "1px solid #e1e4e8" });
+    var hd = el("div", null, sc, { position: "absolute", left: "30px", top: "54px", display: "flex", alignItems: "center", gap: "14px" });
+    var av = el("div", null, hd, { width: "52px", height: "52px", borderRadius: "14px", background: NUIT, position: "relative" });
+    var im = el("img", null, av, { position: "absolute", left: "12px", top: "12px", width: "28px" }); im.src = "assets/logo_d_light.png";
+    el("div", null, hd, { fontSize: "26px", fontWeight: "700", color: NUIT }, "Diagonales");
+    arrive(ph, c.tphone, { s0: 1.15, y0: 120, d: 0.4 });
+    var bub = el("div", null, sc, { position: "absolute", left: "26px", right: "60px", top: "170px", background: "#fff", borderRadius: "26px 26px 26px 8px", padding: "18px", boxShadow: "0 8px 20px -10px rgba(0,0,0,.25)" });
+    var pim = el("div", null, bub, { height: "300px", borderRadius: "16px", overflow: "hidden", position: "relative" });
+    var ii = el("img", null, pim, { width: "100%", height: "100%", objectFit: "cover" }); ii.src = c.photo;
+    el("div", null, bub, { marginTop: "14px", fontSize: "28px", fontWeight: "700", color: NUIT }, c.msg || "Compte rendu de chantier");
+    el("div", "mono", bub, { marginTop: "6px", fontSize: "20px", color: "#8a9099" }, c.msg2 || "photos · avancement · prochaines étapes");
+    arrive(bub, c.tmsg, { s0: 0.8, y0: 40, d: 0.32, ease: "back.out(1.6)" });
+    if (c.tmsg2) {
+      var b2 = el("div", null, sc, { position: "absolute", right: "26px", top: "640px", background: NUIT, color: "#fff", borderRadius: "26px 26px 8px 26px", padding: "18px 24px", fontSize: "28px", fontWeight: "600" }, c.reply || "Parfait, merci");
+      arrive(b2, c.tmsg2, { s0: 0.8, y0: 30, d: 0.3, ease: "back.out(1.6)" });
+    }
+    (c.chips || []).forEach(function (p) { puce(cam, p.text, p.x, p.y, p.t, p); });
+  };
+
+  /* sceau (Fédération Française du Bâtiment, Architectes des Bâtiments de France) — en texte, sans logo de tiers */
+  CARDS.sceau = function (c, cam) {
+    label(cam, c.label); title(cam, c.title);
+    var cy = c.cy || 1110, r = 270;
+    var s = svgBox(cam, 540 - r - 30, cy - r - 30, 2 * r + 60, 2 * r + 60, "0 0 " + (2 * r + 60) + " " + (2 * r + 60));
+    var C = r + 30;
+    var o1 = sv("circle", { cx: C, cy: C, r: r, fill: "#fff", stroke: NUIT, "stroke-width": 10 }, s);
+    var o2 = sv("circle", { cx: C, cy: C, r: r - 34, fill: "none", stroke: OR, "stroke-width": 4 }, s);
+    draw(o1, c.tseal, 0.5); draw(o2, c.tseal + 0.12, 0.5);
+    var rr = r - 60;   // cercle complet qui part du bas : le texte, centré à 50 %, est en haut et n'est jamais coupé
+    var defs = sv("defs", {}, s); var arc = sv("path", { id: c.id + "arc", d: "M " + C + " " + (C + rr) + " A " + rr + " " + rr + " 0 1 1 " + C + " " + (C - rr) + " A " + rr + " " + rr + " 0 1 1 " + C + " " + (C + rr) }, defs);
+    var tx = sv("text", { "font-family": "Martian, monospace", "font-size": 30, fill: NUIT, "letter-spacing": 2 }, s);
+    var tp = sv("textPath", { href: "#" + c.id + "arc", startOffset: "50%", "text-anchor": "middle" }, tx); tp.textContent = c.ring || "";
+    F(tx, { opacity: 0 }, { opacity: 1, duration: 0.3 }, c.tseal + 0.3);
+    var mid = el("div", null, cam, { position: "absolute", left: "0", right: "0", top: (cy - 40) + "px", textAlign: "center", color: NUIT, fontWeight: "800", fontStretch: "110%", fontSize: (c.msize || 64) + "px", lineHeight: "1.02" }, c.mid || "");
+    arrive(mid, c.tseal + 0.2, { s0: 1.3, d: 0.3 });
+    if (c.icon) { var ic = icon(cam, c.icon, 540 - 60, cy - 170, 120, OR, 4.5); draw(ic._p, c.tseal + 0.3, 0.4); }
+    (c.chips || []).forEach(function (p) { puce(cam, p.text, p.x, p.y, p.t, p); });
+  };
+
+  /* mosaïque de réalisations */
+  CARDS.mosaique = function (c, cam) {
+    label(cam, c.label); title(cam, c.title);
+    (c.tiles || []).forEach(function (tile) {
+      var p = el("div", "photo", cam, { left: tile.x + "px", top: tile.y + "px", width: tile.w + "px", height: tile.h + "px" });
+      var im = el("img", null, p); im.src = tile.src; if (tile.pos) im.style.objectPosition = tile.pos;
+      F(p, { opacity: 0, scale: 1.3, y: 60, filter: "blur(10px)" }, { opacity: 1, scale: 1, y: 0, filter: "blur(0px)", duration: 0.34, ease: "power3.out" }, tile.t);
+      F(im, { scale: 1.15 }, { scale: 1.0, duration: Math.max(1, c.t1 - tile.t), ease: "power1.out" }, tile.t);
+    });
+    (c.chips || []).forEach(function (p) { puce(cam, p.text, p.x, p.y, p.t, p); });
+  };
+
+  /* une réalisation : grande photo à pan coupé + étiquette de lieu + puces */
+  CARDS.projet = function (c, cam) {
+    label(cam, c.label); title(cam, c.title);
+    (c.photos || []).forEach(function (ph) { var p = photo(cam, ph.src, ph.x, ph.y, ph.w, ph.h, ph.t, { pos: ph.pos, until: ph.until || c.t1, z0: ph.z0, z1: ph.z1 });
+      if (ph.tout) F(p, { opacity: 1 }, { opacity: 0, y: -40, duration: 0.2, ease: "power2.in" }, ph.tout); });
+    (c.pins || []).forEach(function (pn) { var tg = el("div", "pin", cam, { left: pn.x + "px", top: pn.y + "px" }); el("span", "dot", tg); el("span", null, tg, null, pn.text);
+      F(tg, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.28, ease: "power3.out" }, pn.t); });
+    (c.chips || []).forEach(function (p) { puce(cam, p.text, p.x, p.y, p.t, p); });
+    if (c.merge) {   // deux appartements superposés réunis en un duplex : deux boîtes qui s'ouvrent l'une sur l'autre + l'escalier
+      var m = c.merge, s = svgBox(cam, m.x, m.y, 420, 420, "0 0 420 420");
+      var a = sv("path", { d: "M30 30 H390 V200 H30 Z", fill: "#fff", stroke: NUIT, "stroke-width": 8 }, s);
+      var b = sv("path", { d: "M30 220 H390 V390 H30 Z", fill: "#fff", stroke: NUIT, "stroke-width": 8 }, s);
+      draw(a, m.t, 0.35); draw(b, m.t + 0.1, 0.35);
+      var sep = sv("path", { d: "M30 210 H390", stroke: OR, "stroke-width": 16 }, s);
+      F(sep, { opacity: 1 }, { opacity: 0, duration: 0.01 }, m.t + 0.1);
+      F([a, b], { y: 0 }, { y: function (i) { return i ? -10 : 10; }, duration: 0.35, ease: "power3.inOut" }, m.tjoin);
+      var st = sv("path", { d: "M120 330 H170 V290 H220 V250 H270 V210 H320 V170", fill: "none", stroke: OR, "stroke-width": 9, "stroke-linejoin": "round" }, s);
+      draw(st, m.tjoin + 0.2, 0.5);
+    }
+    if (c.callout) { var co = c.callout; var tg2 = el("div", "puce nuit", cam, { left: co.x + "px", top: co.y + "px", fontSize: "30px" });
+      var ck = icon(tg2, "check", 0, 0, 40, OR, 6); ck.style.position = "relative"; el("span", null, tg2, null, co.text);
+      arrive(tg2, co.t, { s0: 1.2, x0: -20, d: 0.3 }); draw(ck._p, co.t + 0.15, 0.25); }
+  };
+
+  /* les combles : la charpente sous un toit de Paris (zinc et lucarnes) qui se dessine */
+  CARDS.combles = function (c, cam) {
+    label(cam, c.label); title(cam, c.title);
+    var s = svgBox(cam, 90, c.py || 860, 900, 560, "0 0 900 560");
+    var parts = [
+      ["M60 300 L200 90 H700 L840 300", 10], ["M40 300 H860", 8], ["M80 300 V540 H820 V300", 7],
+      ["M290 90 V40 H330 V90", 6], ["M590 90 V40 H630 V90", 6],
+      ["M250 300 V200 L300 150 L350 200 V300", 6], ["M550 300 V200 L600 150 L650 200 V300", 6],
+      ["M200 90 L450 300 L700 90", 3.5], ["M450 90 V300", 3.5]
+    ];
+    parts.forEach(function (pp, i) { var p = sv("path", { d: pp[0], fill: "none", stroke: i >= 7 ? OR : NUIT, "stroke-width": pp[1], "stroke-linejoin": "round", "stroke-linecap": "round" }, s);
+      draw(p, c.tdraw + i * 0.08, 0.45, "power2.out"); });
+    for (var k = 0; k < 6; k++) { var z = sv("path", { d: "M" + (230 + k * 80) + " 100 L" + (150 + k * 110) + " 290", stroke: "#c3c8cf", "stroke-width": 2, fill: "none" }, s);
+      F(z, { opacity: 0 }, { opacity: 1, duration: 0.3 }, c.tdraw + 0.5 + k * 0.03); }
+    (c.chips || []).forEach(function (p) { puce(cam, p.text, p.x, p.y, p.t, p); });
+  };
+
+  /* coches : « budget ✓ délais ✓ qualité ✓ », ou les engagements */
+  CARDS.coches = function (c, cam) {
+    label(cam, c.label); title(cam, c.title);
+    (c.items || []).forEach(function (it, i) {
+      var p = el("div", "panneau", cam, { left: "90px", top: it.y + "px", width: "900px", height: (it.h || 150) + "px" });
+      arrive(p, it.t, { s0: 1.12, x0: -60, d: 0.32 });
+      var ib = el("div", null, p, { position: "absolute", left: "26px", top: ((it.h || 150) / 2 - 50) + "px", width: "100px", height: "100px", borderRadius: "22px", background: "#eef0f3" });
+      if (it.ic) icon(ib, it.ic, 14, 14, 72, NUIT, 3.6);
+      if (it.small) el("div", "mono", p, { position: "absolute", left: "160px", top: ((it.h || 150) / 2 - 46) + "px", fontSize: "22px", color: ORF }, it.small);
+      el("div", null, p, { position: "absolute", left: "160px", right: "130px", top: ((it.h || 150) / 2 - (it.small ? 12 : 26)) + "px", fontSize: (it.size || 46) + "px", fontWeight: "800", fontStretch: "108%",
+        color: NUIT, textTransform: "uppercase", lineHeight: "1" }, it.text);
+      var ck = svgBox(p, 780, (it.h || 150) / 2 - 44, 88, 88, "0 0 64 64");
+      sv("circle", { cx: 32, cy: 32, r: 30, fill: OR }, ck);
+      var pk = sv("path", { d: "M17 33l10 10 20-20", fill: "none", stroke: "#fff", "stroke-width": 7, "stroke-linecap": "round", "stroke-linejoin": "round" }, ck);
+      F(ck, { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.24, ease: "back.out(2.5)" }, (it.tck || it.t) + 0.18);
+      draw(pk, (it.tck || it.t) + 0.26, 0.22, "power2.out");
+    });
+  };
+
+  /* le calendrier du mois : quelques places seulement */
+  CARDS.calendrier = function (c, cam) {
+    label(cam, c.label); title(cam, c.title);
+    var x0 = 150, y0 = c.py || 860, cw = 112, chh = 104;
+    var pan = el("div", "panneau", cam, { left: (x0 - 60) + "px", top: (y0 - 130) + "px", width: (7 * cw + 120) + "px", height: (5 * chh + 190) + "px" });
+    arrive(pan, c.tcal, { s0: 1.1, y0: 40, d: 0.34 });
+    var hd = el("div", null, pan, { position: "absolute", left: "0", right: "0", top: "0", height: "90px", background: NUIT, display: "flex", alignItems: "center", paddingLeft: "40px",
+      color: "#fff", fontSize: "36px", fontWeight: "800", fontStretch: "108%" }, c.month || "CE MOIS-CI");
+    var n = 0;
+    for (var r = 0; r < 5; r++) for (var k = 0; k < 7; k++) {
+      var cell = el("div", null, pan, { position: "absolute", left: (60 + k * cw) + "px", top: (120 + r * chh) + "px", width: (cw - 14) + "px", height: (chh - 14) + "px", borderRadius: "14px", background: "#eef0f3" });
+      F(cell, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.18, ease: "power2.out" }, c.tcal + 0.1 + n * 0.008); n++;
+    }
+    (c.slots || [[0, 2], [1, 4], [2, 1]]).forEach(function (sl, i) {
+      var cell = el("div", null, pan, { position: "absolute", left: (60 + sl[1] * cw) + "px", top: (120 + sl[0] * chh) + "px", width: (cw - 14) + "px", height: (chh - 14) + "px", borderRadius: "14px", background: OR });
+      var ic = icon(cell, "check", (cw - 14) / 2 - 26, (chh - 14) / 2 - 26, 52, NUIT, 7);
+      F(cell, { opacity: 0, scale: 1.8 }, { opacity: 1, scale: 1, duration: 0.24, ease: "power3.out" }, c.tslots + i * 0.22);
+      draw(ic._p, c.tslots + i * 0.22 + 0.12, 0.2);
+    });
+    if (c.tfull) { var fl = el("div", "puce nuit", cam, { left: "560px", top: (y0 + 5 * chh + 20) + "px" }, "places limitées"); arrive(fl, c.tfull, { s0: 1.3, d: 0.28 }); }
+  };
+
+  /* la question (« qui va le concevoir et le piloter ? ») : un grand point d'interrogation qui se trace */
+  CARDS.question = function (c, cam) {
+    label(cam, c.label); title(cam, c.title, "centre");
+    var s = svgBox(cam, 340, c.qy || 1060, 400, 520, "0 0 400 520");
+    var q = sv("path", { d: "M90 150 C90 60 160 30 205 30 C270 30 320 75 320 140 C320 210 260 230 230 260 C205 285 200 310 200 350", fill: "none", stroke: OR, "stroke-width": 44, "stroke-linecap": "round" }, s);
+    draw(q, c.tq, 0.6, "power2.inOut");
+    var d = sv("circle", { cx: 200, cy: 450, r: 30, fill: OR }, s);
+    F(d, { opacity: 0, attr: { r: 0 } }, { opacity: 1, attr: { r: 30 }, duration: 0.22, ease: "back.out(3)" }, c.tq + 0.55);
+    (c.chips || []).forEach(function (p) { puce(cam, p.text, p.x, p.y, p.t, p); });
+  };
+
+  /* face à face : ce que font les autres (démolir, reconstruire) / ce qui manque (concevoir, finir) */
+  CARDS.duo = function (c, cam) {
+    label(cam, c.label); title(cam, c.title, "pb");
+    (c.items || []).forEach(function (it) {
+      var p = el("div", "panneau", cam, { left: it.x + "px", top: it.y + "px", width: "430px", height: "300px" });
+      arrive(p, it.t, { s0: 1.15, y0: 40, d: 0.3 });
+      icon(p, it.ic, 40, 40, 110, it.ok ? NUIT : "#9aa0a8", 3.6);
+      el("div", null, p, { position: "absolute", left: "40px", top: "180px", fontSize: Math.min(48, Math.floor(350 / (it.text.length * 0.8))) + "px", fontWeight: "800", fontStretch: "108%",
+        color: it.ok ? NUIT : "#9aa0a8", textTransform: "uppercase", whiteSpace: "nowrap" }, it.text);
+      var mk = svgBox(p, 300, 36, 96, 96, "0 0 64 64");
+      sv("circle", { cx: 32, cy: 32, r: 30, fill: it.ok ? OR : ALERTE }, mk);
+      var pk = sv("path", { d: it.ok ? "M17 33l10 10 20-20" : "M20 20l24 24M44 20 20 44", fill: "none", stroke: "#fff", "stroke-width": 7, "stroke-linecap": "round" }, mk);
+      F(mk, { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.24, ease: "back.out(2.5)" }, it.tmark);
+      draw(pk, it.tmark + 0.08, 0.2);
+    });
+  };
+
+  /* bilingue : FR | EN, et le globe */
+  CARDS.bilingue = function (c, cam) {
+    label(cam, c.label); title(cam, c.title);
+    var g = icon(cam, "globe", 330, c.gy || 1000, 420, "#d3d7dc", 2.4); draw(g._p, c.tglobe, 0.8);
+    var fr = el("div", "puce nuit", cam, { left: "200px", top: ((c.gy || 1000) + 150) + "px", height: "120px", fontSize: "64px", padding: "0 44px" }, "FR");
+    var en = el("div", "puce or", cam, { left: "640px", top: ((c.gy || 1000) + 150) + "px", height: "120px", fontSize: "64px", padding: "0 44px" }, "EN");
+    arrive(fr, c.tfr, { s0: 1.4, x0: -40, d: 0.3 }); arrive(en, c.ten, { s0: 1.4, x0: 40, d: 0.3 });
+    (c.chips || []).forEach(function (p) { puce(cam, p.text, p.x, p.y, p.t, p); });
+  };
+
+  /* l'artisan injoignable : le journal d'appels se remplit d'appels sans réponse */
+  CARDS.appels = function (c, cam) {
+    label(cam, c.label); title(cam, c.title, "pb");
+    var py = c.py || 760;
+    var ph = el("div", null, cam, { position: "absolute", left: "290px", top: py + "px", width: "500px", height: "900px", borderRadius: "70px", background: "#0e1013", boxShadow: "0 40px 80px -30px rgba(15,17,20,.6)" });
+    var sc = el("div", null, ph, { position: "absolute", inset: "22px", borderRadius: "52px", background: "#fff", overflow: "hidden" });
+    el("div", null, sc, { position: "absolute", left: "34px", top: "60px", fontSize: "40px", fontWeight: "800", fontStretch: "106%", color: "#0f1114" }, "Récents");
+    arrive(ph, c.tphone, { s0: 1.15, y0: 120, d: 0.38 });
+    (c.calls || [0, 1, 2, 3]).forEach(function (_, i) {
+      var r = el("div", null, sc, { position: "absolute", left: "26px", right: "26px", top: (140 + i * 118) + "px", height: "104px", borderBottom: "2px solid #eceef1", display: "flex", alignItems: "center", gap: "18px" });
+      var ic = icon(r, "tel", 0, 0, 56, ALERTE, 4); ic.style.position = "relative";
+      var tx = el("div", null, r);
+      el("div", null, tx, { fontSize: "32px", fontWeight: "700", color: ALERTE }, c.who || "Artisan");
+      el("div", "mono", tx, { fontSize: "20px", color: "#8a9099" }, c.what || "sans réponse");
+      F(r, { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.24, ease: "power3.out" }, c.tcalls + i * 0.22);
+    });
+    var bd = el("div", null, cam, { position: "absolute", left: "730px", top: (py - 30) + "px", width: "96px", height: "96px", borderRadius: "50%", background: ALERTE, color: "#fff",
+      display: "flex", alignItems: "center", justifyContent: "center", fontSize: "52px", fontWeight: "800" }, String((c.calls || [0, 1, 2, 3]).length));
+    F(bd, { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(2.6)" }, c.tcalls + 0.75);
+  };
+
+  /* la frise : de la conception à la livraison, un seul fil */
+  CARDS.frise = function (c, cam) {
+    label(cam, c.label); title(cam, c.title);
+    var y = c.fy || 1080, x0 = 150, x1 = 930;
+    var base = el("div", null, cam, { position: "absolute", left: x0 + "px", top: y + "px", width: (x1 - x0) + "px", height: "10px", borderRadius: "5px", background: "#dfe2e6" });
+    F(base, { opacity: 0 }, { opacity: 1, duration: 0.2 }, c.ta);
+    var bar = el("div", null, cam, { position: "absolute", left: x0 + "px", top: y + "px", width: (x1 - x0) + "px", height: "10px", borderRadius: "5px", background: OR, transformOrigin: "0 50%" });
+    F(bar, { scaleX: 0 }, { scaleX: 1, duration: Math.max(0.4, c.tb - c.ta), ease: "power1.inOut" }, c.ta + 0.1);
+    for (var k = 0; k < 5; k++) {
+      var dot = el("div", null, cam, { position: "absolute", left: (x0 + k * (x1 - x0) / 4 - 16) + "px", top: (y - 11) + "px", width: "32px", height: "32px", borderRadius: "50%", background: "#fff", border: "6px solid " + NUIT });
+      F(dot, { scale: 0 }, { scale: 1, duration: 0.2, ease: "back.out(2)" }, c.ta + 0.1 + k * Math.max(0.1, (c.tb - c.ta) / 4));
+    }
+    var puck = el("div", null, cam, { position: "absolute", left: (x0 - 60) + "px", top: (y - 55) + "px", width: "120px", height: "120px", borderRadius: "28px", background: NUIT,
+      boxShadow: "0 20px 40px -16px rgba(26,35,64,.6)", clipPath: "polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%)" });
+    var im = el("img", null, puck, { position: "absolute", left: "28px", top: "28px", width: "64px" }); im.src = "assets/logo_d_light.png";
+    F(puck, { x: 0, opacity: 0 }, { x: 0, opacity: 1, duration: 0.2 }, c.ta);
+    F(puck, { x: 0 }, { x: x1 - x0, duration: Math.max(0.4, c.tb - c.ta), ease: "power1.inOut" }, c.ta + 0.1);
+    var A = el("div", "puce nuit", cam, { left: "90px", top: (y + 90) + "px" }); var ia = icon(A, c.ica || "regle", 0, 0, 46, OR, 4); ia.style.position = "relative"; el("span", null, A, null, c.a);
+    arrive(A, c.ta, { s0: 1.25, y0: 20, d: 0.28 });
+    var B = el("div", "puce or", cam, { right: "90px", top: (y + 90) + "px" }); var ib = icon(B, c.icb || "cle", 0, 0, 46, NUIT, 4); ib.style.position = "relative"; el("span", null, B, null, c.b);
+    arrive(B, c.tb, { s0: 1.25, y0: 20, d: 0.28 });
+  };
+
+  /* des finitions approximatives : le carrelage dont les carreaux ne tombent pas juste */
+  CARDS.finitions = function (c, cam) {
+    label(cam, c.label); title(cam, c.title, "pb");
+    var x0 = 190, y0 = c.py || 800, sz = 170, g = 6;
+    var pan = el("div", "panneau", cam, { left: (x0 - 50) + "px", top: (y0 - 50) + "px", width: (4 * sz + 3 * g + 100) + "px", height: (4 * sz + 3 * g + 100) + "px", background: "#d9dbdf" });
+    arrive(pan, c.tgrid, { s0: 1.08, d: 0.3 });
+    var bad = c.bad || [[1, 2, 7, 10, -8], [2, 1, -9, 6, 6], [3, 3, 12, -8, -5], [0, 3, -6, -12, 9]];
+    var badmap = {}; bad.forEach(function (b) { badmap[b[0] + "," + b[1]] = b; });
+    for (var r = 0; r < 4; r++) for (var k = 0; k < 4; k++) {
+      var t = el("div", null, cam, { position: "absolute", left: (x0 + k * (sz + g)) + "px", top: (y0 + r * (sz + g)) + "px", width: sz + "px", height: sz + "px", background: "#fbfbfa",
+        boxShadow: "inset 0 0 0 1px #e3e5e8" });
+      F(t, { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.18, ease: "power2.out" }, c.tgrid + 0.08 + (r * 4 + k) * 0.015);
+      var b = badmap[r + "," + k];
+      if (b) {
+        F(t, { x: 0, y: 0, rotation: 0 }, { x: b[2], y: b[3], rotation: b[4], duration: 0.28, ease: "back.out(2)" }, c.tbad + (r + k) * 0.05);
+        var o = el("div", null, cam, { position: "absolute", left: (x0 + k * (sz + g) - 14) + "px", top: (y0 + r * (sz + g) - 14) + "px", width: (sz + 28) + "px", height: (sz + 28) + "px",
+          borderRadius: "50%", border: "6px solid " + ALERTE });
+        F(o, { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.22, ease: "power3.out" }, c.tbad + 0.3 + (r + k) * 0.05);
+      }
+    }
+  };
+
+  /* carton de fin : logo, zone, bouton cliqué */
+  CARDS.fin = function (c, cam) {
+    var g = el("div", null, cam, { position: "absolute", left: "50%", top: (c.ly || 420) + "px", width: "400px", marginLeft: "-200px" });
+    var im = el("img", null, g, { width: "400px", display: "block" }); im.src = "assets/logo_full_navy.png";
+    F(g, { opacity: 0, scale: 1.4, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "power3.out" }, c.tlogo);
+    var z = el("div", "mono", cam, { position: "absolute", left: "0", right: "0", top: ((c.ly || 420) + 540) + "px", textAlign: "center", fontSize: "32px", color: ORF }, c.zone || "paris · île-de-france");
+    F(z, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, c.tlogo + 0.25);
+    if (c.title) title(cam, c.title, "centre");
+    if (c.title2) title(cam, c.title2, "centre");
+    CARDS.cta({ label: null, title: null, by: c.by || 1190, tbtn: c.tbtn, tclick: c.tclick, tdoc: null }, cam);
+    if (c.tdevis) { var d = el("div", "puce or", cam, { left: "50%", top: ((c.by || 1190) + 170) + "px", fontSize: "34px" }, c.devis || "devis gratuit");
+      d.style.marginLeft = "-150px"; arrive(d, c.tdevis, { s0: 1.25, d: 0.28 }); }
+  };
+
+  /* étiquette de lieu posée sur un b-roll */
+  function overlays(root, list) {
+    list.forEach(function (o) {
+      if (o.kind === "pin") {
+        var tg = el("div", "pin", root, { left: (o.x || 90) + "px", top: (o.y || 300) + "px" }); el("span", "dot", tg); el("span", null, tg, null, o.text);
+        F(tg, { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.28, ease: "power3.out" }, o.t0);
+        F(tg, { opacity: 1 }, { opacity: 0, duration: 0.12 }, o.t1 - 0.12);
+      } else if (o.kind === "chip") {
+        var p = puce(root, o.text, o.x, o.y, o.t0, o); F(p, { opacity: 1 }, { opacity: 0, duration: 0.12, immediateRender: false }, o.t1 - 0.12);
+      }
+    });
+  }
+
+  window.DIAG = {
+    build: function (SPEC) {
+      var root = document.getElementById("root");
+      tl = gsap.timeline({ paused: true });
+      var camwrap = document.getElementById("camwrap");
+      (SPEC.punches || []).forEach(function (p) {
+        F(camwrap, { scale: p.s || 1.08, filter: "blur(" + (p.b || 0) + "px)" }, { scale: 1, filter: "blur(0px)", duration: p.d || 0.32, ease: "power3.out" }, p.t, true);
+      });
+      captions(root, SPEC.caps || []);
+      overlays(root, SPEC.overlays || []);
+      cardWorld(root, SPEC.runs || []);
+      (SPEC.cards || []).forEach(function (c) { var cam = cardShell(root, c); CARDS[c.kind](c, cam); });
+      brand(root, SPEC.runs || [], SPEC.cards || []);
+      wipes(root, SPEC.wipes || []);
+      (SPEC.flashes || []).forEach(function (f) { var d = el("div", "flash", root); F(d, { opacity: f.o || 0.7 }, { opacity: 0, duration: f.d || 0.3, ease: "power2.out" }, f.t, true); });
+      tl.to({}, { duration: SPEC.dur }, 0);
+      return tl;
+    }
+  };
+})();

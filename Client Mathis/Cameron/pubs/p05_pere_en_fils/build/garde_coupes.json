@@ -1,0 +1,66 @@
+{
+ "Script Cameron.m4a|FIN|372.030": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.0,
+  "ecart": 0.04,
+  "elan": [
+   372.04,
+   372.62
+  ],
+  "pause": 0.14,
+  "garde": "sur les toits avec son père.",
+  "retire_seul": "On compre...",
+  "contexte": "Sur les toits avec son père. On comprend...",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|381.240": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.7,
+  "ecart": 0.03,
+  "elan": [
+   381.24,
+   382.8
+  ],
+  "pause": 0.34,
+  "garde": "Alors, pas le jour de la livraison.",
+  "retire_seul": "C'est pour ça, c'est pour ça qu'il y a...",
+  "contexte": "Pas le jour de la livraison. C'est pour ça qu'il explique...",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|399.970": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.0,
+  "ecart": 0.04,
+  "elan": [
+   399.98,
+   401.54
+  ],
+  "pause": 0.55,
+  "garde": "Peinture",
+  "retire_seul": "Un seul oeuf, un seul oeuf.",
+  "contexte": "Peinture, un seul un, un seul un.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|413.880": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.1,
+  "ecart": 0.04,
+  "elan": [
+   413.89,
+   415.23
+  ],
+  "pause": 0.32,
+  "garde": "Remplissez le formulaire ci-dessous.",
+  "retire_seul": "Et c'est vous qui voit.",
+  "contexte": "Remplissez le formulaire ci-dessous et c'est vous qui voie. Et c'est lui qui voit.",
+  "verdict": "ok"
+ }
+}

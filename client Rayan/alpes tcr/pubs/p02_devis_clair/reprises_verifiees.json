@@ -1,0 +1,23 @@
+[
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "reprises_fines : 9 morceaux",
+  "note": "inventions de fin de fenêtre (« vous allez pouvoir faire ce que vous voulez », « émotion ») ; texte complet : 149 / 147 (« Alpes TCR » écrit « Alptesser »)",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/alpes_voix.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt)"
+ },
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "texte_attendu : « Alpes » / « alpe, alps, alptesser », « devis » / « devise », « pisé » / « pisée », « assuré » / « assurée »",
+  "note": "homophones (écriture de Whisper) : texte du script gardé à l'écran",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/alpes_voix.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt)"
+ },
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "« Que votre projet soit modeste » (script : « budget »)",
+  "note": "il dit « projet », 3 écoutes sur 3 : affiché tel quel",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/alpes_voix.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt)"
+ }
+]

@@ -1,0 +1,26 @@
+s16_dossiers_le_mois_prochain (script agence, accroche s16)
+agence avocats/videos/s16_dossiers_le_mois_prochain : 36.97 s -> 32.53 s (4.43 s de blanc en moins, 10 morceaux)
+  pause de 0.83 s dans la prise S1 (micro_cale 3147.38) ramenée à 0.24 s
+  pause de 0.88 s dans la prise S1 (micro_cale 3151.78) ramenée à 0.24 s
+  pause de 0.47 s dans la prise S1 (micro_cale 3154.43) ramenée à 0.24 s
+  pause de 1.72 s dans la prise S1 (micro_cale 3155.74) ramenée à 0.24 s
+  pause de 0.48 s dans la prise S2 (micro_cale 3168.35) ramenée à 0.24 s
+  pause de 0.70 s dans la prise S2 (micro_cale 3174.77) ramenée à 0.24 s
+  pause de 0.82 s dans la prise S3 (micro_cale 3184.61) ramenée à 0.24 s
+  S3 (micro_cale) : 0.18 s de blanc retirées aux bords
+
+COUPES (voix juste à côté ; > voix-20 dB = à corriger) :
+s16_dossiers_le_mois_prochain      10 morceaux, 1 coupe(s) hors silence
+   S9 début à 3180.13 : -55 dB (voix -26) « Et comme nous nous engage »
+TOTAL 1
+
+MOTS ÉTIRÉS (reprise cachée ? écouter le profil + bouts isolés) : aucun
+
+MOTS :
+0:Avocats@0.07 1:indépendants,@0.37 2:et@0.90 3:si@1.07 4:vous@1.23 5:receviez@1.37 6:27@1.93 7:nouveaux@2.23 8:dossiers@2.63 9:qualifiés@3.03 10:le@3.43 11:mois@3.53 12:prochain?@3.83 13:Tous@4.33 14:avec@4.47 15:un@4.73 16:besoin@5.00 17:réel,@5.30 18:un@5.80 19:projet@6.13 20:concret@6.43 21:et@6.80 22:un@7.17 23:budget@7.23 24:vérifié.@7.43 25:Pas@8.00 26:des@8.10 27:curieux,@8.27 28:pas@8.77 29:des@9.07 30:dossiers@9.23 31:flous,@9.53 32:des@9.90 33:dossiers@10.13 34:qualifiés.@10.50 35:C'est@11.07 36:ce@11.30 37:que@11.37 38:notre@11.43 39:système@11.60 40:apporte@11.97 41:à@12.53 42:des@12.67 43:avocats@12.80 44:indépendants@13.20 45:comme@13.70 46:Maître@13.90 47:Daniel.@14.27 48:Notre@14.80 49:équipe@14.90 50:s'occupe@15.30 51:de@15.63 52:tout.@15.70 53:Génération@16.13 54:des@16.50 55:prospects,@16.67 56:prise@17.23 57:de@17.63 58:contact,@17.80 59:qualification,@18.40 60:vérification@19.60 61:du@20.00 62:besoin@20.23 63:et@20.47 64:du@20.63 65:budget,@20.73 66:transmission.@21.20 67:Vous@22.17 68:vous@22.30 69:concentrez@22.43 70:sur@22.90 71:votre@23.03 72:métier.@23.40 73:Et@23.97 74:comme@24.00 75:nous@24.20 76:nous@24.33 77:engageons@24.43 78:sur@24.93 79:un@25.07 80:nombre@25.20 81:défini@25.40 82:de@25.87 83:dossiers@25.93 84:chaque@26.23 85:mois,@26.37 86:vous@26.77 87:savez@27.13 88:à@27.37 89:quoi@27.57 90:vous@27.73 91:attendre.@27.87 92:Cliquez@28.53 93:ci-dessous@28.67 94:pour@29.03 95:voir@29.13 96:si@29.33 97:vous@29.47 98:êtes@29.57 99:éligible.@29.83 100:5@30.33 101:places@30.60 102:par@30.83 103:trimestre,@31.17 104:pas@31.60 105:plus.@31.83
+
+ATTENTION mots faibles (voix de l'équipe ?) : [('trimestre,', 35.44)]
+contrôle rushes : chaque morceau est au niveau de Rayan 
+
+REPRISES :
+-> agence avocats/videos/s16_dossiers_le_mois_prochain/assets/voice.reprises.txt (0 signalés)

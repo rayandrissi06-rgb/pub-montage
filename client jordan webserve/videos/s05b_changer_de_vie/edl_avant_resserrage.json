@@ -1,0 +1,59 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 1992.77,
+   "frames": 202,
+   "text": "Allez, encore une personne qui va me dire que je peux changer de vie en ouvrant une boutique e-commerce. Si c'est ce que tu penses, je comprends pourquoi tu penses ça."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 2073.81,
+   "frames": 177,
+   "text": "Créer une boutique, c'est une chose. La faire vendre, c'en est une autre. Ça demande du travail, des tests et des ajustements."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 2109.07,
+   "frames": 177,
+   "text": "Tu peux très bien passer des semaines sur ton site et ne rien vendre, ou payer des publicités sans comprendre pourquoi personne n'achète."
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 2136.73,
+   "frames": 228,
+   "text": "Alors oui, demande-moi des preuves, pose-moi toutes les questions qui te dérangent, c'est ton argent, tu dois savoir dans quoi tu t'engages et dans quoi tu investis."
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 2201.49,
+   "frames": 332,
+   "text": "Mon rôle, c'est de t'aider à comprendre ce qui bloque et quoi faire par la suite. Avec plus de 8 ans d'e-commerce, j'ai construit des process pour analyser, tester et améliorer. Pas une promesse d'argent facile."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 2277.88,
+   "frames": 316,
+   "text": "Réserve un appel et viens avec tes questions. On regarde ton projet, ton temps disponible et ton budget. Tu repars avec une vision plus claire de ce que ça implique et on voit si mon accompagnement te correspond."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    1432
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0
+  }
+ ]
+}

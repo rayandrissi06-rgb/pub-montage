@@ -1,0 +1,3 @@
+Relecture de la voix (kit/reprises_fines.py, 2026-10-20) — 1 alerte, fausse :
+ 42.29 « selon ta situation | situation »  extrait isolé 40,8-43,1 : « si je peux t'accompagner selon ta situation. » (un seul « situation » ; fin du mot coupée en deux bouts)
+Fin prolongée (outils/fin_respire.py, 2026-10-20) : silence ajouté après la dernière syllabe, aucune coupe dans la parole -> relecture inchangée.

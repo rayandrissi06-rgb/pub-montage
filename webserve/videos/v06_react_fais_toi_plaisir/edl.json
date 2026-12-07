@@ -1,0 +1,560 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "webserve/travail/react_sources/fais_toi_plaisir.mp4",
+   "in": 0.3,
+   "frames": 904,
+   "text": "[reel] Fais-toi plaisir, achète des vêtements, achète des parfums. Demain tu vas mourir, tu vas tout laisser ici. Pas me dire, ouais moi je mets de côté. Ouais, mets de côté, mais investis, investis. Fais de l'argent pour ramener plus d'argent. Fais rentrer plus d'argent que ce que tu dépenses. Combien ? 2000, fais rentrer 4. Tu dépenses 4, fais rentrer 8. C'est comme ça la vie. Pas me dire, ouais je mets de côté les 500 euros, tu mets de côté. Non, moi je préfère les dépenser pour mon état psychologique. Hammam, salle de sport, vêtements, tout. Je dépense tout, oui. Je me fais plaisir. Parce que je ne sais pas quand je vais mourir, c'est tout, voilà, droit au but.",
+   "reel": true,
+   "pre": "volume=3.5dB"
+  },
+  {
+   "id": "S2",
+   "src": "webserve/rush/DJI_20261019172534_0044_D.MP4",
+   "in": 52.76,
+   "frames": 108,
+   "text": "Les amis, ce qu'il vient de dire là, c'est très important que vous l'appliquiez, mais pas pour les raisons que vous pensez."
+  },
+  {
+   "id": "S3",
+   "src": "webserve/rush/DJI_20261019172534_0044_D.MP4",
+   "in": 69.69,
+   "frames": 139,
+   "text": "En fait, la manière dont vous voyez l'argent va directement impacter à quel point votre poche sera remplie. Et ce qu'il décrit là, c'est une mentalité d'abondance. Et il a raison sur un point, c'est qu'économiser de l'argent ne changera absolument rien à ta situation financière."
+  },
+  {
+   "id": "S4",
+   "src": "webserve/rush/DJI_20261019172534_0044_D.MP4",
+   "in": 74.4,
+   "frames": 68,
+   "text": "En fait, la manière dont vous voyez l'argent va directement impacter à quel point votre poche sera remplie. Et ce qu'il décrit là, c'est une mentalité d'abondance. Et il a raison sur un point, c'est qu'économiser de l'argent ne changera absolument rien à ta situation financière."
+  },
+  {
+   "id": "S5",
+   "src": "webserve/rush/DJI_20261019172534_0044_D.MP4",
+   "in": 76.82,
+   "frames": 139,
+   "text": "En fait, la manière dont vous voyez l'argent va directement impacter à quel point votre poche sera remplie. Et ce qu'il décrit là, c'est une mentalité d'abondance. Et il a raison sur un point, c'est qu'économiser de l'argent ne changera absolument rien à ta situation financière."
+  },
+  {
+   "id": "S6",
+   "src": "webserve/rush/DJI_20261019172534_0044_D.MP4",
+   "in": 88.0,
+   "frames": 69,
+   "text": "La seule chose qui peut changer la donne, c'est ton niveau de revenu."
+  },
+  {
+   "id": "S7",
+   "src": "webserve/rush/DJI_20261019172534_0044_D.MP4",
+   "in": 109.5967,
+   "frames": 85,
+   "text": "Tu vas me dire, oui mais Reis, en quoi dépenser plus d'argent, ça va me faire en gagner plus ? Parce qu'en fait, quand tu rentres dans cette mentalité d'abondance, à ce moment-là, l'argent, c'est plus une ressource rare pour toi."
+  },
+  {
+   "id": "S8",
+   "src": "webserve/rush/DJI_20261019172534_0044_D.MP4",
+   "in": 112.76,
+   "frames": 61,
+   "text": "Tu vas me dire, oui mais Reis, en quoi dépenser plus d'argent, ça va me faire en gagner plus ? Parce qu'en fait, quand tu rentres dans cette mentalité d'abondance, à ce moment-là, l'argent, c'est plus une ressource rare pour toi."
+  },
+  {
+   "id": "S9",
+   "src": "webserve/rush/DJI_20261019172534_0044_D.MP4",
+   "in": 114.97,
+   "frames": 86,
+   "text": "Tu vas me dire, oui mais Reis, en quoi dépenser plus d'argent, ça va me faire en gagner plus ? Parce qu'en fait, quand tu rentres dans cette mentalité d'abondance, à ce moment-là, l'argent, c'est plus une ressource rare pour toi."
+  },
+  {
+   "id": "S10",
+   "src": "webserve/rush/DJI_20261019172534_0044_D.MP4",
+   "in": 120.9133,
+   "frames": 112,
+   "text": "C'est facile pour toi dans ton esprit de le faire rentrer, de le faire sortir. Ce n'est pas grave de le faire sortir, parce que tu te concentres sur ce qui le fait rentrer en volume."
+  },
+  {
+   "id": "S11",
+   "src": "webserve/rush/DJI_20261019172534_0044_D.MP4",
+   "in": 124.81,
+   "frames": 50,
+   "text": "C'est facile pour toi dans ton esprit de le faire rentrer, de le faire sortir. Ce n'est pas grave de le faire sortir, parce que tu te concentres sur ce qui le fait rentrer en volume."
+  },
+  {
+   "id": "S12",
+   "src": "webserve/rush/DJI_20261019172534_0044_D.MP4",
+   "in": 126.4867,
+   "frames": 17,
+   "text": "C'est facile pour toi dans ton esprit de le faire rentrer, de le faire sortir. Ce n'est pas grave de le faire sortir, parce que tu te concentres sur ce qui le fait rentrer en volume."
+  },
+  {
+   "id": "S13",
+   "src": "webserve/rush/DJI_20261019172534_0044_D.MP4",
+   "in": 127.05,
+   "frames": 50,
+   "text": "C'est facile pour toi dans ton esprit de le faire rentrer, de le faire sortir. Ce n'est pas grave de le faire sortir, parce que tu te concentres sur ce qui le fait rentrer en volume."
+  },
+  {
+   "id": "S14",
+   "src": "webserve/rush/DJI_20261019172534_0044_D.MP4",
+   "in": 146.36,
+   "frames": 166,
+   "text": "En fait, tu vas te retrouver obligé d'aligner tes finances avec ta mentalité pour ne pas mourir de faim, tout simplement."
+  }
+ ],
+ "grade": "curves=all='0/0.0025 0.25/0.2375 0.5/0.5025 0.75/0.7625 1/0.9925',eq=saturation=1.015:contrast=1.03,colorbalance=rs=0.01:bs=-0.005:rm=0.02:gm=0.004:bm=-0.02:rh=0.01:bh=-0.01,vignette=PI/7.5",
+ "grades": {
+  "0001": "curves=all='0/0.0025 0.25/0.2375 0.5/0.5025 0.75/0.7625 1/0.9925',eq=saturation=1.015:contrast=1.03,colorbalance=rs=0.01:bs=-0.005:rm=0.02:gm=0.004:bm=-0.02:rh=0.01:bh=-0.01,vignette=PI/7.5",
+  "0003": "curves=all='0/0.0025 0.25/0.2375 0.5/0.5025 0.75/0.7625 1/0.9925',eq=saturation=1.015:contrast=1.03,colorbalance=rs=0.01:bs=-0.005:rm=0.02:gm=0.004:bm=-0.02:rh=0.01:bh=-0.01,vignette=PI/7.5",
+  "0002": "curves=all='0/0.0025 0.25/0.2375 0.5/0.5025 0.75/0.7625 1/0.9925',eq=saturation=1.015:contrast=1.03,colorbalance=rs=0.01:bs=-0.005:rm=0.02:gm=0.004:bm=-0.02:rh=0.01:bh=-0.01,vignette=PI/7.5",
+  "0004": "curves=all='0/0.0025 0.25/0.2375 0.5/0.5025 0.75/0.7625 1/0.9925',eq=saturation=1.015:contrast=1.03,colorbalance=rs=0.01:bs=-0.005:rm=0.02:gm=0.004:bm=-0.02:rh=0.01:bh=-0.01,vignette=PI/7.5",
+  "0005": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0013": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0006": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0011": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0010": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0014": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0008": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0007": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "0009": "curves=all='0/0 0.25/0.235 0.5/0.5 0.75/0.7575 1/0.99',eq=saturation=0.99:contrast=1.025,colorbalance=rs=0.01:bs=-0.0025:rm=0.01:bm=-0.01:rh=0.01:bh=-0.0075,vignette=PI/7.5",
+  "img_1954": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_2524": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "9031729fd9544f9bad538e3822212fae": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0291": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1134": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0837": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "dji_20261013182352_0003_d001": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0135": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_7295": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "7c281b9ed85e46c7a199cd6cc19ea07b": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "271da7115b404e47910bd81490998f55": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0828": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1087": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0081": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0470": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0832": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1797": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1303": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_9987": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_5397": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_6108": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_6617": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_2900": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0296": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0841": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1739": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "c68eca7dc9eb47ccb92b22eb2479daf2": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0829": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "ce91292d24b74cc1975482d19b648b59": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_7455": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_1387": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_6820": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0465": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0912": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_9986": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0827": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_6819": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "4500be4718ed4e5db1f26f402999b411": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_2262": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "img_0831": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5",
+  "0044": "curves=all='0/0.0025 0.25/0.2375 0.5/0.5025 0.75/0.7625 1/0.9925',eq=saturation=1.015:contrast=1.03,colorbalance=rs=0.01:bs=-0.005:rm=0.02:gm=0.004:bm=-0.02:rh=0.01:bh=-0.01,vignette=PI/7.5",
+  "fais_toi_plaisir": "curves=all='0/0.0025 0.25/0.24 0.5/0.5 0.75/0.7575 1/0.9925',eq=saturation=0.995:contrast=1.02,colorbalance=rs=0.005:rm=0.005:bm=-0.005:rh=0.005:bh=-0.005,vignette=PI/7.5"
+ },
+ "shots": [
+  {
+   "f": [
+    0,
+    126
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "face_y": 0.35,
+   "crop": [
+    0,
+    583,
+    720,
+    540
+   ]
+  },
+  {
+   "f": [
+    126,
+    170
+   ],
+   "type": "broll",
+   "src": "0044",
+   "in": 8.908,
+   "zoom": 1.0,
+   "face_y": 0.6,
+   "crop": [
+    0,
+    733,
+    1728,
+    1296
+   ]
+  },
+  {
+   "f": [
+    170,
+    354
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "face_y": 0.35,
+   "crop": [
+    0,
+    559,
+    720,
+    540
+   ]
+  },
+  {
+   "f": [
+    354,
+    400
+   ],
+   "type": "broll",
+   "src": "0044",
+   "in": 16.508,
+   "zoom": 1.0,
+   "face_y": 0.6,
+   "crop": [
+    0,
+    744,
+    1728,
+    1296
+   ]
+  },
+  {
+   "f": [
+    400,
+    647
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "face_y": 0.35,
+   "crop": [
+    0,
+    563,
+    720,
+    540
+   ]
+  },
+  {
+   "f": [
+    647,
+    720
+   ],
+   "type": "broll",
+   "src": "0044",
+   "in": 26.275,
+   "zoom": 1.0,
+   "face_y": 0.6,
+   "crop": [
+    0,
+    789,
+    1728,
+    1296
+   ]
+  },
+  {
+   "f": [
+    720,
+    904
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "face_y": 0.35,
+   "crop": [
+    0,
+    516,
+    720,
+    540
+   ]
+  },
+  {
+   "f": [
+    904,
+    1011
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "face_y": 0.58,
+   "crop": [
+    133,
+    787,
+    1570,
+    1178
+   ]
+  },
+  {
+   "f": [
+    1011,
+    1154
+   ],
+   "type": "broll",
+   "src": "IMG_0470.MOV",
+   "in": 71.0,
+   "zoom": 1.0,
+   "cx": 1080,
+   "cy": 2350,
+   "face_y": 0.5,
+   "crop": [
+    0,
+    1540,
+    2160,
+    1620
+   ]
+  },
+  {
+   "f": [
+    1154,
+    1219
+   ],
+   "type": "broll",
+   "src": "IMG_1303.mov",
+   "in": 18.5,
+   "zoom": 1.0,
+   "cx": 1080,
+   "cy": 2150,
+   "face_y": 0.5,
+   "crop": [
+    0,
+    1340,
+    2160,
+    1620
+   ]
+  },
+  {
+   "f": [
+    1219,
+    1358
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "face_y": 0.58,
+   "crop": [
+    0,
+    774,
+    1728,
+    1296
+   ]
+  },
+  {
+   "f": [
+    1358,
+    1427
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "face_y": 0.58,
+   "crop": [
+    158,
+    870,
+    1570,
+    1178
+   ]
+  },
+  {
+   "f": [
+    1427,
+    1512
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "face_y": 0.58,
+   "crop": [
+    0,
+    749,
+    1728,
+    1296
+   ]
+  },
+  {
+   "f": [
+    1512,
+    1573
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "face_y": 0.58,
+   "crop": [
+    158,
+    852,
+    1570,
+    1178
+   ]
+  },
+  {
+   "f": [
+    1573,
+    1589
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "face_y": 0.58,
+   "crop": [
+    0,
+    768,
+    1728,
+    1296
+   ]
+  },
+  {
+   "f": [
+    1589,
+    1661
+   ],
+   "type": "broll",
+   "src": "IMG_7295.mov",
+   "in": 0.7,
+   "zoom": 1.0,
+   "cx": 1080,
+   "cy": 2050,
+   "face_y": 0.5,
+   "crop": [
+    0,
+    1240,
+    2160,
+    1620
+   ]
+  },
+  {
+   "f": [
+    1661,
+    1771
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "face_y": 0.58,
+   "crop": [
+    158,
+    867,
+    1570,
+    1178
+   ]
+  },
+  {
+   "f": [
+    1771,
+    1801
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "face_y": 0.58,
+   "crop": [
+    0,
+    816,
+    1728,
+    1296
+   ]
+  },
+  {
+   "f": [
+    1801,
+    1888
+   ],
+   "type": "broll",
+   "src": "IMG_0831.MOV",
+   "in": 19.8,
+   "zoom": 1.3,
+   "cx": 1000,
+   "cy": 1610,
+   "face_y": 0.3,
+   "crop": [
+    169,
+    1236,
+    1660,
+    1246
+   ]
+  },
+  {
+   "f": [
+    1888,
+    2054
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "face_y": 0.58,
+   "crop": [
+    158,
+    838,
+    1570,
+    1178
+   ]
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   30.1333,
+   0.0
+  ],
+  [
+   30.1933,
+   33.76,
+   30.1333
+  ],
+  [
+   33.8567,
+   38.49,
+   33.7333
+  ],
+  [
+   38.8167,
+   40.8167,
+   38.3666
+  ],
+  [
+   40.9867,
+   45.62,
+   40.3666
+  ],
+  [
+   45.6833,
+   47.9167,
+   45.0
+  ],
+  [
+   47.9833,
+   50.7833,
+   47.2333
+  ],
+  [
+   51.1133,
+   53.1467,
+   50.0666
+  ],
+  [
+   53.3233,
+   56.19,
+   52.0999
+  ],
+  [
+   56.3967,
+   60.0633,
+   54.9666
+  ],
+  [
+   60.2267,
+   61.6933,
+   58.7
+  ],
+  [
+   61.9367,
+   62.47,
+   60.1666
+  ],
+  [
+   62.6867,
+   64.12,
+   60.8666
+  ],
+  [
+   64.2767,
+   69.1433,
+   62.2999
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert"
+}

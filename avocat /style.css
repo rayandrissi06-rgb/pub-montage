@@ -1,0 +1,82 @@
+/* SCH Avocat — Maître Sihem Chaib Hidouci (droit des étrangers, barreau de Paris). Style propre au client, ajouté après le thème par
+   kit_motion/compose.py (theme.json : "css"). Identité tirée de son logo : DIN (ici Barlow, son cousin libre), anthracite et sable,
+   cadre fin. Ton : un cabinet d'avocat, sobre et rassurant — pas le chantier : papier ivoire au lieu de la grille de plan, aucun pan
+   coupé, surligneur sable sur les mots forts (comme sur un document qu'on explique), citations en Cormorant italique. */
+@font-face { font-family: "Barlow"; src: url("assets/Barlow-400.woff2") format("woff2"); font-weight: 300 450; font-display: block; }
+@font-face { font-family: "Barlow"; src: url("assets/Barlow-500.woff2") format("woff2"); font-weight: 451 550; font-display: block; }
+@font-face { font-family: "Barlow"; src: url("assets/Barlow-600.woff2") format("woff2"); font-weight: 551 650; font-display: block; }
+@font-face { font-family: "Barlow"; src: url("assets/Barlow-700.woff2") format("woff2"); font-weight: 651 900; font-display: block; }
+@font-face { font-family: "BarlowSC"; src: url("assets/BarlowSemiCondensed-700.woff2") format("woff2"); font-weight: 400 900; font-display: block; }
+@font-face { font-family: "Cormorant"; src: url("assets/CormorantGaramond-600i.woff2") format("woff2"); font-weight: 400 900; font-style: italic; font-display: block; }
+
+:root { --encre-2: #4a4a4b; --encre-3: #6b6b6e; --filet: #e2ddd4; --papier: #fffdf9; }
+#root { font-family: "Barlow", "Helvetica Neue", Arial, sans-serif; }
+
+/* sous-titres : DIN semi-condensé, mot fort surligné au sable (rectangle franc, coins à peine adoucis) */
+.cap .l1, .cap .l2 { font-family: "BarlowSC", "Barlow", sans-serif; font-weight: 700; font-stretch: 100%; letter-spacing: 0.005em;
+  text-shadow: 0 3px 18px rgba(10, 10, 12, 0.6), 0 1px 3px rgba(10, 10, 12, 0.55); }
+.cap .l1 { line-height: 1.06; }
+.cap .l2 { line-height: 1.0; }
+.cap .bx { padding: 4px 18px 0 18px; color: var(--nuit); }
+.cap .bx .fond { clip-path: none; border-radius: 4px; inset: -2px 0 -6px 0; }
+
+/* titres des cartes */
+.ttl { font-family: "BarlowSC", "Barlow", sans-serif; font-weight: 700; font-stretch: 100%; letter-spacing: 0; line-height: 1.0; }
+.ttl .bx { padding: 4px 16px 0; }
+.ttl .bx .fond { clip-path: none; border-radius: 4px; }
+.ttl .row.citation, .ttl.citation { font-family: "Cormorant", Georgia, serif; font-style: italic; font-weight: 600; text-transform: none;
+  letter-spacing: -0.01em; line-height: 1.04; }
+.ttl .row.citation .bx { padding: 0 14px; }
+.ttl .row.doux { color: var(--encre-3); }
+.dark .ttl .row.doux { color: rgba(255, 255, 255, 0.62); }
+.lab, .mono { font-family: "Barlow", sans-serif; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; }
+.lab { font-size: 26px; color: var(--or-fonce); }
+.dark .lab, .lab.clair { color: var(--or); }
+
+/* papier ivoire et cadre fin du logo, à la place de la grille de chantier */
+#cardbg { background-color: var(--toile) !important;
+  background-image: radial-gradient(1400px 1100px at 50% 38%, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0) 70%) !important; }
+#cardbg::after { content: ""; position: absolute; left: 38px; right: 38px; top: 38px; bottom: 38px; border: 2px solid rgba(200, 169, 127, 0.5); pointer-events: none; }
+.dark { background: var(--nuit); }
+
+/* pièces : rectangles francs, ombres douces, filet chaud */
+.panneau { clip-path: none; border-radius: 10px; background: var(--papier); border: 1px solid rgba(35, 35, 38, 0.06);
+  box-shadow: 0 2px 6px rgba(20, 18, 14, 0.06), 0 30px 60px -26px rgba(20, 18, 14, 0.3); }
+.photo { clip-path: none; border-radius: 8px; }
+.puce { clip-path: none; border-radius: 8px; font-weight: 600; font-stretch: 100%; background: var(--papier); }
+.pin { clip-path: none; border-radius: 6px; font-family: "Barlow", sans-serif; font-weight: 600; font-size: 26px; letter-spacing: 0.12em; text-transform: uppercase; }
+.bouton { clip-path: none; border-radius: 14px; font-weight: 600; font-stretch: 100%; font-size: 50px; letter-spacing: 0.01em;
+  box-shadow: 0 26px 50px -20px rgba(20, 20, 22, 0.6); }
+.bouton .fl { border-radius: 10px; }
+
+/* carton de fin : nom de l'avocate sous le logo */
+.zname { display: block; font-family: "Cormorant", Georgia, serif; font-style: italic; font-weight: 600; font-size: 64px; letter-spacing: -0.01em;
+  text-transform: none; color: var(--nuit); line-height: 1.05; }
+.zsub { display: block; margin-top: 16px; font-size: 25px; letter-spacing: 0.16em; color: var(--or-fonce); }
+
+/* le courrier de la préfecture (carte « courrier ») */
+.lettre { position: absolute; background: #fffefb; border-radius: 4px; box-shadow: 0 2px 4px rgba(20, 18, 14, 0.08), 0 40px 80px -30px rgba(20, 18, 14, 0.45); overflow: hidden; }
+.lettre .ent { position: absolute; left: 64px; top: 58px; font-weight: 700; font-size: 30px; letter-spacing: 0.2em; color: #2b2b2e; }
+.lettre .ent small { display: block; margin-top: 8px; font-weight: 500; font-size: 19px; letter-spacing: 0.14em; color: #8c8c90; }
+.lettre .obj { position: absolute; left: 64px; right: 64px; text-align: center; font-weight: 700; font-size: 34px; letter-spacing: 0.24em; color: #2b2b2e; }
+.lettre .bar, .enveloppe .bar { position: absolute; height: 13px; border-radius: 7px; background: #e6e2da; transform-origin: 0 50%; }
+.lettre .loi { position: absolute; left: 64px; right: 64px; font-family: "Cormorant", Georgia, serif; font-style: italic; font-weight: 600; font-size: 30px;
+  line-height: 1.22; color: #55555a; }
+.lettre .phr { position: absolute; left: 52px; right: 52px; font-family: "Cormorant", Georgia, serif; font-style: italic; font-weight: 600; font-size: 39px;
+  line-height: 1.15; color: #232326; padding: 6px 12px; isolation: isolate; }
+.lettre .phr .hl { position: absolute; inset: 0; background: rgba(200, 169, 127, 0.55); border-radius: 3px; transform-origin: 0 50%; z-index: -1; }
+.tampon { position: absolute; padding: 10px 34px 4px; border: 9px solid var(--alerte); border-radius: 10px; color: var(--alerte); font-weight: 700;
+  font-size: 120px; letter-spacing: 0.08em; line-height: 1; mix-blend-mode: multiply; }
+.enveloppe { position: absolute; background: #fbf8f2; border-radius: 6px; box-shadow: 0 2px 4px rgba(20, 18, 14, 0.08), 0 40px 80px -30px rgba(20, 18, 14, 0.45); }
+.enveloppe .ent { position: absolute; left: 50px; top: 44px; font-weight: 700; font-size: 30px; letter-spacing: 0.2em; color: #2b2b2e; }
+.enveloppe .ent small { display: block; margin-top: 6px; font-weight: 500; font-size: 18px; letter-spacing: 0.14em; color: #8c8c90; }
+.enveloppe .fen { position: absolute; border: 2px solid #ddd6ca; border-radius: 6px; background: rgba(255, 255, 255, 0.6); }
+.note { position: absolute; font-family: "Cormorant", Georgia, serif; font-style: italic; font-weight: 600; font-size: 40px; color: var(--or-fonce); white-space: nowrap; }
+
+/* la recherche sur internet (carte « recherche ») */
+.barre { position: absolute; display: flex; align-items: center; gap: 20px; height: 116px; padding: 0 40px; border-radius: 58px; background: #fff;
+  box-shadow: 0 2px 6px rgba(20, 18, 14, 0.07), 0 26px 50px -24px rgba(20, 18, 14, 0.35); font-size: 40px; font-weight: 500; color: #2b2b2e; white-space: nowrap; overflow: hidden; }
+.barre .curs { display: inline-block; width: 4px; height: 46px; background: var(--or); margin-left: 2px; }
+.resultat .src { position: absolute; left: 150px; top: 30px; font-weight: 600; font-size: 24px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--encre-3); }
+.resultat .dit { position: absolute; left: 150px; right: 120px; top: 66px; font-family: "Cormorant", Georgia, serif; font-style: italic; font-weight: 600;
+  font-size: 46px; line-height: 1.08; color: var(--nuit); }

@@ -1,0 +1,365 @@
+{
+ "dur": 78.532,
+ "segments": [
+  {
+   "k": 1,
+   "text": "Une rénovation haut de gamme à Paris ne se résume pas à démolir puis reconstruire :",
+   "t0": 0.2,
+   "t1": 3.744,
+   "raw": [
+    4.76,
+    8.6
+   ],
+   "gain": -2.0,
+   "gap": 0.2
+  },
+  {
+   "k": 5,
+   "text": "elle se pense jusque dans le moindre détail.",
+   "t0": 3.964,
+   "t1": 6.126,
+   "raw": [
+    14.72,
+    17.07
+   ],
+   "gain": 1.1,
+   "gap": 0.22
+  },
+  {
+   "k": 6,
+   "text": "Trop de projets de prestige sont freinés par des entreprises qui savent démolir et reconstruire,",
+   "t0": 6.426,
+   "t1": 10.573,
+   "raw": [
+    18.06,
+    22.52
+   ],
+   "gain": 0.9,
+   "gap": 0.3
+  },
+  {
+   "k": 7,
+   "text": "mais pas concevoir ni finir :",
+   "t0": 10.713,
+   "t1": 12.308,
+   "raw": [
+    22.79,
+    24.52
+   ],
+   "gain": 1.0,
+   "gap": 0.14
+  },
+  {
+   "k": 8,
+   "text": "des finitions approximatives et un design qui ne reflète pas le budget investi.",
+   "t0": 12.528,
+   "t1": 16.463,
+   "raw": [
+    24.76,
+    28.99
+   ],
+   "gain": 1.7,
+   "gap": 0.22
+  },
+  {
+   "k": 9,
+   "text": "Si vous avez un projet et que vous voulez éviter ça,",
+   "t0": 16.763,
+   "t1": 19.076,
+   "raw": [
+    30.26,
+    32.75
+   ],
+   "gain": -0.6,
+   "gap": 0.3
+  },
+  {
+   "k": 10,
+   "text": "cliquez sur « En savoir plus » et demandez votre devis gratuit.",
+   "t0": 19.136,
+   "t1": 21.887,
+   "raw": [
+    32.78,
+    35.74
+   ],
+   "gain": -0.1,
+   "gap": 0.06
+  },
+  {
+   "k": 11,
+   "text": "Ces défauts, une fois le chantier terminé,",
+   "t0": 22.187,
+   "t1": 24.219,
+   "raw": [
+    36.83,
+    39.03
+   ],
+   "gain": 0.0,
+   "gap": 0.3
+  },
+  {
+   "k": 12,
+   "text": "coûtent souvent plus cher à corriger qu'à bien réaliser dès le départ.",
+   "t0": 24.321,
+   "t1": 27.377,
+   "raw": [
+    39.14,
+    42.42
+   ],
+   "gain": -1.2,
+   "gap": 0.103
+  },
+  {
+   "k": 13,
+   "text": "Chez Diagonales Rénovation,",
+   "t0": 27.797,
+   "t1": 29.007,
+   "raw": [
+    43.06,
+    44.38
+   ],
+   "gain": -2.2,
+   "gap": 0.42
+  },
+  {
+   "k": 14,
+   "text": "nous associons expertise en architecture d'intérieur et maîtrise du chantier, avec une expertise particulière",
+   "t0": 29.147,
+   "t1": 34.473,
+   "raw": [
+    44.54,
+    50.25
+   ],
+   "gain": 0.4,
+   "gap": 0.14
+  },
+  {
+   "k": 15,
+   "text": "sur les cuisines et les salles de bains,",
+   "t0": 34.533,
+   "t1": 35.646,
+   "raw": [
+    50.25,
+    51.46
+   ],
+   "gain": 0.7,
+   "gap": 0.06
+  },
+  {
+   "k": 16,
+   "text": "deux espaces parmi les plus techniques.",
+   "t0": 35.786,
+   "t1": 37.366,
+   "raw": [
+    51.67,
+    53.4
+   ],
+   "gain": -1.3,
+   "gap": 0.14
+  },
+  {
+   "k": 17,
+   "text": "Conseil esthétique et technique dès la conception.",
+   "t0": 37.646,
+   "t1": 39.86,
+   "raw": [
+    54.19,
+    56.59
+   ],
+   "gain": -0.3,
+   "gap": 0.28
+  },
+  {
+   "k": 18,
+   "text": "Un interlocuteur unique pour suivre chaque détail.",
+   "t0": 40.14,
+   "t1": 42.561,
+   "raw": [
+    56.96,
+    59.58
+   ],
+   "gain": -0.2,
+   "gap": 0.28
+  },
+  {
+   "k": 19,
+   "text": "Devis clair sous 48 heures.",
+   "t0": 42.841,
+   "t1": 44.253,
+   "raw": [
+    59.88,
+    61.4
+   ],
+   "gain": -0.2,
+   "gap": 0.28
+  },
+  {
+   "k": 20,
+   "text": "Garantie décennale.",
+   "t0": 44.433,
+   "t1": 45.655,
+   "raw": [
+    61.57,
+    62.91
+   ],
+   "gain": 0.8,
+   "gap": 0.18
+  },
+  {
+   "k": 21,
+   "text": "Vous vous demandez d'où vient ce niveau d'exigence ?",
+   "t0": 45.955,
+   "t1": 47.946,
+   "raw": [
+    63.44,
+    65.58
+   ],
+   "gain": -1.3,
+   "gap": 0.3
+  },
+  {
+   "k": 22,
+   "text": "Avec 20 ans d'expérience et notre adhésion à la Fédération Française du Bâtiment,",
+   "t0": 48.152,
+   "t1": 51.806,
+   "raw": [
+    65.8,
+    69.73
+   ],
+   "gain": 0.4,
+   "gap": 0.206
+  },
+  {
+   "k": 23,
+   "text": "nous avons notamment réalisé",
+   "t0": 51.866,
+   "t1": 52.973,
+   "raw": [
+    69.76,
+    70.98
+   ],
+   "gain": -1.1,
+   "gap": 0.06
+  },
+  {
+   "k": 24,
+   "text": "un duplex dans le 3ᵉ arrondissement de Paris,",
+   "t0": 53.073,
+   "t1": 54.898,
+   "raw": [
+    71.3,
+    73.28
+   ],
+   "gain": 0.0,
+   "gap": 0.1
+  },
+  {
+   "k": 25,
+   "text": "créé par la réunion de deux appartements, avec murs porteurs",
+   "t0": 55.038,
+   "t1": 57.622,
+   "raw": [
+    73.45,
+    76.26
+   ],
+   "gain": 0.5,
+   "gap": 0.14
+  },
+  {
+   "k": 26,
+   "text": "validés par un bureau d'études,",
+   "t0": 57.702,
+   "t1": 58.986,
+   "raw": [
+    76.26,
+    77.65
+   ],
+   "gain": -0.0,
+   "gap": 0.08
+  },
+  {
+   "k": 27,
+   "text": "la restauration d'un appartement haussmannien dans le 6ᵉ arrondissement,",
+   "t0": 59.126,
+   "t1": 61.675,
+   "raw": [
+    78.03,
+    80.78
+   ],
+   "gain": -0.5,
+   "gap": 0.14
+  },
+  {
+   "k": 28,
+   "text": "l'aménagement de combles dans un immeuble classé de l'Île Saint-Louis,",
+   "t0": 61.815,
+   "t1": 64.548,
+   "raw": [
+    81.05,
+    84.01
+   ],
+   "gain": -0.8,
+   "gap": 0.14
+  },
+  {
+   "k": 29,
+   "text": "avec les Architectes des Bâtiments de France.",
+   "t0": 64.688,
+   "t1": 66.559,
+   "raw": [
+    84.23,
+    86.26
+   ],
+   "gain": 2.1,
+   "gap": 0.14
+  },
+  {
+   "k": 30,
+   "text": "Des réalisations où la conception, la qualité des finitions et la maîtrise technique sont essentielles.",
+   "t0": 66.839,
+   "t1": 71.262,
+   "raw": [
+    86.77,
+    91.53
+   ],
+   "gain": 0.7,
+   "gap": 0.28
+  },
+  {
+   "k": 34,
+   "text": "Nous étudions un nombre limité de nouveaux projets chaque mois.",
+   "t0": 71.562,
+   "t1": 74.501,
+   "raw": [
+    98.77,
+    101.93
+   ],
+   "gain": 2.1,
+   "gap": 0.3
+  },
+  {
+   "k": 36,
+   "text": "Cliquez sur « En savoir plus »",
+   "t0": 74.781,
+   "t1": 76.167,
+   "raw": [
+    105.15,
+    106.64
+   ],
+   "gain": 0.0,
+   "gap": 0.28
+  },
+  {
+   "k": 37,
+   "text": "et demandez votre devis gratuit dès maintenant.",
+   "t0": 76.267,
+   "t1": 78.182,
+   "raw": [
+    106.72,
+    108.79
+   ],
+   "gain": -0.0,
+   "gap": 0.1
+  }
+ ]
+}

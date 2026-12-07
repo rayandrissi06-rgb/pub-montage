@@ -1,0 +1,16 @@
+--- mot 5 « autour » (1.17 s) attendu : coûte vraiment une toiture autour d'Aix et de Marseille ?
+    entier : Je me mets à coudre vraiment une toiture autour d'Aix et de Marseille.
+    avant  : Mais écoute, vraiment une toiture auto.
+    après  : voiture autour d'ex et de marseille
+--- mot 28 « qui » (7.87 s) attendu : explication. Impossible de savoir qui dit vrai, ni ce
+    entier : Sans explication. Impossible de savoir qui dit vrai, ni ce qui est vrai.
+    avant  : Sans explication. Impossible de savoir qui...
+    après  : A voir qui dit vrai, ni ce qui est vrai.
+--- mot 43 « coûte » (12.00 s) attendu : une réfection de toiture coûte en général entre 100
+    entier : Une réfection de toiture coûte en général entre 100 et 100 euros.
+    avant  : Une réflexion de toiture coûte...
+    après  : La nature coûte en général entre 100 et 100 euros.
+--- mot 144 « dans » (39.88 s) attendu : soit. Décrivez-nous votre projet dans le formulaire ci-dessous, et
+    entier : ce soit. Décrivez-nous votre projet dans le formulaire ci-dessous et vous...
+    avant  : Ce soir, décrivez-nous votre projet dans le commentaire.
+    après  : Projet dans le formulaire ci-dessous.

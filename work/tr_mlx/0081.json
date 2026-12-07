@@ -1,0 +1,1707 @@
+{
+ "text": " C'est quand même fou que certains entrepreneurs du bâtiment me disent que META ADS ça ne marche pas, ça ne fonctionne pas alors qu'aujourd'hui META ADS a permis de générer ce genre de chantier. C'est bien ou pas ? Si vous construisez des maisons neuves et votre carnet de commandes t'es bon encore. Non c'était pas ouf, c'était pas ouf. En fait tu fais trop pub Ryan. Et c'est ce que tu dis, de toute à l'heure il me demande ça non ? Non, essaye d'être plus humain. Vas-y vas-y vas-y, vas-y vas-y. Attends mais là comment je faisais pub là ? Je faisais humain là, moi même. Ouais tu fais comme ça. Bon, vas-y vas-y. Ça ça fait trop peu, tu en as pas compte ? C'est comme un fou de se dire que y'a des gens qui disent que mon parent s'en va pas alors que ça va littéralement pas. Ok vas-y. Pas de tonalité, c'est un mal à vendre.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 5.7,
+   "text": " C'est quand même fou que certains entrepreneurs du bâtiment me disent que META ADS ça ne marche pas, ça ne fonctionne pas",
+   "tokens": [
+    50364,
+    383,
+    6,
+    377,
+    6932,
+    5698,
+    32012,
+    631,
+    25263,
+    12639,
+    1581,
+    272,
+    29190,
+    2328,
+    385,
+    37313,
+    631,
+    376,
+    4850,
+    32,
+    9135,
+    50,
+    2788,
+    408,
+    32631,
+    1736,
+    11,
+    2788,
+    408,
+    49216,
+    1736,
+    50632
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.32866968954763104,
+   "compression_ratio": 1.5555555555555556,
+   "no_speech_prob": 0.06056101992726326,
+   "words": [
+    {
+     "word": " C",
+     "start": 0.0,
+     "end": 0.52,
+     "probability": 0.6962890625
+    },
+    {
+     "word": "'est",
+     "start": 0.52,
+     "end": 0.64,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " quand",
+     "start": 0.64,
+     "end": 0.72,
+     "probability": 0.96044921875
+    },
+    {
+     "word": " même",
+     "start": 0.72,
+     "end": 0.88,
+     "probability": 0.998046875
+    },
+    {
+     "word": " fou",
+     "start": 0.88,
+     "end": 1.02,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " que",
+     "start": 1.02,
+     "end": 1.26,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " certains",
+     "start": 1.26,
+     "end": 1.56,
+     "probability": 0.98486328125
+    },
+    {
+     "word": " entrepreneurs",
+     "start": 1.56,
+     "end": 2.0,
+     "probability": 0.9833984375
+    },
+    {
+     "word": " du",
+     "start": 2.0,
+     "end": 2.24,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " bâtiment",
+     "start": 2.24,
+     "end": 2.66,
+     "probability": 0.9921875
+    },
+    {
+     "word": " me",
+     "start": 2.66,
+     "end": 2.9,
+     "probability": 0.970703125
+    },
+    {
+     "word": " disent",
+     "start": 2.9,
+     "end": 3.06,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " que",
+     "start": 3.06,
+     "end": 3.28,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " META",
+     "start": 3.28,
+     "end": 3.58,
+     "probability": 0.450927734375
+    },
+    {
+     "word": " ADS",
+     "start": 3.58,
+     "end": 3.78,
+     "probability": 0.583984375
+    },
+    {
+     "word": " ça",
+     "start": 3.78,
+     "end": 3.92,
+     "probability": 0.63818359375
+    },
+    {
+     "word": " ne",
+     "start": 3.92,
+     "end": 4.12,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " marche",
+     "start": 4.12,
+     "end": 4.4,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " pas,",
+     "start": 4.4,
+     "end": 4.68,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " ça",
+     "start": 4.8,
+     "end": 4.9,
+     "probability": 0.9794921875
+    },
+    {
+     "word": " ne",
+     "start": 4.9,
+     "end": 5.06,
+     "probability": 0.990234375
+    },
+    {
+     "word": " fonctionne",
+     "start": 5.06,
+     "end": 5.3,
+     "probability": 0.990234375
+    },
+    {
+     "word": " pas",
+     "start": 5.3,
+     "end": 5.7,
+     "probability": 0.99658203125
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 5.7,
+   "end": 8.3,
+   "text": " alors qu'aujourd'hui META ADS a permis de générer ce genre de chantier.",
+   "tokens": [
+    50632,
+    11246,
+    421,
+    6,
+    1459,
+    13111,
+    6,
+    10556,
+    376,
+    4850,
+    32,
+    9135,
+    50,
+    257,
+    44744,
+    368,
+    14575,
+    21824,
+    1769,
+    11022,
+    368,
+    28280,
+    811,
+    13,
+    50779
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.32866968954763104,
+   "compression_ratio": 1.5555555555555556,
+   "no_speech_prob": 0.06056101992726326,
+   "words": [
+    {
+     "word": " alors",
+     "start": 5.7,
+     "end": 5.94,
+     "probability": 0.497802734375
+    },
+    {
+     "word": " qu",
+     "start": 5.94,
+     "end": 6.06,
+     "probability": 0.95751953125
+    },
+    {
+     "word": "'aujourd",
+     "start": 6.06,
+     "end": 6.32,
+     "probability": 0.99658203125
+    },
+    {
+     "word": "'hui",
+     "start": 6.32,
+     "end": 6.38,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " META",
+     "start": 6.38,
+     "end": 6.74,
+     "probability": 0.93798828125
+    },
+    {
+     "word": " ADS",
+     "start": 6.74,
+     "end": 6.84,
+     "probability": 0.9501953125
+    },
+    {
+     "word": " a",
+     "start": 6.84,
+     "end": 6.94,
+     "probability": 0.93212890625
+    },
+    {
+     "word": " permis",
+     "start": 6.94,
+     "end": 7.14,
+     "probability": 0.994140625
+    },
+    {
+     "word": " de",
+     "start": 7.14,
+     "end": 7.32,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " générer",
+     "start": 7.32,
+     "end": 7.64,
+     "probability": 0.994140625
+    },
+    {
+     "word": " ce",
+     "start": 7.64,
+     "end": 7.86,
+     "probability": 0.998046875
+    },
+    {
+     "word": " genre",
+     "start": 7.86,
+     "end": 8.02,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " de",
+     "start": 8.02,
+     "end": 8.18,
+     "probability": 0.998046875
+    },
+    {
+     "word": " chantier.",
+     "start": 8.18,
+     "end": 8.34,
+     "probability": 0.9482421875
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 11.76,
+   "end": 12.9,
+   "text": " C'est bien ou pas ?",
+   "tokens": [
+    50956,
+    383,
+    6,
+    377,
+    3610,
+    2820,
+    1736,
+    2506,
+    51006
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.32866968954763104,
+   "compression_ratio": 1.5555555555555556,
+   "no_speech_prob": 0.06056101992726326,
+   "words": [
+    {
+     "word": " C",
+     "start": 11.76,
+     "end": 12.08,
+     "probability": 0.5361328125
+    },
+    {
+     "word": "'est",
+     "start": 12.08,
+     "end": 12.4,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " bien",
+     "start": 12.4,
+     "end": 12.52,
+     "probability": 0.98388671875
+    },
+    {
+     "word": " ou",
+     "start": 12.52,
+     "end": 12.62,
+     "probability": 0.87255859375
+    },
+    {
+     "word": " pas",
+     "start": 12.62,
+     "end": 12.72,
+     "probability": 0.79296875
+    },
+    {
+     "word": " ?",
+     "start": 12.72,
+     "end": 12.9,
+     "probability": 0.7294921875
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 12.9,
+   "end": 15.44,
+   "text": " Si vous construisez des maisons neuves et votre carnet de commandes t'es bon encore.",
+   "tokens": [
+    51006,
+    4909,
+    2630,
+    12946,
+    908,
+    89,
+    730,
+    2420,
+    892,
+    22510,
+    977,
+    1030,
+    10087,
+    1032,
+    7129,
+    368,
+    5622,
+    279,
+    256,
+    6,
+    279,
+    4428,
+    10122,
+    13,
+    51146
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.32866968954763104,
+   "compression_ratio": 1.5555555555555556,
+   "no_speech_prob": 0.06056101992726326,
+   "words": [
+    {
+     "word": " Si",
+     "start": 12.9,
+     "end": 12.98,
+     "probability": 0.364990234375
+    },
+    {
+     "word": " vous",
+     "start": 12.98,
+     "end": 13.18,
+     "probability": 0.99609375
+    },
+    {
+     "word": " construisez",
+     "start": 13.18,
+     "end": 13.58,
+     "probability": 0.92919921875
+    },
+    {
+     "word": " des",
+     "start": 13.58,
+     "end": 13.7,
+     "probability": 0.9638671875
+    },
+    {
+     "word": " maisons",
+     "start": 13.7,
+     "end": 13.9,
+     "probability": 0.9765625
+    },
+    {
+     "word": " neuves",
+     "start": 13.9,
+     "end": 14.2,
+     "probability": 0.79296875
+    },
+    {
+     "word": " et",
+     "start": 14.2,
+     "end": 14.34,
+     "probability": 0.438232421875
+    },
+    {
+     "word": " votre",
+     "start": 14.34,
+     "end": 14.54,
+     "probability": 0.9013671875
+    },
+    {
+     "word": " carnet",
+     "start": 14.54,
+     "end": 14.76,
+     "probability": 0.92919921875
+    },
+    {
+     "word": " de",
+     "start": 14.76,
+     "end": 14.92,
+     "probability": 0.978515625
+    },
+    {
+     "word": " commandes",
+     "start": 14.92,
+     "end": 15.08,
+     "probability": 0.8447265625
+    },
+    {
+     "word": " t",
+     "start": 15.08,
+     "end": 15.2,
+     "probability": 0.1185302734375
+    },
+    {
+     "word": "'es",
+     "start": 15.2,
+     "end": 15.24,
+     "probability": 0.9072265625
+    },
+    {
+     "word": " bon",
+     "start": 15.24,
+     "end": 15.36,
+     "probability": 0.83984375
+    },
+    {
+     "word": " encore.",
+     "start": 15.36,
+     "end": 15.44,
+     "probability": 0.241455078125
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 15.44,
+   "end": 16.96,
+   "text": " Non c'était pas ouf, c'était pas ouf.",
+   "tokens": [
+    51146,
+    8774,
+    269,
+    6,
+    9743,
+    1736,
+    2820,
+    69,
+    11,
+    269,
+    6,
+    9743,
+    1736,
+    2820,
+    69,
+    13,
+    51246
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.32866968954763104,
+   "compression_ratio": 1.5555555555555556,
+   "no_speech_prob": 0.06056101992726326,
+   "words": [
+    {
+     "word": " Non",
+     "start": 15.44,
+     "end": 15.62,
+     "probability": 0.381591796875
+    },
+    {
+     "word": " c",
+     "start": 15.62,
+     "end": 15.7,
+     "probability": 0.5341796875
+    },
+    {
+     "word": "'était",
+     "start": 15.7,
+     "end": 15.8,
+     "probability": 0.93701171875
+    },
+    {
+     "word": " pas",
+     "start": 15.8,
+     "end": 15.88,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " ouf,",
+     "start": 15.88,
+     "end": 16.04,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " c",
+     "start": 16.04,
+     "end": 16.14,
+     "probability": 0.94921875
+    },
+    {
+     "word": "'était",
+     "start": 16.14,
+     "end": 16.18,
+     "probability": 0.986328125
+    },
+    {
+     "word": " pas",
+     "start": 16.18,
+     "end": 16.3,
+     "probability": 0.998046875
+    },
+    {
+     "word": " ouf.",
+     "start": 16.3,
+     "end": 16.96,
+     "probability": 0.9990234375
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 0,
+   "start": 17.92,
+   "end": 19.44,
+   "text": " En fait tu fais trop pub Ryan.",
+   "tokens": [
+    51246,
+    2193,
+    3887,
+    2604,
+    12153,
+    9006,
+    1535,
+    9116,
+    13,
+    51346
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.32866968954763104,
+   "compression_ratio": 1.5555555555555556,
+   "no_speech_prob": 0.06056101992726326,
+   "words": [
+    {
+     "word": " En",
+     "start": 17.92,
+     "end": 18.24,
+     "probability": 0.81201171875
+    },
+    {
+     "word": " fait",
+     "start": 18.24,
+     "end": 18.36,
+     "probability": 0.96337890625
+    },
+    {
+     "word": " tu",
+     "start": 18.36,
+     "end": 18.52,
+     "probability": 0.81005859375
+    },
+    {
+     "word": " fais",
+     "start": 18.52,
+     "end": 18.64,
+     "probability": 0.9130859375
+    },
+    {
+     "word": " trop",
+     "start": 18.64,
+     "end": 18.9,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " pub",
+     "start": 18.9,
+     "end": 19.12,
+     "probability": 0.77099609375
+    },
+    {
+     "word": " Ryan.",
+     "start": 19.12,
+     "end": 19.44,
+     "probability": 0.24560546875
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 0,
+   "start": 20.22,
+   "end": 21.9,
+   "text": " Et c'est ce que tu dis, de toute à l'heure il me demande ça non ?",
+   "tokens": [
+    51346,
+    3790,
+    269,
+    6,
+    377,
+    1769,
+    631,
+    2604,
+    717,
+    11,
+    368,
+    14953,
+    1531,
+    287,
+    6,
+    23084,
+    1930,
+    385,
+    26982,
+    2788,
+    2107,
+    2506,
+    51446
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.32866968954763104,
+   "compression_ratio": 1.5555555555555556,
+   "no_speech_prob": 0.06056101992726326,
+   "words": [
+    {
+     "word": " Et",
+     "start": 20.22,
+     "end": 20.32,
+     "probability": 0.28564453125
+    },
+    {
+     "word": " c",
+     "start": 20.32,
+     "end": 20.34,
+     "probability": 0.4013671875
+    },
+    {
+     "word": "'est",
+     "start": 20.34,
+     "end": 20.4,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " ce",
+     "start": 20.4,
+     "end": 20.52,
+     "probability": 0.15234375
+    },
+    {
+     "word": " que",
+     "start": 20.52,
+     "end": 20.56,
+     "probability": 0.69091796875
+    },
+    {
+     "word": " tu",
+     "start": 20.56,
+     "end": 20.58,
+     "probability": 0.62451171875
+    },
+    {
+     "word": " dis,",
+     "start": 20.58,
+     "end": 20.68,
+     "probability": 0.89794921875
+    },
+    {
+     "word": " de",
+     "start": 21.16,
+     "end": 21.24,
+     "probability": 0.1309814453125
+    },
+    {
+     "word": " toute",
+     "start": 21.24,
+     "end": 21.3,
+     "probability": 0.381591796875
+    },
+    {
+     "word": " à",
+     "start": 21.3,
+     "end": 21.3,
+     "probability": 0.316162109375
+    },
+    {
+     "word": " l",
+     "start": 21.3,
+     "end": 21.3,
+     "probability": 0.8564453125
+    },
+    {
+     "word": "'heure",
+     "start": 21.3,
+     "end": 21.32,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " il",
+     "start": 21.32,
+     "end": 21.42,
+     "probability": 0.73095703125
+    },
+    {
+     "word": " me",
+     "start": 21.42,
+     "end": 21.46,
+     "probability": 0.9287109375
+    },
+    {
+     "word": " demande",
+     "start": 21.46,
+     "end": 21.56,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " ça",
+     "start": 21.56,
+     "end": 21.7,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " non",
+     "start": 21.7,
+     "end": 21.8,
+     "probability": 0.943359375
+    },
+    {
+     "word": " ?",
+     "start": 21.8,
+     "end": 21.9,
+     "probability": 0.8994140625
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 0,
+   "start": 21.9,
+   "end": 23.76,
+   "text": " Non, essaye d'être plus humain.",
+   "tokens": [
+    51446,
+    8774,
+    11,
+    16238,
+    68,
+    274,
+    6,
+    9498,
+    1804,
+    1484,
+    491,
+    13,
+    51546
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.32866968954763104,
+   "compression_ratio": 1.5555555555555556,
+   "no_speech_prob": 0.06056101992726326,
+   "words": [
+    {
+     "word": " Non,",
+     "start": 21.9,
+     "end": 22.38,
+     "probability": 0.85009765625
+    },
+    {
+     "word": " essaye",
+     "start": 22.5,
+     "end": 22.66,
+     "probability": 0.7626953125
+    },
+    {
+     "word": " d",
+     "start": 22.66,
+     "end": 22.74,
+     "probability": 0.99365234375
+    },
+    {
+     "word": "'être",
+     "start": 22.74,
+     "end": 22.86,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " plus",
+     "start": 22.86,
+     "end": 23.14,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " humain.",
+     "start": 23.14,
+     "end": 23.76,
+     "probability": 0.99609375
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "seek": 3000,
+   "start": 30.759999999999998,
+   "end": 32.38,
+   "text": " Vas-y vas-y vas-y, vas-y vas-y.",
+   "tokens": [
+    50364,
+    23299,
+    12,
+    88,
+    11481,
+    12,
+    88,
+    11481,
+    12,
+    88,
+    11,
+    11481,
+    12,
+    88,
+    11481,
+    12,
+    88,
+    13,
+    50464
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3874465094672309,
+   "compression_ratio": 1.6147186147186148,
+   "no_speech_prob": 0.5588751435279846,
+   "words": [
+    {
+     "word": " Vas",
+     "start": 30.759999999999998,
+     "end": 31.04,
+     "probability": 0.353759765625
+    },
+    {
+     "word": "-y",
+     "start": 31.04,
+     "end": 31.32,
+     "probability": 0.85009765625
+    },
+    {
+     "word": " vas",
+     "start": 31.32,
+     "end": 31.36,
+     "probability": 0.53369140625
+    },
+    {
+     "word": "-y",
+     "start": 31.36,
+     "end": 31.54,
+     "probability": 0.9873046875
+    },
+    {
+     "word": " vas",
+     "start": 31.54,
+     "end": 31.62,
+     "probability": 0.7060546875
+    },
+    {
+     "word": "-y,",
+     "start": 31.62,
+     "end": 31.62,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " vas",
+     "start": 31.64,
+     "end": 31.64,
+     "probability": 0.280029296875
+    },
+    {
+     "word": "-y",
+     "start": 31.64,
+     "end": 31.9,
+     "probability": 0.93603515625
+    },
+    {
+     "word": " vas",
+     "start": 31.9,
+     "end": 31.9,
+     "probability": 0.64501953125
+    },
+    {
+     "word": "-y.",
+     "start": 31.9,
+     "end": 32.38,
+     "probability": 0.9462890625
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "seek": 3000,
+   "start": 32.46,
+   "end": 33.5,
+   "text": " Attends mais là comment je faisais pub là ?",
+   "tokens": [
+    50464,
+    7298,
+    2581,
+    2420,
+    3684,
+    2871,
+    1506,
+    12153,
+    1527,
+    1535,
+    3684,
+    2506,
+    50564
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3874465094672309,
+   "compression_ratio": 1.6147186147186148,
+   "no_speech_prob": 0.5588751435279846,
+   "words": [
+    {
+     "word": " Attends",
+     "start": 32.46,
+     "end": 32.6,
+     "probability": 0.86767578125
+    },
+    {
+     "word": " mais",
+     "start": 32.6,
+     "end": 32.66,
+     "probability": 0.80615234375
+    },
+    {
+     "word": " là",
+     "start": 32.66,
+     "end": 32.82,
+     "probability": 0.64990234375
+    },
+    {
+     "word": " comment",
+     "start": 32.82,
+     "end": 33.0,
+     "probability": 0.6796875
+    },
+    {
+     "word": " je",
+     "start": 33.0,
+     "end": 33.08,
+     "probability": 0.9140625
+    },
+    {
+     "word": " faisais",
+     "start": 33.08,
+     "end": 33.22,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " pub",
+     "start": 33.22,
+     "end": 33.36,
+     "probability": 0.93310546875
+    },
+    {
+     "word": " là",
+     "start": 33.36,
+     "end": 33.46,
+     "probability": 0.333251953125
+    },
+    {
+     "word": " ?",
+     "start": 33.46,
+     "end": 33.5,
+     "probability": 0.317626953125
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "seek": 3000,
+   "start": 33.5,
+   "end": 34.7,
+   "text": " Je faisais humain là, moi même.",
+   "tokens": [
+    50564,
+    2588,
+    12153,
+    1527,
+    1484,
+    491,
+    3684,
+    11,
+    7748,
+    5698,
+    13,
+    50664
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3874465094672309,
+   "compression_ratio": 1.6147186147186148,
+   "no_speech_prob": 0.5588751435279846,
+   "words": [
+    {
+     "word": " Je",
+     "start": 33.5,
+     "end": 33.5,
+     "probability": 0.8759765625
+    },
+    {
+     "word": " faisais",
+     "start": 33.5,
+     "end": 33.8,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " humain",
+     "start": 33.8,
+     "end": 34.04,
+     "probability": 0.7646484375
+    },
+    {
+     "word": " là,",
+     "start": 34.04,
+     "end": 34.18,
+     "probability": 0.73974609375
+    },
+    {
+     "word": " moi",
+     "start": 34.32,
+     "end": 34.52,
+     "probability": 0.59912109375
+    },
+    {
+     "word": " même.",
+     "start": 34.52,
+     "end": 34.7,
+     "probability": 0.497802734375
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "seek": 3000,
+   "start": 35.3,
+   "end": 36.02,
+   "text": " Ouais tu fais comme ça.",
+   "tokens": [
+    50664,
+    25475,
+    2604,
+    12153,
+    5173,
+    2788,
+    13,
+    50764
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3874465094672309,
+   "compression_ratio": 1.6147186147186148,
+   "no_speech_prob": 0.5588751435279846,
+   "words": [
+    {
+     "word": " Ouais",
+     "start": 35.3,
+     "end": 35.4,
+     "probability": 0.744140625
+    },
+    {
+     "word": " tu",
+     "start": 35.4,
+     "end": 35.5,
+     "probability": 0.7939453125
+    },
+    {
+     "word": " fais",
+     "start": 35.5,
+     "end": 35.6,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " comme",
+     "start": 35.6,
+     "end": 35.72,
+     "probability": 0.984375
+    },
+    {
+     "word": " ça.",
+     "start": 35.72,
+     "end": 36.02,
+     "probability": 0.98876953125
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "seek": 3000,
+   "start": 36.64,
+   "end": 37.2,
+   "text": " Bon, vas-y vas-y.",
+   "tokens": [
+    50764,
+    7368,
+    11,
+    11481,
+    12,
+    88,
+    11481,
+    12,
+    88,
+    13,
+    50864
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3874465094672309,
+   "compression_ratio": 1.6147186147186148,
+   "no_speech_prob": 0.5588751435279846,
+   "words": [
+    {
+     "word": " Bon,",
+     "start": 36.64,
+     "end": 36.72,
+     "probability": 0.8408203125
+    },
+    {
+     "word": " vas",
+     "start": 36.92,
+     "end": 36.96,
+     "probability": 0.286376953125
+    },
+    {
+     "word": "-y",
+     "start": 36.96,
+     "end": 37.04,
+     "probability": 0.8955078125
+    },
+    {
+     "word": " vas",
+     "start": 37.04,
+     "end": 37.1,
+     "probability": 0.27734375
+    },
+    {
+     "word": "-y.",
+     "start": 37.1,
+     "end": 37.2,
+     "probability": 0.9658203125
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "seek": 3000,
+   "start": 38.46,
+   "end": 40.36,
+   "text": " Ça ça fait trop peu, tu en as pas compte ?",
+   "tokens": [
+    50864,
+    11527,
+    2788,
+    3887,
+    9006,
+    5604,
+    11,
+    2604,
+    465,
+    382,
+    1736,
+    19424,
+    2506,
+    50964
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3874465094672309,
+   "compression_ratio": 1.6147186147186148,
+   "no_speech_prob": 0.5588751435279846,
+   "words": [
+    {
+     "word": " Ça",
+     "start": 38.46,
+     "end": 38.74,
+     "probability": 0.5029296875
+    },
+    {
+     "word": " ça",
+     "start": 38.74,
+     "end": 38.9,
+     "probability": 0.359619140625
+    },
+    {
+     "word": " fait",
+     "start": 38.9,
+     "end": 38.98,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " trop",
+     "start": 38.98,
+     "end": 39.28,
+     "probability": 0.998046875
+    },
+    {
+     "word": " peu,",
+     "start": 39.28,
+     "end": 39.5,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " tu",
+     "start": 39.66,
+     "end": 39.7,
+     "probability": 0.499267578125
+    },
+    {
+     "word": " en",
+     "start": 39.7,
+     "end": 39.74,
+     "probability": 0.7216796875
+    },
+    {
+     "word": " as",
+     "start": 39.74,
+     "end": 39.84,
+     "probability": 0.26953125
+    },
+    {
+     "word": " pas",
+     "start": 39.84,
+     "end": 39.9,
+     "probability": 0.9228515625
+    },
+    {
+     "word": " compte",
+     "start": 39.9,
+     "end": 40.06,
+     "probability": 0.953125
+    },
+    {
+     "word": " ?",
+     "start": 40.06,
+     "end": 40.36,
+     "probability": 0.486083984375
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "seek": 3000,
+   "start": 40.36,
+   "end": 43.14,
+   "text": " C'est comme un fou de se dire",
+   "tokens": [
+    50964,
+    383,
+    6,
+    377,
+    5173,
+    517,
+    32012,
+    368,
+    369,
+    1264,
+    51064
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3874465094672309,
+   "compression_ratio": 1.6147186147186148,
+   "no_speech_prob": 0.5588751435279846,
+   "words": [
+    {
+     "word": " C",
+     "start": 40.36,
+     "end": 40.58,
+     "probability": 0.08392333984375
+    },
+    {
+     "word": "'est",
+     "start": 40.58,
+     "end": 41.96,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " comme",
+     "start": 41.96,
+     "end": 42.04,
+     "probability": 0.01337432861328125
+    },
+    {
+     "word": " un",
+     "start": 42.04,
+     "end": 42.36,
+     "probability": 0.2283935546875
+    },
+    {
+     "word": " fou",
+     "start": 42.36,
+     "end": 42.48,
+     "probability": 0.90234375
+    },
+    {
+     "word": " de",
+     "start": 42.48,
+     "end": 42.64,
+     "probability": 0.9521484375
+    },
+    {
+     "word": " se",
+     "start": 42.64,
+     "end": 42.82,
+     "probability": 0.97509765625
+    },
+    {
+     "word": " dire",
+     "start": 42.82,
+     "end": 43.14,
+     "probability": 0.99853515625
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "seek": 3000,
+   "start": 43.14,
+   "end": 45.1,
+   "text": " que y'a des gens qui disent que mon parent s'en va pas",
+   "tokens": [
+    51064,
+    631,
+    288,
+    6,
+    64,
+    730,
+    10668,
+    1956,
+    37313,
+    631,
+    1108,
+    2596,
+    262,
+    6,
+    268,
+    2773,
+    1736,
+    51164
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3874465094672309,
+   "compression_ratio": 1.6147186147186148,
+   "no_speech_prob": 0.5588751435279846,
+   "words": [
+    {
+     "word": " que",
+     "start": 43.14,
+     "end": 43.56,
+     "probability": 0.21337890625
+    },
+    {
+     "word": " y",
+     "start": 43.56,
+     "end": 43.62,
+     "probability": 0.69921875
+    },
+    {
+     "word": "'a",
+     "start": 43.62,
+     "end": 43.68,
+     "probability": 0.73876953125
+    },
+    {
+     "word": " des",
+     "start": 43.68,
+     "end": 43.9,
+     "probability": 0.99609375
+    },
+    {
+     "word": " gens",
+     "start": 43.9,
+     "end": 44.04,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " qui",
+     "start": 44.04,
+     "end": 44.22,
+     "probability": 0.98583984375
+    },
+    {
+     "word": " disent",
+     "start": 44.22,
+     "end": 44.36,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " que",
+     "start": 44.36,
+     "end": 44.5,
+     "probability": 0.98681640625
+    },
+    {
+     "word": " mon",
+     "start": 44.5,
+     "end": 44.64,
+     "probability": 0.85888671875
+    },
+    {
+     "word": " parent",
+     "start": 44.64,
+     "end": 44.78,
+     "probability": 0.26708984375
+    },
+    {
+     "word": " s",
+     "start": 44.78,
+     "end": 44.88,
+     "probability": 0.493896484375
+    },
+    {
+     "word": "'en",
+     "start": 44.88,
+     "end": 44.96,
+     "probability": 0.94580078125
+    },
+    {
+     "word": " va",
+     "start": 44.96,
+     "end": 45.02,
+     "probability": 0.89208984375
+    },
+    {
+     "word": " pas",
+     "start": 45.02,
+     "end": 45.1,
+     "probability": 0.97119140625
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "seek": 3000,
+   "start": 45.1,
+   "end": 46.1,
+   "text": " alors que ça va littéralement pas.",
+   "tokens": [
+    51164,
+    11246,
+    631,
+    2788,
+    2773,
+    30267,
+    20596,
+    1712,
+    1736,
+    13,
+    51264
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3874465094672309,
+   "compression_ratio": 1.6147186147186148,
+   "no_speech_prob": 0.5588751435279846,
+   "words": [
+    {
+     "word": " alors",
+     "start": 45.1,
+     "end": 45.16,
+     "probability": 0.572265625
+    },
+    {
+     "word": " que",
+     "start": 45.16,
+     "end": 45.26,
+     "probability": 0.9765625
+    },
+    {
+     "word": " ça",
+     "start": 45.26,
+     "end": 45.34,
+     "probability": 0.79541015625
+    },
+    {
+     "word": " va",
+     "start": 45.34,
+     "end": 45.44,
+     "probability": 0.34375
+    },
+    {
+     "word": " littéralement",
+     "start": 45.44,
+     "end": 46.02,
+     "probability": 0.978515625
+    },
+    {
+     "word": " pas.",
+     "start": 46.02,
+     "end": 46.1,
+     "probability": 0.82861328125
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "seek": 3000,
+   "start": 46.62,
+   "end": 48.66,
+   "text": " Ok vas-y.",
+   "tokens": [
+    51264,
+    3477,
+    11481,
+    12,
+    88,
+    13,
+    51364
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3874465094672309,
+   "compression_ratio": 1.6147186147186148,
+   "no_speech_prob": 0.5588751435279846,
+   "words": [
+    {
+     "word": " Ok",
+     "start": 46.62,
+     "end": 46.82,
+     "probability": 0.51220703125
+    },
+    {
+     "word": " vas",
+     "start": 46.82,
+     "end": 46.98,
+     "probability": 0.78662109375
+    },
+    {
+     "word": "-y.",
+     "start": 46.98,
+     "end": 48.66,
+     "probability": 0.99462890625
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "seek": 3000,
+   "start": 51.26,
+   "end": 52.28,
+   "text": " Pas de tonalité,",
+   "tokens": [
+    51364,
+    14199,
+    368,
+    2952,
+    304,
+    5066,
+    11,
+    51464
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3874465094672309,
+   "compression_ratio": 1.6147186147186148,
+   "no_speech_prob": 0.5588751435279846,
+   "words": [
+    {
+     "word": " Pas",
+     "start": 51.26,
+     "end": 51.54,
+     "probability": 0.220458984375
+    },
+    {
+     "word": " de",
+     "start": 51.54,
+     "end": 51.82,
+     "probability": 0.9775390625
+    },
+    {
+     "word": " tonalité,",
+     "start": 51.82,
+     "end": 52.28,
+     "probability": 0.89697265625
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "seek": 3000,
+   "start": 52.42,
+   "end": 52.72,
+   "text": " c'est un mal à vendre.",
+   "tokens": [
+    51464,
+    269,
+    6,
+    377,
+    517,
+    2806,
+    1531,
+    10169,
+    265,
+    13,
+    51564
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3874465094672309,
+   "compression_ratio": 1.6147186147186148,
+   "no_speech_prob": 0.5588751435279846,
+   "words": [
+    {
+     "word": " c",
+     "start": 52.42,
+     "end": 52.42,
+     "probability": 0.44189453125
+    },
+    {
+     "word": "'est",
+     "start": 52.42,
+     "end": 52.42,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " un",
+     "start": 52.42,
+     "end": 52.46,
+     "probability": 0.64306640625
+    },
+    {
+     "word": " mal",
+     "start": 52.46,
+     "end": 52.62,
+     "probability": 0.5595703125
+    },
+    {
+     "word": " à",
+     "start": 52.62,
+     "end": 52.7,
+     "probability": 0.276611328125
+    },
+    {
+     "word": " vendre.",
+     "start": 52.7,
+     "end": 52.72,
+     "probability": 0.55712890625
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

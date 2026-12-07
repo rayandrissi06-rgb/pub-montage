@@ -1,0 +1,18 @@
+{"src": "Client Mathis/Maykael/travail/my_voix_SA.wav", "morceaux": "Client Mathis/Maykael/travail/my_voix_SA.json", "tempo": 1.0, "_note": "voix RÉENREGISTRÉE en entier par l utilisateur le 14/11 18:09 (« The Sun Arcade 2.m4a » = script 1, « The Sun Arcade 3.m4a » = scripts 2 et 3), micro tenu loin : AUCUN anti-plosives (demande de l utilisateur) ; source = travail/my_voix_SA.wav (SA2 + 2 s + SA3, outils/fusion_ab.py ; morceaux de SA3 = 54 + n°) ; dernière bonne prise de chaque phrase ; prénom affiché « Mickaël » ; script 3.", "keep": [
+  [91, "Propriétaire,", {"a": 179.93, "b": 180.84}],
+  [95, "si un artisan vous a déjà fait attendre un devis pendant des semaines,", {"a": 188.74, "b": 191.67}],
+  [96, "écoutez-moi 30 secondes.", {"a": 191.67, "b": 192.88}],
+  [99, "Chez M.Y Rénovation, on ne vous fait pas de grandes promesses,", {"gap": 0.42, "a": 196.4, "b": 199.42}],
+  [100, "on vous fait un engagement :", {"a": 199.46, "b": 200.78}],
+  [101, "quand vous remplissez le formulaire,", {"a": 201.19, "b": 202.64}],
+  [102, "c'est Mickaël lui-même qui vous rappelle.", {"a": 202.64, "b": 204.66}],
+  [103, "Il se déplace,", {"a": 204.88, "b": 205.82}],
+  [104, "il examine la toiture,", {"b_fixe": 206.92, "_note": "« toiture » fini ~206,90 ; INSPIRATION 206,93-207,10 (entendue « et le vent ») exclue", "a": 205.84, "b": 206.92}],
+  [105, "et vous recevez un devis sous 24 à 48 heures.", {"a_fixe": 207.12, "a": 207.12, "b": 209.62}],
+  [106, "Couverture,", {"gap": 0.36, "a": 209.93, "b": 210.65}],
+  [107, "peinture,", {"a": 210.76, "b": 211.3}],
+  [108, "nettoyage et traitement de toiture, avec des produits professionnels uniquement.", {"a": 211.46, "b": 215.1}],
+  [110, "Mickaël est assuré en décennale,", {"gap": 0.36, "a": 217.61, "b": 219.48}],
+  [111, "et il reste dans un rayon de 40 kilomètres autour de Verneuil-sur-Seine pour être ponctuel.", {"a": 219.48, "b": 223.49}],
+  [113, "Remplissez le formulaire ci-dessous en 30 secondes.", {"gap": 0.42, "a": 227.25, "b": 229.61}]
+]}

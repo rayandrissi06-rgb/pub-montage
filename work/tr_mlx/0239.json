@@ -1,0 +1,396 @@
+{
+ "text": " Alors encore une fois je trouve ça vraiment fou qu'aujourd'hui il y ait encore des entrepreneurs du bâtiment qui me disent que la pub ça marche pas ça leur apportera jamais de projet alors qu'aujourd'hui avec la publicité on peut apporter ce genre de chantier",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 5.62,
+   "text": " Alors encore une fois je trouve ça vraiment fou qu'aujourd'hui il y ait encore des entrepreneurs du bâtiment qui me disent que la pub ça marche pas",
+   "tokens": [
+    50364,
+    9946,
+    10122,
+    2251,
+    9576,
+    1506,
+    19359,
+    2788,
+    8322,
+    32012,
+    421,
+    6,
+    1459,
+    13111,
+    6,
+    10556,
+    1930,
+    288,
+    31684,
+    10122,
+    730,
+    12639,
+    1581,
+    272,
+    29190,
+    2328,
+    1956,
+    385,
+    37313,
+    631,
+    635,
+    1535,
+    2788,
+    32631,
+    1736,
+    50630
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1695387826037051,
+   "compression_ratio": 1.5529411764705883,
+   "no_speech_prob": 0.22551454603672028,
+   "words": [
+    {
+     "word": " Alors",
+     "start": 0.0,
+     "end": 0.66,
+     "probability": 0.51171875
+    },
+    {
+     "word": " encore",
+     "start": 0.66,
+     "end": 0.94,
+     "probability": 0.8828125
+    },
+    {
+     "word": " une",
+     "start": 0.94,
+     "end": 1.1,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " fois",
+     "start": 1.1,
+     "end": 1.2,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " je",
+     "start": 1.2,
+     "end": 1.3,
+     "probability": 0.52392578125
+    },
+    {
+     "word": " trouve",
+     "start": 1.3,
+     "end": 1.38,
+     "probability": 0.984375
+    },
+    {
+     "word": " ça",
+     "start": 1.38,
+     "end": 1.62,
+     "probability": 0.97998046875
+    },
+    {
+     "word": " vraiment",
+     "start": 1.62,
+     "end": 1.9,
+     "probability": 0.97607421875
+    },
+    {
+     "word": " fou",
+     "start": 1.9,
+     "end": 2.16,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " qu",
+     "start": 2.16,
+     "end": 2.36,
+     "probability": 0.74658203125
+    },
+    {
+     "word": "'aujourd",
+     "start": 2.36,
+     "end": 2.48,
+     "probability": 0.99169921875
+    },
+    {
+     "word": "'hui",
+     "start": 2.48,
+     "end": 2.54,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " il",
+     "start": 2.54,
+     "end": 2.56,
+     "probability": 0.537109375
+    },
+    {
+     "word": " y",
+     "start": 2.56,
+     "end": 2.86,
+     "probability": 0.93212890625
+    },
+    {
+     "word": " ait",
+     "start": 2.86,
+     "end": 2.86,
+     "probability": 0.77685546875
+    },
+    {
+     "word": " encore",
+     "start": 2.86,
+     "end": 3.14,
+     "probability": 0.982421875
+    },
+    {
+     "word": " des",
+     "start": 3.14,
+     "end": 3.36,
+     "probability": 0.91357421875
+    },
+    {
+     "word": " entrepreneurs",
+     "start": 3.36,
+     "end": 3.64,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " du",
+     "start": 3.64,
+     "end": 3.82,
+     "probability": 0.98486328125
+    },
+    {
+     "word": " bâtiment",
+     "start": 3.82,
+     "end": 4.16,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " qui",
+     "start": 4.16,
+     "end": 4.34,
+     "probability": 0.98291015625
+    },
+    {
+     "word": " me",
+     "start": 4.34,
+     "end": 4.48,
+     "probability": 0.8447265625
+    },
+    {
+     "word": " disent",
+     "start": 4.48,
+     "end": 4.56,
+     "probability": 0.994140625
+    },
+    {
+     "word": " que",
+     "start": 4.56,
+     "end": 4.68,
+     "probability": 0.98681640625
+    },
+    {
+     "word": " la",
+     "start": 4.68,
+     "end": 4.82,
+     "probability": 0.97998046875
+    },
+    {
+     "word": " pub",
+     "start": 4.82,
+     "end": 4.92,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " ça",
+     "start": 4.92,
+     "end": 5.08,
+     "probability": 0.84765625
+    },
+    {
+     "word": " marche",
+     "start": 5.08,
+     "end": 5.32,
+     "probability": 0.7958984375
+    },
+    {
+     "word": " pas",
+     "start": 5.32,
+     "end": 5.62,
+     "probability": 0.99658203125
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 5.62,
+   "end": 11.56,
+   "text": " ça leur apportera jamais de projet alors qu'aujourd'hui avec la publicité on peut apporter ce genre de chantier",
+   "tokens": [
+    50632,
+    2788,
+    9580,
+    724,
+    6122,
+    64,
+    14540,
+    368,
+    17929,
+    11246,
+    421,
+    6,
+    1459,
+    13111,
+    6,
+    10556,
+    4163,
+    635,
+    1908,
+    5066,
+    322,
+    5977,
+    724,
+    6122,
+    1769,
+    11022,
+    368,
+    28280,
+    811,
+    50936
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1695387826037051,
+   "compression_ratio": 1.5529411764705883,
+   "no_speech_prob": 0.22551454603672028,
+   "words": [
+    {
+     "word": " ça",
+     "start": 5.62,
+     "end": 5.9,
+     "probability": 0.2281494140625
+    },
+    {
+     "word": " leur",
+     "start": 5.9,
+     "end": 6.08,
+     "probability": 0.69482421875
+    },
+    {
+     "word": " apportera",
+     "start": 6.08,
+     "end": 6.6,
+     "probability": 0.97265625
+    },
+    {
+     "word": " jamais",
+     "start": 6.6,
+     "end": 6.82,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " de",
+     "start": 6.82,
+     "end": 7.04,
+     "probability": 0.68017578125
+    },
+    {
+     "word": " projet",
+     "start": 7.04,
+     "end": 7.2,
+     "probability": 0.83935546875
+    },
+    {
+     "word": " alors",
+     "start": 7.2,
+     "end": 7.36,
+     "probability": 0.9140625
+    },
+    {
+     "word": " qu",
+     "start": 7.36,
+     "end": 7.52,
+     "probability": 0.98681640625
+    },
+    {
+     "word": "'aujourd",
+     "start": 7.52,
+     "end": 7.68,
+     "probability": 0.998046875
+    },
+    {
+     "word": "'hui",
+     "start": 7.68,
+     "end": 7.78,
+     "probability": 1.0
+    },
+    {
+     "word": " avec",
+     "start": 7.78,
+     "end": 7.94,
+     "probability": 0.98486328125
+    },
+    {
+     "word": " la",
+     "start": 7.94,
+     "end": 8.16,
+     "probability": 0.9921875
+    },
+    {
+     "word": " publicité",
+     "start": 8.16,
+     "end": 8.62,
+     "probability": 0.99609375
+    },
+    {
+     "word": " on",
+     "start": 8.62,
+     "end": 9.1,
+     "probability": 0.94189453125
+    },
+    {
+     "word": " peut",
+     "start": 9.1,
+     "end": 9.42,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " apporter",
+     "start": 9.42,
+     "end": 9.98,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " ce",
+     "start": 9.98,
+     "end": 10.3,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " genre",
+     "start": 10.3,
+     "end": 10.66,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " de",
+     "start": 10.66,
+     "end": 11.2,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " chantier",
+     "start": 11.2,
+     "end": 11.56,
+     "probability": 0.9658203125
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

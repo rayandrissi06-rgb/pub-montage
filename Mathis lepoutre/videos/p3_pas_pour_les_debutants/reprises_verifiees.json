@@ -1,0 +1,42 @@
+[
+ {
+  "t": 38.29,
+  "verdict": "faux",
+  "note": "Lenny « vous voyez bien » : faux — une fois (2 fenêtres)"
+ },
+ {
+  "t": 38.73,
+  "verdict": "faux",
+  "note": "DOUBLON « bien » (Lenny) : faux — pièce entière + fenêtre 38,85 : « Vous voyez bien, on est encore sur un toit. » une fois"
+ },
+ {
+  "t": 51.04,
+  "verdict": "faux",
+  "note": "« merci » (Steve) : faux — Whisper sur un bout ; pièce entière : « 24 clients pour la couverture, pour la réfection » une fois"
+ },
+ {
+  "t": 14.02,
+  "verdict": "faux",
+  "note": "DOUBLON « pas » (v2) : faux — 2 fenêtres (13,90 / 14,30) : « Je ne vous enverrai pas une liste de prospects » une fois"
+ },
+ {
+  "t": 38.33,
+  "verdict": "faux",
+  "note": "DOUBLON « bien » Lenny (v2) : faux — « Vous voyez bien, on est encore sur un toit » une fois"
+ },
+ {
+  "t": 50.64,
+  "verdict": "faux",
+  "note": "« merci » Steve (v2) : faux — Whisper ; « 24 clients pour la couverture, pour la réfection » une fois"
+ },
+ {
+  "t": 51.58,
+  "verdict": "faux",
+  "note": "« merci à tous » Steve (v2) : faux — Whisper (même passage)"
+ },
+ {
+  "t": 70.16,
+  "verdict": "faux",
+  "note": "REPRISE « je ne peux pas » (v2) : faux — 2 fenêtres : « je ne peux pas vous garantir que vous transformerez » une fois"
+ }
+]

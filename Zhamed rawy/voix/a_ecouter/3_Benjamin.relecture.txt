@@ -1,0 +1,50 @@
+3_Benjamin.wav : 93.3 s -> 84.3 s ; -16.1 LUFS, crête -1.1 dBFS (limiteur) ; 19 morceaux ; micro-clics effacés à 40.93 s
+écarts au script (morceaux transcrits seuls) : 
+  replace  script « kart »  entendu « kark »  (morceau 3)
+  replace  script « recognised »  entendu « recognized »  (morceau 11)
+  insert   script «  »  entendu « or a luxury apartment »  (morceau 16)
+  replace  script « kart »  entendu « cart »  (morceau 18)
+fins de phrase sans respiration : aucune
+respirations :
+  Khamash. | An                       0.80 s -> 0.60 s
+  architect, | and                    0.29 s -> 0.29 s
+  Group — | a                         0.41 s -> 0.41 s
+  experience. | Over                  3.28 s -> 0.60 s
+  years, | Mustafa                    0.55 s -> 0.45 s
+  region, | including                 0.20 s -> 0.20 s
+  spaces. | Their                     0.57 s -> 0.57 s
+  institutions, | luxury              0.45 s -> 0.45 s
+  spaces. | Mustafa                   5.24 s -> 0.60 s
+  Venezia, | with                     0.51 s -> 0.45 s
+  names, | including                  0.43 s -> 0.43 s
+  Starck. | Today,                    1.19 s -> 0.60 s
+  experience, | he                    0.22 s -> 0.22 s
+  UAE. | This                         1.41 s -> 0.85 s
+  everyone. | The                     1.16 s -> 0.60 s
+  villa, | residence,                 0.21 s -> 0.21 s
+  project. | If                       0.48 s -> 0.48 s
+  team… | Apply                       0.40 s -> 0.60 s
+morceaux entendus :
+   1. Meet Mustafa Khamash.
+   2. An award-winning Emirati architect,
+   3. and the founder and creative director of Kark Group.
+   4. A Dubai-based luxury interior architecture and design studio with more than two decades of experience.
+   5. Over the years,
+   6. Mustafa and his team have worked on high-profile projects across the UAE and the region
+   7. including government, corporate and luxury residential spaces,
+   8. Their portfolio includes projects such as the Prime Minister's office in Dubai, government institutions,
+   9. luxury residences and high-end hospitality spaces.
+  10. Mustafa himself trained at the Istituto Universitario di Architettura di Venezia,
+  11. with early experience alongside internationally recognized names.
+  12. including Zaha Hadid Architects and Philippe Starck.
+  13. Today, after more than 20 years of experience,
+  14. He is opening just three slots for selected interior architecture projects in the UAE.
+  15. This is not for everyone.
+  16. The objective is to work closely with a limited number of clients who are looking to create something truly exceptional, whether that's a luxury villa or a luxury apartment.
+  17. Residence or high-end interior project.
+  18. If you're planning a project in the UAE and want to see whether it could be a fit for Mustafa and the CART Group team,
+  19. Apply below to see if you qualify.
+
+Vérifications à part (2026-10-16) :
+  « or a luxury apartment » (morceau 16) = invention de Whisper : la fin du morceau, retranscrite seule, s’arrête sur « villa, ».
+  « Kark Group » : isolé, « Creative Director of CART Group » (grand et moyen modèles) -> prononciation correcte.

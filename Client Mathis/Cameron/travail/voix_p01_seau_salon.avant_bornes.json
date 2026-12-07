@@ -1,0 +1,126 @@
+{
+ "src": "Client Mathis/Cameron/voix off/Script Cameron.m4a",
+ "morceaux": "Client Mathis/Cameron/travail/voix/Script Cameron.json",
+ "tempo": 1.0,
+ "_note": "voix enregistrée par l utilisateur (14/11 18:20, « Script Cameron.m4a » : scripts 1 à 5 à la suite, le 5 bis pas enregistré) ; dernière bonne prise de chaque phrase ; script 1 ; « couvreur » (choix forcé +5 à +16 contre « coureur »), PRO&TOIT dit « pro et toit »",
+ "keep": [
+  [
+   3,
+   "Il est 3 heures du matin,"
+  ],
+  [
+   4,
+   "il pleut,"
+  ],
+  [
+   5,
+   "et vous écoutez une goutte tomber dans un seau."
+  ],
+  [
+   13,
+   "Vous avez posé le seau avant d'aller vous coucher,"
+  ],
+  [
+   30,
+   "en vous disant que vous regarderiez ça demain."
+  ],
+  [
+   32,
+   "Puis demain"
+  ],
+  [
+   33,
+   "devient la semaine prochaine."
+  ],
+  [
+   46,
+   "Pendant ce temps, l'eau passe dans l'isolation,"
+  ],
+  [
+   49,
+   "atteint la charpente,"
+  ],
+  [
+   54,
+   "et ce qui aurait été une réparation"
+  ],
+  [
+   55,
+   "devient une rénovation."
+  ],
+  [
+   60,
+   "Cameron,",
+   {
+    "gap": 0.42
+   }
+  ],
+  [
+   61,
+   "couvreur chez PRO&TOIT,"
+  ],
+  [
+   62,
+   "voit cette histoire depuis 20 ans,"
+  ],
+  [
+   63,
+   "de père"
+  ],
+  [
+   64,
+   "en fils. Et elle commence presque toujours par une petite fuite qu'on a laissée attendre."
+  ],
+  [
+   67,
+   "Chez lui,"
+  ],
+  [
+   68,
+   "on ne vous vend pas une toiture neuve :"
+  ],
+  [
+   72,
+   "on cherche d'abord d'où vient l'eau, et on répare ce qui doit l'être."
+  ],
+  [
+   73,
+   "Intervention rapide,"
+  ],
+  [
+   75,
+   "assurance décennale,"
+  ],
+  [
+   77,
+   "déplacement et devis gratuits."
+  ],
+  [
+   79,
+   "Autour de Saint-Lô,",
+   {
+    "gap": 0.42
+   }
+  ],
+  [
+   80,
+   "Granville,"
+  ],
+  [
+   81,
+   "Cherbourg"
+  ],
+  [
+   82,
+   "et Isigny-sur-Mer,",
+   {
+    "_note": "coupé au silence 138,97-139,13 (débruité) après « mer, » : la fin « remplissez… plan » = prise refaite (86) ; gardé / retiré transcrits seuls : « Et Isigny-sur-Mer » | « Remplissez… »",
+    "b_fixe": 139.02
+   }
+  ],
+  [
+   86,
+   "remplissez le formulaire ci-dessous avant que le seau ne soit plein."
+  ]
+ ]
+}

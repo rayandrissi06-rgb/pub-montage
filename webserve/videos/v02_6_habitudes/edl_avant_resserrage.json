@@ -1,0 +1,216 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 230.91,
+   "frames": 316,
+   "text": "Je vais te donner 6 habitudes qui me permettent d'avoir entre 9 et 12 appels de vente par jour pour mon agence. Elles sont progressivement de plus en plus efficaces. La plupart des gens ne peuvent même pas dépasser la troisième, mais voyons jusqu'où toi tu peux aller."
+  },
+  {
+   "id": "S2",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 315.39,
+   "frames": 250,
+   "text": "Numéro 1, tu vas apprendre à écrire des bons hooks pour ton contenu. Savoir écrire des bons hooks qui performent va te permettre de garder ta cible plus longtemps sur tes vidéos"
+  },
+  {
+   "id": "S3",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 327.68,
+   "frames": 239,
+   "text": "et de cette manière ils vont écouter ce que tu as à dire. Et si tu es assez pertinent, à ce moment-là, ils vont réserver un appel avec toi pour discuter de ta solution et de ton produit."
+  },
+  {
+   "id": "S4",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 350.3,
+   "frames": 134,
+   "text": "Numéro 2, tu vas trouver ton format de contenu gagnant. Qu'est-ce que c'est ton format de contenu gagnant ?"
+  },
+  {
+   "id": "S5",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 359.79,
+   "frames": 384,
+   "text": "C'est le format qui t'apporte des rendez-vous, donc des ventes et donc de l'argent, mais qui est aussi facile à réaliser pour toi… De cette manière, tu pourras le répliquer à l'infini et derrière scaler sans limite."
+  },
+  {
+   "id": "S6",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 380.02,
+   "frames": 144,
+   "text": "Et qu'il pleuve, qu'il neige ou qu'il vente, je veux que tu me postes un réel de ce format tous les jours."
+  },
+  {
+   "id": "S7",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 424.9,
+   "frames": 168,
+   "text": "Numéro 3, et je veux que tu le fasses tout de suite après avoir regardé cette vidéo, je veux que tu appelles tous tes clients et que tu leur demandes"
+  },
+  {
+   "id": "S8",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 433.99,
+   "frames": 422,
+   "text": "pourquoi et comment ils ont réservé un rendez-vous avec toi avant de t'avoir payé. De cette manière, tu sauras ce qui a amené les gens qui ont dépensé chez toi… qui suivent la même chaîne."
+  },
+  {
+   "id": "S9",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 468.41,
+   "frames": 544,
+   "text": "Numéro 4, je veux que tu passes 5 fois 15 minutes dans ta journée à engager la conversation… qui se trouvent dans tes interactions."
+  },
+  {
+   "id": "S10",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 505.04,
+   "frames": 153,
+   "text": "Numéro 5, je veux que tu te ruines en ads, mets tout ton argent en ads avant de faire quoi que ce soit d'autre."
+  },
+  {
+   "id": "S11",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 516.98,
+   "frames": 192,
+   "text": "Mais ça, uniquement si tu as un show-up rate au-dessus de 80 % et uniquement si tu as un closing rate au-dessus de 20 %."
+  },
+  {
+   "id": "S12",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 554.31,
+   "frames": 296,
+   "text": "Et enfin numéro 6, tant que tu ne fais pas 50 000 euros par mois, je veux que tu passes 9 heures minimum de tes journées à faire les actions que je t'ai données dans cette vidéo qui vont vendre ton produit à ta place. Ok ?"
+  },
+  {
+   "id": "S13",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181217_0002_D.MP4",
+   "in": 584.95,
+   "frames": 88,
+   "text": "Et surtout, n'hésite pas à t'abonner à mon compte si tu veux plus de conseils comme ça."
+  }
+ ],
+ "grade": "curves=all='0/0.02 0.25/0.19 0.5/0.45 0.75/0.72 1/0.92',eq=saturation=0.78:contrast=1.03,colorbalance=rs=0.01:bs=0.03:rh=0.03:bh=-0.02,vignette=PI/4.8",
+ "grades": {
+  "0001": "curves=all='0/0.02 0.25/0.19 0.5/0.45 0.75/0.72 1/0.92',eq=saturation=0.78:contrast=1.03,colorbalance=rs=0.01:bs=0.03:rh=0.03:bh=-0.02,vignette=PI/4.8",
+  "0002": "curves=all='0/0.02 0.25/0.19 0.5/0.45 0.75/0.72 1/0.92',eq=saturation=0.78:contrast=1.03,colorbalance=rs=0.01:bs=0.03:rh=0.03:bh=-0.02,vignette=PI/4.8",
+  "0003": "curves=all='0/0.02 0.25/0.19 0.5/0.45 0.75/0.72 1/0.92',eq=saturation=0.78:contrast=1.03,colorbalance=rs=0.01:bs=0.03:rh=0.03:bh=-0.02,vignette=PI/4.8",
+  "0004": "curves=all='0/0.02 0.25/0.19 0.5/0.45 0.75/0.72 1/0.92',eq=saturation=0.78:contrast=1.03,colorbalance=rs=0.01:bs=0.03:rh=0.03:bh=-0.02,vignette=PI/4.8",
+  "0005": "curves=all='0/0 0.25/0.16 0.5/0.42 0.75/0.70 1/0.90',eq=saturation=0.72:contrast=1.05,colorbalance=rs=-0.01:bs=0.04:rh=0.04:gh=0.01:bh=-0.03,vignette=PI/4.5",
+  "0007": "curves=all='0/0 0.25/0.16 0.5/0.42 0.75/0.70 1/0.90',eq=saturation=0.72:contrast=1.05,colorbalance=rs=-0.01:bs=0.04:rh=0.04:gh=0.01:bh=-0.03,vignette=PI/4.5",
+  "0008": "curves=all='0/0 0.25/0.16 0.5/0.42 0.75/0.70 1/0.90',eq=saturation=0.72:contrast=1.05,colorbalance=rs=-0.01:bs=0.04:rh=0.04:gh=0.01:bh=-0.03,vignette=PI/4.5",
+  "0009": "curves=all='0/0 0.25/0.16 0.5/0.42 0.75/0.70 1/0.90',eq=saturation=0.72:contrast=1.05,colorbalance=rs=-0.01:bs=0.04:rh=0.04:gh=0.01:bh=-0.03,vignette=PI/4.5",
+  "0011": "curves=all='0/0 0.25/0.16 0.5/0.42 0.75/0.70 1/0.90',eq=saturation=0.72:contrast=1.05,colorbalance=rs=-0.01:bs=0.04:rh=0.04:gh=0.01:bh=-0.03,vignette=PI/4.5",
+  "0013": "curves=all='0/0 0.25/0.16 0.5/0.42 0.75/0.70 1/0.90',eq=saturation=0.72:contrast=1.05,colorbalance=rs=-0.01:bs=0.04:rh=0.04:gh=0.01:bh=-0.03,vignette=PI/4.5",
+  "0014": "curves=all='0/0 0.25/0.16 0.5/0.42 0.75/0.70 1/0.90',eq=saturation=0.72:contrast=1.05,colorbalance=rs=-0.01:bs=0.04:rh=0.04:gh=0.01:bh=-0.03,vignette=PI/4.5"
+ },
+ "shots": [
+  {
+   "f": [
+    0,
+    316
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    316,
+    566
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    566,
+    805
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    805,
+    939
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    939,
+    1323
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1323,
+    1467
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1467,
+    1635
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1635,
+    2057
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    2057,
+    2601
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    2601,
+    2754
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    2754,
+    2946
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    2946,
+    3242
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    3242,
+    3330
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  }
+ ]
+}

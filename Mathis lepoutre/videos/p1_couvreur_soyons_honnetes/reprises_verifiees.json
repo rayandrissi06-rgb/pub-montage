@@ -1,0 +1,52 @@
+[
+ {
+  "t": 30.46,
+  "verdict": "faux",
+  "note": "DOUBLON « tout » : faux — réécoute 30,20-30,95 « On gère tout. » une fois"
+ },
+ {
+  "t": 78.21,
+  "verdict": "faux",
+  "note": "REPRISE « je ne peux pas » : faux — 2 fenêtres, « je ne peux pas vous garantir de transformer mes visites » une fois"
+ },
+ {
+  "t": 90.74,
+  "verdict": "faux",
+  "note": "« draw | draw » : faux — Whisper sur la traîne ; réécoute 89,6 / 90,7 : « 3 places seulement, audit gratuit » une fois"
+ },
+ {
+  "t": 31.37,
+  "verdict": "faux",
+  "note": "DOUBLON « votre » : faux — 2 fenêtres (30,40 / 31,25) : « pour que votre calendrier se remplisse » une fois"
+ },
+ {
+  "t": 44.66,
+  "verdict": "faux",
+  "note": "DOUBLON « bien » (Lenny) : faux — pièce entière + fenêtre 44,70 : « Vous voyez bien, on est encore sur un toit. » une fois"
+ },
+ {
+  "t": 58.22,
+  "verdict": "faux",
+  "note": "DOUBLON « voilà » (Steve) : faux — Whisper sur un bout ; 2 fenêtres : « pour la couverture, pour la réfection de toiture » (deux « pour » du texte)"
+ },
+ {
+  "t": 16.94,
+  "verdict": "faux",
+  "note": "REPRISE « le problème » : faux — Whisper inventait sur le bout ; 2 fenêtres (16,70 / 17,40) : « Le problème, ce n'est pas votre savoir-faire » une fois"
+ },
+ {
+  "t": 30.1,
+  "verdict": "faux",
+  "note": "DOUBLON « tout » (v2) : faux — 2 fenêtres : « On gère tout pour que votre… » une fois"
+ },
+ {
+  "t": 44.03,
+  "verdict": "faux",
+  "note": "DOUBLON « bien » Lenny (v2) : faux — « Vous voyez bien, on est encore sur un toit » une fois"
+ },
+ {
+  "t": 77.81,
+  "verdict": "faux",
+  "note": "REPRISE « je ne peux pas » (v2) : faux — 2 fenêtres : « débutant, je ne peux pas vous garantir » une fois"
+ }
+]

@@ -1,0 +1,11 @@
+dérush : 2e passage (20:07-24:13) ; accroche = 4e départ ; « et les mois creux… / et les mois creux reviennent » (2e départ) ; « Le… » (faux départ) et le « et… » abandonné laissés dehors (fins exactes au profil) ; « je ne peux pas vous garantir de transformer mes visites » abandonné -> reprise de 1427,54 ; « 3 places seulement, audit gratuit » du 1er passage
+preuve : Lenny 1re lecture (72 650 €) ; Steve et Ménard dernière lecture ; Steve : bornes au son réel (le « S » de « Sur », la fin de « clients » : vérifiées par écoute isolée), pauses de 0,75 et 0,95 s ramenées à ~0,2 s ; « ramené » (entendu 4 fois sur 7) ; vidéo de Steve retournée (selfie en miroir : logo à l'envers)
+reprises (prep) : « on gère tout » faux ; « je ne peux pas » faux ; Lenny « vous voyez bien » faux (réécoutes isolées, 2 fenêtres)
+sous-titres : Matisse -> Mathis, Lény -> Lenny, Pruvo -> Pruvost, Toiture84 -> Toitures 84, remmené -> emmené, ces 1 mois -> ces un mois (CORRECTIONS)
+regard : caméra 1 sur « Publicité, appel, relance, organisation », l'appel final et « 3 places seulement » (outils/regard.py)
+
+04/11 15:50 — passe des coupes (fins de mots, doublons, reprises, texte complet) : 0 doublement ; texte attendu = écarts d'orthographe
+seulement (72 650, chantier/chantiers, trois/3, Leni/Lenny) ; 3 nouvelles alertes (votre, bien, voilà) et 2 « !! » (après « toujours »,
+fin) réécoutées isolées : toutes bonnes (verdicts dans reprises_verifiees.json / coupes_verifiees.json).
+
+04/11 18:35 — v2 (blancs resserrés, recollages des ressauts) : passes refaites ; 0 doublement ; texte complet = orthographe seulement ; alertes réécoutées isolées (2 fenêtres) : toutes fausses. coupe après « affluent, et » (10,63) : le « et » traînant était mangé -> recollée ; repasse propre (aucun « !! »).

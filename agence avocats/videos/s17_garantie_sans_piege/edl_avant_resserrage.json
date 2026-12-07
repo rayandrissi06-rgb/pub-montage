@@ -1,0 +1,38 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3242.69,
+   "frames": 560,
+   "text": "Avocat, une garantie sans piège, ça existe. Quand on propose une garantie, la première question est toujours la même : où est le piège ? Il n'y en a pas, il y a juste une logique. Nous nous engageons sur un nombre défini de nouveaux dossiers qualifiés chaque mois, et si les résultats prévus ne sont pas atteints, notre garantie s'applique."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3264.72,
+   "frames": 589,
+   "text": "C'est donc nous qui portons le risque, pas vous. Si nous prenons cet engagement, c'est parce que notre système a fait ses preuves, avec des avocats comme Maître Daniel. Génération, contact, qualification, vérification du besoin et du budget : tout est maîtrisé. Cliquez ci-dessous pour voir si vous êtes éligible."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3285.7,
+   "frames": 82,
+   "text": "Nous accompagnons que 5 avocats par trimestre."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    1231
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  }
+ ]
+}

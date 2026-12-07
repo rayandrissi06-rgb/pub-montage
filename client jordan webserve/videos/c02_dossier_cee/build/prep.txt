@@ -1,0 +1,17 @@
+c02_dossier_cee (script cee, accroche c02)
+client jordan webserve/videos/c02_dossier_cee : 30.30 s -> 26.90 s (3.40 s de blanc en moins, 7 morceaux)
+  pause de 0.77 s dans la prise S1 (micro_cale 3011.51) ramenée à 0.24 s
+  pause de 0.49 s dans la prise S1 (micro_cale 3018.35) ramenée à 0.24 s
+  pause de 0.52 s dans la prise S1 (micro_cale 3024.17) ramenée à 0.24 s
+  pause de 2.36 s dans la prise S1 (micro_cale 3028.04) ramenée à 0.24 s
+  pause de 0.43 s dans la prise S2 (micro_cale 3095.75) ramenée à 0.24 s
+
+MOTS :
+0:Un@0.07 1:dossier@0.13 2:CEE@0.57 3:ne@0.97 4:se@1.20 5:signe@1.37 6:pas@1.63 7:tout@1.73 8:seul,@1.93 9:il@2.20 10:faut@2.33 11:d'abord@2.47 12:un@2.77 13:client.@3.03 14:Thomas,@3.73 15:installateur@4.40 16:RGE,@4.80 17:a@5.37 18:signé@5.67 19:son@6.03 20:premier@6.13 21:devis@6.47 22:en@6.83 23:48@7.00 24:heures@7.37 25:après@7.67 26:avoir@7.87 27:lancé@8.00 28:son@8.43 29:système@8.53 30:d'acquisition.@8.93 31:Julien@10.03 32:reçoit@10.43 33:chaque@10.87 34:matin@11.03 35:des@11.37 36:rendez-vous@11.57 37:qualifiés@12.13 38:pour@12.57 39:des@13.00 40:travaux@13.17 41:éligibles@13.57 42:aux@14.23 43:primes@14.40 44:CEE.@14.73 45:Sofiane,@15.60 46:lui,@16.03 47:vient@16.23 48:de@16.40 49:nous@16.50 50:rejoindre,@16.63 51:il@17.17 52:nous@17.40 53:fait@17.53 54:confiance@17.67 55:et@17.97 56:ses@18.17 57:campagnes@18.23 58:arrivent.@18.67 59:Prospect,@19.20 60:relance,@19.87 61:qualification,@20.60 62:agenda,@21.43 63:on@21.83 64:s'occupe@22.03 65:de@22.47 66:tout.@22.50 67:On@22.83 68:ouvre@22.90 69:4@23.23 70:places@23.50 71:ce@23.90 72:mois-ci.@24.10 73:Clique@24.77 74:sur@24.93 75:En@25.07 76:savoir@25.27 77:plus@25.43 78:si@25.73 79:ça@26.13 80:t'intéresse.@26.33
+
+contrôle voix : tous les mots sont au niveau de Rayan 
+contrôle rushes : chaque morceau est au niveau de Rayan 
+
+REPRISES :
+  0.09-  2.00 [m0] « un dossier cee ne se signe pas » | « pas tout seul »  >>> DOUBLON « pas »
+-> client jordan webserve/videos/c02_dossier_cee/assets/voice.reprises.txt (1 signalés)

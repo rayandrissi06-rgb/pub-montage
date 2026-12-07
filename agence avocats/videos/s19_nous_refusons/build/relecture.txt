@@ -1,0 +1,8 @@
+« vos honoraires » confirmé (fenêtre 3547.7-3550.4)
+sous-titres : « Avocats, » -> « Avocat, », « cabinet » -> « cabinets », « client, » -> « clients, », « contacts, » -> « contact, », « qualifications, » -> « qualification, » (homophones, script)
+reprises : 0 signalée ; aucune coupe hors silence, aucun mot étiré
+passe coupes : « !! » fin 12,10 (« honoraires » entier, silence jusqu'à « Alors ») ; fin de « trimestre. » portée à -79 dB (+0,13 s) ; ressauts 3,10 et 25,80 recollés ; propre, 0 doublement, texte 97/97 (homophones seulement)
+
+2026-11-05 : nouvelle chaîne de voix (agence avocats/voix_chaine.txt), montage inchangé ; reprises_fines relancé : 0 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json).
+
+2026-11-14 : voix v3 (videos/s19_nous_refusons/voix_chaine.txt : compresseur doux et continu calé sur la voix isolée de la réf), montage inchangé ; reprises_fines relancé : 0 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json) ; masquage par la musique : aucun.

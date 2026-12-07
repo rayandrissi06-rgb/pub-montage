@@ -1,0 +1,315 @@
+{
+ "dur": 56.52,
+ "tempo": 1.0,
+ "src": "client Rayan/T&T/voix/p02_trois_entreprises.Edward.mp3",
+ "segments": [
+  {
+   "k": 0,
+   "text": "Imaginez : vous avez enfin décidé de rénover chez vous,",
+   "t0": 0.12,
+   "t1": 2.46,
+   "raw": [
+    0.11,
+    2.45
+   ],
+   "gap": 0.14
+  },
+  {
+   "k": 1,
+   "text": "en Occitanie.",
+   "t0": 2.6,
+   "t1": 3.31,
+   "raw": [
+    2.59,
+    3.3
+   ],
+   "gap": 0.28
+  },
+  {
+   "k": 2,
+   "text": "Vous appelez trois entreprises.",
+   "t0": 3.59,
+   "t1": 4.87,
+   "raw": [
+    3.81,
+    5.09
+   ],
+   "gap": 0.28
+  },
+  {
+   "k": 3,
+   "text": "La première ne rappelle jamais.",
+   "t0": 5.15,
+   "t1": 6.41,
+   "raw": [
+    5.37,
+    6.63
+   ],
+   "gap": 0.28
+  },
+  {
+   "k": 4,
+   "text": "La deuxième vous envoie un devis flou.",
+   "t0": 6.69,
+   "t1": 8.39,
+   "raw": [
+    7.1,
+    8.8
+   ],
+   "gap": 0.28
+  },
+  {
+   "k": 5,
+   "text": "La troisième commence les travaux,",
+   "t0": 8.67,
+   "t1": 10.16,
+   "raw": [
+    9.34,
+    10.83
+   ],
+   "gap": 0.12
+  },
+  {
+   "k": 6,
+   "text": "puis disparaît trois semaines.",
+   "t0": 10.28,
+   "t1": 11.47,
+   "raw": [
+    10.95,
+    12.14
+   ],
+   "gap": 0.42
+  },
+  {
+   "k": 7,
+   "text": "Si vous avez un projet et que vous voulez éviter ça,",
+   "t0": 11.89,
+   "t1": 14.02,
+   "raw": [
+    12.76,
+    14.89
+   ],
+   "gap": 0.14
+  },
+  {
+   "k": 8,
+   "text": "cliquez sur",
+   "t0": 14.16,
+   "t1": 14.92,
+   "raw": [
+    15.27,
+    16.03
+   ],
+   "gap": 0.1
+  },
+  {
+   "k": 9,
+   "text": "«en savoir plus»",
+   "t0": 15.02,
+   "t1": 15.95,
+   "raw": [
+    16.21,
+    17.14
+   ],
+   "gap": 0.1
+  },
+  {
+   "k": 10,
+   "text": "et demandez votre devis gratuit.",
+   "t0": 16.05,
+   "t1": 17.35,
+   "raw": [
+    17.25,
+    18.55
+   ],
+   "gap": 0.26
+  },
+  {
+   "k": 11,
+   "text": "Résultat :",
+   "t0": 17.61,
+   "t1": 18.18,
+   "raw": [
+    18.81,
+    19.38
+   ],
+   "gap": 0.22
+  },
+  {
+   "k": 12,
+   "text": "des mois perdus,",
+   "t0": 18.4,
+   "t1": 19.33,
+   "raw": [
+    19.78,
+    20.71
+   ],
+   "gap": 0.14
+  },
+  {
+   "k": 13,
+   "text": "un budget qui dérape, et une maison en chantier que vous n'osez plus montrer à personne.",
+   "t0": 19.47,
+   "t1": 23.35,
+   "raw": [
+    20.85,
+    24.73
+   ],
+   "gap": 0.23
+  },
+  {
+   "k": 14,
+   "text": "Chez T&T Construction,",
+   "t0": 23.58,
+   "t1": 24.8,
+   "raw": [
+    24.96,
+    26.18
+   ],
+   "gap": 0.1
+  },
+  {
+   "k": 15,
+   "text": "c'est l'inverse.",
+   "t0": 24.9,
+   "t1": 25.61,
+   "raw": [
+    26.28,
+    26.99
+   ],
+   "gap": 0.28
+  },
+  {
+   "k": 16,
+   "text": "Un devis clair sous 48 heures.",
+   "t0": 25.89,
+   "t1": 27.51,
+   "raw": [
+    27.36,
+    28.98
+   ],
+   "gap": 0.28
+  },
+  {
+   "k": 17,
+   "text": "La garantie décennale.",
+   "t0": 27.79,
+   "t1": 28.83,
+   "raw": [
+    29.37,
+    30.41
+   ],
+   "gap": 0.28
+  },
+  {
+   "k": 18,
+   "text": "Un seul conducteur de travaux.",
+   "t0": 29.11,
+   "t1": 30.34,
+   "raw": [
+    30.84,
+    32.07
+   ],
+   "gap": 0.13
+  },
+  {
+   "k": 19,
+   "text": "Un interlocuteur unique qui répond.",
+   "t0": 30.47,
+   "t1": 32.54,
+   "raw": [
+    32.2,
+    34.27
+   ],
+   "gap": 0.22
+  },
+  {
+   "k": 20,
+   "text": "Parce qu'un chantier réussi, c'est d'abord quelqu'un qui le pilote vraiment,",
+   "t0": 32.76,
+   "t1": 35.98,
+   "raw": [
+    34.49,
+    37.71
+   ],
+   "gap": 0.14
+  },
+  {
+   "k": 21,
+   "text": "du premier jour au dernier.",
+   "t0": 36.12,
+   "t1": 37.16,
+   "raw": [
+    37.89,
+    38.93
+   ],
+   "gap": 0.22
+  },
+  {
+   "k": 22,
+   "text": "Notre conducteur de travaux a démarré à 18 ans sur un chantier de 15 millions d'euros, et a piloté pendant 7 ans la rénovation d'un des plus grands centres hospitaliers de France, en site occupé,",
+   "t0": 37.38,
+   "t1": 47.14,
+   "raw": [
+    39.15,
+    48.91
+   ],
+   "gap": 0.14
+  },
+  {
+   "k": 23,
+   "text": "sans jamais lâcher un rendez-vous.",
+   "t0": 47.28,
+   "t1": 48.68,
+   "raw": [
+    49.16,
+    50.56
+   ],
+   "gap": 0.26
+  },
+  {
+   "k": 24,
+   "text": "On ne prend plus que 3 chantiers ce mois-ci.",
+   "t0": 48.94,
+   "t1": 50.86,
+   "raw": [
+    50.82,
+    52.74
+   ],
+   "gap": 0.18
+  },
+  {
+   "k": 25,
+   "text": "Cliquez sur",
+   "t0": 51.04,
+   "t1": 51.96,
+   "raw": [
+    52.92,
+    53.84
+   ],
+   "gap": 0.1
+  },
+  {
+   "k": 26,
+   "text": "«en savoir plus» et réclamez votre devis gratuit",
+   "t0": 52.06,
+   "t1": 54.67,
+   "raw": [
+    54.04,
+    56.65
+   ],
+   "gap": 0.1
+  },
+  {
+   "k": 27,
+   "text": "avant qu'il soit trop tard.",
+   "t0": 54.77,
+   "t1": 55.72,
+   "raw": [
+    56.77,
+    57.72
+   ],
+   "gap": 0.0
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+[
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "reprises_fines : 15 morceaux (m0, m8, m11, m14, m22, m24, m27, m35, m48, m54, m61, m62, m64, m67, m74)",
+  "note": "OK : inventions de Whisper sur les bouts de 0,3 s (« visitez www… », « christmas », « merci ») ; aucune moitié ne redonne le début de l'autre (build/ecoute_alertes.txt).",
+  "methode": "écoute isolée (05/11-06/11) : chaque morceau transcrit seul sur le brut (travail/voix/bt_voix.txt, travail/ecoute_doutes.txt), vote large-v3 + medium (travail/vote_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé par reprises_fines (build/ecoute_alertes.txt, outils/ecoute_alertes.py) ; doublons.py : 0 ; texte_attendu : homophones seuls"
+ },
+ {
+  "t": 54.08,
+  "verdict": "OK",
+  "cas": "m74 « plus tôt vous nous écrivez votre projet » entendu deux fois sur la fenêtre 187-195",
+  "note": "OK : fenêtre qui finit sur le « plus » suivant -> Whisper a continué la phrase. 51,85-55,25 / 53,70-55,25 / 53,70-57,10, large-v3 et medium : une seule fois. Brut : m73 et m74 = deux prises, seule m74 gardée.",
+  "methode": "idem"
+ },
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "texte_attendu : services/service, détaillé(s), acompte/à compte, particulier(s), plus tôt/plutôt",
+  "note": "homophones, rien de manquant ni en plus (216 mots entendus pour 217 attendus ; « Services, » compte un mot de plus dans l'attendu).",
+  "methode": "idem"
+ },
+ {
+  "t": 18.0,
+  "verdict": "OK",
+  "cas": "relecture « quand » entendu « compte », « devis » entendu « de »",
+  "note": "OK : brut 35,55-38,35 « …ce qui sera fait, quand et pour combien » ; 43,00-45,56 « Grâce à un devis détaillé établi selon votre projet. »",
+  "methode": "idem"
+ },
+ {
+  "t": 54.2,
+  "verdict": "DIT « écrivez »",
+  "cas": "« écrivez » (texte à lire : « décrivez »)",
+  "note": "DIT « écrivez » : 4 transcriptions sur 4 (2 prises, 2 modèles), spectre sans fermeture de « d » entre « nous » et « é » -> affiché « écrivez ».",
+  "methode": "idem"
+ },
+ {
+  "t": 9.72,
+  "verdict": "OK",
+  "cas": "voix rebornée (06/11) : « votre logement » entendu deux fois sur la fenêtre 34-42 (finit sur « et votre »)",
+  "note": "OK : 9,00-12,70 (phrase entière) large-v3 et medium : « Pendant ce temps, votre logement reste en travaux et votre vie en pause. » une seule fois ; la fenêtre coupée sur « et votre » fait inventer la suite.",
+  "methode": "idem"
+ }
+]

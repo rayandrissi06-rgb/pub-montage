@@ -1,0 +1,34 @@
+[
+ {
+  "rush": "0073",
+  "cote": "FIN",
+  "t": 107.387,
+  "note": "écoute auto : « c'est que recevant des ordres » / avec le bout voisin « c'est que recevoir des ordres c'est pas facile »"
+ },
+ {
+  "rush": "0073",
+  "cote": "DÉBUT",
+  "t": 107.63,
+  "note": "écoute auto : « C'est pas... C'est pas... C'est pas normal. » / avec le bout voisin « C'est pas toi, c'est pas normal. »"
+ },
+ {
+  "rush": "0073",
+  "cote": "FIN",
+  "t": 28.15,
+  "note": "« …je travaillais à Carrefour. » : mot fini à 28,07 (-40/-44 dBFS), coupe dans le silence, « Pourquoi ? » marmonné (exclu) attaque à 28,19 (04/11)"
+ },
+ {
+  "rush": "0073",
+  "cote": "FIN",
+  "t": 83.777,
+  "note": "« …une valeur fixe. » : mot fini vers 83,6 ; petit claquement à 83,72 gardé ; coupe à -46 dBFS (04/11)"
+ },
+ {
+  "rush": "0073",
+  "cote": "FIN",
+  "t": 28.183,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "« Carrefour » découpé au profil 10 ms : f 27,62-27,73, ou 27,74-27,96, r 27,97-28,17, occlusion du « p » 28,18, « Pourquoi » marmonné à 28,19 ; voix livrée (sans débruiteur) vs rush : ±3 dB sur toutes les bandes du « r » ; pause 0,28 s avant « Et au cours »"
+ }
+]

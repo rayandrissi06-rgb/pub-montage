@@ -1,0 +1,263 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2500.85,
+   "frames": 82,
+   "text": "Avocat indépendant, il ne reste plus que 5 places ce trimestre."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2526.3,
+   "frames": 118,
+   "text": "Ce trimestre, nous ouvrons 5 places. Pas 6, pas 10 : 5."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2530.85,
+   "frames": 241,
+   "text": "Et ce n'est pas un argument marketing, c'est la limite pour que chaque avocat reçoive un système vraiment calibré sur sa spécialité, sa zone et ses dossiers idéaux. Maître Daniel a pris l'une de ces places."
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2539.44,
+   "frames": 59,
+   "text": "Et ce n'est pas un argument marketing, c'est la limite pour que chaque avocat reçoive un système vraiment calibré sur sa spécialité, sa zone et ses dossiers idéaux. Maître Daniel a pris l'une de ces places."
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2542.64,
+   "frames": 112,
+   "text": "Aujourd'hui, notre équipe gère pour lui la génération des prospects, le contact, la qualification, la vérification du besoin et du budget, la transmission des dossiers."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2546.6,
+   "frames": 61,
+   "text": "Aujourd'hui, notre équipe gère pour lui la génération des prospects, le contact, la qualification, la vérification du besoin et du budget, la transmission des dossiers."
+  },
+  {
+   "id": "S7",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2548.78,
+   "frames": 106,
+   "text": "Aujourd'hui, notre équipe gère pour lui la génération des prospects, le contact, la qualification, la vérification du besoin et du budget, la transmission des dossiers."
+  },
+  {
+   "id": "S8",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2553.79,
+   "frames": 29,
+   "text": "Et tout est garanti. Quand les 5 places sont prises, la liste se ferme jusqu'au trimestre suivant. Cliquez ci-dessous pour voir si vous êtes éligible avant qu'il soit trop tard."
+  },
+  {
+   "id": "S9",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2555.49,
+   "frames": 69,
+   "text": "Et tout est garanti. Quand les 5 places sont prises, la liste se ferme jusqu'au trimestre suivant. Cliquez ci-dessous pour voir si vous êtes éligible avant qu'il soit trop tard."
+  },
+  {
+   "id": "S10",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2557.95,
+   "frames": 36,
+   "text": "Et tout est garanti. Quand les 5 places sont prises, la liste se ferme jusqu'au trimestre suivant. Cliquez ci-dessous pour voir si vous êtes éligible avant qu'il soit trop tard."
+  },
+  {
+   "id": "S11",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2559.84,
+   "frames": 94,
+   "text": "Et tout est garanti. Quand les 5 places sont prises, la liste se ferme jusqu'au trimestre suivant. Cliquez ci-dessous pour voir si vous êtes éligible avant qu'il soit trop tard."
+  },
+  {
+   "id": "S12",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2564.25,
+   "frames": 52,
+   "text": "Notre équipe vous contacte."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    82
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    82,
+    200
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.12
+  },
+  {
+   "f": [
+    200,
+    441
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    441,
+    500
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.12
+  },
+  {
+   "f": [
+    500,
+    612
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    612,
+    673
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.12
+  },
+  {
+   "f": [
+    673,
+    779
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    779,
+    808
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.12
+  },
+  {
+   "f": [
+    808,
+    877
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    877,
+    913
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.12
+  },
+  {
+   "f": [
+    913,
+    1007
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1007,
+    1053
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.12
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   2.7333,
+   0.0
+  ],
+  [
+   2.7333,
+   6.6667,
+   2.7333
+  ],
+  [
+   6.6667,
+   14.7,
+   6.6667
+  ],
+  [
+   15.2567,
+   17.2233,
+   14.7
+  ],
+  [
+   17.3333,
+   21.0667,
+   16.6667
+  ],
+  [
+   21.2933,
+   23.3267,
+   20.4
+  ],
+  [
+   23.4733,
+   27.0067,
+   22.4333
+  ],
+  [
+   27.1333,
+   28.1,
+   25.9667
+  ],
+  [
+   28.8333,
+   31.1333,
+   26.9333
+  ],
+  [
+   31.2933,
+   32.4933,
+   29.2333
+  ],
+  [
+   33.1833,
+   36.3167,
+   30.4333
+  ],
+  [
+   36.3,
+   37.8333,
+   33.5667
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert"
+}

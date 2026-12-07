@@ -1,0 +1,45 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3489.9,
+   "frames": 150,
+   "text": "Dans les CEE, le bouche à oreille vous mène à quelques centaines de milliers d'euros, pas plus."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3517.46,
+   "frames": 376,
+   "text": "Thomas, installateur RGE, a débloqué ça avec un vrai système d'acquisition. Premier devis signé en 48 heures. Julien se déplace uniquement chez des clients déjà qualifiés. Sofiane, lui, vient tout juste de nous faire confiance."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3531.92,
+   "frames": 94,
+   "text": "Nous remplissons votre agenda pour que vous choisissiez votre chantier."
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 3538.01,
+   "frames": 126,
+   "text": "Il reste 4 places. Cliquez sur En savoir plus, si ça vous intéresse."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    746
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0
+  }
+ ]
+}

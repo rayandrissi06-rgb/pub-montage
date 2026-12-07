@@ -1,0 +1,18 @@
+{"src": "client Rayan/alpes tcr/voix off/alpes_voix.m4a", "morceaux": "client Rayan/alpes tcr/travail/voix/alpes_voix.json", "tempo": 1.0, "_note": "voix enregistrée par l'utilisateur (06/11 02:18, Téléchargements « The Wabi 5.m4a » -> voix off/alpes_voix.m4a : 4 scripts à la suite) ; script 3 « La spécialité pierre et pisé » ; dernière bonne prise de chaque phrase ; doutes : travail/ecoute_doutes.txt", "keep": [
+  [72, "Vous avez une maison en pierre ou en pisé et vous voulez ouvrir un mur ?", {"a": 161.79, "b": 164.76}],
+  [73, "Ne confiez pas ça à n'importe qui.", {"a": 165.06, "b": 166.44}],
+  [74, "Un mur en pierre ou en pisé ne se perce pas comme une cloison classique.", {"gap": 0.42, "a": 166.9, "b": 169.58}],
+  [75, "Une mauvaise ouverture, un mauvais renfort,", {"a": 169.99, "b": 172.37}],
+  [79, "et c'est toute la structure qui peut être fragilisée.", {"a": 177.29, "b": 179.28}],
+  [80, "Chez Alpes TCR, c'est l'une des spécialités.", {"gap": 0.42, "a": 179.69, "b": 181.73}],
+  [92, "L'équipe sait étudier la structure,", {"a": 207.96, "b": 209.57}],
+  [93, "poser les bons renforts, et réaliser l'ouverture proprement, avec des finitions soignées qui respectent le caractère de votre maison.", {"a": 209.78, "b": 214.99}],
+  [94, "Alpes TCR intervient autour de Grenoble, Chambéry,", {"gap": 0.42, "a": 216.9, "b": 219.8}],
+  [95, "Annecy et Lyon,", {"b_fixe": 221.2, "_note": "la suite de la prise (« pour des extensions, des rénovations ») reprise ensuite (m98, m99) : coupée au creux après « Lyon » (-37 dB)", "a": 219.97, "b": 221.2}],
+  [98, "pour des extensions,", {"a": 227.5, "b": 228.53}],
+  [99, "des rénovations et des ouvertures de murs porteurs.", {"a": 228.57, "b": 230.79}],
+  [100, "L'entreprise est assurée en décennale,", {"a": 231.34, "b": 233.19}],
+  [104, "et vous êtes suivi par un interlocuteur du début à la fin.", {"a": 239.81, "b": 242.63}],
+  [105, "Vous avez un projet de rénovation ou d'extension ?", {"gap": 0.42, "a": 243.07, "b": 244.92}],
+  [107, "Remplissez le formulaire ci-dessous, et vous recevez votre devis sous 48 heures.", {"a": 248.96, "b": 252.17}]
+]}

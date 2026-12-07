@@ -1,0 +1,273 @@
+{
+ "source": "pub Rayan/Rush/ancien rush/DJI_20261008151157_0082_D.MP4",
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "in": 144.63,
+   "frames": 116,
+   "text": "Si vous construisez des maisons neuves et que votre carnet de commandes dépend encore du bouche à oreille,"
+  },
+  {
+   "id": "S2",
+   "in": 181.98,
+   "frames": 229,
+   "text": "j'ai un système que j'implémente directement dans votre entreprise et qui vous permettrait de recevoir chaque semaine des demandes de devis pour de la construction de maisons neuves."
+  },
+  {
+   "id": "S3",
+   "in": 217.05,
+   "frames": 113,
+   "text": "Et puis pas besoin de nous croire sur parole, il suffit juste de regarder où est-ce qu'on est actuellement."
+  },
+  {
+   "id": "S4",
+   "in": 258.7,
+   "frames": 333,
+   "text": "Par exemple, chez T&T Construction, on a apporté 5 demandes de construction de maison neuve, 8 demandes de rénovation complète, et tout ça en moins d'un mois de campagne pour seulement 400 euros de budget publicitaire investi."
+  },
+  {
+   "id": "S5",
+   "in": 311.16,
+   "frames": 212,
+   "text": "Ah oui, et aussi, Infiniment Bleu, qui a reçu 30 demandes de devis en seulement un mois de campagne et a signé son premier chantier en moins de deux semaines."
+  },
+  {
+   "id": "S6",
+   "in": 346.89,
+   "frames": 138,
+   "text": "Et c'est pas de la chance, c'est une méthode qu'on applique à chaque constructeur de maison qu'on accompagne."
+  },
+  {
+   "id": "S7",
+   "in": 398.22,
+   "frames": 142,
+   "text": "Cliquez sur le bouton En savoir plus et on regarde ensemble quel chantier on pourrait vous apporter."
+  }
+ ],
+ "grade": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+ "shots": [
+  {
+   "f": [
+    0,
+    41
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "crop": [
+    424,
+    1202,
+    1052,
+    1870
+   ]
+  },
+  {
+   "f": [
+    41,
+    116
+   ],
+   "type": "cam",
+   "zoom": 1.18,
+   "crop": [
+    476,
+    1315,
+    892,
+    1586
+   ]
+  },
+  {
+   "f": [
+    116,
+    199
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "crop": [
+    432,
+    1160,
+    1052,
+    1870
+   ]
+  },
+  {
+   "f": [
+    199,
+    345
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "note": "sous la carte 1",
+   "crop": [
+    466,
+    1210,
+    956,
+    1700
+   ]
+  },
+  {
+   "f": [
+    345,
+    399
+   ],
+   "type": "cam",
+   "zoom": 1.18,
+   "crop": [
+    417,
+    1316,
+    892,
+    1586
+   ]
+  },
+  {
+   "f": [
+    399,
+    458
+   ],
+   "type": "cam",
+   "zoom": "wide",
+   "crop": [
+    147,
+    672,
+    1350,
+    2400
+   ]
+  },
+  {
+   "f": [
+    458,
+    505
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "crop": [
+    414,
+    1202,
+    1052,
+    1870
+   ]
+  },
+  {
+   "f": [
+    505,
+    704
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "note": "sous la carte 2",
+   "crop": [
+    456,
+    1285,
+    956,
+    1700
+   ]
+  },
+  {
+   "f": [
+    704,
+    791
+   ],
+   "type": "cam",
+   "zoom": 1.3,
+   "crop": [
+    510,
+    1288,
+    808,
+    1438
+   ]
+  },
+  {
+   "f": [
+    791,
+    842
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "crop": [
+    327,
+    1202,
+    1052,
+    1870
+   ]
+  },
+  {
+   "f": [
+    842,
+    931
+   ],
+   "type": "cam",
+   "zoom": 1.18,
+   "crop": [
+    449,
+    1368,
+    892,
+    1586
+   ]
+  },
+  {
+   "f": [
+    931,
+    1003
+   ],
+   "type": "broll",
+   "src": "pub Rayan/Rush/ancien rush/DJI_20261008154853_0091_D.MP4",
+   "in": 24.0
+  },
+  {
+   "f": [
+    1003,
+    1036
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "crop": [
+    411,
+    1173,
+    1052,
+    1870
+   ]
+  },
+  {
+   "f": [
+    1036,
+    1141
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "note": "sous la carte 3",
+   "crop": [
+    443,
+    1225,
+    956,
+    1700
+   ]
+  },
+  {
+   "f": [
+    1141,
+    1190
+   ],
+   "type": "cam",
+   "zoom": 1.18,
+   "crop": [
+    533,
+    1232,
+    892,
+    1586
+   ]
+  },
+  {
+   "f": [
+    1190,
+    1283
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "crop": [
+    437,
+    1127,
+    1052,
+    1870
+   ]
+  }
+ ]
+}

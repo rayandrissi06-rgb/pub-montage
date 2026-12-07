@@ -1,0 +1,28 @@
+s11_cinq_places (script agence, accroche s11)
+agence avocats/videos/s11_cinq_places : 38.67 s -> 35.13 s (3.53 s de blanc en moins, 13 morceaux)
+  pause de 0.86 s dans la prise S2 (micro_cale 2525.50) ramenée à 0.24 s
+  pause de 0.81 s dans la prise S3 (micro_cale 2538.74) ramenée à 0.24 s
+  S3 (micro_cale) : 0.11 s de blanc retirées aux bords
+  pause de 0.47 s dans la prise S4 (micro_cale 2546.24) ramenée à 0.24 s
+  pause de 0.40 s dans la prise S4 (micro_cale 2548.49) ramenée à 0.24 s
+  S4 (micro_cale) : 0.13 s de blanc retirées aux bords
+  pause de 0.97 s dans la prise S5 (micro_cale 2554.63) ramenée à 0.24 s
+  pause de 0.40 s dans la prise S5 (micro_cale 2557.66) ramenée à 0.24 s
+  pause de 0.93 s dans la prise S5 (micro_cale 2559.02) ramenée à 0.24 s
+  S6 (micro_cale) : 0.17 s de blanc retirées aux bords
+
+COUPES (voix juste à côté ; > voix-20 dB = à corriger) :
+s11_cinq_places                    13 morceaux, 1 coupe(s) hors silence
+   S8 fin à 2552.19 : -51 dB (voix -29) « …ransmission des dossiers. »
+TOTAL 1
+
+MOTS ÉTIRÉS (reprise cachée ? écouter le profil + bouts isolés) : aucun
+
+MOTS :
+0:Avocat@0.07 1:indépendant?@0.40 2:Il@1.07 3:ne@1.10 4:reste@1.20 5:plus@1.37 6:que@1.47 7:5@1.57 8:places@1.83 9:ce@2.07 10:trimestre.@2.23 11:Ce@2.70 12:trimestre,@2.83 13:nous@3.37 14:ouvrons@3.53 15:5@4.13 16:places.@4.27 17:Pas@4.73 18:6,@4.93 19:pas@5.37 20:10,@5.53 21:5.@6.23 22:Et@6.73 23:ce@6.73 24:n'est@6.83 25:pas@6.97 26:un@7.13 27:argument@7.17 28:marketing,@7.47 29:c'est@8.07 30:la@8.37 31:limite@8.40 32:pour@8.87 33:que@9.27 34:chaque@9.43 35:avocat@9.63 36:reçoive@10.07 37:un@10.37 38:système@10.43 39:vraiment@10.77 40:calibré@11.37 41:sur@11.77 42:sa@11.93 43:spécialité,@12.23 44:sa@12.73 45:zone@13.13 46:et@13.43 47:ses@13.73 48:dossiers@13.87 49:idéaux.@14.20 50:Maître@14.87 51:Daniel@15.07 52:a@15.33 53:pris@15.63 54:l'une@15.83 55:de@16.07 56:ces@16.23 57:places.@16.27 58:Aujourd'hui,@16.73 59:notre@17.20 60:équipe@17.63 61:gère@18.07 62:pour@18.33 63:lui@18.60 64:la@18.80 65:génération@19.13 66:des@19.63 67:prospects,@19.83 68:le@20.33 69:compte-taxe,@20.53 70:la@21.27 71:qualification,@21.47 72:la@22.33 73:vérification@22.57 74:du@23.00 75:besoin@23.33 76:et@23.67 77:du@24.03 78:budget,@24.17 79:la@24.60 80:transmission@24.93 81:des@25.30 82:dossiers.@25.67 83:Et@26.03 84:tout@26.07 85:est@26.23 86:garanti.@26.33 87:Quand@26.97 88:les@27.10 89:5@27.23 90:places@27.40 91:sont@27.60 92:prises,@27.77 93:la@28.33 94:liste@28.43 95:se@28.73 96:ferme,@28.80 97:jusqu'au@29.17 98:trimestre@29.63 99:suivant.@30.00 100:Cliquez@30.60 101:ci-dessus@30.77 102:pour@31.13 103:voir@31.33 104:si@31.53 105:vous@31.67 106:êtes@31.77 107:éligible@31.87 108:avant@32.47 109:qu'il@32.73 110:soit@32.97 111:trop@33.07 112:tard.@33.20 113:notre@33.67 114:équipe@33.77 115:vous@34.30 116:contacte.@34.37
+
+ATTENTION mots faibles (voix de l'équipe ?) : [('que', 9.893), ('sa', 12.553), ('spécialité,', 12.86), ('lui', 19.89), ('dossiers.', 27.34), ('contacte.', 37.747)]
+contrôle rushes : chaque morceau est au niveau de Rayan 
+
+REPRISES :
+-> agence avocats/videos/s11_cinq_places/assets/voice.reprises.txt (0 signalés)

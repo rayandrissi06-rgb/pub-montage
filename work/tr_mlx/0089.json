@@ -1,0 +1,269 @@
+{
+ "text": " Je filme là ? Si vous avez un projet de rénovation ou de construction dans les bouches du RON, si vous avez un projet de rénovation ou de construction...",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 0.98,
+   "text": " Je filme là ?",
+   "tokens": [
+    50364,
+    2588,
+    26488,
+    3684,
+    2506,
+    50389
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4207151624891493,
+   "compression_ratio": 1.4857142857142858,
+   "no_speech_prob": 0.6954166293144226,
+   "words": [
+    {
+     "word": " Je",
+     "start": 0.0,
+     "end": 0.08,
+     "probability": 0.274658203125
+    },
+    {
+     "word": " filme",
+     "start": 0.08,
+     "end": 0.22,
+     "probability": 0.84375
+    },
+    {
+     "word": " là",
+     "start": 0.22,
+     "end": 0.56,
+     "probability": 0.953125
+    },
+    {
+     "word": " ?",
+     "start": 0.56,
+     "end": 0.98,
+     "probability": 0.414794921875
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 0.98,
+   "end": 3.8,
+   "text": " Si vous avez un projet de rénovation ou de construction dans les bouches du RON,",
+   "tokens": [
+    50409,
+    4909,
+    2630,
+    11766,
+    517,
+    17929,
+    368,
+    3960,
+    4185,
+    399,
+    2820,
+    368,
+    6435,
+    2680,
+    1512,
+    272,
+    2220,
+    279,
+    1581,
+    497,
+    1928,
+    11,
+    50556
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4207151624891493,
+   "compression_ratio": 1.4857142857142858,
+   "no_speech_prob": 0.6954166293144226,
+   "words": [
+    {
+     "word": " Si",
+     "start": 0.98,
+     "end": 1.06,
+     "probability": 0.8828125
+    },
+    {
+     "word": " vous",
+     "start": 1.06,
+     "end": 1.18,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " avez",
+     "start": 1.18,
+     "end": 1.36,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " un",
+     "start": 1.36,
+     "end": 1.44,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " projet",
+     "start": 1.44,
+     "end": 1.74,
+     "probability": 0.998046875
+    },
+    {
+     "word": " de",
+     "start": 1.74,
+     "end": 1.92,
+     "probability": 0.986328125
+    },
+    {
+     "word": " rénovation",
+     "start": 1.92,
+     "end": 2.4,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " ou",
+     "start": 2.4,
+     "end": 2.54,
+     "probability": 0.9453125
+    },
+    {
+     "word": " de",
+     "start": 2.54,
+     "end": 2.78,
+     "probability": 0.90380859375
+    },
+    {
+     "word": " construction",
+     "start": 2.78,
+     "end": 3.04,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " dans",
+     "start": 3.04,
+     "end": 3.2,
+     "probability": 0.9755859375
+    },
+    {
+     "word": " les",
+     "start": 3.2,
+     "end": 3.36,
+     "probability": 0.98388671875
+    },
+    {
+     "word": " bouches",
+     "start": 3.36,
+     "end": 3.58,
+     "probability": 0.6669921875
+    },
+    {
+     "word": " du",
+     "start": 3.58,
+     "end": 3.7,
+     "probability": 0.7578125
+    },
+    {
+     "word": " RON,",
+     "start": 3.7,
+     "end": 3.8,
+     "probability": 0.2041015625
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 3.94,
+   "end": 6.24,
+   "text": " si vous avez un projet de rénovation ou de construction...",
+   "tokens": [
+    50556,
+    1511,
+    2630,
+    11766,
+    517,
+    17929,
+    368,
+    3960,
+    4185,
+    399,
+    2820,
+    368,
+    6435,
+    485,
+    50656
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4207151624891493,
+   "compression_ratio": 1.4857142857142858,
+   "no_speech_prob": 0.6954166293144226,
+   "words": [
+    {
+     "word": " si",
+     "start": 3.94,
+     "end": 3.96,
+     "probability": 0.8916015625
+    },
+    {
+     "word": " vous",
+     "start": 3.96,
+     "end": 4.06,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " avez",
+     "start": 4.06,
+     "end": 4.2,
+     "probability": 0.99609375
+    },
+    {
+     "word": " un",
+     "start": 4.2,
+     "end": 4.3,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " projet",
+     "start": 4.3,
+     "end": 4.54,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " de",
+     "start": 4.54,
+     "end": 4.68,
+     "probability": 0.994140625
+    },
+    {
+     "word": " rénovation",
+     "start": 4.68,
+     "end": 5.2,
+     "probability": 0.998046875
+    },
+    {
+     "word": " ou",
+     "start": 5.2,
+     "end": 5.34,
+     "probability": 0.97802734375
+    },
+    {
+     "word": " de",
+     "start": 5.34,
+     "end": 5.56,
+     "probability": 0.986328125
+    },
+    {
+     "word": " construction...",
+     "start": 5.56,
+     "end": 6.24,
+     "probability": 0.734375
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

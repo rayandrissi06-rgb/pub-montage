@@ -1,0 +1,330 @@
+{
+ "dur": 46.99,
+ "decoupe": "exacte",
+ "segments": [
+  {
+   "k": 3,
+   "text": "Il est 3 heures du matin,",
+   "t0": 0.25,
+   "t1": 1.246,
+   "raw": [
+    8.18,
+    9.18
+   ],
+   "gain": 0.5,
+   "gap": 0.25
+  },
+  {
+   "k": 4,
+   "text": "il pleut,",
+   "t0": 1.386,
+   "t1": 2.002,
+   "raw": [
+    9.75,
+    10.37
+   ],
+   "gain": 0.3,
+   "gap": 0.14
+  },
+  {
+   "k": 5,
+   "text": "et vous écoutez une goutte tomber dans un seau.",
+   "t0": 2.062,
+   "t1": 3.807,
+   "raw": [
+    10.37,
+    12.12
+   ],
+   "gain": 2.9,
+   "gap": 0.06
+  },
+  {
+   "k": 13,
+   "text": "Vous avez posé le seau avant d'aller vous coucher,",
+   "t0": 4.087,
+   "t1": 6.075,
+   "raw": [
+    24.39,
+    26.38
+   ],
+   "gain": 1.1,
+   "gap": 0.28
+  },
+  {
+   "k": 30,
+   "text": "en vous disant que vous regarderiez ça demain.",
+   "t0": 6.215,
+   "t1": 7.901,
+   "raw": [
+    56.6,
+    58.29
+   ],
+   "gain": 2.3,
+   "gap": 0.14
+  },
+  {
+   "k": 32,
+   "text": "Puis demain",
+   "t0": 8.181,
+   "t1": 8.843,
+   "raw": [
+    59.54,
+    60.21
+   ],
+   "gain": -2.6,
+   "gap": 0.28
+  },
+  {
+   "k": 33,
+   "text": "devient la semaine prochaine.",
+   "t0": 8.903,
+   "t1": 10.059,
+   "raw": [
+    60.21,
+    61.37
+   ],
+   "gain": 2.6,
+   "gap": 0.06
+  },
+  {
+   "k": 46,
+   "text": "Pendant ce temps, l'eau passe dans l'isolation,",
+   "t0": 10.338,
+   "t1": 12.125,
+   "raw": [
+    76.52,
+    78.31
+   ],
+   "gain": 1.2,
+   "gap": 0.28
+  },
+  {
+   "k": 49,
+   "text": "atteint la charpente,",
+   "t0": 12.265,
+   "t1": 13.54,
+   "raw": [
+    81.8,
+    83.08
+   ],
+   "gain": 1.6,
+   "gap": 0.14
+  },
+  {
+   "k": 54,
+   "text": "et ce qui aurait été une réparation",
+   "t0": 13.68,
+   "t1": 15.526,
+   "raw": [
+    90.53,
+    92.38
+   ],
+   "gain": 1.2,
+   "gap": 0.14
+  },
+  {
+   "k": 55,
+   "text": "devient une rénovation.",
+   "t0": 15.586,
+   "t1": 16.921,
+   "raw": [
+    92.38,
+    93.72
+   ],
+   "gain": 3.5,
+   "gap": 0.06
+  },
+  {
+   "k": 60,
+   "text": "Cameron,",
+   "t0": 17.341,
+   "t1": 17.914,
+   "raw": [
+    99.53,
+    100.11
+   ],
+   "gain": -2.2,
+   "gap": 0.42
+  },
+  {
+   "k": 61,
+   "text": "couvreur chez PRO&TOIT,",
+   "t0": 17.994,
+   "t1": 19.379,
+   "raw": [
+    100.19,
+    101.58
+   ],
+   "gain": -2.2,
+   "gap": 0.08
+  },
+  {
+   "k": 62,
+   "text": "voit cette histoire depuis 20 ans,",
+   "t0": 19.439,
+   "t1": 21.025,
+   "raw": [
+    101.58,
+    103.17
+   ],
+   "gain": -1.4,
+   "gap": 0.06
+  },
+  {
+   "k": 63,
+   "text": "de père",
+   "t0": 21.165,
+   "t1": 21.907,
+   "raw": [
+    103.43,
+    104.18
+   ],
+   "gain": -0.9,
+   "gap": 0.14
+  },
+  {
+   "k": 64,
+   "text": "en fils. Et elle commence presque toujours par une petite fuite qu'on a laissée attendre.",
+   "t0": 21.967,
+   "t1": 26.034,
+   "raw": [
+    104.18,
+    108.25
+   ],
+   "gain": -0.5,
+   "gap": 0.06
+  },
+  {
+   "k": 67,
+   "text": "Chez lui,",
+   "t0": 26.314,
+   "t1": 27.207,
+   "raw": [
+    110.61,
+    111.51
+   ],
+   "gain": 0.1,
+   "gap": 0.28
+  },
+  {
+   "k": 68,
+   "text": "on ne vous vend pas une toiture neuve :",
+   "t0": 27.267,
+   "t1": 28.739,
+   "raw": [
+    111.51,
+    112.99
+   ],
+   "gain": -0.3,
+   "gap": 0.06
+  },
+  {
+   "k": 72,
+   "text": "on cherche d'abord d'où vient l'eau, et on répare ce qui doit l'être.",
+   "t0": 28.959,
+   "t1": 32.162,
+   "raw": [
+    119.24,
+    122.45
+   ],
+   "gain": -0.3,
+   "gap": 0.22
+  },
+  {
+   "k": 73,
+   "text": "Intervention rapide,",
+   "t0": 32.342,
+   "t1": 34.151,
+   "raw": [
+    122.45,
+    124.26
+   ],
+   "gain": 1.4,
+   "gap": 0.18
+  },
+  {
+   "k": 75,
+   "text": "assurance décennale,",
+   "t0": 34.291,
+   "t1": 35.978,
+   "raw": [
+    125.91,
+    127.6
+   ],
+   "gain": 1.2,
+   "gap": 0.14
+  },
+  {
+   "k": 77,
+   "text": "déplacement et devis gratuits.",
+   "t0": 36.118,
+   "t1": 37.981,
+   "raw": [
+    129.6,
+    131.47
+   ],
+   "gain": -0.7,
+   "gap": 0.14
+  },
+  {
+   "k": 79,
+   "text": "Autour de Saint-Lô,",
+   "t0": 38.401,
+   "t1": 39.817,
+   "raw": [
+    134.61,
+    136.03
+   ],
+   "gain": -0.2,
+   "gap": 0.42
+  },
+  {
+   "k": 80,
+   "text": "Granville,",
+   "t0": 39.877,
+   "t1": 40.901,
+   "raw": [
+    136.03,
+    137.06
+   ],
+   "gain": -1.2,
+   "gap": 0.06
+  },
+  {
+   "k": 81,
+   "text": "Cherbourg",
+   "t0": 40.961,
+   "t1": 41.904,
+   "raw": [
+    137.06,
+    138.01
+   ],
+   "gain": -1.1,
+   "gap": 0.06
+  },
+  {
+   "k": 82,
+   "text": "et Isigny-sur-Mer,",
+   "t0": 41.964,
+   "t1": 42.97,
+   "raw": [
+    138.01,
+    139.02
+   ],
+   "gain": -3.6,
+   "gap": 0.06
+  },
+  {
+   "k": 86,
+   "text": "remplissez le formulaire ci-dessous avant que le seau ne soit plein.",
+   "t0": 43.11,
+   "t1": 46.048,
+   "raw": [
+    148.54,
+    151.48
+   ],
+   "gain": 0.0,
+   "gap": 0.14
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+  0.25-  3.46 [m94] Après chaque tempête, les inconnus sonnent chez vous pour réparer votre toit.
+               entendu : Après chaque tempête, les inconnus seuls chez vous pour réparer votre toit.
+  3.63-  4.56 [m95] Faites attention.
+               entendu : Faites attention !
+  4.74-  5.83 [m96] Le vent est tombé,
+               entendu : Le vent est tombé.
+  5.89-  7.26 [m97] les tuiles sont par terre,
+               entendu : Les tuiles sont par terre.
+  7.32- 11.52 [m98] et quelqu'un se présente à votre porte en disant qu'il passait par là et qu'il a vu votre toit.
+               entendu : Et quelqu'un se présente à votre porte en disant qu'il passait par là et qu'il a vu votre toit.
+ 11.79- 13.15 [m100] Il propose de monter tout de suite,
+               entendu : Il propose de monter tout de suite.
+ 13.21- 15.07 [m101] pour un prix donné sur le pas de la porte.
+               entendu : Pour un prix donné sur le pas de la porte.
+ 15.25- 18.07 [m102] C'est ce qui arrive trop souvent après un coup de vent.
+               entendu : C'est ce qui arrive trop souvent après un coup de vent.
+ 18.49- 20.81 [m106] Cameron, lui, est couvreur chez PRO&TOIT
+               entendu : Cameron, lui, est couvreur chez Pro et Toi.
+ 20.91- 23.21 [m110] depuis 20 ans, de père en fils,
+               entendu : Depuis 20 ans, de père en fils,
+ 23.27- 24.58 [m111] assuré en décennale,
+               entendu : Assuré en décennal.
+ 24.72- 26.21 [m115] et il travaille dans votre région,
+               entendu : Et ils travaillent dans votre région.
+ 26.35- 27.06 [m116] pas de passage.
+               entendu : Pas de passage.
+ 27.24- 28.93 [m117] Il se déplace gratuitement,
+               entendu : Il se déplace gratuitement.
+ 28.99- 30.41 [m118] examine la toiture,
+               entendu : Examine la toiture.
+ 30.55- 33.21 [m120] et vous remet un devis détaillé étape par étape :
+               entendu : Et vous remet un devis détaillé étape par étape.
+ 33.33- 34.80 [m121] description des travaux,
+               entendu : Description des travaux
+ 34.86- 36.29 [m122] mise en place du chantier,
+               entendu : Mise en place du chantier.
+ 36.35- 36.96 [m123] prix,
+               entendu : Prix
+ 37.02- 37.84 [m124] et garanties.
+               entendu : Et garantie.
+ 38.12- 39.81 [m127] Vous savez à qui vous avez affaire.
+               entendu : Vous savez à qui vous avez à faire.
+ 40.23- 41.54 [m128] Autour de Saint-Lô,
+               entendu : Autour de Saint-Lô,
+ 41.60- 42.47 [m129] Granville,
+               entendu : Grandville
+ 42.53- 43.35 [m130] Cherbourg
+               entendu : Cherbourg
+ 43.41- 44.61 [m131] et Isigny-sur-Mer,
+               entendu : Et ici, mission mère.
+               >>> texte différent (0.56)
+               >>> fin ? « mer » / entendu « mère »
+ 44.75- 46.74 [m137] remplissez le formulaire ci-dessous,
+               entendu : Remplissez le formulaire ci-dessous et
+               >>> fin ? « dessous » / entendu « et »
+ 46.80- 48.31 [m138] et c'est vous qui choisissez d'appeler.
+               entendu : Et c'est vous qui choisissez d'appeler.
+
+2 morceau(x) signalé(s) — chacun vérifié à part (outils/ecouter.py) avant le rendu.

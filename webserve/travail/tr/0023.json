@@ -1,0 +1,2700 @@
+{
+ "text": " qu'une petite mesure de riz crée la gratitude et une grande crée la rancune. Quand un... Il rate la tête, voilà. Je m'y crois. Un homme affamé reçoit... Trappe un homme tous les jours pendant 99 jours. Arrête au centième, il te remerciera. Nourris un homme tous les jours pendant 99 jours, puis arrête au centième. Il te détestera. J'adore cette phrase. Même homme, réaction opposée. Et il y a un proverbe chinois qui a expliqué pourquoi il y a 100 ans. Ça dit qu'une petite mesure de riz crée la gratitude et une grande crée la rancune. Quand un homme affamé reçoit le peu de riz que tu lui as laissé de côté, Là, ce qu'il dit, c'est la plus grosse leçon de vie qu'on peut tous en tirer. Là ce dont Evan parle dans ce réel C'est extrêmement important de le comprendre Et moi ça a tout changé dans mon niveau de bonheur dans ma vie J'ai compris que ton niveau de bonheur Ne dépendait pas des bienfaits que la vie Te donnait Mais plutôt de la gratitude Mais plutôt de la gratitude que tu exprimes Pour ces bienfaits là C'est à dire que quelqu'un qui n'a rien Mais qui a conscience de tout C'est à dire que quelqu'un qui n'a rien Mais qui a conscience de tous ces bienfaits Qui tous les jours exprime de la gratitude entre le fait qui tous les jours exprime de la gratitude rien que envers le fait d'avoir la vue qui a un bienfait énorme ici mais il sera plus heureux que celui qui a tout ok",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 3000,
+   "start": 30.0,
+   "end": 31.72,
+   "text": " qu'une petite mesure de riz crée la gratitude",
+   "tokens": [
+    50365,
+    421,
+    6,
+    2613,
+    18319,
+    37981,
+    368,
+    367,
+    590,
+    941,
+    3856,
+    635,
+    16935,
+    50457
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " qu",
+     "start": 30.0,
+     "end": 30.0,
+     "probability": 0.004573822021484375
+    },
+    {
+     "word": "'une",
+     "start": 30.0,
+     "end": 30.1,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " petite",
+     "start": 30.1,
+     "end": 30.38,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " mesure",
+     "start": 30.38,
+     "end": 30.7,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " de",
+     "start": 30.7,
+     "end": 30.9,
+     "probability": 0.998046875
+    },
+    {
+     "word": " riz",
+     "start": 30.9,
+     "end": 31.06,
+     "probability": 0.8720703125
+    },
+    {
+     "word": " crée",
+     "start": 31.06,
+     "end": 31.28,
+     "probability": 0.8544921875
+    },
+    {
+     "word": " la",
+     "start": 31.28,
+     "end": 31.38,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " gratitude",
+     "start": 31.38,
+     "end": 31.72,
+     "probability": 0.9990234375
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 3000,
+   "start": 31.72,
+   "end": 33.36,
+   "text": " et une grande crée la rancune.",
+   "tokens": [
+    50457,
+    1030,
+    2251,
+    8883,
+    941,
+    3856,
+    635,
+    367,
+    4463,
+    2613,
+    13,
+    50540
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " et",
+     "start": 31.72,
+     "end": 32.18,
+     "probability": 0.9072265625
+    },
+    {
+     "word": " une",
+     "start": 32.18,
+     "end": 32.28,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " grande",
+     "start": 32.28,
+     "end": 32.56,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " crée",
+     "start": 32.56,
+     "end": 32.92,
+     "probability": 0.990234375
+    },
+    {
+     "word": " la",
+     "start": 32.92,
+     "end": 33.02,
+     "probability": 1.0
+    },
+    {
+     "word": " rancune.",
+     "start": 33.02,
+     "end": 33.36,
+     "probability": 0.99853515625
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 3000,
+   "start": 33.48,
+   "end": 33.96,
+   "text": " Quand un...",
+   "tokens": [
+    50552,
+    22015,
+    517,
+    485,
+    50569
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " Quand",
+     "start": 33.48,
+     "end": 33.76,
+     "probability": 0.209716796875
+    },
+    {
+     "word": " un...",
+     "start": 33.76,
+     "end": 33.96,
+     "probability": 0.6455078125
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 3000,
+   "start": 33.96,
+   "end": 35.02,
+   "text": " Il rate la tête, voilà.",
+   "tokens": [
+    50569,
+    4416,
+    3314,
+    635,
+    24661,
+    11,
+    14624,
+    13,
+    50621
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " Il",
+     "start": 33.96,
+     "end": 34.38,
+     "probability": 0.458984375
+    },
+    {
+     "word": " rate",
+     "start": 34.38,
+     "end": 34.5,
+     "probability": 0.55224609375
+    },
+    {
+     "word": " la",
+     "start": 34.5,
+     "end": 34.58,
+     "probability": 0.467529296875
+    },
+    {
+     "word": " tête,",
+     "start": 34.58,
+     "end": 34.84,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " voilà.",
+     "start": 34.9,
+     "end": 35.02,
+     "probability": 0.748046875
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 3000,
+   "start": 35.36,
+   "end": 35.96,
+   "text": " Je m'y crois.",
+   "tokens": [
+    50634,
+    2588,
+    275,
+    6,
+    88,
+    21724,
+    13,
+    50668
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " Je",
+     "start": 35.36,
+     "end": 35.68,
+     "probability": 0.324462890625
+    },
+    {
+     "word": " m",
+     "start": 35.68,
+     "end": 35.8,
+     "probability": 0.340576171875
+    },
+    {
+     "word": "'y",
+     "start": 35.8,
+     "end": 35.82,
+     "probability": 0.80322265625
+    },
+    {
+     "word": " crois.",
+     "start": 35.82,
+     "end": 35.96,
+     "probability": 0.96630859375
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 3000,
+   "start": 36.22,
+   "end": 37.58,
+   "text": " Un homme affamé reçoit...",
+   "tokens": [
+    50692,
+    1156,
+    35794,
+    2096,
+    335,
+    526,
+    319,
+    8560,
+    270,
+    485,
+    50766
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " Un",
+     "start": 36.22,
+     "end": 36.54,
+     "probability": 0.68994140625
+    },
+    {
+     "word": " homme",
+     "start": 36.54,
+     "end": 36.66,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " affamé",
+     "start": 36.66,
+     "end": 37.14,
+     "probability": 0.998046875
+    },
+    {
+     "word": " reçoit...",
+     "start": 37.14,
+     "end": 37.58,
+     "probability": 0.9853515625
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 3000,
+   "start": 37.94,
+   "end": 40.0,
+   "text": " Trappe un homme tous les jours pendant 99 jours.",
+   "tokens": [
+    50766,
+    5403,
+    19833,
+    517,
+    35794,
+    8317,
+    1512,
+    20724,
+    17338,
+    11803,
+    20724,
+    13,
+    50870
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " Trappe",
+     "start": 37.94,
+     "end": 38.26,
+     "probability": 0.7763671875
+    },
+    {
+     "word": " un",
+     "start": 38.26,
+     "end": 38.38,
+     "probability": 1.0
+    },
+    {
+     "word": " homme",
+     "start": 38.38,
+     "end": 38.52,
+     "probability": 1.0
+    },
+    {
+     "word": " tous",
+     "start": 38.52,
+     "end": 38.64,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " les",
+     "start": 38.64,
+     "end": 38.76,
+     "probability": 1.0
+    },
+    {
+     "word": " jours",
+     "start": 38.76,
+     "end": 38.96,
+     "probability": 1.0
+    },
+    {
+     "word": " pendant",
+     "start": 38.96,
+     "end": 39.16,
+     "probability": 0.98828125
+    },
+    {
+     "word": " 99",
+     "start": 39.16,
+     "end": 39.58,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " jours.",
+     "start": 39.58,
+     "end": 40.0,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 3000,
+   "start": 40.08,
+   "end": 41.46,
+   "text": " Arrête au centième, il te remerciera.",
+   "tokens": [
+    50877,
+    1587,
+    81,
+    12943,
+    1609,
+    1489,
+    24541,
+    11,
+    1930,
+    535,
+    890,
+    260,
+    537,
+    1663,
+    13,
+    50942
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " Arrête",
+     "start": 40.08,
+     "end": 40.36,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " au",
+     "start": 40.36,
+     "end": 40.48,
+     "probability": 0.990234375
+    },
+    {
+     "word": " centième,",
+     "start": 40.48,
+     "end": 40.8,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " il",
+     "start": 40.8,
+     "end": 40.92,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " te",
+     "start": 40.92,
+     "end": 40.96,
+     "probability": 1.0
+    },
+    {
+     "word": " remerciera.",
+     "start": 40.96,
+     "end": 41.46,
+     "probability": 0.99853515625
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "seek": 3000,
+   "start": 41.58,
+   "end": 43.66,
+   "text": " Nourris un homme tous les jours pendant 99 jours,",
+   "tokens": [
+    50954,
+    426,
+    396,
+    5714,
+    517,
+    35794,
+    8317,
+    1512,
+    20724,
+    17338,
+    11803,
+    20724,
+    11,
+    51050
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " Nourris",
+     "start": 41.58,
+     "end": 41.88,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " un",
+     "start": 41.88,
+     "end": 42.0,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " homme",
+     "start": 42.0,
+     "end": 42.14,
+     "probability": 1.0
+    },
+    {
+     "word": " tous",
+     "start": 42.14,
+     "end": 42.3,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " les",
+     "start": 42.3,
+     "end": 42.4,
+     "probability": 1.0
+    },
+    {
+     "word": " jours",
+     "start": 42.4,
+     "end": 42.56,
+     "probability": 1.0
+    },
+    {
+     "word": " pendant",
+     "start": 42.56,
+     "end": 42.78,
+     "probability": 0.998046875
+    },
+    {
+     "word": " 99",
+     "start": 42.78,
+     "end": 43.18,
+     "probability": 1.0
+    },
+    {
+     "word": " jours,",
+     "start": 43.18,
+     "end": 43.66,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "seek": 3000,
+   "start": 43.68,
+   "end": 44.5,
+   "text": " puis arrête au centième.",
+   "tokens": [
+    51054,
+    9093,
+    5539,
+    12943,
+    1609,
+    1489,
+    24541,
+    13,
+    51093
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " puis",
+     "start": 43.68,
+     "end": 43.78,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " arrête",
+     "start": 43.78,
+     "end": 44.02,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " au",
+     "start": 44.02,
+     "end": 44.14,
+     "probability": 1.0
+    },
+    {
+     "word": " centième.",
+     "start": 44.14,
+     "end": 44.5,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "seek": 3000,
+   "start": 44.6,
+   "end": 45.52,
+   "text": " Il te détestera.",
+   "tokens": [
+    51104,
+    4416,
+    535,
+    22312,
+    377,
+    1663,
+    13,
+    51145
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " Il",
+     "start": 44.6,
+     "end": 44.84,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " te",
+     "start": 44.84,
+     "end": 44.92,
+     "probability": 1.0
+    },
+    {
+     "word": " détestera.",
+     "start": 44.92,
+     "end": 45.52,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "seek": 3000,
+   "start": 45.62,
+   "end": 46.68,
+   "text": " J'adore cette phrase.",
+   "tokens": [
+    51158,
+    508,
+    6,
+    49095,
+    5550,
+    9535,
+    13,
+    51205
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " J",
+     "start": 45.62,
+     "end": 45.9,
+     "probability": 0.99951171875
+    },
+    {
+     "word": "'adore",
+     "start": 45.9,
+     "end": 46.08,
+     "probability": 1.0
+    },
+    {
+     "word": " cette",
+     "start": 46.08,
+     "end": 46.42,
+     "probability": 1.0
+    },
+    {
+     "word": " phrase.",
+     "start": 46.42,
+     "end": 46.68,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "seek": 3000,
+   "start": 46.92,
+   "end": 48.22,
+   "text": " Même homme, réaction opposée.",
+   "tokens": [
+    51219,
+    42027,
+    35794,
+    11,
+    3960,
+    2894,
+    4665,
+    3856,
+    13,
+    51278
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " Même",
+     "start": 46.92,
+     "end": 47.18,
+     "probability": 0.9716796875
+    },
+    {
+     "word": " homme,",
+     "start": 47.18,
+     "end": 47.42,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " réaction",
+     "start": 47.48,
+     "end": 47.84,
+     "probability": 0.97119140625
+    },
+    {
+     "word": " opposée.",
+     "start": 47.84,
+     "end": 48.22,
+     "probability": 0.9560546875
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "seek": 3000,
+   "start": 48.28,
+   "end": 49.82,
+   "text": " Et il y a un proverbe chinois qui a expliqué",
+   "tokens": [
+    51285,
+    3790,
+    1930,
+    288,
+    257,
+    517,
+    447,
+    331,
+    650,
+    417,
+    15936,
+    1956,
+    257,
+    1490,
+    27968,
+    51359
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " Et",
+     "start": 48.28,
+     "end": 48.38,
+     "probability": 0.904296875
+    },
+    {
+     "word": " il",
+     "start": 48.38,
+     "end": 48.44,
+     "probability": 0.94140625
+    },
+    {
+     "word": " y",
+     "start": 48.44,
+     "end": 48.5,
+     "probability": 1.0
+    },
+    {
+     "word": " a",
+     "start": 48.5,
+     "end": 48.54,
+     "probability": 1.0
+    },
+    {
+     "word": " un",
+     "start": 48.54,
+     "end": 48.56,
+     "probability": 1.0
+    },
+    {
+     "word": " proverbe",
+     "start": 48.56,
+     "end": 48.96,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " chinois",
+     "start": 48.96,
+     "end": 49.24,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " qui",
+     "start": 49.24,
+     "end": 49.44,
+     "probability": 1.0
+    },
+    {
+     "word": " a",
+     "start": 49.44,
+     "end": 49.5,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " expliqué",
+     "start": 49.5,
+     "end": 49.82,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "seek": 3000,
+   "start": 49.82,
+   "end": 50.66,
+   "text": " pourquoi il y a 100 ans.",
+   "tokens": [
+    51359,
+    19934,
+    1930,
+    288,
+    257,
+    2319,
+    1567,
+    13,
+    51401
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " pourquoi",
+     "start": 49.82,
+     "end": 50.08,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " il",
+     "start": 50.08,
+     "end": 50.26,
+     "probability": 0.9462890625
+    },
+    {
+     "word": " y",
+     "start": 50.26,
+     "end": 50.28,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " a",
+     "start": 50.28,
+     "end": 50.34,
+     "probability": 1.0
+    },
+    {
+     "word": " 100",
+     "start": 50.34,
+     "end": 50.46,
+     "probability": 0.93798828125
+    },
+    {
+     "word": " ans.",
+     "start": 50.46,
+     "end": 50.66,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "seek": 3000,
+   "start": 50.76,
+   "end": 52.96,
+   "text": " Ça dit qu'une petite mesure de riz crée la gratitude",
+   "tokens": [
+    51416,
+    11527,
+    6176,
+    421,
+    6,
+    2613,
+    18319,
+    37981,
+    368,
+    367,
+    590,
+    941,
+    3856,
+    635,
+    16935,
+    51519
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " Ça",
+     "start": 50.76,
+     "end": 51.02,
+     "probability": 0.83251953125
+    },
+    {
+     "word": " dit",
+     "start": 51.02,
+     "end": 51.16,
+     "probability": 0.65185546875
+    },
+    {
+     "word": " qu",
+     "start": 51.16,
+     "end": 51.28,
+     "probability": 0.99951171875
+    },
+    {
+     "word": "'une",
+     "start": 51.28,
+     "end": 51.34,
+     "probability": 1.0
+    },
+    {
+     "word": " petite",
+     "start": 51.34,
+     "end": 51.62,
+     "probability": 1.0
+    },
+    {
+     "word": " mesure",
+     "start": 51.62,
+     "end": 51.9,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 51.9,
+     "end": 52.12,
+     "probability": 1.0
+    },
+    {
+     "word": " riz",
+     "start": 52.12,
+     "end": 52.28,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " crée",
+     "start": 52.28,
+     "end": 52.52,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " la",
+     "start": 52.52,
+     "end": 52.62,
+     "probability": 1.0
+    },
+    {
+     "word": " gratitude",
+     "start": 52.62,
+     "end": 52.96,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "seek": 3000,
+   "start": 52.96,
+   "end": 54.58,
+   "text": " et une grande crée la rancune.",
+   "tokens": [
+    51519,
+    1030,
+    2251,
+    8883,
+    941,
+    3856,
+    635,
+    367,
+    4463,
+    2613,
+    13,
+    51599
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " et",
+     "start": 52.96,
+     "end": 53.42,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " une",
+     "start": 53.42,
+     "end": 53.52,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " grande",
+     "start": 53.52,
+     "end": 53.82,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " crée",
+     "start": 53.82,
+     "end": 54.14,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " la",
+     "start": 54.14,
+     "end": 54.28,
+     "probability": 1.0
+    },
+    {
+     "word": " rancune.",
+     "start": 54.28,
+     "end": 54.58,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "seek": 3000,
+   "start": 54.74,
+   "end": 56.56,
+   "text": " Quand un homme affamé reçoit le peu de riz",
+   "tokens": [
+    51613,
+    22015,
+    517,
+    35794,
+    2096,
+    335,
+    526,
+    319,
+    8560,
+    270,
+    476,
+    5604,
+    368,
+    367,
+    590,
+    51695
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " Quand",
+     "start": 54.74,
+     "end": 55.0,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " un",
+     "start": 55.0,
+     "end": 55.12,
+     "probability": 1.0
+    },
+    {
+     "word": " homme",
+     "start": 55.12,
+     "end": 55.28,
+     "probability": 1.0
+    },
+    {
+     "word": " affamé",
+     "start": 55.28,
+     "end": 55.78,
+     "probability": 1.0
+    },
+    {
+     "word": " reçoit",
+     "start": 55.78,
+     "end": 56.1,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " le",
+     "start": 56.1,
+     "end": 56.18,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " peu",
+     "start": 56.18,
+     "end": 56.32,
+     "probability": 0.9765625
+    },
+    {
+     "word": " de",
+     "start": 56.32,
+     "end": 56.44,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " riz",
+     "start": 56.44,
+     "end": 56.56,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "seek": 3000,
+   "start": 56.56,
+   "end": 57.28,
+   "text": " que tu lui as laissé de côté,",
+   "tokens": [
+    51695,
+    631,
+    2604,
+    8783,
+    382,
+    635,
+    891,
+    526,
+    368,
+    18437,
+    11,
+    51734
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18161444769965276,
+   "compression_ratio": 1.9696969696969697,
+   "no_speech_prob": 0.5716235637664795,
+   "words": [
+    {
+     "word": " que",
+     "start": 56.56,
+     "end": 56.64,
+     "probability": 0.9208984375
+    },
+    {
+     "word": " tu",
+     "start": 56.64,
+     "end": 56.72,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " lui",
+     "start": 56.72,
+     "end": 56.78,
+     "probability": 0.998046875
+    },
+    {
+     "word": " as",
+     "start": 56.78,
+     "end": 56.86,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " laissé",
+     "start": 56.86,
+     "end": 57.0,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 57.0,
+     "end": 57.1,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " côté,",
+     "start": 57.1,
+     "end": 57.28,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "seek": 5728,
+   "start": 65.5,
+   "end": 68.54,
+   "text": " Là, ce qu'il dit, c'est la plus grosse leçon de vie qu'on peut tous en tirer.",
+   "tokens": [
+    50365,
+    22237,
+    11,
+    1769,
+    421,
+    6,
+    388,
+    6176,
+    11,
+    269,
+    6,
+    377,
+    635,
+    1804,
+    40009,
+    476,
+    17134,
+    368,
+    4941,
+    421,
+    6,
+    266,
+    5977,
+    8317,
+    465,
+    13807,
+    260,
+    13,
+    50933
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.09882456461588542,
+   "compression_ratio": 1.0,
+   "no_speech_prob": 0.1357055902481079,
+   "words": [
+    {
+     "word": " Là,",
+     "start": 65.5,
+     "end": 65.72,
+     "probability": 0.87109375
+    },
+    {
+     "word": " ce",
+     "start": 65.82,
+     "end": 65.92,
+     "probability": 0.9873046875
+    },
+    {
+     "word": " qu",
+     "start": 65.92,
+     "end": 66.0,
+     "probability": 0.99609375
+    },
+    {
+     "word": "'il",
+     "start": 66.0,
+     "end": 66.04,
+     "probability": 0.998046875
+    },
+    {
+     "word": " dit,",
+     "start": 66.04,
+     "end": 66.2,
+     "probability": 0.998046875
+    },
+    {
+     "word": " c",
+     "start": 66.24,
+     "end": 66.34,
+     "probability": 0.9990234375
+    },
+    {
+     "word": "'est",
+     "start": 66.34,
+     "end": 66.4,
+     "probability": 1.0
+    },
+    {
+     "word": " la",
+     "start": 66.4,
+     "end": 66.48,
+     "probability": 0.998046875
+    },
+    {
+     "word": " plus",
+     "start": 66.48,
+     "end": 66.7,
+     "probability": 1.0
+    },
+    {
+     "word": " grosse",
+     "start": 66.7,
+     "end": 67.06,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " leçon",
+     "start": 67.06,
+     "end": 67.42,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 67.42,
+     "end": 67.52,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " vie",
+     "start": 67.52,
+     "end": 67.66,
+     "probability": 1.0
+    },
+    {
+     "word": " qu",
+     "start": 67.66,
+     "end": 67.78,
+     "probability": 0.994140625
+    },
+    {
+     "word": "'on",
+     "start": 67.78,
+     "end": 67.84,
+     "probability": 1.0
+    },
+    {
+     "word": " peut",
+     "start": 67.84,
+     "end": 67.9,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " tous",
+     "start": 67.9,
+     "end": 68.12,
+     "probability": 0.98876953125
+    },
+    {
+     "word": " en",
+     "start": 68.12,
+     "end": 68.26,
+     "probability": 0.97509765625
+    },
+    {
+     "word": " tirer.",
+     "start": 68.26,
+     "end": 68.54,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "seek": 8728,
+   "start": 88.08,
+   "end": 91.36,
+   "text": " Là ce dont Evan parle dans ce réel",
+   "tokens": [
+    50365,
+    22237,
+    1769,
+    9400,
+    22613,
+    18508,
+    2680,
+    1769,
+    3960,
+    338,
+    50571
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11347904659452893,
+   "compression_ratio": 2.0694980694980694,
+   "no_speech_prob": 0.21372714638710022,
+   "words": [
+    {
+     "word": " Là",
+     "start": 88.08,
+     "end": 88.42,
+     "probability": 0.41650390625
+    },
+    {
+     "word": " ce",
+     "start": 88.42,
+     "end": 88.56,
+     "probability": 0.1959228515625
+    },
+    {
+     "word": " dont",
+     "start": 88.56,
+     "end": 88.74,
+     "probability": 0.5791015625
+    },
+    {
+     "word": " Evan",
+     "start": 88.74,
+     "end": 90.34,
+     "probability": 0.9755859375
+    },
+    {
+     "word": " parle",
+     "start": 90.34,
+     "end": 90.68,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " dans",
+     "start": 90.68,
+     "end": 90.86,
+     "probability": 0.96435546875
+    },
+    {
+     "word": " ce",
+     "start": 90.86,
+     "end": 90.98,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " réel",
+     "start": 90.98,
+     "end": 91.36,
+     "probability": 0.9990234375
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "seek": 8728,
+   "start": 91.36,
+   "end": 93.2,
+   "text": " C'est extrêmement important de le comprendre",
+   "tokens": [
+    50571,
+    383,
+    6,
+    377,
+    38148,
+    1021,
+    368,
+    476,
+    26856,
+    50669
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11347904659452893,
+   "compression_ratio": 2.0694980694980694,
+   "no_speech_prob": 0.21372714638710022,
+   "words": [
+    {
+     "word": " C",
+     "start": 91.36,
+     "end": 91.44,
+     "probability": 0.11431884765625
+    },
+    {
+     "word": "'est",
+     "start": 91.44,
+     "end": 91.6,
+     "probability": 1.0
+    },
+    {
+     "word": " extrêmement",
+     "start": 91.6,
+     "end": 92.2,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " important",
+     "start": 92.2,
+     "end": 92.54,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " de",
+     "start": 92.54,
+     "end": 92.8,
+     "probability": 0.98779296875
+    },
+    {
+     "word": " le",
+     "start": 92.8,
+     "end": 92.88,
+     "probability": 1.0
+    },
+    {
+     "word": " comprendre",
+     "start": 92.88,
+     "end": 93.2,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "seek": 8728,
+   "start": 93.2,
+   "end": 95.56,
+   "text": " Et moi ça a tout changé dans mon niveau de bonheur dans ma vie",
+   "tokens": [
+    50669,
+    3790,
+    7748,
+    2788,
+    257,
+    3486,
+    1534,
+    526,
+    2680,
+    1108,
+    19144,
+    368,
+    4428,
+    675,
+    374,
+    2680,
+    463,
+    4941,
+    50782
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11347904659452893,
+   "compression_ratio": 2.0694980694980694,
+   "no_speech_prob": 0.21372714638710022,
+   "words": [
+    {
+     "word": " Et",
+     "start": 93.2,
+     "end": 93.52,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " moi",
+     "start": 93.52,
+     "end": 93.7,
+     "probability": 0.99609375
+    },
+    {
+     "word": " ça",
+     "start": 93.7,
+     "end": 93.84,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " a",
+     "start": 93.84,
+     "end": 93.92,
+     "probability": 1.0
+    },
+    {
+     "word": " tout",
+     "start": 93.92,
+     "end": 94.1,
+     "probability": 1.0
+    },
+    {
+     "word": " changé",
+     "start": 94.1,
+     "end": 94.46,
+     "probability": 1.0
+    },
+    {
+     "word": " dans",
+     "start": 94.46,
+     "end": 94.56,
+     "probability": 0.95703125
+    },
+    {
+     "word": " mon",
+     "start": 94.56,
+     "end": 94.66,
+     "probability": 1.0
+    },
+    {
+     "word": " niveau",
+     "start": 94.66,
+     "end": 94.86,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 94.86,
+     "end": 94.98,
+     "probability": 1.0
+    },
+    {
+     "word": " bonheur",
+     "start": 94.98,
+     "end": 95.18,
+     "probability": 1.0
+    },
+    {
+     "word": " dans",
+     "start": 95.18,
+     "end": 95.28,
+     "probability": 0.78564453125
+    },
+    {
+     "word": " ma",
+     "start": 95.28,
+     "end": 95.4,
+     "probability": 1.0
+    },
+    {
+     "word": " vie",
+     "start": 95.4,
+     "end": 95.56,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "seek": 8728,
+   "start": 95.56,
+   "end": 97.34,
+   "text": " J'ai compris que ton niveau de bonheur",
+   "tokens": [
+    50782,
+    508,
+    6,
+    1301,
+    31711,
+    631,
+    2952,
+    19144,
+    368,
+    4428,
+    675,
+    374,
+    50869
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11347904659452893,
+   "compression_ratio": 2.0694980694980694,
+   "no_speech_prob": 0.21372714638710022,
+   "words": [
+    {
+     "word": " J",
+     "start": 95.56,
+     "end": 96.04,
+     "probability": 0.9990234375
+    },
+    {
+     "word": "'ai",
+     "start": 96.04,
+     "end": 96.12,
+     "probability": 1.0
+    },
+    {
+     "word": " compris",
+     "start": 96.12,
+     "end": 96.36,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 96.36,
+     "end": 96.58,
+     "probability": 1.0
+    },
+    {
+     "word": " ton",
+     "start": 96.58,
+     "end": 96.72,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " niveau",
+     "start": 96.72,
+     "end": 96.92,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 96.92,
+     "end": 97.06,
+     "probability": 1.0
+    },
+    {
+     "word": " bonheur",
+     "start": 97.06,
+     "end": 97.34,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "seek": 8728,
+   "start": 97.34,
+   "end": 99.3,
+   "text": " Ne dépendait pas des bienfaits que la vie",
+   "tokens": [
+    50869,
+    1734,
+    45768,
+    1001,
+    1736,
+    730,
+    3610,
+    69,
+    1001,
+    82,
+    631,
+    635,
+    4941,
+    50972
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11347904659452893,
+   "compression_ratio": 2.0694980694980694,
+   "no_speech_prob": 0.21372714638710022,
+   "words": [
+    {
+     "word": " Ne",
+     "start": 97.34,
+     "end": 97.42,
+     "probability": 0.7001953125
+    },
+    {
+     "word": " dépendait",
+     "start": 97.42,
+     "end": 97.86,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " pas",
+     "start": 97.86,
+     "end": 98.02,
+     "probability": 1.0
+    },
+    {
+     "word": " des",
+     "start": 98.02,
+     "end": 98.18,
+     "probability": 1.0
+    },
+    {
+     "word": " bienfaits",
+     "start": 98.18,
+     "end": 98.8,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 98.8,
+     "end": 98.9,
+     "probability": 0.94189453125
+    },
+    {
+     "word": " la",
+     "start": 98.9,
+     "end": 99.02,
+     "probability": 1.0
+    },
+    {
+     "word": " vie",
+     "start": 99.02,
+     "end": 99.3,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "seek": 8728,
+   "start": 99.3,
+   "end": 100.2,
+   "text": " Te donnait",
+   "tokens": [
+    50972,
+    1989,
+    500,
+    629,
+    270,
+    51062
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11347904659452893,
+   "compression_ratio": 2.0694980694980694,
+   "no_speech_prob": 0.21372714638710022,
+   "words": [
+    {
+     "word": " Te",
+     "start": 99.3,
+     "end": 99.72,
+     "probability": 0.386474609375
+    },
+    {
+     "word": " donnait",
+     "start": 99.72,
+     "end": 100.2,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "seek": 8728,
+   "start": 103.08,
+   "end": 105.1,
+   "text": " Mais plutôt de la gratitude",
+   "tokens": [
+    51062,
+    6313,
+    20856,
+    368,
+    635,
+    16935,
+    51264
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11347904659452893,
+   "compression_ratio": 2.0694980694980694,
+   "no_speech_prob": 0.21372714638710022,
+   "words": [
+    {
+     "word": " Mais",
+     "start": 103.08,
+     "end": 103.42,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " plutôt",
+     "start": 103.42,
+     "end": 103.7,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " de",
+     "start": 103.7,
+     "end": 104.5,
+     "probability": 0.71044921875
+    },
+    {
+     "word": " la",
+     "start": 104.5,
+     "end": 104.64,
+     "probability": 1.0
+    },
+    {
+     "word": " gratitude",
+     "start": 104.64,
+     "end": 105.1,
+     "probability": 0.998046875
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "seek": 8728,
+   "start": 105.1,
+   "end": 107.54,
+   "text": " Mais plutôt de la gratitude que tu exprimes",
+   "tokens": [
+    51264,
+    6313,
+    20856,
+    368,
+    635,
+    16935,
+    631,
+    2604,
+    1278,
+    81,
+    1532,
+    51382
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11347904659452893,
+   "compression_ratio": 2.0694980694980694,
+   "no_speech_prob": 0.21372714638710022,
+   "words": [
+    {
+     "word": " Mais",
+     "start": 105.1,
+     "end": 105.66,
+     "probability": 0.828125
+    },
+    {
+     "word": " plutôt",
+     "start": 105.66,
+     "end": 105.92,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 105.92,
+     "end": 106.02,
+     "probability": 1.0
+    },
+    {
+     "word": " la",
+     "start": 106.02,
+     "end": 106.12,
+     "probability": 1.0
+    },
+    {
+     "word": " gratitude",
+     "start": 106.12,
+     "end": 106.58,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 106.58,
+     "end": 106.94,
+     "probability": 0.744140625
+    },
+    {
+     "word": " tu",
+     "start": 106.94,
+     "end": 107.08,
+     "probability": 1.0
+    },
+    {
+     "word": " exprimes",
+     "start": 107.08,
+     "end": 107.54,
+     "probability": 0.99267578125
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "seek": 8728,
+   "start": 107.54,
+   "end": 108.22,
+   "text": " Pour ces bienfaits là",
+   "tokens": [
+    51382,
+    8732,
+    7879,
+    3610,
+    69,
+    1001,
+    82,
+    3684,
+    51418
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11347904659452893,
+   "compression_ratio": 2.0694980694980694,
+   "no_speech_prob": 0.21372714638710022,
+   "words": [
+    {
+     "word": " Pour",
+     "start": 107.54,
+     "end": 107.68,
+     "probability": 0.96826171875
+    },
+    {
+     "word": " ces",
+     "start": 107.68,
+     "end": 107.82,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " bienfaits",
+     "start": 107.82,
+     "end": 108.12,
+     "probability": 1.0
+    },
+    {
+     "word": " là",
+     "start": 108.12,
+     "end": 108.22,
+     "probability": 0.91455078125
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "seek": 8728,
+   "start": 108.22,
+   "end": 109.7,
+   "text": " C'est à dire que quelqu'un qui n'a rien",
+   "tokens": [
+    51418,
+    383,
+    6,
+    377,
+    1531,
+    1264,
+    631,
+    25283,
+    6,
+    409,
+    1956,
+    297,
+    6,
+    64,
+    13355,
+    51491
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11347904659452893,
+   "compression_ratio": 2.0694980694980694,
+   "no_speech_prob": 0.21372714638710022,
+   "words": [
+    {
+     "word": " C",
+     "start": 108.22,
+     "end": 108.58,
+     "probability": 0.8466796875
+    },
+    {
+     "word": "'est",
+     "start": 108.58,
+     "end": 108.72,
+     "probability": 1.0
+    },
+    {
+     "word": " à",
+     "start": 108.72,
+     "end": 108.74,
+     "probability": 0.89208984375
+    },
+    {
+     "word": " dire",
+     "start": 108.74,
+     "end": 108.84,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 108.84,
+     "end": 108.96,
+     "probability": 0.9697265625
+    },
+    {
+     "word": " quelqu",
+     "start": 108.96,
+     "end": 109.14,
+     "probability": 0.998046875
+    },
+    {
+     "word": "'un",
+     "start": 109.14,
+     "end": 109.22,
+     "probability": 1.0
+    },
+    {
+     "word": " qui",
+     "start": 109.22,
+     "end": 109.36,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " n",
+     "start": 109.36,
+     "end": 109.44,
+     "probability": 0.998046875
+    },
+    {
+     "word": "'a",
+     "start": 109.44,
+     "end": 109.52,
+     "probability": 1.0
+    },
+    {
+     "word": " rien",
+     "start": 109.52,
+     "end": 109.7,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "seek": 8728,
+   "start": 109.7,
+   "end": 111.0,
+   "text": " Mais qui a conscience de tout",
+   "tokens": [
+    51491,
+    6313,
+    1956,
+    257,
+    20537,
+    368,
+    3486,
+    51558
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11347904659452893,
+   "compression_ratio": 2.0694980694980694,
+   "no_speech_prob": 0.21372714638710022,
+   "words": [
+    {
+     "word": " Mais",
+     "start": 109.7,
+     "end": 110.14,
+     "probability": 0.95361328125
+    },
+    {
+     "word": " qui",
+     "start": 110.14,
+     "end": 110.24,
+     "probability": 1.0
+    },
+    {
+     "word": " a",
+     "start": 110.24,
+     "end": 110.36,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " conscience",
+     "start": 110.36,
+     "end": 110.62,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 110.62,
+     "end": 110.88,
+     "probability": 0.98828125
+    },
+    {
+     "word": " tout",
+     "start": 110.88,
+     "end": 111.0,
+     "probability": 0.79833984375
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "seek": 8728,
+   "start": 111.0,
+   "end": 112.74,
+   "text": " C'est à dire que quelqu'un qui n'a rien",
+   "tokens": [
+    51558,
+    383,
+    6,
+    377,
+    1531,
+    1264,
+    631,
+    25283,
+    6,
+    409,
+    1956,
+    297,
+    6,
+    64,
+    13355,
+    51642
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11347904659452893,
+   "compression_ratio": 2.0694980694980694,
+   "no_speech_prob": 0.21372714638710022,
+   "words": [
+    {
+     "word": " C",
+     "start": 111.0,
+     "end": 111.2,
+     "probability": 0.80419921875
+    },
+    {
+     "word": "'est",
+     "start": 111.2,
+     "end": 111.6,
+     "probability": 1.0
+    },
+    {
+     "word": " à",
+     "start": 111.6,
+     "end": 111.66,
+     "probability": 1.0
+    },
+    {
+     "word": " dire",
+     "start": 111.66,
+     "end": 111.76,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 111.76,
+     "end": 111.86,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " quelqu",
+     "start": 111.86,
+     "end": 112.06,
+     "probability": 1.0
+    },
+    {
+     "word": "'un",
+     "start": 112.06,
+     "end": 112.18,
+     "probability": 1.0
+    },
+    {
+     "word": " qui",
+     "start": 112.18,
+     "end": 112.3,
+     "probability": 1.0
+    },
+    {
+     "word": " n",
+     "start": 112.3,
+     "end": 112.42,
+     "probability": 1.0
+    },
+    {
+     "word": "'a",
+     "start": 112.42,
+     "end": 112.46,
+     "probability": 1.0
+    },
+    {
+     "word": " rien",
+     "start": 112.46,
+     "end": 112.74,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "seek": 8728,
+   "start": 112.74,
+   "end": 114.3,
+   "text": " Mais qui a conscience de tous ces bienfaits",
+   "tokens": [
+    51642,
+    6313,
+    1956,
+    257,
+    20537,
+    368,
+    8317,
+    7879,
+    3610,
+    69,
+    1001,
+    82,
+    51728
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11347904659452893,
+   "compression_ratio": 2.0694980694980694,
+   "no_speech_prob": 0.21372714638710022,
+   "words": [
+    {
+     "word": " Mais",
+     "start": 112.74,
+     "end": 112.94,
+     "probability": 0.8994140625
+    },
+    {
+     "word": " qui",
+     "start": 112.94,
+     "end": 113.08,
+     "probability": 1.0
+    },
+    {
+     "word": " a",
+     "start": 113.08,
+     "end": 113.16,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " conscience",
+     "start": 113.16,
+     "end": 113.42,
+     "probability": 1.0
+    },
+    {
+     "word": " de",
+     "start": 113.42,
+     "end": 113.7,
+     "probability": 1.0
+    },
+    {
+     "word": " tous",
+     "start": 113.7,
+     "end": 113.84,
+     "probability": 0.984375
+    },
+    {
+     "word": " ces",
+     "start": 113.84,
+     "end": 113.96,
+     "probability": 0.82861328125
+    },
+    {
+     "word": " bienfaits",
+     "start": 113.96,
+     "end": 114.3,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "seek": 8728,
+   "start": 114.3,
+   "end": 116.02,
+   "text": " Qui tous les jours exprime de la gratitude",
+   "tokens": [
+    51728,
+    27361,
+    8317,
+    1512,
+    20724,
+    1278,
+    81,
+    1312,
+    368,
+    635,
+    16935,
+    51807
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11347904659452893,
+   "compression_ratio": 2.0694980694980694,
+   "no_speech_prob": 0.21372714638710022,
+   "words": [
+    {
+     "word": " Qui",
+     "start": 114.3,
+     "end": 114.7,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " tous",
+     "start": 114.7,
+     "end": 114.88,
+     "probability": 0.9853515625
+    },
+    {
+     "word": " les",
+     "start": 114.88,
+     "end": 115.0,
+     "probability": 1.0
+    },
+    {
+     "word": " jours",
+     "start": 115.0,
+     "end": 115.16,
+     "probability": 1.0
+    },
+    {
+     "word": " exprime",
+     "start": 115.16,
+     "end": 115.5,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " de",
+     "start": 115.5,
+     "end": 115.6,
+     "probability": 1.0
+    },
+    {
+     "word": " la",
+     "start": 115.6,
+     "end": 115.68,
+     "probability": 1.0
+    },
+    {
+     "word": " gratitude",
+     "start": 115.68,
+     "end": 116.02,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "seek": 11602,
+   "start": 116.02,
+   "end": 120.78,
+   "text": " entre le fait qui tous les jours exprime de la gratitude rien que envers le fait d'avoir la",
+   "tokens": [
+    50365,
+    3962,
+    476,
+    3887,
+    1956,
+    8317,
+    1512,
+    20724,
+    1278,
+    81,
+    1312,
+    368,
+    635,
+    16935,
+    13355,
+    631,
+    465,
+    840,
+    476,
+    3887,
+    274,
+    6,
+    17239,
+    635,
+    50603
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2389240264892578,
+   "compression_ratio": 1.4112903225806452,
+   "no_speech_prob": 0.1371302306652069,
+   "words": [
+    {
+     "word": " entre",
+     "start": 116.02,
+     "end": 116.32,
+     "probability": 0.66796875
+    },
+    {
+     "word": " le",
+     "start": 116.32,
+     "end": 116.52,
+     "probability": 0.984375
+    },
+    {
+     "word": " fait",
+     "start": 116.52,
+     "end": 116.7,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " qui",
+     "start": 116.7,
+     "end": 118.16,
+     "probability": 0.328369140625
+    },
+    {
+     "word": " tous",
+     "start": 118.16,
+     "end": 118.3,
+     "probability": 0.95263671875
+    },
+    {
+     "word": " les",
+     "start": 118.3,
+     "end": 118.42,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " jours",
+     "start": 118.42,
+     "end": 118.56,
+     "probability": 0.9873046875
+    },
+    {
+     "word": " exprime",
+     "start": 118.56,
+     "end": 118.82,
+     "probability": 0.58740234375
+    },
+    {
+     "word": " de",
+     "start": 118.82,
+     "end": 118.92,
+     "probability": 0.98095703125
+    },
+    {
+     "word": " la",
+     "start": 118.92,
+     "end": 118.96,
+     "probability": 0.9765625
+    },
+    {
+     "word": " gratitude",
+     "start": 118.96,
+     "end": 119.3,
+     "probability": 0.978515625
+    },
+    {
+     "word": " rien",
+     "start": 119.3,
+     "end": 119.68,
+     "probability": 0.70263671875
+    },
+    {
+     "word": " que",
+     "start": 119.68,
+     "end": 119.84,
+     "probability": 0.623046875
+    },
+    {
+     "word": " envers",
+     "start": 119.84,
+     "end": 120.16,
+     "probability": 0.8740234375
+    },
+    {
+     "word": " le",
+     "start": 120.16,
+     "end": 120.24,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " fait",
+     "start": 120.24,
+     "end": 120.4,
+     "probability": 0.99072265625
+    },
+    {
+     "word": " d",
+     "start": 120.4,
+     "end": 120.48,
+     "probability": 0.9833984375
+    },
+    {
+     "word": "'avoir",
+     "start": 120.48,
+     "end": 120.6,
+     "probability": 0.9853515625
+    },
+    {
+     "word": " la",
+     "start": 120.6,
+     "end": 120.78,
+     "probability": 0.951171875
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "seek": 11602,
+   "start": 120.78,
+   "end": 126.3,
+   "text": " vue qui a un bienfait énorme ici mais il sera plus heureux que celui qui a tout ok",
+   "tokens": [
+    50603,
+    32859,
+    1956,
+    257,
+    517,
+    3610,
+    69,
+    1001,
+    27982,
+    68,
+    11575,
+    2420,
+    1930,
+    15021,
+    1804,
+    30027,
+    2449,
+    631,
+    22829,
+    1956,
+    257,
+    3486,
+    3133,
+    50881
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2389240264892578,
+   "compression_ratio": 1.4112903225806452,
+   "no_speech_prob": 0.1371302306652069,
+   "words": [
+    {
+     "word": " vue",
+     "start": 120.78,
+     "end": 121.0,
+     "probability": 0.87060546875
+    },
+    {
+     "word": " qui",
+     "start": 121.0,
+     "end": 121.48,
+     "probability": 0.79736328125
+    },
+    {
+     "word": " a",
+     "start": 121.48,
+     "end": 121.56,
+     "probability": 0.77197265625
+    },
+    {
+     "word": " un",
+     "start": 121.56,
+     "end": 121.64,
+     "probability": 0.833984375
+    },
+    {
+     "word": " bienfait",
+     "start": 121.64,
+     "end": 122.08,
+     "probability": 0.912109375
+    },
+    {
+     "word": " énorme",
+     "start": 122.08,
+     "end": 122.58,
+     "probability": 0.8212890625
+    },
+    {
+     "word": " ici",
+     "start": 122.58,
+     "end": 122.7,
+     "probability": 0.273681640625
+    },
+    {
+     "word": " mais",
+     "start": 122.7,
+     "end": 123.1,
+     "probability": 0.7861328125
+    },
+    {
+     "word": " il",
+     "start": 123.1,
+     "end": 123.32,
+     "probability": 0.84033203125
+    },
+    {
+     "word": " sera",
+     "start": 123.32,
+     "end": 123.42,
+     "probability": 0.9716796875
+    },
+    {
+     "word": " plus",
+     "start": 123.42,
+     "end": 123.7,
+     "probability": 0.9873046875
+    },
+    {
+     "word": " heureux",
+     "start": 123.7,
+     "end": 124.48,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " que",
+     "start": 124.48,
+     "end": 124.52,
+     "probability": 0.958984375
+    },
+    {
+     "word": " celui",
+     "start": 124.52,
+     "end": 124.74,
+     "probability": 0.98828125
+    },
+    {
+     "word": " qui",
+     "start": 124.74,
+     "end": 124.92,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " a",
+     "start": 124.92,
+     "end": 125.08,
+     "probability": 0.94580078125
+    },
+    {
+     "word": " tout",
+     "start": 125.08,
+     "end": 125.6,
+     "probability": 0.88232421875
+    },
+    {
+     "word": " ok",
+     "start": 125.6,
+     "end": 126.3,
+     "probability": 0.60546875
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

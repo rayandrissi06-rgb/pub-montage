@@ -1,0 +1,59 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 268.67,
+   "frames": 178,
+   "text": "Plus de 8 ans d'expérience en e-commerce, ça m'a appris à construire un plan et des process précis. Et tout commence par ces trois étapes."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 420.9,
+   "frames": 192,
+   "text": "Pour lancer ta boutique, il faut trois choses. Un produit qui répond à une demande, une boutique qui donne envie d'acheter et des clients intéressés."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 439.43,
+   "frames": 183,
+   "text": "Ces étapes, je les ai réunies dans un plan issu de plus de 8 ans d'e-commerce. Quoi faire, dans quel ordre et quoi vérifier ?"
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 462.39,
+   "frames": 199,
+   "text": "Parce que trouver un bon produit, c'est facile à dire, mais quand tu débutes, comment tu le reconnais et comment tu sais si tu fais le bon choix ?"
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 490.6,
+   "frames": 216,
+   "text": "L'objectif, c'est que tu puisses enfin construire ta boutique et comprendre tes décisions au lieu de rester bloqué sur par où commencer, quoi faire."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 534.62,
+   "frames": 236,
+   "text": "Si tu veux avancer sur ton projet, réserve un appel via le lien. On regarde la situation, tes blocages et les premières étapes à poser et on voit si je peux t'accompagner."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    1204
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0
+  }
+ ]
+}

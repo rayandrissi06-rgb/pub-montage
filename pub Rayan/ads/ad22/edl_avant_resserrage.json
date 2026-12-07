@@ -1,0 +1,209 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114165511_0030_D.MP4",
+   "in": 8.98,
+   "frames": 175,
+   "text": "Agent immobilier, un propriétaire réfléchit environ 9 mois avant de vendre son bien."
+  },
+  {
+   "id": "S2",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164724_0028_D.MP4",
+   "in": 57.01,
+   "frames": 200,
+   "text": "Et pendant ce temps, il compare les agences. Et celui qui décroche le mandat, c'est souvent celui qui le contacte en premier."
+  },
+  {
+   "id": "S3",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164724_0028_D.MP4",
+   "in": 90.45,
+   "frames": 78,
+   "text": "Et pour être cette agence-là, trois choses comptent."
+  },
+  {
+   "id": "S4",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164724_0028_D.MP4",
+   "in": 95.76,
+   "frames": 132,
+   "text": "Un message qui parle de sa situation : son quartier, son projet."
+  },
+  {
+   "id": "S5",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164724_0028_D.MP4",
+   "in": 102.86,
+   "frames": 87,
+   "text": "Un ciblage précis sur votre zone."
+  },
+  {
+   "id": "S6",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164724_0028_D.MP4",
+   "in": 107.66,
+   "frames": 110,
+   "text": "Un formulaire qui qualifie son projet et qui recueille son accord."
+  },
+  {
+   "id": "S7",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164724_0028_D.MP4",
+   "in": 115.8,
+   "frames": 108,
+   "text": "C'est exactement ce système que l'on met en place dans votre agence."
+  },
+  {
+   "id": "S8",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164724_0028_D.MP4",
+   "in": 124.52,
+   "frames": 105,
+   "text": "On s'occupe littéralement de tout, et vous obtenez trois choses :"
+  },
+  {
+   "id": "S9",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164724_0028_D.MP4",
+   "in": 161.68,
+   "frames": 274,
+   "text": "une source régulière de propriétaires dans votre ville, des rendez-vous directement dans votre agenda, et des contacts exclusifs, jamais partagés."
+  },
+  {
+   "id": "S10",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164724_0028_D.MP4",
+   "in": 196.52,
+   "frames": 182,
+   "text": "En d'autres termes, votre agence devient visible auprès des propriétaires au moment où ils réfléchissent à vendre, pas après."
+  },
+  {
+   "id": "S11",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164724_0028_D.MP4",
+   "in": 211.52,
+   "frames": 162,
+   "text": "Cliquez sur « En savoir plus » si vous voulez devenir le premier agent que les propriétaires de votre ville contactent."
+  },
+  {
+   "id": "S12",
+   "src": "pub Rayan/Rush/immobilier/DJI_20261114164724_0028_D.MP4",
+   "in": 222.4,
+   "frames": 135,
+   "text": "Je vous appelle personnellement pour voir comment mettre en place ce système dans votre agence."
+  }
+ ],
+ "grade": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+ "grades": {
+  "0078": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0079": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0080": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0087": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0088": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0090": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0091": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0082": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+  "0081": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+  "0084": "curves=all='0/0 0.15/0.03 0.33/0.27 0.50/0.56 0.74/0.84 0.93/0.98 1/1',eq=saturation=1.18,colorbalance=rs=0.02:gs=-0.01:bs=-0.02:rm=0.01:gm=-0.03:bm=0.02:rh=-0.01:gh=-0.02:bh=0.01,vignette=PI/5.4",
+  "0085": "curves=all='0/0 0.15/0.03 0.33/0.27 0.50/0.56 0.74/0.84 0.93/0.98 1/1',eq=saturation=1.18,colorbalance=rs=0.02:gs=-0.01:bs=-0.02:rm=0.01:gm=-0.03:bm=0.02:rh=-0.01:gh=-0.02:bh=0.01,vignette=PI/5.4",
+  "0093": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0095": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0096": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0097": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0027": "eq=contrast=1.04:saturation=1.03",
+  "0028": "eq=contrast=1.04:saturation=1.03",
+  "0029": "eq=contrast=1.04:saturation=1.03",
+  "0030": "eq=contrast=1.04:saturation=1.03"
+ },
+ "shots": [
+  {
+   "f": [
+    0,
+    175
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    175,
+    375
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    375,
+    453
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    453,
+    585
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    585,
+    672
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    672,
+    782
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    782,
+    890
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    890,
+    995
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    995,
+    1269
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1269,
+    1451
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1451,
+    1613
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1613,
+    1748
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  }
+ ]
+}

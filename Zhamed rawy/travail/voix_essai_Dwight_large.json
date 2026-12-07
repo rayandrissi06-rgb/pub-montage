@@ -1,0 +1,1661 @@
+{
+ "text": " Meet Mustafa Hamas, an award-winning Emirati architect and the founder and creative director of Cart Group, a Dubai-based luxury interior architecture and design studio with more than two decades of experience. Over the years, Mustafa and his team have worked on high-profile projects across the UAE and the region, including government, corporate, and luxury residential spaces. Their portfolio includes projects such as the Prime Minister's office in Dubai, government institutions, luxury residences and high-end hospitality spaces. Mustafa himself trained at the Istituto Universitario di Architettura di Venezia, with early experience alongside internationally recognized names including Zaha Hadid Architects and Philippe Starck. Today, after more than 20 years of experience, he is opening just three slots for selected interior architecture projects in the UAE. This is not for everyone. The objective is to work closely with a limited number of clients who are looking to create something truly exceptional, whether that's a luxury villa, residence, or high-end interior project. If you're planning a project in the UAE and want to see whether it could be a fit for Mustafa and the CART Group team. Apply below to see if you qualify.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 6.06,
+   "text": " Meet Mustafa Hamas, an award-winning Emirati architect and the founder and creative director",
+   "tokens": [
+    50365,
+    22963,
+    37229,
+    8234,
+    296,
+    11,
+    364,
+    7130,
+    12,
+    32960,
+    38426,
+    6908,
+    6331,
+    293,
+    264,
+    14917,
+    293,
+    5880,
+    5391,
+    50677
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08814224175044469,
+   "compression_ratio": 1.528225806451613,
+   "no_speech_prob": 0.01148539874702692,
+   "words": [
+    {
+     "word": " Meet",
+     "start": 0.0,
+     "end": 0.22,
+     "probability": 0.962890625
+    },
+    {
+     "word": " Mustafa",
+     "start": 0.22,
+     "end": 0.82,
+     "probability": 0.8896484375
+    },
+    {
+     "word": " Hamas,",
+     "start": 0.82,
+     "end": 1.36,
+     "probability": 0.66259765625
+    },
+    {
+     "word": " an",
+     "start": 1.6,
+     "end": 2.14,
+     "probability": 0.98583984375
+    },
+    {
+     "word": " award",
+     "start": 2.14,
+     "end": 2.38,
+     "probability": 0.99169921875
+    },
+    {
+     "word": "-winning",
+     "start": 2.38,
+     "end": 2.74,
+     "probability": 0.95947265625
+    },
+    {
+     "word": " Emirati",
+     "start": 2.74,
+     "end": 3.36,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " architect",
+     "start": 3.36,
+     "end": 3.84,
+     "probability": 0.95947265625
+    },
+    {
+     "word": " and",
+     "start": 3.84,
+     "end": 4.5,
+     "probability": 0.93017578125
+    },
+    {
+     "word": " the",
+     "start": 4.5,
+     "end": 4.62,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " founder",
+     "start": 4.62,
+     "end": 5.0,
+     "probability": 0.90869140625
+    },
+    {
+     "word": " and",
+     "start": 5.0,
+     "end": 5.26,
+     "probability": 0.994140625
+    },
+    {
+     "word": " creative",
+     "start": 5.26,
+     "end": 5.64,
+     "probability": 0.94189453125
+    },
+    {
+     "word": " director",
+     "start": 5.64,
+     "end": 6.06,
+     "probability": 0.99755859375
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 6.06,
+   "end": 12.28,
+   "text": " of Cart Group, a Dubai-based luxury interior architecture and design studio with more than",
+   "tokens": [
+    50677,
+    295,
+    22478,
+    10500,
+    11,
+    257,
+    29100,
+    12,
+    6032,
+    15558,
+    10636,
+    9482,
+    293,
+    1715,
+    6811,
+    365,
+    544,
+    813,
+    50983
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08814224175044469,
+   "compression_ratio": 1.528225806451613,
+   "no_speech_prob": 0.01148539874702692,
+   "words": [
+    {
+     "word": " of",
+     "start": 6.06,
+     "end": 6.44,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " Cart",
+     "start": 6.44,
+     "end": 6.72,
+     "probability": 0.38671875
+    },
+    {
+     "word": " Group,",
+     "start": 6.72,
+     "end": 7.0,
+     "probability": 0.8759765625
+    },
+    {
+     "word": " a",
+     "start": 7.26,
+     "end": 7.58,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " Dubai",
+     "start": 7.58,
+     "end": 7.9,
+     "probability": 0.998046875
+    },
+    {
+     "word": "-based",
+     "start": 7.9,
+     "end": 8.34,
+     "probability": 0.95849609375
+    },
+    {
+     "word": " luxury",
+     "start": 8.34,
+     "end": 8.76,
+     "probability": 0.98828125
+    },
+    {
+     "word": " interior",
+     "start": 8.76,
+     "end": 9.3,
+     "probability": 0.98583984375
+    },
+    {
+     "word": " architecture",
+     "start": 9.3,
+     "end": 10.06,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " and",
+     "start": 10.06,
+     "end": 10.52,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " design",
+     "start": 10.52,
+     "end": 10.78,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " studio",
+     "start": 10.78,
+     "end": 11.18,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " with",
+     "start": 11.18,
+     "end": 11.88,
+     "probability": 0.97705078125
+    },
+    {
+     "word": " more",
+     "start": 11.88,
+     "end": 12.08,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " than",
+     "start": 12.08,
+     "end": 12.28,
+     "probability": 0.9990234375
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 12.28,
+   "end": 18.42,
+   "text": " two decades of experience. Over the years, Mustafa and his team have worked on high-profile projects",
+   "tokens": [
+    50983,
+    732,
+    7878,
+    295,
+    1752,
+    13,
+    4886,
+    264,
+    924,
+    11,
+    37229,
+    293,
+    702,
+    1469,
+    362,
+    2732,
+    322,
+    1090,
+    12,
+    29175,
+    794,
+    4455,
+    51304
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08814224175044469,
+   "compression_ratio": 1.528225806451613,
+   "no_speech_prob": 0.01148539874702692,
+   "words": [
+    {
+     "word": " two",
+     "start": 12.28,
+     "end": 12.54,
+     "probability": 0.97509765625
+    },
+    {
+     "word": " decades",
+     "start": 12.54,
+     "end": 12.98,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " of",
+     "start": 12.98,
+     "end": 13.28,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " experience.",
+     "start": 13.28,
+     "end": 13.64,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " Over",
+     "start": 14.08,
+     "end": 14.62,
+     "probability": 0.998046875
+    },
+    {
+     "word": " the",
+     "start": 14.62,
+     "end": 14.8,
+     "probability": 1.0
+    },
+    {
+     "word": " years,",
+     "start": 14.8,
+     "end": 15.22,
+     "probability": 1.0
+    },
+    {
+     "word": " Mustafa",
+     "start": 15.3,
+     "end": 15.76,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " and",
+     "start": 15.76,
+     "end": 16.14,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " his",
+     "start": 16.14,
+     "end": 16.32,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " team",
+     "start": 16.32,
+     "end": 16.58,
+     "probability": 1.0
+    },
+    {
+     "word": " have",
+     "start": 16.58,
+     "end": 16.84,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " worked",
+     "start": 16.84,
+     "end": 17.12,
+     "probability": 1.0
+    },
+    {
+     "word": " on",
+     "start": 17.12,
+     "end": 17.34,
+     "probability": 1.0
+    },
+    {
+     "word": " high",
+     "start": 17.34,
+     "end": 17.66,
+     "probability": 0.9990234375
+    },
+    {
+     "word": "-profile",
+     "start": 17.66,
+     "end": 18.14,
+     "probability": 0.984375
+    },
+    {
+     "word": " projects",
+     "start": 18.14,
+     "end": 18.42,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 18.42,
+   "end": 25.26,
+   "text": " across the UAE and the region, including government, corporate, and luxury residential spaces.",
+   "tokens": [
+    51304,
+    2108,
+    264,
+    32765,
+    36,
+    293,
+    264,
+    4458,
+    11,
+    3009,
+    2463,
+    11,
+    10896,
+    11,
+    293,
+    15558,
+    17389,
+    7673,
+    13,
+    51643
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08814224175044469,
+   "compression_ratio": 1.528225806451613,
+   "no_speech_prob": 0.01148539874702692,
+   "words": [
+    {
+     "word": " across",
+     "start": 18.42,
+     "end": 19.12,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " the",
+     "start": 19.12,
+     "end": 19.54,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " UAE",
+     "start": 19.54,
+     "end": 20.04,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " and",
+     "start": 20.04,
+     "end": 20.5,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " the",
+     "start": 20.5,
+     "end": 20.7,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " region,",
+     "start": 20.7,
+     "end": 21.02,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " including",
+     "start": 21.18,
+     "end": 21.86,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " government,",
+     "start": 21.86,
+     "end": 22.32,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " corporate,",
+     "start": 22.62,
+     "end": 23.18,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " and",
+     "start": 23.32,
+     "end": 23.86,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " luxury",
+     "start": 23.86,
+     "end": 24.24,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " residential",
+     "start": 24.24,
+     "end": 24.78,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " spaces.",
+     "start": 24.78,
+     "end": 25.26,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 2526,
+   "start": 25.26,
+   "end": 36.88,
+   "text": " Their portfolio includes projects such as the Prime Minister's office in Dubai, government institutions, luxury residences and high-end hospitality spaces.",
+   "tokens": [
+    50365,
+    6710,
+    12583,
+    5974,
+    4455,
+    1270,
+    382,
+    264,
+    9655,
+    6506,
+    311,
+    3398,
+    294,
+    29100,
+    11,
+    2463,
+    8142,
+    11,
+    15558,
+    13141,
+    2667,
+    293,
+    1090,
+    12,
+    521,
+    31207,
+    7673,
+    13,
+    50960
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.09200902181128932,
+   "compression_ratio": 1.4549180327868851,
+   "no_speech_prob": 0.11866029351949692,
+   "words": [
+    {
+     "word": " Their",
+     "start": 25.26,
+     "end": 26.22,
+     "probability": 0.625
+    },
+    {
+     "word": " portfolio",
+     "start": 26.22,
+     "end": 26.76,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " includes",
+     "start": 26.76,
+     "end": 27.32,
+     "probability": 0.99609375
+    },
+    {
+     "word": " projects",
+     "start": 27.32,
+     "end": 27.96,
+     "probability": 0.98291015625
+    },
+    {
+     "word": " such",
+     "start": 27.96,
+     "end": 28.7,
+     "probability": 0.9775390625
+    },
+    {
+     "word": " as",
+     "start": 28.7,
+     "end": 29.04,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " the",
+     "start": 29.04,
+     "end": 29.24,
+     "probability": 0.9140625
+    },
+    {
+     "word": " Prime",
+     "start": 29.24,
+     "end": 29.48,
+     "probability": 0.69921875
+    },
+    {
+     "word": " Minister's",
+     "start": 29.48,
+     "end": 30.08,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " office",
+     "start": 30.08,
+     "end": 30.36,
+     "probability": 0.61669921875
+    },
+    {
+     "word": " in",
+     "start": 30.36,
+     "end": 30.7,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " Dubai,",
+     "start": 30.7,
+     "end": 30.98,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " government",
+     "start": 31.36,
+     "end": 32.04,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " institutions,",
+     "start": 32.04,
+     "end": 32.66,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " luxury",
+     "start": 33.1,
+     "end": 33.8,
+     "probability": 0.998046875
+    },
+    {
+     "word": " residences",
+     "start": 33.8,
+     "end": 34.6,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " and",
+     "start": 34.6,
+     "end": 35.12,
+     "probability": 0.64697265625
+    },
+    {
+     "word": " high",
+     "start": 35.12,
+     "end": 35.46,
+     "probability": 0.998046875
+    },
+    {
+     "word": "-end",
+     "start": 35.46,
+     "end": 35.82,
+     "probability": 0.98828125
+    },
+    {
+     "word": " hospitality",
+     "start": 35.82,
+     "end": 36.28,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " spaces.",
+     "start": 36.28,
+     "end": 36.88,
+     "probability": 0.998046875
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 2526,
+   "start": 37.34,
+   "end": 51.78,
+   "text": " Mustafa himself trained at the Istituto Universitario di Architettura di Venezia, with early experience alongside internationally recognized names including Zaha Hadid Architects and Philippe Starck.",
+   "tokens": [
+    50989,
+    37229,
+    3647,
+    8895,
+    412,
+    264,
+    12810,
+    270,
+    8262,
+    14052,
+    3981,
+    1004,
+    1026,
+    10984,
+    270,
+    3093,
+    2991,
+    1026,
+    19656,
+    654,
+    11,
+    365,
+    2440,
+    1752,
+    12385,
+    24422,
+    9823,
+    5288,
+    3009,
+    1176,
+    4408,
+    12298,
+    327,
+    29306,
+    82,
+    293,
+    13694,
+    68,
+    5705,
+    547,
+    13,
+    51698
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.09200902181128932,
+   "compression_ratio": 1.4549180327868851,
+   "no_speech_prob": 0.11866029351949692,
+   "words": [
+    {
+     "word": " Mustafa",
+     "start": 37.34,
+     "end": 38.0,
+     "probability": 0.8720703125
+    },
+    {
+     "word": " himself",
+     "start": 38.0,
+     "end": 38.32,
+     "probability": 0.9794921875
+    },
+    {
+     "word": " trained",
+     "start": 38.32,
+     "end": 39.02,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " at",
+     "start": 39.02,
+     "end": 39.36,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " the",
+     "start": 39.36,
+     "end": 39.52,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " Istituto",
+     "start": 39.52,
+     "end": 40.2,
+     "probability": 0.91455078125
+    },
+    {
+     "word": " Universitario",
+     "start": 40.2,
+     "end": 41.36,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " di",
+     "start": 41.36,
+     "end": 41.58,
+     "probability": 0.93408203125
+    },
+    {
+     "word": " Architettura",
+     "start": 41.58,
+     "end": 42.42,
+     "probability": 0.9775390625
+    },
+    {
+     "word": " di",
+     "start": 42.42,
+     "end": 42.58,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " Venezia,",
+     "start": 42.58,
+     "end": 43.2,
+     "probability": 0.99609375
+    },
+    {
+     "word": " with",
+     "start": 43.32,
+     "end": 43.88,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " early",
+     "start": 43.88,
+     "end": 44.2,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " experience",
+     "start": 44.2,
+     "end": 44.84,
+     "probability": 1.0
+    },
+    {
+     "word": " alongside",
+     "start": 44.84,
+     "end": 45.4,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " internationally",
+     "start": 45.4,
+     "end": 46.38,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " recognized",
+     "start": 46.38,
+     "end": 47.16,
+     "probability": 0.94873046875
+    },
+    {
+     "word": " names",
+     "start": 47.16,
+     "end": 47.84,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " including",
+     "start": 47.84,
+     "end": 48.4,
+     "probability": 0.97900390625
+    },
+    {
+     "word": " Zaha",
+     "start": 48.4,
+     "end": 49.14,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " Hadid",
+     "start": 49.14,
+     "end": 49.7,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " Architects",
+     "start": 49.7,
+     "end": 50.56,
+     "probability": 0.865234375
+    },
+    {
+     "word": " and",
+     "start": 50.56,
+     "end": 50.96,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " Philippe",
+     "start": 50.96,
+     "end": 51.4,
+     "probability": 0.9814453125
+    },
+    {
+     "word": " Starck.",
+     "start": 51.4,
+     "end": 51.78,
+     "probability": 0.9833984375
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 5178,
+   "start": 51.78,
+   "end": 58.22,
+   "text": " Today, after more than 20 years of experience, he is opening just three slots for selected",
+   "tokens": [
+    50365,
+    2692,
+    11,
+    934,
+    544,
+    813,
+    945,
+    924,
+    295,
+    1752,
+    11,
+    415,
+    307,
+    5193,
+    445,
+    1045,
+    24266,
+    337,
+    8209,
+    50693
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08626800213219984,
+   "compression_ratio": 1.6102941176470589,
+   "no_speech_prob": 0.054150182753801346,
+   "words": [
+    {
+     "word": " Today,",
+     "start": 51.78,
+     "end": 52.48,
+     "probability": 0.8720703125
+    },
+    {
+     "word": " after",
+     "start": 52.82,
+     "end": 53.26,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " more",
+     "start": 53.26,
+     "end": 53.48,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " than",
+     "start": 53.48,
+     "end": 53.66,
+     "probability": 0.998046875
+    },
+    {
+     "word": " 20",
+     "start": 53.66,
+     "end": 53.96,
+     "probability": 0.9228515625
+    },
+    {
+     "word": " years",
+     "start": 53.96,
+     "end": 54.3,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " of",
+     "start": 54.3,
+     "end": 54.5,
+     "probability": 0.99609375
+    },
+    {
+     "word": " experience,",
+     "start": 54.5,
+     "end": 54.88,
+     "probability": 0.998046875
+    },
+    {
+     "word": " he",
+     "start": 55.24,
+     "end": 55.62,
+     "probability": 0.99609375
+    },
+    {
+     "word": " is",
+     "start": 55.62,
+     "end": 55.8,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " opening",
+     "start": 55.8,
+     "end": 56.16,
+     "probability": 0.998046875
+    },
+    {
+     "word": " just",
+     "start": 56.16,
+     "end": 56.42,
+     "probability": 0.99609375
+    },
+    {
+     "word": " three",
+     "start": 56.42,
+     "end": 56.88,
+     "probability": 0.6689453125
+    },
+    {
+     "word": " slots",
+     "start": 56.88,
+     "end": 57.44,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " for",
+     "start": 57.44,
+     "end": 57.8,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " selected",
+     "start": 57.8,
+     "end": 58.22,
+     "probability": 0.95654296875
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 5178,
+   "start": 58.22,
+   "end": 60.96,
+   "text": " interior architecture projects in the UAE.",
+   "tokens": [
+    50693,
+    10636,
+    9482,
+    4455,
+    294,
+    264,
+    32765,
+    36,
+    13,
+    50872
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08626800213219984,
+   "compression_ratio": 1.6102941176470589,
+   "no_speech_prob": 0.054150182753801346,
+   "words": [
+    {
+     "word": " interior",
+     "start": 58.22,
+     "end": 58.64,
+     "probability": 0.90234375
+    },
+    {
+     "word": " architecture",
+     "start": 58.64,
+     "end": 59.28,
+     "probability": 0.98779296875
+    },
+    {
+     "word": " projects",
+     "start": 59.28,
+     "end": 59.98,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " in",
+     "start": 59.98,
+     "end": 60.36,
+     "probability": 0.998046875
+    },
+    {
+     "word": " the",
+     "start": 60.36,
+     "end": 60.48,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " UAE.",
+     "start": 60.48,
+     "end": 60.96,
+     "probability": 0.99560546875
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "seek": 5178,
+   "start": 61.26,
+   "end": 63.02,
+   "text": " This is not for everyone.",
+   "tokens": [
+    50872,
+    639,
+    307,
+    406,
+    337,
+    1518,
+    13,
+    50967
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08626800213219984,
+   "compression_ratio": 1.6102941176470589,
+   "no_speech_prob": 0.054150182753801346,
+   "words": [
+    {
+     "word": " This",
+     "start": 61.26,
+     "end": 61.86,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " is",
+     "start": 61.86,
+     "end": 62.06,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " not",
+     "start": 62.06,
+     "end": 62.36,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " for",
+     "start": 62.36,
+     "end": 62.64,
+     "probability": 0.998046875
+    },
+    {
+     "word": " everyone.",
+     "start": 62.64,
+     "end": 63.02,
+     "probability": 0.99853515625
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "seek": 5178,
+   "start": 63.26,
+   "end": 68.5,
+   "text": " The objective is to work closely with a limited number of clients who are looking to create",
+   "tokens": [
+    50967,
+    440,
+    10024,
+    307,
+    281,
+    589,
+    8185,
+    365,
+    257,
+    5567,
+    1230,
+    295,
+    6982,
+    567,
+    366,
+    1237,
+    281,
+    1884,
+    51206
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08626800213219984,
+   "compression_ratio": 1.6102941176470589,
+   "no_speech_prob": 0.054150182753801346,
+   "words": [
+    {
+     "word": " The",
+     "start": 63.26,
+     "end": 63.78,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " objective",
+     "start": 63.78,
+     "end": 64.2,
+     "probability": 0.998046875
+    },
+    {
+     "word": " is",
+     "start": 64.2,
+     "end": 64.6,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " to",
+     "start": 64.6,
+     "end": 64.72,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " work",
+     "start": 64.72,
+     "end": 64.98,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " closely",
+     "start": 64.98,
+     "end": 65.44,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " with",
+     "start": 65.44,
+     "end": 65.84,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " a",
+     "start": 65.84,
+     "end": 65.94,
+     "probability": 0.99609375
+    },
+    {
+     "word": " limited",
+     "start": 65.94,
+     "end": 66.22,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " number",
+     "start": 66.22,
+     "end": 66.52,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " of",
+     "start": 66.52,
+     "end": 66.76,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " clients",
+     "start": 66.76,
+     "end": 67.16,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " who",
+     "start": 67.16,
+     "end": 67.62,
+     "probability": 0.98583984375
+    },
+    {
+     "word": " are",
+     "start": 67.62,
+     "end": 67.76,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " looking",
+     "start": 67.76,
+     "end": 68.0,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " to",
+     "start": 68.0,
+     "end": 68.22,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " create",
+     "start": 68.22,
+     "end": 68.5,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "seek": 5178,
+   "start": 68.5,
+   "end": 74.6,
+   "text": " something truly exceptional, whether that's a luxury villa, residence, or high-end interior",
+   "tokens": [
+    51206,
+    746,
+    4908,
+    19279,
+    11,
+    1968,
+    300,
+    311,
+    257,
+    15558,
+    46473,
+    11,
+    19607,
+    11,
+    420,
+    1090,
+    12,
+    521,
+    10636,
+    51518
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08626800213219984,
+   "compression_ratio": 1.6102941176470589,
+   "no_speech_prob": 0.054150182753801346,
+   "words": [
+    {
+     "word": " something",
+     "start": 68.5,
+     "end": 68.88,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " truly",
+     "start": 68.88,
+     "end": 69.36,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " exceptional,",
+     "start": 69.36,
+     "end": 70.02,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " whether",
+     "start": 70.38,
+     "end": 70.94,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " that's",
+     "start": 70.94,
+     "end": 71.3,
+     "probability": 0.978515625
+    },
+    {
+     "word": " a",
+     "start": 71.3,
+     "end": 71.44,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " luxury",
+     "start": 71.44,
+     "end": 71.8,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " villa,",
+     "start": 71.8,
+     "end": 72.16,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " residence,",
+     "start": 72.38,
+     "end": 72.94,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " or",
+     "start": 73.24,
+     "end": 73.62,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " high",
+     "start": 73.62,
+     "end": 73.92,
+     "probability": 0.9892578125
+    },
+    {
+     "word": "-end",
+     "start": 73.92,
+     "end": 74.22,
+     "probability": 0.98388671875
+    },
+    {
+     "word": " interior",
+     "start": 74.22,
+     "end": 74.6,
+     "probability": 0.998046875
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "seek": 5178,
+   "start": 74.6,
+   "end": 75.22,
+   "text": " project.",
+   "tokens": [
+    51518,
+    1716,
+    13,
+    51582
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08626800213219984,
+   "compression_ratio": 1.6102941176470589,
+   "no_speech_prob": 0.054150182753801346,
+   "words": [
+    {
+     "word": " project.",
+     "start": 74.6,
+     "end": 75.22,
+     "probability": 0.99853515625
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "seek": 5178,
+   "start": 75.52,
+   "end": 80.38,
+   "text": " If you're planning a project in the UAE and want to see whether it could be a fit for",
+   "tokens": [
+    51582,
+    759,
+    291,
+    434,
+    5038,
+    257,
+    1716,
+    294,
+    264,
+    32765,
+    36,
+    293,
+    528,
+    281,
+    536,
+    1968,
+    309,
+    727,
+    312,
+    257,
+    3318,
+    337,
+    51795
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08626800213219984,
+   "compression_ratio": 1.6102941176470589,
+   "no_speech_prob": 0.054150182753801346,
+   "words": [
+    {
+     "word": " If",
+     "start": 75.52,
+     "end": 76.1,
+     "probability": 0.998046875
+    },
+    {
+     "word": " you're",
+     "start": 76.1,
+     "end": 76.26,
+     "probability": 0.9638671875
+    },
+    {
+     "word": " planning",
+     "start": 76.26,
+     "end": 76.56,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " a",
+     "start": 76.56,
+     "end": 76.72,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " project",
+     "start": 76.72,
+     "end": 77.12,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " in",
+     "start": 77.12,
+     "end": 77.4,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " the",
+     "start": 77.4,
+     "end": 77.46,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " UAE",
+     "start": 77.46,
+     "end": 77.96,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " and",
+     "start": 77.96,
+     "end": 78.58,
+     "probability": 0.958984375
+    },
+    {
+     "word": " want",
+     "start": 78.58,
+     "end": 78.86,
+     "probability": 0.94921875
+    },
+    {
+     "word": " to",
+     "start": 78.86,
+     "end": 78.98,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " see",
+     "start": 78.98,
+     "end": 79.16,
+     "probability": 1.0
+    },
+    {
+     "word": " whether",
+     "start": 79.16,
+     "end": 79.4,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " it",
+     "start": 79.4,
+     "end": 79.58,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " could",
+     "start": 79.58,
+     "end": 79.68,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " be",
+     "start": 79.68,
+     "end": 79.84,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " a",
+     "start": 79.84,
+     "end": 79.94,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " fit",
+     "start": 79.94,
+     "end": 80.18,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " for",
+     "start": 80.18,
+     "end": 80.38,
+     "probability": 0.9990234375
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "seek": 8038,
+   "start": 80.38,
+   "end": 84.66,
+   "text": " Mustafa and the CART Group team. Apply below to see if you qualify.",
+   "tokens": [
+    50365,
+    37229,
+    293,
+    264,
+    383,
+    15118,
+    10500,
+    1469,
+    13,
+    25264,
+    2507,
+    281,
+    536,
+    498,
+    291,
+    20276,
+    13,
+    50601
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.36209073819612203,
+   "compression_ratio": 0.9054054054054054,
+   "no_speech_prob": 0.013297557830810547,
+   "words": [
+    {
+     "word": " Mustafa",
+     "start": 80.38,
+     "end": 80.66,
+     "probability": 0.5439453125
+    },
+    {
+     "word": " and",
+     "start": 80.66,
+     "end": 81.34,
+     "probability": 0.97119140625
+    },
+    {
+     "word": " the",
+     "start": 81.34,
+     "end": 81.42,
+     "probability": 0.97705078125
+    },
+    {
+     "word": " CART",
+     "start": 81.42,
+     "end": 81.74,
+     "probability": 0.6064453125
+    },
+    {
+     "word": " Group",
+     "start": 81.74,
+     "end": 81.92,
+     "probability": 0.55419921875
+    },
+    {
+     "word": " team.",
+     "start": 81.92,
+     "end": 82.26,
+     "probability": 0.716796875
+    },
+    {
+     "word": " Apply",
+     "start": 82.66,
+     "end": 83.22,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " below",
+     "start": 83.22,
+     "end": 83.68,
+     "probability": 0.9833984375
+    },
+    {
+     "word": " to",
+     "start": 83.68,
+     "end": 83.98,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " see",
+     "start": 83.98,
+     "end": 84.16,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " if",
+     "start": 84.16,
+     "end": 84.28,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " you",
+     "start": 84.28,
+     "end": 84.38,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " qualify.",
+     "start": 84.38,
+     "end": 84.66,
+     "probability": 0.998046875
+    }
+   ]
+  }
+ ],
+ "language": "en"
+}

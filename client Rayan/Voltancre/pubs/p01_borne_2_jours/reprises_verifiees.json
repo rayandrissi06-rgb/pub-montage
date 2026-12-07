@@ -1,0 +1,26 @@
+[
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "reprises_fines / ecoute_alertes : 7 morceaux",
+  "note": "test des 2 fenêtres : la 2e continue la phrase, aucune ne la redonne depuis le début ; inventions de Whisper (« surprise » = « sur prise », « remuez », « rendez-vous »)"
+ },
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "texte_attendu : 15 écarts",
+  "note": "tous de Whisper : 2/deux, Voltank, Valérie, jeu de voix (Genevois), à venir (ADVENIR), banque / cette zone ban (borne), finit, surprise ; « Devis instantané ET détaillé » : le « et » est dans la transcription du morceau seul (m47)"
+ },
+ {
+  "t": 0.3,
+  "verdict": "À FAIRE ÉCOUTER",
+  "cas": "« borne de recharge » entendu « bande » (m0, m1, m45)",
+  "note": "choix forcé partagé (témoin m82 « bornes » net) : prononciation rapide de « borne de » ; gardé, signalé à l'utilisateur"
+ },
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "doublons : 29 pauses, 0 doublement ; fins de mots : alertes à -40 / -59 dB (souffle) ; inspirations ramenées à 0,15 s, queues coupées 0,10 s après le mot (a_fixe / b_fixe)",
+  "note": "06/11"
+ }
+]

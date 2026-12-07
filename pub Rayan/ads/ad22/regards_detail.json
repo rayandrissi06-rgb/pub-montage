@@ -1,0 +1,122 @@
+[
+ {
+  "t0": 11.9,
+  "t1": 12.5,
+  "morceau": "S3",
+  "sens": "droite",
+  "silence": false,
+  "mots": "trois choses comptent.",
+  "i0": 40,
+  "i1": 42
+ },
+ {
+  "t0": 12.8,
+  "t1": 13.0,
+  "morceau": "S3",
+  "sens": "droite",
+  "silence": true,
+  "mots": "",
+  "i0": null,
+  "i1": null
+ },
+ {
+  "t0": 22.8,
+  "t1": 23.2,
+  "morceau": "S7",
+  "sens": "droite",
+  "silence": false,
+  "mots": "C'est exactement",
+  "i0": 71,
+  "i1": 72
+ },
+ {
+  "t0": 26.2,
+  "t1": 27.1,
+  "morceau": "S8",
+  "sens": "droite",
+  "silence": false,
+  "mots": "On s'occupe littéralement de",
+  "i0": 83,
+  "i1": 86
+ },
+ {
+  "t0": 28.4,
+  "t1": 28.7,
+  "morceau": "S8",
+  "sens": "gauche",
+  "silence": false,
+  "mots": "trois choses.",
+  "i0": 91,
+  "i1": 92
+ },
+ {
+  "t0": 29.5,
+  "t1": 29.8,
+  "morceau": "S9",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Une source",
+  "i0": 93,
+  "i1": 94
+ },
+ {
+  "t0": 32.4,
+  "t1": 32.9,
+  "morceau": "S9",
+  "sens": "droite",
+  "silence": false,
+  "mots": "rendez-vous",
+  "i0": 102,
+  "i1": 102
+ },
+ {
+  "t0": 35.3,
+  "t1": 36.1,
+  "morceau": "S9",
+  "sens": "droite",
+  "silence": false,
+  "mots": "contacts exclusifs",
+  "i0": 109,
+  "i1": 110
+ },
+ {
+  "t0": 44.0,
+  "t1": 44.5,
+  "morceau": "S11",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Cliquez sur en savoir",
+  "i0": 132,
+  "i1": 135
+ },
+ {
+  "t0": 45.3,
+  "t1": 45.6,
+  "morceau": "S11",
+  "sens": "gauche",
+  "silence": false,
+  "mots": "voulez devenir",
+  "i0": 139,
+  "i1": 140
+ },
+ {
+  "t0": 49.0,
+  "t1": 49.6,
+  "morceau": "S12",
+  "sens": "droite",
+  "silence": false,
+  "mots": "vous appelle personnellement",
+  "i0": 152,
+  "i1": 154
+ },
+ {
+  "t0": 53.6,
+  "t1": 53.7,
+  "morceau": "S12",
+  "sens": "bas",
+  "silence": true,
+  "mots": "",
+  "i0": null,
+  "i1": null
+ }
+]

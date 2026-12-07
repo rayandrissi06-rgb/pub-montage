@@ -1,0 +1,47 @@
+[
+ {
+  "rush": "0070",
+  "cote": "FIN",
+  "t": 32.793,
+  "note": "« …alors que c'est de la merde. » : coupe au point le plus bas avant la répétition marmonnée « C'est de la merde » (32,90, exclue) (04/11)"
+ },
+ {
+  "rush": "0070",
+  "cote": "FIN",
+  "t": 75.81,
+  "note": "après « tout vécu » : silence -47/-57 dBFS jusqu'à 76,6 (pas de reprise de parole) (04/11)"
+ },
+ {
+  "rush": "0070",
+  "cote": "DÉBUT",
+  "t": 48.433,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "redite retirée (« toutes les plus grosses voitures du monde » dit 2 fois, script 25 : une seule) : coupe 1 dans le vrai silence 46,59-46,645, coupe 2 à 48,433 (-29 dB) juste avant l'attaque du « T » (48,45) ; voix : « J'ai 21 ans et j'ai conduit toutes les plus grosses voitures du monde que tu peux imaginer »"
+ },
+ {
+  "rush": "0070",
+  "cote": "FIN",
+  "t": 131.993,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "reprise « que tout… tout seul » retirée (demandée par l'utilisateur, 1:05) : coupe dans l'occlusion du « t » (131,98-132,00) ; voix en 2 fenêtres : « …à parler de tout et de rien, plutôt que tout seul ou avec des filles » (un seul « tout »)"
+ },
+ {
+  "rush": "0070",
+  "cote": "DÉBUT",
+  "t": 132.627,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "même raccord : reprise sur l'occlusion du 2e « tout » (132,58-132,66) ; voix en 2 fenêtres : « Plutôt que tout seul ou… » ; texte logique"
+ },
+ {
+  "rush": "0070",
+  "cote": "DÉBUT",
+  "t": 83.85,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "note": "redite « Donc je sais… Donc je sais ce que je vous dis » (2e fenêtre 33,69-34,60 et rush 83,85-84,90 redonnent « Donc je sais ce que je vous dis » = 2e prise complète) : 1re amorce retirée, coupe dans le creux -27/-32 dB 83,80-83,88 avant le 2e « Donc » ; voix en 2 fenêtres : « …tout vécu. Donc je sais ce que je vous dis, l'argent c'est la meilleure… » (un seul « Donc je sais »)",
+  "preuve": "redite « Donc je sais… Donc je sais ce que je vous dis » (2e fenêtre 33,69-34,60 et rush 83,85-84,90 redonnent « Donc je sais ce que je vous dis » = 2e prise complète) : 1re amorce retirée, coupe dans le creux -27/-32 dB 83,80-83,88 avant le 2e « Donc » ; voix en 2 fenêtres : « …tout vécu. Donc je sais ce que je vous dis, l'argent c'est la meilleure… » (un seul « Donc je sais »)"
+ }
+]

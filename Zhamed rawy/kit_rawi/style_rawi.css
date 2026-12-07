@@ -1,0 +1,26 @@
+/* Style Kart : serif fine (Cormorant Garamond) + capitales sans-serif très espacées (Montserrat), blanc, beaucoup d'air. */
+@font-face { font-family: "Cormorant"; src: url("assets/CormorantGaramond.ttf") format("truetype"); font-weight: 300 700; font-style: normal; }
+@font-face { font-family: "Cormorant"; src: url("assets/CormorantGaramond-Italic.ttf") format("truetype"); font-weight: 300 700; font-style: italic; }
+@font-face { font-family: "Montserrat"; src: url("assets/Montserrat.ttf") format("truetype"); font-weight: 100 900; }
+html, body { margin: 0; padding: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+#fontwarm { position: absolute; left: -200px; top: -200px; opacity: 0.01; font-size: 20px; }
+/* dégradé discret sous les sous-titres (lisibles sur un mur blanc) */
+#scrim { position: absolute; left: 0; right: 0; bottom: 0; height: 860px; pointer-events: none;
+         background: linear-gradient(to top, rgba(0,0,0,0.58) 0%, rgba(0,0,0,0.42) 34%, rgba(0,0,0,0.0) 100%); }
+/* sous-titres */
+.cap { position: absolute; left: 80px; right: 80px; top: 1352px; text-align: center; opacity: 0;
+       font-family: "Cormorant"; font-weight: 600; font-size: 54px; line-height: 1.12; letter-spacing: 0.004em; color: #fff;
+       text-shadow: 0 2px 18px rgba(0,0,0,0.75), 0 0 3px rgba(0,0,0,0.5); }
+/* cartons */
+.card { position: absolute; left: 70px; right: 70px; text-align: center; color: #fff; opacity: 0;
+        text-shadow: 0 2px 26px rgba(0,0,0,0.35); }
+.card .lab { font-family: "Montserrat"; font-weight: 400; font-size: 22px; letter-spacing: 0.42em; text-indent: 0.42em;
+             text-transform: uppercase; opacity: 0; }
+.card .lab.big { font-size: 30px; font-weight: 400; letter-spacing: 0.5em; text-indent: 0.5em; }
+.card .rule { width: 120px; height: 1px; background: rgba(255,255,255,0.8); margin: 30px auto; transform: scaleX(0); }
+.card .tit { font-family: "Cormorant"; font-weight: 400; line-height: 1.04; letter-spacing: 0.01em; opacity: 0; }
+.card .tit.it { font-style: italic; font-weight: 400; }
+.card .sub { font-family: "Cormorant"; font-style: italic; font-weight: 400; font-size: 46px; line-height: 1.15; margin-top: 26px; opacity: 0; }
+.logo { position: absolute; opacity: 0; filter: drop-shadow(0 2px 18px rgba(0,0,0,0.35)); }

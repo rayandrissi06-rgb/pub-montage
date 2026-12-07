@@ -1,0 +1,6 @@
+/* TGC JF Toiture (même écusson et mêmes couleurs que TGC Rénovation, 06/11) — couleur de marque = le rouge du toit du logo (#c80401 mesuré, #d0201a à l'image) : un texte sombre sur ce rouge
+   se lit mal (contraste 3,5) -> texte BLANC sur les boîtes rouges (sous-titres, titres, puces).
+   Zone sûre Meta (guide du 2026-11-04) : sous-titres ancrés par le bas, la ligne du grand mot finit à y 1250 (comme BT Services). */
+.cap { top: auto !important; bottom: 670px; }
+.cap .bx, .ttl .bx { color: #fff; }
+.puce.or { color: #fff; }

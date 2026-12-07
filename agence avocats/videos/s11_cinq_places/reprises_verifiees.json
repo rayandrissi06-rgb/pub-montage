@@ -1,0 +1,17 @@
+[
+ {
+  "t": 2.96,
+  "verdict": "faux",
+  "note": "« …5 places ce trimestre. Ce trimestre, nous ouvrons 5 places » : répétition voulue par le script"
+ },
+ {
+  "t": 21.08,
+  "verdict": "faux",
+  "note": "2026-11-05 (nouvelle chaîne de voix) REPRISE / DOUBLON « merci » : faux — « merci » inventé par Whisper ; écoute 19,8-22,4 et 20,9-21,6 : « des prospects, le contact, la qualification », dit une fois"
+ },
+ {
+  "t": 2.0,
+  "verdict": "faux",
+  "note": "2026-11-14, voix v3 : 2.00-3.39 DOUBLON « ce trimestre » (« place ce trimestre » | « ce trimestre ») = même répétition que le verdict à 2.96 : voulue par le script (« …5 places ce trimestre. Ce trimestre, nous ouvrons 5 places. ») ; rush : bout 2524.40-2525.37 = « cinq places ce trimestre. » (fin de S2), bout 2526.23-2526.84 = « Ce trimestre, » (début de S3), silence retiré entre les deux ; chacun dit une fois"
+ }
+]

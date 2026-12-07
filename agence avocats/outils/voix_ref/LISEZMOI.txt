@@ -1,0 +1,10 @@
+Calage de la voix sur celle de l'autre monteur (2026-11-14, voix v3). Scripts lancés depuis un dossier qui contient
+voix_ref_p5.wav / voix_ref_p7.wav (copiés dans travail/voix_ref/) ; lib.py donne les chemins (J = agence avocats).
+  vitesse.py / pitch.py   : la réf est accélérée ×1,09, hauteur gardée (alignement DTW réf <-> micro brut)
+  separer.py / ducking.py : soustrait « Le Monde » des réfs (Pub5 : 14,694 s du morceau ; Pub7 : 12,688 s ; pas de ducking) -> voix isolée
+  banc.py / banc2.py      : chaîne candidate vs voix isolée, mêmes phrases, notre voix accélérée ×1,09 (score, bandes, dynamique)
+  chercher3.py, test200.py: recherche des réglages
+  derive2.py              : timbre brut des VOYELLES de chaque pub vs zone de calage (scripts 5 et 7) -> corrections_voyelles.json
+  ecrire_chaines(2).py    : écrit voix_chaine.txt (commune) + videos/sNN/voix_chaine.txt (corrections)
+  vs_ref.py               : essai à sec, chaque pub contre la voix isolée de la réf
+Piège : la 1re mesure par pub (derive.py) prenait les « s » dans les trames fortes -> corrections d'aigus fausses ; voyelles seules.

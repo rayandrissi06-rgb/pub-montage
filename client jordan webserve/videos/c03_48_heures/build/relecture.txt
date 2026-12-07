@@ -1,0 +1,2 @@
+Relecture de la voix (kit/reprises_fines.py, 2026-10-20) : 0 alerte ; aucun mot étiré ; 0 coupe hors silence (outils/controle_coupes.py).
+Prise refaite : la phrase « Si votre activité repose sur les primes CEE » avait TROIS départs (dont un « repose » redit après 3,7 s de pause), cachés par Whisper -> le 3e départ seul, d'un seul tenant jusqu'à la fin. Fin prolongée (fin_respire).

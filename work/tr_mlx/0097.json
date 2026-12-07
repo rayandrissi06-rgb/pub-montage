@@ -1,0 +1,535 @@
+{
+ "text": " On a pas fait. Mais je sais. Pour moi ça sert à rien. Pas grave, pas grave, pas grave. Vous construisez des maisons neuves et votre carnet de commande dépend encore du bouche à oreille ? Vous construisez des maisons neuves et votre carnet de commande dépend encore du bouche à oreille ?",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 0.96,
+   "text": " On a pas fait.",
+   "tokens": [
+    50364,
+    1282,
+    257,
+    1736,
+    3887,
+    13,
+    50414
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3295065009075662,
+   "compression_ratio": 2.0,
+   "no_speech_prob": 0.5570473074913025,
+   "words": [
+    {
+     "word": " On",
+     "start": 0.0,
+     "end": 0.28,
+     "probability": 0.08148193359375
+    },
+    {
+     "word": " a",
+     "start": 0.28,
+     "end": 0.34,
+     "probability": 0.477294921875
+    },
+    {
+     "word": " pas",
+     "start": 0.34,
+     "end": 0.44,
+     "probability": 0.86083984375
+    },
+    {
+     "word": " fait.",
+     "start": 0.44,
+     "end": 0.96,
+     "probability": 0.92919921875
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 1.1,
+   "end": 1.72,
+   "text": " Mais je sais.",
+   "tokens": [
+    50414,
+    6313,
+    1506,
+    11757,
+    13,
+    50464
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3295065009075662,
+   "compression_ratio": 2.0,
+   "no_speech_prob": 0.5570473074913025,
+   "words": [
+    {
+     "word": " Mais",
+     "start": 1.1,
+     "end": 1.1,
+     "probability": 0.0209808349609375
+    },
+    {
+     "word": " je",
+     "start": 1.1,
+     "end": 1.4,
+     "probability": 0.1793212890625
+    },
+    {
+     "word": " sais.",
+     "start": 1.4,
+     "end": 1.72,
+     "probability": 0.94921875
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 2.32,
+   "end": 2.76,
+   "text": " Pour moi ça sert à rien.",
+   "tokens": [
+    50464,
+    8732,
+    7748,
+    2788,
+    38806,
+    1531,
+    13355,
+    13,
+    50514
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3295065009075662,
+   "compression_ratio": 2.0,
+   "no_speech_prob": 0.5570473074913025,
+   "words": [
+    {
+     "word": " Pour",
+     "start": 2.32,
+     "end": 2.36,
+     "probability": 0.18115234375
+    },
+    {
+     "word": " moi",
+     "start": 2.36,
+     "end": 2.46,
+     "probability": 0.98779296875
+    },
+    {
+     "word": " ça",
+     "start": 2.46,
+     "end": 2.56,
+     "probability": 0.6455078125
+    },
+    {
+     "word": " sert",
+     "start": 2.56,
+     "end": 2.66,
+     "probability": 0.425048828125
+    },
+    {
+     "word": " à",
+     "start": 2.66,
+     "end": 2.7,
+     "probability": 0.904296875
+    },
+    {
+     "word": " rien.",
+     "start": 2.7,
+     "end": 2.76,
+     "probability": 0.9970703125
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 3.02,
+   "end": 3.7,
+   "text": " Pas grave, pas grave, pas grave.",
+   "tokens": [
+    50514,
+    14199,
+    12525,
+    11,
+    1736,
+    12525,
+    11,
+    1736,
+    12525,
+    13,
+    50564
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3295065009075662,
+   "compression_ratio": 2.0,
+   "no_speech_prob": 0.5570473074913025,
+   "words": [
+    {
+     "word": " Pas",
+     "start": 3.02,
+     "end": 3.18,
+     "probability": 0.6650390625
+    },
+    {
+     "word": " grave,",
+     "start": 3.18,
+     "end": 3.26,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " pas",
+     "start": 3.32,
+     "end": 3.46,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " grave,",
+     "start": 3.46,
+     "end": 3.46,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " pas",
+     "start": 3.46,
+     "end": 3.56,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " grave.",
+     "start": 3.56,
+     "end": 3.7,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 4.02,
+   "end": 6.36,
+   "text": " Vous construisez des maisons neuves et votre carnet de commande dépend encore du bouche",
+   "tokens": [
+    50564,
+    10802,
+    12946,
+    908,
+    89,
+    730,
+    2420,
+    892,
+    22510,
+    977,
+    1030,
+    10087,
+    1032,
+    7129,
+    368,
+    5622,
+    68,
+    45768,
+    10122,
+    1581,
+    15345,
+    1876,
+    50714
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3295065009075662,
+   "compression_ratio": 2.0,
+   "no_speech_prob": 0.5570473074913025,
+   "words": [
+    {
+     "word": " Vous",
+     "start": 4.02,
+     "end": 4.02,
+     "probability": 0.91259765625
+    },
+    {
+     "word": " construisez",
+     "start": 4.02,
+     "end": 4.36,
+     "probability": 0.82421875
+    },
+    {
+     "word": " des",
+     "start": 4.36,
+     "end": 4.44,
+     "probability": 0.982421875
+    },
+    {
+     "word": " maisons",
+     "start": 4.44,
+     "end": 4.66,
+     "probability": 0.93701171875
+    },
+    {
+     "word": " neuves",
+     "start": 4.66,
+     "end": 4.76,
+     "probability": 0.93115234375
+    },
+    {
+     "word": " et",
+     "start": 4.76,
+     "end": 4.9,
+     "probability": 0.7529296875
+    },
+    {
+     "word": " votre",
+     "start": 4.9,
+     "end": 5.1,
+     "probability": 0.962890625
+    },
+    {
+     "word": " carnet",
+     "start": 5.1,
+     "end": 5.32,
+     "probability": 0.958984375
+    },
+    {
+     "word": " de",
+     "start": 5.32,
+     "end": 5.48,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " commande",
+     "start": 5.48,
+     "end": 5.68,
+     "probability": 0.71533203125
+    },
+    {
+     "word": " dépend",
+     "start": 5.68,
+     "end": 5.86,
+     "probability": 0.72998046875
+    },
+    {
+     "word": " encore",
+     "start": 5.86,
+     "end": 6.08,
+     "probability": 0.97509765625
+    },
+    {
+     "word": " du",
+     "start": 6.08,
+     "end": 6.2,
+     "probability": 0.95263671875
+    },
+    {
+     "word": " bouche",
+     "start": 6.2,
+     "end": 6.36,
+     "probability": 0.9072265625
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 0,
+   "start": 6.36,
+   "end": 6.94,
+   "text": " à oreille ?",
+   "tokens": [
+    50714,
+    1531,
+    20865,
+    3409,
+    2506,
+    50764
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3295065009075662,
+   "compression_ratio": 2.0,
+   "no_speech_prob": 0.5570473074913025,
+   "words": [
+    {
+     "word": " à",
+     "start": 6.36,
+     "end": 6.46,
+     "probability": 0.8876953125
+    },
+    {
+     "word": " oreille",
+     "start": 6.46,
+     "end": 6.66,
+     "probability": 0.90869140625
+    },
+    {
+     "word": " ?",
+     "start": 6.66,
+     "end": 6.94,
+     "probability": 0.60693359375
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 0,
+   "start": 6.94,
+   "end": 11.44,
+   "text": " Vous construisez des maisons neuves et votre carnet de commande dépend encore du bouche",
+   "tokens": [
+    50764,
+    10802,
+    12946,
+    908,
+    89,
+    730,
+    2420,
+    892,
+    22510,
+    977,
+    1030,
+    10087,
+    1032,
+    7129,
+    368,
+    5622,
+    68,
+    45768,
+    10122,
+    1581,
+    15345,
+    1876,
+    50934
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3295065009075662,
+   "compression_ratio": 2.0,
+   "no_speech_prob": 0.5570473074913025,
+   "words": [
+    {
+     "word": " Vous",
+     "start": 6.94,
+     "end": 7.12,
+     "probability": 0.828125
+    },
+    {
+     "word": " construisez",
+     "start": 7.12,
+     "end": 7.56,
+     "probability": 0.97314453125
+    },
+    {
+     "word": " des",
+     "start": 7.56,
+     "end": 7.64,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " maisons",
+     "start": 7.64,
+     "end": 7.9,
+     "probability": 0.9833984375
+    },
+    {
+     "word": " neuves",
+     "start": 7.9,
+     "end": 8.5,
+     "probability": 0.5791015625
+    },
+    {
+     "word": " et",
+     "start": 8.5,
+     "end": 9.8,
+     "probability": 0.385498046875
+    },
+    {
+     "word": " votre",
+     "start": 9.8,
+     "end": 10.06,
+     "probability": 0.97998046875
+    },
+    {
+     "word": " carnet",
+     "start": 10.06,
+     "end": 10.28,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " de",
+     "start": 10.28,
+     "end": 10.42,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " commande",
+     "start": 10.42,
+     "end": 10.6,
+     "probability": 0.9873046875
+    },
+    {
+     "word": " dépend",
+     "start": 10.6,
+     "end": 10.8,
+     "probability": 0.98095703125
+    },
+    {
+     "word": " encore",
+     "start": 10.8,
+     "end": 11.12,
+     "probability": 0.990234375
+    },
+    {
+     "word": " du",
+     "start": 11.12,
+     "end": 11.28,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " bouche",
+     "start": 11.28,
+     "end": 11.44,
+     "probability": 0.998046875
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 0,
+   "start": 11.44,
+   "end": 12.36,
+   "text": " à oreille ?",
+   "tokens": [
+    50934,
+    1531,
+    20865,
+    3409,
+    2506,
+    50952
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3295065009075662,
+   "compression_ratio": 2.0,
+   "no_speech_prob": 0.5570473074913025,
+   "words": [
+    {
+     "word": " à",
+     "start": 11.44,
+     "end": 11.56,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " oreille",
+     "start": 11.56,
+     "end": 11.76,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " ?",
+     "start": 11.76,
+     "end": 12.36,
+     "probability": 0.9658203125
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

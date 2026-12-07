@@ -1,0 +1,38 @@
+[
+ {
+  "rush": "micro_cale.wav",
+  "cote": "FIN",
+  "t": 3245.223,
+  "note": "écoute auto : « Une garantie sans piège, ça existe. » / avec le bout voisin « Une garantie sans piège, ça existe. »"
+ },
+ {
+  "rush": "micro_cale.wav",
+  "cote": "DÉBUT",
+  "t": 3250.6,
+  "note": "écoute auto : « Il n'y en a pas. Il y a juste une logique. » / avec le bout voisin « Il n'y en a pas. Il y a juste une logique. »"
+ },
+ {
+  "rush": "micro_cale.wav",
+  "cote": "FIN",
+  "t": 3280.16,
+  "note": "écoute auto : « vérification du besoin et du budget, » / avec le bout voisin « vérification du besoin et du budget tout est »"
+ },
+ {
+  "rush": "micro_cale.wav",
+  "cote": "DÉBUT",
+  "t": 3285.7,
+  "note": "écoute auto : « Nous accompagnons que cinq avocats particuliers. » / avec le bout voisin « Nous accompagnons que 5 avocats partenaires. »"
+ },
+ {
+  "rush": "micro_cale.wav",
+  "cote": "FIN",
+  "t": 3261.103,
+  "note": "!! tranché : « s'applique. » entier (parole finie 3260.98, isolé « Notre garantie s'applique. ») ; coupe portée +0.05 s sur le zéro (-146 dB) : blanc 0,25 s avant « C'est donc »"
+ },
+ {
+  "rush": "micro_cale.wav",
+  "cote": "FIN",
+  "t": 3261.17,
+  "note": "écoute auto : « Ah tiens, notre garantie s'applique. » / avec le bout voisin « Pas atteint, notre garantie s'applique. »"
+ }
+]

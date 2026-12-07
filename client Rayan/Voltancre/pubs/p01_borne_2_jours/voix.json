@@ -1,0 +1,352 @@
+{
+ "src": "client Rayan/Voltancre/voix off/voltancre_voix.m4a",
+ "morceaux": "client Rayan/Voltancre/travail/voix/voltancre_voix.json",
+ "tempo": 1.0,
+ "_note": "voix enregistrée par l'utilisateur (06/11 20:16, « Spot & Choo’s Canggu 8.m4a » -> voix off/voltancre_voix.m4a : 3 scripts à la suite) ; script 1 « Votre borne en 2 jours, sans frais cachés » ; dernière bonne prise de chaque phrase",
+ "keep": [
+  [
+   0,
+   "Une borne de recharge chez vous, dans le Genevois ?",
+   {
+    "_note": "Whisper écrit « bande » (accent sur « borne de ») : à faire écouter",
+    "a": 0.07,
+    "b": 2.15
+   }
+  ],
+  [
+   1,
+   "Le plus souvent, le problème n'est pas la borne,",
+   {
+    "a": 2.15,
+    "b": 3.97
+   }
+  ],
+  [
+   2,
+   "c'est l'installation :",
+   {
+    "a": 4.02,
+    "b": 5.09
+   }
+  ],
+  [
+   3,
+   "mal posée,",
+   {
+    "a": 5.09,
+    "b": 5.99
+   }
+  ],
+  [
+   4,
+   "mal dimensionnée,",
+   {
+    "a": 5.99,
+    "b": 6.94
+   }
+  ],
+  [
+   5,
+   "ou avec des frais qui apparaissent après la signature.",
+   {
+    "a": 6.94,
+    "b": 9.43
+   }
+  ],
+  [
+   10,
+   "Vous voulez simplement recharger votre voiture chez vous,",
+   {
+    "gap": 0.42,
+    "a": 17.57,
+    "b": 19.67
+   }
+  ],
+  [
+   11,
+   "vite",
+   {
+    "a": 19.7,
+    "b": 20.23
+   }
+  ],
+  [
+   12,
+   "et sans souci.",
+   {
+    "a": 20.38,
+    "b": 21.09
+   }
+  ],
+  [
+   14,
+   "Pas découvrir un tableau électrique non conforme ou une ligne en plus sur la facture.",
+   {
+    "a": 26.92,
+    "b": 30.35
+   }
+  ],
+  [
+   25,
+   "Chez Voltancre, deux électrotechniciens avec 30 ans d'expérience, habilités IRVE P1,",
+   {
+    "gap": 0.42,
+    "a": 57.09,
+    "b": 61.83
+   }
+  ],
+  [
+   26,
+   "P2 et P3, installent votre borne.",
+   {
+    "a": 61.91,
+    "b": 64.0
+   }
+  ],
+  [
+   27,
+   "Vous avez un devis instantané,",
+   {
+    "a": 64.37,
+    "b": 66.06
+   }
+  ],
+  [
+   28,
+   "une installation en 2 jours,",
+   {
+    "a": 66.15,
+    "b": 67.46
+   }
+  ],
+  [
+   29,
+   "la garantie décennale",
+   {
+    "a_fixe": 67.69,
+    "_note_a": "06/11 : inspiration raccourcie (tête de 0.38 s -> 0,15 s)",
+    "b_fixe": 68.86,
+    "_note_b": "06/11 : queue de silence coupée (0.34 s) 0,10 s après le mot",
+    "a": 67.46,
+    "b": 68.86
+   }
+  ],
+  [
+   30,
+   "et un service après-vente si besoin.",
+   {
+    "a": 69.13,
+    "b": 70.44
+   }
+  ],
+  [
+   33,
+   "Vous avez un véhicule électrique ?",
+   {
+    "gap": 0.42,
+    "a": 76.38,
+    "b": 77.94
+   }
+  ],
+  [
+   36,
+   "Cliquez sur « En savoir plus » et recevez votre devis.",
+   {
+    "a": 83.74,
+    "b": 85.91
+   }
+  ],
+  [
+   37,
+   "Une borne mal installée, c'est une recharge lente,",
+   {
+    "gap": 0.42,
+    "a": 86.68,
+    "b": 89.12
+   }
+  ],
+  [
+   38,
+   "un disjoncteur qui saute,",
+   {
+    "a": 89.14,
+    "b": 90.18
+   }
+  ],
+  [
+   39,
+   "parfois un risque de sécurité.",
+   {
+    "a": 90.45,
+    "b": 91.91
+   }
+  ],
+  [
+   40,
+   "Et quand le tableau n'est pas aux normes,",
+   {
+    "a": 92.46,
+    "b": 93.98
+   }
+  ],
+  [
+   42,
+   "c'est le surcoût qui arrive après coup.",
+   {
+    "a": 96.27,
+    "b": 97.81
+   }
+  ],
+  [
+   45,
+   "Voltancre installe votre borne de recharge et remet votre tableau électrique en conformité si nécessaire.",
+   {
+    "gap": 0.42,
+    "a": 102.9,
+    "b": 107.72
+   }
+  ],
+  [
+   47,
+   "Devis instantané et détaillé.",
+   {
+    "a": 112.6,
+    "b": 114.13
+   }
+  ],
+  [
+   48,
+   "Installation en 2 jours.",
+   {
+    "a": 114.13,
+    "b": 115.91
+   }
+  ],
+  [
+   49,
+   "Matériel conforme aux normes françaises et européennes.",
+   {
+    "a_fixe": 116.16,
+    "_note_a": "06/11 : inspiration raccourcie (tête de 0.40 s -> 0,15 s)",
+    "a": 116.16,
+    "b": 118.79
+   }
+  ],
+  [
+   52,
+   "Garantie décennale et contrat de maintenance possible.",
+   {
+    "a": 124.93,
+    "b": 127.38
+   }
+  ],
+  [
+   53,
+   "Aide aux démarches administratives,",
+   {
+    "a": 127.89,
+    "b": 129.45
+   }
+  ],
+  [
+   54,
+   "programme ADVENIR.",
+   {
+    "_note": "1re prise (« à venir ») : m57 « à devenir », m60 « Azunir » (choix forcé)",
+    "b_fixe": 130.5,
+    "_note_b": "06/11 : queue de silence coupée (0.56 s) 0,10 s après le mot",
+    "a": 129.45,
+    "b": 130.5
+   }
+  ],
+  [
+   62,
+   "Particuliers en Haute-Savoie,",
+   {
+    "gap": 0.42,
+    "a_fixe": 148.1,
+    "_note_a": "06/11 : inspiration raccourcie (tête de 0.40 s -> 0,15 s)",
+    "a": 148.1,
+    "b": 149.84
+   }
+  ],
+  [
+   63,
+   "Vulbens,",
+   {
+    "b_fixe": 150.65,
+    "_note_b": "06/11 : queue de silence coupée (0.37 s) 0,10 s après le mot",
+    "a": 149.84,
+    "b": 150.65
+   }
+  ],
+  [
+   64,
+   "Valleiry",
+   {
+    "b_fixe": 153.47,
+    "_note_b": "06/11 : queue de silence coupée (0.53 s) 0,10 s après le mot",
+    "a": 152.67,
+    "b": 153.47
+   }
+  ],
+  [
+   65,
+   "et tout le Genevois",
+   {
+    "b_fixe": 155.58,
+    "_note_b": "06/11 : queue de silence coupée (1.30 s) 0,10 s après le mot",
+    "a": 154.23,
+    "b": 155.58
+   }
+  ],
+  [
+   68,
+   "qui veulent installer une borne chez eux.",
+   {
+    "a_fixe": 160.17,
+    "_note_a": "06/11 : inspiration raccourcie (tête de 0.37 s -> 0,15 s)",
+    "a": 160.17,
+    "b": 162.13
+   }
+  ],
+  [
+   70,
+   "Cliquez sur « En savoir plus », décrivez votre logement et recevez votre devis.",
+   {
+    "gap": 0.42,
+    "a_fixe": 162.7,
+    "_note_a": "06/11 : inspiration raccourcie (tête de 0.40 s -> 0,15 s)",
+    "a": 162.7,
+    "b": 166.43
+   }
+  ],
+  [
+   71,
+   "Un devis aujourd'hui, c'est une borne installée en 2 jours,",
+   {
+    "a_fixe": 166.62,
+    "_note_a": "06/11 : inspiration raccourcie (tête de 0.37 s -> 0,15 s)",
+    "a": 166.62,
+    "b": 169.12
+   }
+  ],
+  [
+   72,
+   "dès que vous êtes prêt,",
+   {
+    "a": 169.12,
+    "b": 170.29
+   }
+  ],
+  [
+   73,
+   "et fini les recharges sur prise standard pendant des heures.",
+   {
+    "a": 170.29,
+    "b": 174.05,
+    "b_note": "07/11 : fin dans le silence après « heures » (174,25 mordait sur « Ok, script 2 », attaque 174,24)"
+   }
+  ]
+ ]
+}

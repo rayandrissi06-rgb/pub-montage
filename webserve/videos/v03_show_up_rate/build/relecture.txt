@@ -1,0 +1,20 @@
+Relecture de la voix — vidéo 03 (après corrections du 2026-10-16), d'après build/reprises.txt
+
+Corrigé (retours de l'utilisateur + crible) — webserve/kit_ws/retoucher.py, mots reposés avec recaler_mots.py :
+  0:53.8  « tu… Tu passes » : reste de « tu » de la prise d'avant retiré (53,76-53,93)
+  1:06    « process » rogné (entendu « patience » / « bras ») : morceau S12 rallongé de 0,33 s (fin réelle 339,83 s dans 0004)
+  1:52    « Et c'… Et c'est pour ça » : 1re tentative retirée
+  2:06    « Numéro 3 et c'est littéralement » dit deux fois : 1re retirée
+  2:17    « Je vais te donner… Je vais te donner un exemple » : 1re retirée
+  2:33    « Tu sens que… Tu sens que tu brûles » : 1re retirée
+  2:38    « de profit, le re… le maximum de retour » : faux départ retiré
+  2:43    « Tout ce qu'on a appris pendant ces derniers… » redit en entier : 1re retirée
+  2:49    « Ça a d… Ça a donné » : 1re retirée
+
+Fausses alertes (vérifiées) :
+  0:16 / 0:18  REPRISE « Me demander si… » : anaphore voulue du texte (« me demander si j'étais fait pour ça, me demander si mon business model… »)
+  1:28-1:30    REPRISE « qui viennent de… » : énumération voulue (contenu organique, LinkedIn, publicités payantes)
+  raccords 0:22, 1:14, 1:19, 1:38, 1:52, 2:54 « MOT ROGNÉ ? » : transcription vide (échec de Whisper avec consigne) ; réécoutés sans
+               consigne : tous les mots entendus en entier
+  raccord 0:44 « show up rate » entendu « show après » : mot entier (vérifié dans le rush 0004 : fin à 309,23, identique en coupant plus tard)
+  raccord 2:06 « Numéro 3 » : la 1re écoute a halluciné « abonnez-vous à la chaîne » ; réécouté : « …pour confirmer le rendez-vous. Numéro 3 et c'est littéralement »

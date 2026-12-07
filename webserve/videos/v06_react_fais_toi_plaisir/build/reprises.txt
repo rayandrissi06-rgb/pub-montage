@@ -1,0 +1,88 @@
+   0.26-  2.14 (0:00.26)  Fais-toi plaisir, achète des vêtements, achète des parfums.
+   2.24-  3.92 (0:02.24)  Enfin, demain tu vas mourir, tu vas tout laisser ici.
+   4.52-  6.80 (0:04.52)  On me dit, ouais, moi, je mets de côté. Ouais, mets de côté, mais...
+                 attendu : me dire, ouais moi je mets de côté. Ouais, mets de côté, mais
+                 >>> en suspens
+   7.12- 29.20 (0:07.12)  Investis, investis, fais de l'argent pour ramener plus d'argent. Fais rentrer plus d'argent que ce que tu dépenses. Combien ? 2000, fais rentrer 4. Tu dépenses 4, fais rentrer 8. C'est comme ça la vie. Pas me dire, je mets de côté les 500 euros, tu mets de côté. Non, moi je préfère les dépenser pour mon état psychologique. À m'âme, salle de sport, vêtements, tout. Je dépense tout, oui. Je me fais plaisir. Parce que je ne sais pas quand je vais mourir, c'est tout.
+  29.30- 30.58 (0:29.30)  C'est droit au but. Les amis.
+  30.76- 32.14 (0:30.76)  Ce qu'il vient de dire là, c'est très important que vous l'appréciez.
+  32.26- 33.62 (0:32.26)  ... mais pas pour les raisons que vous pensez.
+  33.78- 36.04 (0:33.78)  En fait, la manière dont vous voyez l'argent va directement impacter.
+  36.22- 36.32 (0:36.22)  C'est...
+                 attendu : 
+                 >>> en suspens
+  36.56- 37.06 (0:36.56)  A quel point vous trouvez que c'est un peu plus simple ?
+                 attendu : quel point votre
+                 >>> texte différent des mots attendus (0.46)
+  37.24- 37.36 (0:37.24)  Voilà.
+                 attendu : poche
+                 >>> texte différent des mots attendus (0.20)
+  37.74- 38.22 (0:37.74)  Ça a rempli.
+  38.54- 38.62 (0:38.54)  ...
+                 attendu : Et
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  38.72- 39.24 (0:38.72)  C'est dégueulant.
+                 attendu : ce qu'il décrit là,
+                 >>> texte différent des mots attendus (0.35)
+  39.42- 40.48 (0:39.42)  C'est une mentalité d'abondance.
+  40.74- 41.52 (0:40.74)  Et la raison sur un point ?
+  41.84- 43.10 (0:41.84)  C'est qu'économiser de l'argent ne changera
+  43.20- 43.28 (0:43.20)  ...
+                 attendu : absolument
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  43.42- 43.92 (0:43.42)  Absolument vrai.
+                 attendu : rien
+                 >>> texte différent des mots attendus (0.21)
+  44.24- 45.14 (0:44.24)  À ta situation financière.
+  45.34- 45.74 (0:45.34)  La seule chose qui est très intéressante, c'est que les gens se sont mis à l'aise.
+                 attendu : La seule chose qui
+                 >>> texte différent des mots attendus (0.37)
+  45.88- 46.56 (0:45.88)  On peut changer la donne.
+  46.76- 47.50 (0:46.76)  C'est ton niveau de revenu.
+  47.66- 50.28 (0:47.66)  Tu vas me dire, oui mais en quoi dépenser plus d'argent, ça va me faire en gagner plus.
+  50.50- 52.32 (0:50.50)  Quand tu rentres dans cette mentalité d'abondance,
+  52.54- 54.02 (0:52.54)  À ce moment-là, l'argent, c'est que de rousse.
+  54.14- 54.72 (0:54.14)  Soussera
+                 attendu : rare
+                 >>> texte différent des mots attendus (0.33)
+  55.04- 55.28 (0:55.04)  Tout à bout.
+                 attendu : toi.
+                 >>> texte différent des mots attendus (0.29)
+  55.44- 56.50 (0:55.44)  C'est facile pour toi dans ton esprit.
+  56.64- 57.04 (0:56.64)  C'est de le fond.
+                 attendu : de le faire
+                 >>> texte différent des mots attendus (0.52)
+  57.14- 58.88 (0:57.14)  Faire rentrer, de le faire sortir.
+  59.28- 60.36 (0:59.28)  Pas grave de le faire sortir parce que...
+                 attendu : C'est pas grave de le faire sortir parce
+                 >>> en suspens
+  60.84- 61.16 (1:00.84)  Concentre-toi.
+  61.44- 61.50 (1:01.44)  ...
+                 attendu : sur
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  61.60- 62.08 (1:01.60)  Il fait rentre.
+  62.20- 62.84 (1:02.20)  C'est en volume.
+  63.00- 63.22 (1:03.00)  En fait,
+  63.32- 64.82 (1:03.32)  Tu vas te retrouver obligé d'aligner tes
+  64.94- 66.00 (1:04.94)  Tu danses avec ta mentalité.
+  66.36- 67.04 (1:06.36)  Pour ne pas vous faire de faim.
+  67.34- 67.72 (1:07.34)  Tout simplement.
+== raccords
+raccord   30.13 (0:30.13)  … au but | Les amis, …  entendu : les amis ce qu'il vient de dire là
+                 >>> MOT ROGNÉ ? pas entendu : but
+raccord   33.73 (0:33.73)  … vous pensez. | En fait, …  entendu : que vous l'appliquiez mais pas pour les raisons que vous pensez en fait la manière dont vous voyez la
+raccord   38.37 (0:38.37)  … sera remplie. | Et ce …  entendu : votre poche sera remplie et ce qu'il décrit là
+raccord   40.63 (0:40.63)  … mentalité d'abondance. | Et il …  entendu : c'est une mentalité d'abondance et la raison sur un point
+raccord   45.27 (0:45.27)  … situation financière. | La seule …  entendu : rien à ta situation financière la seule chose qui peut changer la donne
+raccord   47.57 (0:47.57)  … de revenu. | Tu vas …  entendu : chose qui peut changer la donne c'est ton niveau de revenus tu vas me dire oui mais en quoi dépend
+raccord   50.40 (0:50.40)  … gagner plus? | Parce qu'en …  entendu : c'est plus d'argent ça va me faire gagner plus parce qu'en fait quand tu rentres dans cette
+raccord   52.43 (0:52.43)  … mentalité d'abondance, | À ce …  entendu : rendre dans cette mentalité d'abondance à ce moment là l'argent
+raccord   55.30 (0:55.30)  … pour toi. | C'est facile …  entendu : ressources rares pour toi c'est facile pour toi d'entendre
+raccord   59.03 (0:59.03)  … faire sortir. | C'est pas …  entendu : de le faire sortir c'est pas grave de le faire sortir
+raccord   60.70 (1:00.70)  … parce que | tu te …  entendu : pas grave de le faire sortir parce que tu te concentres sur ce qu'il fait
+raccord   61.27 (1:01.27)  … te concentres | sur ce …  entendu : à sortir parce que tu te concentres parce qu'il fait rentrer
+                 >>> MOT ROGNÉ ? pas entendu : sur
+raccord   62.93 (1:02.93)  … en volume. | En fait, …  entendu : parce qu'il fait rentrer en volume en fait tu vas te retrouver au

@@ -1,0 +1,12 @@
+[
+ {
+  "t": 1.78,
+  "verdict": "faux",
+  "note": "texte_attendu « sonnent » entendu « seuls » (m94) : « sonnent » mâché ; transcription d'un seul tenant large-v3 « les inconnus sonnent chez vous pour réparer votre toit » ; la seule autre prise (89) dit « PRÉparer » (choix forcé −10,4) ; « réparer votre toit » 4 transcriptions sur 4 (14/11) — à réécouter par l'utilisateur"
+ },
+ {
+  "t": 20.32,
+  "verdict": "faux",
+  "note": "EN PLUS « et » : PRO&TOIT se dit « pro et toit » (14/11)"
+ }
+]

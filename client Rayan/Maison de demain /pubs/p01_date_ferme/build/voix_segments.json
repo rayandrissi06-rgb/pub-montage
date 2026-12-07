@@ -1,0 +1,326 @@
+{
+ "dur": 78.97,
+ "tempo": 1.0,
+ "src": "client Rayan/Maison de demain /voix/p01_date_ferme.Edward.mp3",
+ "segments": [
+  {
+   "k": 0,
+   "text": "Un projet de rénovation,",
+   "t0": 0.12,
+   "t1": 1.09,
+   "raw": [
+    0.13,
+    1.1
+   ],
+   "gap": 0.14
+  },
+  {
+   "k": 1,
+   "text": "cuisine,",
+   "t0": 1.23,
+   "t1": 1.87,
+   "raw": [
+    1.31,
+    1.95
+   ],
+   "gap": 0.11
+  },
+  {
+   "k": 2,
+   "text": "salle de bain, toiture, façade ?",
+   "t0": 1.98,
+   "t1": 4.0,
+   "raw": [
+    2.06,
+    4.08
+   ],
+   "gap": 0.28
+  },
+  {
+   "k": 3,
+   "text": "La vraie difficulté n'est pas de trouver un artisan, c'est d'en trouver un qui tient réellement une date de démarrage.",
+   "t0": 4.28,
+   "t1": 9.38,
+   "raw": [
+    4.64,
+    9.74
+   ],
+   "gap": 0.2
+  },
+  {
+   "k": 4,
+   "text": "La plupart des devis de rénovation annoncent un prix,",
+   "t0": 9.58,
+   "t1": 12.04,
+   "raw": [
+    9.94,
+    12.4
+   ],
+   "gap": 0.14
+  },
+  {
+   "k": 5,
+   "text": "jamais une date de démarrage ferme.",
+   "t0": 12.18,
+   "t1": 13.82,
+   "raw": [
+    12.63,
+    14.27
+   ],
+   "gap": 0.24
+  },
+  {
+   "k": 6,
+   "text": "Résultat :",
+   "t0": 14.06,
+   "t1": 14.65,
+   "raw": [
+    14.51,
+    15.1
+   ],
+   "gap": 0.22
+  },
+  {
+   "k": 7,
+   "text": "le projet reste en attente d'un créneau,",
+   "t0": 14.87,
+   "t1": 16.75,
+   "raw": [
+    15.46,
+    17.34
+   ],
+   "gap": 0.11
+  },
+  {
+   "k": 8,
+   "text": "les devis s'accumulent sans réponse, et un chantier qui pourrait démarrer rapidement finit par être repoussé encore et encore.",
+   "t0": 16.86,
+   "t1": 23.02,
+   "raw": [
+    17.45,
+    23.61
+   ],
+   "gap": 0.26
+  },
+  {
+   "k": 9,
+   "text": "Cliquez sur «en savoir plus» pour recevoir votre devis gratuit et une date de démarrage ferme.",
+   "t0": 23.28,
+   "t1": 28.1,
+   "raw": [
+    23.87,
+    28.69
+   ],
+   "gap": 0.32
+  },
+  {
+   "k": 10,
+   "text": "Chaque semaine d'attente, c'est une cuisine ou une salle de bain hors d'usage, un budget qui reste bloqué sans qu'aucun travail n'avance, et un projet qu'on finit par repousser une fois de plus.",
+   "t0": 28.42,
+   "t1": 37.58,
+   "raw": [
+    29.01,
+    38.17
+   ],
+   "gap": 0.5
+  },
+  {
+   "k": 11,
+   "text": "Chez Les Maisons de Demain, chaque rénovation est pilotée par une seule équipe,",
+   "t0": 38.08,
+   "t1": 41.61,
+   "raw": [
+    38.69,
+    42.22
+   ],
+   "gap": 0.12
+  },
+  {
+   "k": 12,
+   "text": "du premier jour à la réception.",
+   "t0": 41.73,
+   "t1": 42.98,
+   "raw": [
+    42.34,
+    43.59
+   ],
+   "gap": 0.27
+  },
+  {
+   "k": 13,
+   "text": "Devis sous 3 jours.",
+   "t0": 43.25,
+   "t1": 44.55,
+   "raw": [
+    43.86,
+    45.16
+   ],
+   "gap": 0.1
+  },
+  {
+   "k": 14,
+   "text": "Démarrage du chantier 2 semaines après signature.",
+   "t0": 44.65,
+   "t1": 47.28,
+   "raw": [
+    45.26,
+    47.89
+   ],
+   "gap": 0.19
+  },
+  {
+   "k": 15,
+   "text": "Garantie décennale,",
+   "t0": 47.47,
+   "t1": 48.51,
+   "raw": [
+    48.08,
+    49.12
+   ],
+   "gap": 0.14
+  },
+  {
+   "k": 16,
+   "text": "RGE,",
+   "t0": 48.65,
+   "t1": 49.27,
+   "raw": [
+    49.29,
+    49.91
+   ],
+   "gap": 0.14
+  },
+  {
+   "k": 17,
+   "text": "dommage-ouvrage.",
+   "t0": 49.41,
+   "t1": 50.18,
+   "raw": [
+    50.07,
+    50.84
+   ],
+   "gap": 0.11
+  },
+  {
+   "k": 18,
+   "text": "Un seul interlocuteur du début à la fin,",
+   "t0": 50.29,
+   "t1": 52.83,
+   "raw": [
+    50.95,
+    53.49
+   ],
+   "gap": 0.14
+  },
+  {
+   "k": 19,
+   "text": "quelle que soit la taille du projet.",
+   "t0": 52.97,
+   "t1": 54.17,
+   "raw": [
+    53.72,
+    54.92
+   ],
+   "gap": 0.13
+  },
+  {
+   "k": 20,
+   "text": "Et si vous vous demandez comment nous tenons ce délai,",
+   "t0": 54.3,
+   "t1": 56.67,
+   "raw": [
+    55.05,
+    57.42
+   ],
+   "gap": 0.14
+  },
+  {
+   "k": 21,
+   "text": "même sur des projets plus petits...",
+   "t0": 56.81,
+   "t1": 58.4,
+   "raw": [
+    57.57,
+    59.16
+   ],
+   "gap": 0.16
+  },
+  {
+   "k": 22,
+   "text": "Plus de",
+   "t0": 58.56,
+   "t1": 58.82,
+   "raw": [
+    59.32,
+    59.58
+   ],
+   "gap": 0.1
+  },
+  {
+   "k": 23,
+   "text": "40 ans d'expérience dans les Bouches-du-Rhône.",
+   "t0": 58.92,
+   "t1": 60.74,
+   "raw": [
+    59.69,
+    61.51
+   ],
+   "gap": 0.25
+  },
+  {
+   "k": 24,
+   "text": "Une rénovation livrée à Éguilles en 2025 pour 600 000 €, sans mauvaise surprise de budget ni de délai.",
+   "t0": 60.99,
+   "t1": 66.42,
+   "raw": [
+    61.76,
+    67.19
+   ],
+   "gap": 0.42
+  },
+  {
+   "k": 25,
+   "text": "Cliquez sur",
+   "t0": 66.84,
+   "t1": 67.55,
+   "raw": [
+    67.76,
+    68.47
+   ],
+   "gap": 0.1
+  },
+  {
+   "k": 26,
+   "text": "«en savoir plus» pour réclamer votre devis gratuit sous 3 jours.",
+   "t0": 67.65,
+   "t1": 70.55,
+   "raw": [
+    68.6,
+    71.5
+   ],
+   "gap": 0.14
+  },
+  {
+   "k": 27,
+   "text": "Nous ne suivons que 4 chantiers en parallèle, pour tenir ce niveau de délai sur chaque projet.",
+   "t0": 70.69,
+   "t1": 75.41,
+   "raw": [
+    71.64,
+    76.36
+   ],
+   "gap": 0.28
+  },
+  {
+   "k": 28,
+   "text": "Ne laissez pas votre rénovation attendre encore un mois de plus.",
+   "t0": 75.69,
+   "t1": 78.17,
+   "raw": [
+    76.83,
+    79.31
+   ],
+   "gap": 0.0
+  }
+ ]
+}

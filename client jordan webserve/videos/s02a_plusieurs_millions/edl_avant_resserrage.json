@@ -1,0 +1,59 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 585.04,
+   "frames": 226,
+   "text": "J'ai généré plusieurs millions d'euros de chiffre d'affaires en e-commerce et si je devais recommencer aujourd'hui sans produit, sans boutique, voilà comment je m'y prendrais."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 746.23,
+   "frames": 227,
+   "text": "Tu veux te lancer, mais chaque réponse amène à une nouvelle question. Quel produit ? Pour quel client ? Et si tu dépensais ton budget sur une mauvaise idée ?"
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 773.24,
+   "frames": 76,
+   "text": "Ces doutes, je les ai eus moi aussi en construisant mes marques."
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 796.07,
+   "frames": 235,
+   "text": "Aujourd'hui, avec plus de 8 ans d'e-commerce, j'ai construit un plan pour avancer, vérifier ton idée, savoir quoi tester et comprendre ce qu'il faut améliorer."
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 929.55,
+   "frames": 337,
+   "text": "Imagine savoir à quoi consacrer ta prochaine soirée et tes prochaines heures pour faire enfin avancer ta boutique. Une action précise, une raison derrière. C'est comme ça que ton projet va devenir réalité et va devenir concret."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 969.77,
+   "frames": 239,
+   "text": "Réserve un appel via le lien, on parle de ta situation pour identifier ce qui te manque ou par où commencer et on voit si je peux t'accompagner selon ta situation."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    1340
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0
+  }
+ ]
+}

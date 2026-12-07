@@ -1,0 +1,82 @@
+{
+ "DJI_20261118001655_0033_D.MP4|FIN|446.683": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.6,
+  "ecart": 0.2,
+  "elan": [
+   446.85,
+   447.83
+  ],
+  "pause": 0.433,
+  "garde": "Et ça ne se reproduira pas.",
+  "retire_seul": "Une seule session.",
+  "contexte": "Et ça ne se reproduira pas. Une seule session, pas deux.",
+  "verdict": "ok"
+ },
+ "DJI_20261118001655_0033_D.MP4|FIN|483.227": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.1,
+  "ecart": 0.11,
+  "elan": [
+   483.31,
+   483.71
+  ],
+  "pause": 1.537,
+  "garde": "Merci.",
+  "retire_seul": "C'est bon ? C'est bon ?",
+  "contexte": "C'est bon ? C'est bon ? | pause de 1.54 s",
+  "verdict": "ok"
+ },
+ "DJI_20261118001655_0033_D.MP4|FIN|446.617": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.6,
+  "ecart": 0.26,
+  "elan": [
+   446.85,
+   447.83
+  ],
+  "pause": 0.427,
+  "garde": "Et ça ne se reproduira pas.",
+  "retire_seul": "Une seule session.",
+  "contexte": "Et ça ne se reproduira pas Une seule session, pas deux",
+  "verdict": "ok"
+ },
+ "DJI_20261118001655_0033_D.MP4|FIN|483.127": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.1,
+  "ecart": 0.21,
+  "elan": [
+   483.31,
+   483.71
+  ],
+  "pause": 1.537,
+  "garde": "Passe.",
+  "retire_seul": "C'est bon ? C'est bon ?",
+  "contexte": "C'est bon ? | pause de 1.54 s",
+  "verdict": "ok"
+ },
+ "DJI_20261118001655_0033_D.MP4|FIN|483.126": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.1,
+  "ecart": 0.21,
+  "elan": [
+   483.31,
+   483.71
+  ],
+  "pause": 1.536,
+  "garde": "Passe.",
+  "retire_seul": "C'est bon ? C'est bon ?",
+  "contexte": "C'est bon ? | pause de 1.54 s",
+  "verdict": "ok"
+ }
+}

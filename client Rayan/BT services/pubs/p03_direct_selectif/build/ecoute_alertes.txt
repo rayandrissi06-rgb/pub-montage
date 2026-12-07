@@ -1,0 +1,32 @@
+--- mot 4 « un » (1.21 s) attendu : Rénovation dans l'Aube, pour un particulier ou une entreprise ?
+    entier : Rénovation dans l'aube pour un particulier ou une entreprise.
+    avant  : Rénovation dans l'aube pour un
+    après  : Pour un particulier ou une entreprise.
+--- mot 38 « pour » (11.02 s) attendu : sont les trois raisons pour lesquelles les rénovations tournent
+    entier : Ce sont les trois raisons pour lesquelles les rénovations tournent.
+    avant  : Ce sont les trois raisons pour lesquelles tu peux être en train de te faire plaisir.
+    après  : ... pour lequel les rénovations tournent mal.
+--- mot 56 « soyez » (17.98 s) attendu : délais respectés. Que vous soyez particulier ou industriel, vous
+    entier : Dès les respecter. Que vous soyez particulier ou industriel, vous avez
+    avant  : D'y respecter. Que vous soyez prudents.
+    après  : Que vous soyez particulier ou industriel, vous avez la possibilité de faire des choses
+--- mot 67 « votre » (21.91 s) attendu : devis clair, adapté à votre projet ou à votre
+    entier : Un devis clair, adapté à votre projet ou à votre clientèle.
+    avant  : Un devis clair, adapté à votre...
+    après  : à votre projet ou à votre
+--- mot 83 « plus» » (26.50 s) attendu : Cliquez sur «En savoir plus» et demandez votre devis.
+    entier : Cliquez sur En savoir plus et demandez votre devis.
+    avant  : Cliquez sur en savoir plus.
+    après  : Savoir plus et demander votre devis.
+--- mot 125 « la » (40.29 s) attendu : Professionnalisme, du devis à la fin des travaux. Respect
+    entier : Professionnalisme, du devis à la fin des travaux.
+    avant  : Professionnalisme, du devis à la
+    après  : A la fin des travaux. Respect.
+--- mot 146 « uniquement » (47.23 s) attendu : vous si vous cherchez uniquement le prix le plus
+    entier : Pour vous si vous cherchez uniquement le prix le plus bas.
+    avant  : Pour vous, si vous cherchez uniquement le...
+    après  : J'ai uniquement le prix le plus bas.
+--- mot 156 « plus» : » (49.60 s) attendu : Cliquez sur «En savoir plus» : devis sans engagement. Les
+    entier : Cliquez sur en savoir plus de vie sans engagement.
+    avant  : Cliquez sur en savoir plus.
+    après  : Savoir plus de Vies sans Engagement.

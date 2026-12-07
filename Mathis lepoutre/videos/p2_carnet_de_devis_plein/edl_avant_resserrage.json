@@ -1,0 +1,141 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 2132.503,
+   "frames": 109,
+   "text": "Votre carnet de devis est plein ? Alors pourquoi votre trésorerie ne l'est pas ?"
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 2139.003,
+   "frames": 301,
+   "text": "Beaucoup de couvreurs vivent la même chose : des devis envoyés partout, des clients qui disent « on vous rappelle », et un chiffre d'affaires qui fait le yo-yo selon la météo et le bouche-à-oreille."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 2151.322,
+   "frames": 56,
+   "text": "Ce n'est pas un problème de compétences."
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 2185.941,
+   "frames": 278,
+   "text": "C'est un problème de système. Sans méthode pour capter la demande locale, la relancer et la convertir, on subit son activité au lieu de la piloter."
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 2196.451,
+   "frames": 372,
+   "text": "C'est exactement ce qu'on met en place : la publicité, les relances, la prise de rendez-vous, l'organisation. Vous n'avez plus à courir après les demandes : elles arrivent déjà qualifiées dans votre calendrier."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 2215.3,
+   "frames": 54,
+   "text": "Ce que ça donne quand c'est bien fait."
+  },
+  {
+   "id": "S7",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1088.737,
+   "frames": 184,
+   "text": "Lenny, patron de Pruvost Couverture à Marseille : 72 650 euros de chantiers signés en un mois."
+  },
+  {
+   "id": "S8",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/temoins/lenny.wav",
+   "in": 2.38,
+   "frames": 172,
+   "text": "Ça fait trois semaines que je travaille avec Mathis. Vous voyez bien, on est encore sur un toit. Il nous a rapporté déjà pas mal de chantiers.",
+   "temoin": "lenny",
+   "video": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/ressource/ADS Podcast Studio/Lenny - Couvreur Pruvost - temoignage sur le toit.mp4",
+   "reel": true
+  },
+  {
+   "id": "S9",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 2447.29,
+   "frames": 178,
+   "text": "Steve, de chez Toitures 84, a généré 31 000 euros de chantiers en 19 jours avec notre système."
+  },
+  {
+   "id": "S10",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/temoins/steve.wav",
+   "in": 11.98,
+   "frames": 88,
+   "text": "Sur ces un mois, il m'a ramené 24 clients",
+   "temoin": "steve",
+   "video": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/ressource/ADS Podcast Studio/Steve - Toitures 84 - temoignage.mov",
+   "reel": true
+  },
+  {
+   "id": "S11",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/temoins/steve.wav",
+   "in": 15.58,
+   "frames": 104,
+   "text": "pour la couverture, pour la réfection de toiture, changement, réparation,",
+   "temoin": "steve",
+   "video": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/ressource/ADS Podcast Studio/Steve - Toitures 84 - temoignage.mov",
+   "reel": true
+  },
+  {
+   "id": "S12",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/temoins/steve.wav",
+   "in": 19.9,
+   "frames": 44,
+   "text": "entretien.",
+   "temoin": "steve",
+   "video": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/ressource/ADS Podcast Studio/Steve - Toitures 84 - temoignage.mov",
+   "reel": true
+  },
+  {
+   "id": "S13",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 2455.14,
+   "frames": 129,
+   "text": "Ménard Couverture : plus de 38 000 euros de chantiers signés dès le premier mois."
+  },
+  {
+   "id": "S14",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 2219.23,
+   "frames": 309,
+   "text": "Je veux être honnête avec vous : je ne travaille pas avec tout le monde. Je cherche des entreprises de toiture déjà solides, avec une vraie expertise commerciale et un service capable d'absorber la demande."
+  },
+  {
+   "id": "S15",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 2248.698,
+   "frames": 222,
+   "text": "Je ne vends pas du rêve. Si vous débutez, je ne pourrai pas vous garantir de signer les visites que je génère, ni la qualité des chantiers."
+  },
+  {
+   "id": "S16",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 2256.968,
+   "frames": 182,
+   "text": "Si c'est votre profil, remplissez le formulaire ci-dessous. 3 places disponibles, audit gratuit."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    2782
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  }
+ ]
+}

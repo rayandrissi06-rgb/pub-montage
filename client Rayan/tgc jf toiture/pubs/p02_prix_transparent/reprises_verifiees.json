@@ -1,0 +1,38 @@
+[
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "reprises_fines : 10 morceaux",
+  "note": "OK : inventions sur les fins de fenêtre (« ni ce qui est vrai », « selon le mathématicien ») ; texte complet : 167 attendus / 168 entendus (« d'une » pour « de »), pas de « 100 » en double",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/jf_voix_scripts_2-4.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt, BT services/outils/ecoute_alertes.py)"
+ },
+ {
+  "t": 0.3,
+  "verdict": "OK",
+  "cas": "texte_attendu : « toiture » (accroche réenregistrée le 06/11 soir, m114 de travail/jf_voix_AB.wav)",
+  "note": "ancienne prise « une voiture » (m7) remplacée ; nouvelle prise : « toiture » entendu 3/3 (2 prises), texte_attendu 167/167 sans écart"
+ },
+ {
+  "t": 13.41,
+  "verdict": "FAUX (17/11)",
+  "cas": "« entre 100 et… / et 250 euros » (m18 | m19), fins_morceaux « m18 FIN coupée »",
+  "note": "VERDICT FAUX, retiré le 17/11 (l'utilisateur : « à 15 s on n'entend pas le mot 100 en entier ») : il n'y a AUCUN « et » entre « cent » et la prise suivante — 40,78-40,95 = le « s » de « cent » (3-8 kHz +30 dB), 40,97-41,12 = sa voyelle (passage isolé : « sons ») ; le « creux » de 40,935 est la transition s -> an, -20 dB et non -34 ; Whisper inventait « entre 100 et 100 ». Coupe remise au vrai silence après la voyelle (bornes_fines).",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/jf_voix_scripts_2-4.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt, BT services/outils/ecoute_alertes.py)"
+ },
+ {
+  "t": 5.12,
+  "verdict": "OK",
+  "cas": "fins_avalees « différents, » AVALÉ? (-5,95 ancienne voix / -6,67 sans réverb)",
+  "valide_par": "claude_preuves",
+  "note": "biais du test sur ce mot : même score sur la prise sœur m8 (brut -2,9 large / -3,8 medium contre m11 -2,5 / -2,4), la réverb n'y change rien (±1)",
+  "preuve": "choix forcé 17/11 (kit/choix_force.py, a priori bruit rose +22,45 large / +19,67 medium) ; profil voix montée : « -rents » 5,84-6,02 s à -10/-16 dB (grave 36-43), puis le « s » de « sans » à 6,06 : voyelle finale entière"
+ },
+ {
+  "t": 11.08,
+  "verdict": "OK",
+  "cas": "« cent » (m18) remis entier le 17/11 ; relecture « entre 100 et 100 euros » = invention de Whisper",
+  "valide_par": "claude_preuves",
+  "note": "fin au vrai silence 41,24 (bornes_fines) au lieu de 40,935 (milieu du « s ») ; fins_morceaux 0 alerte ; garde_coupes sans blocage ; texte_attendu 167/167",
+  "preuve": "passage 40,95-41,25 isolé : « Sons » ; 39,80-40,78 : « En général, entre » (rien d'autre) ; choix forcé « entre 100. » contre « entre. » moins a priori : ancienne voix +7,0 / +0,5, nouvelle +11,0 / +6,4 (large / medium)"
+ }
+]

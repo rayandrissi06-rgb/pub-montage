@@ -1,0 +1,984 @@
+{
+ "text": "48 heures, c'est le temps qu'a mis Thomas, installateur RGE, pour signer son premier devis grâce à son nouveau système d'acquisition. Julien, spécialisé en rénovation énergétique, a des rendez-vous qualifiés dans son agenda chaque matin. Sofiane, lui, vient de débuter tout juste avec nous. Si votre activité repose sur les primes CEE, vos chantiers ne devraient pas dépendre du bouche à oreille. Nous prenons 4 entreprises par mois, cliquez sur en savoir plus.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 6.9,
+   "text": " 48 heures, c'est le temps qu'a mis Thomas, installateur RGE, pour signer son premier devis grâce à son nouveau système d'acquisition.",
+   "tokens": [
+    50365,
+    11174,
+    28509,
+    11,
+    269,
+    6,
+    377,
+    476,
+    8827,
+    421,
+    6,
+    64,
+    3346,
+    8500,
+    11,
+    3625,
+    15540,
+    497,
+    9177,
+    11,
+    2016,
+    1465,
+    260,
+    1872,
+    12689,
+    1905,
+    271,
+    31180,
+    1531,
+    1872,
+    23326,
+    25142,
+    274,
+    6,
+    326,
+    15398,
+    849,
+    13,
+    50714
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.045985158099684606,
+   "compression_ratio": 1.3636363636363635,
+   "no_speech_prob": 0.01081009116023779,
+   "words": [
+    {
+     "word": " 48",
+     "start": 0.0,
+     "end": 0.38,
+     "probability": 0.994140625,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " heures,",
+     "start": 0.38,
+     "end": 0.64,
+     "probability": 0.81103515625,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " c",
+     "start": 0.7,
+     "end": 0.88,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": "'est",
+     "start": 0.88,
+     "end": 0.98,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " le",
+     "start": 0.98,
+     "end": 0.98,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " temps",
+     "start": 0.98,
+     "end": 1.18,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " qu",
+     "start": 1.18,
+     "end": 1.26,
+     "probability": 0.99658203125,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": "'a",
+     "start": 1.26,
+     "end": 1.36,
+     "probability": 0.9990234375,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " mis",
+     "start": 1.36,
+     "end": 1.46,
+     "probability": 0.99951171875,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " Thomas,",
+     "start": 1.46,
+     "end": 1.7,
+     "probability": 0.99853515625,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " installateur",
+     "start": 1.92,
+     "end": 2.52,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " RGE,",
+     "start": 2.52,
+     "end": 3.16,
+     "probability": 0.99609375,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " pour",
+     "start": 3.32,
+     "end": 3.74,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " signer",
+     "start": 3.74,
+     "end": 4.1,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " son",
+     "start": 4.1,
+     "end": 4.2,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " premier",
+     "start": 4.2,
+     "end": 4.58,
+     "probability": 0.99853515625,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " devis",
+     "start": 4.58,
+     "end": 4.92,
+     "probability": 0.99853515625,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " grâce",
+     "start": 4.92,
+     "end": 5.1,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " à",
+     "start": 5.1,
+     "end": 5.24,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " son",
+     "start": 5.24,
+     "end": 5.38,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " nouveau",
+     "start": 5.38,
+     "end": 5.68,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " système",
+     "start": 5.68,
+     "end": 6.08,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " d",
+     "start": 6.08,
+     "end": 6.42,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": "'acquisition.",
+     "start": 6.42,
+     "end": 6.9,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 7.66,
+   "end": 12.86,
+   "text": " Julien, spécialisé en rénovation énergétique, a des rendez-vous qualifiés dans son agenda chaque matin.",
+   "tokens": [
+    50746,
+    7174,
+    1053,
+    11,
+    34141,
+    22118,
+    465,
+    3960,
+    4185,
+    399,
+    45045,
+    70,
+    42379,
+    11,
+    257,
+    730,
+    40026,
+    12,
+    16514,
+    4101,
+    17638,
+    2191,
+    2680,
+    1872,
+    9829,
+    18920,
+    33389,
+    13,
+    51014
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.045985158099684606,
+   "compression_ratio": 1.3636363636363635,
+   "no_speech_prob": 0.01081009116023779,
+   "words": [
+    {
+     "word": " Julien,",
+     "start": 7.66,
+     "end": 8.1,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " spécialisé",
+     "start": 8.1,
+     "end": 8.54,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " en",
+     "start": 8.54,
+     "end": 8.62,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " rénovation",
+     "start": 8.62,
+     "end": 9.06,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " énergétique,",
+     "start": 9.06,
+     "end": 9.74,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " a",
+     "start": 9.88,
+     "end": 10.26,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " des",
+     "start": 10.26,
+     "end": 10.44,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " rendez",
+     "start": 10.44,
+     "end": 10.64,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": "-vous",
+     "start": 10.64,
+     "end": 10.82,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " qualifiés",
+     "start": 10.82,
+     "end": 11.3,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " dans",
+     "start": 11.3,
+     "end": 11.38,
+     "probability": 0.99951171875,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " son",
+     "start": 11.38,
+     "end": 11.56,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " agenda",
+     "start": 11.56,
+     "end": 11.9,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " chaque",
+     "start": 11.9,
+     "end": 12.5,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " matin.",
+     "start": 12.5,
+     "end": 12.86,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 13.46,
+   "end": 15.9,
+   "text": " Sofiane, lui, vient de débuter tout juste avec nous.",
+   "tokens": [
+    51043,
+    407,
+    69,
+    21133,
+    11,
+    8783,
+    11,
+    22876,
+    368,
+    22594,
+    260,
+    3486,
+    13016,
+    4163,
+    4666,
+    13,
+    51163
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.045985158099684606,
+   "compression_ratio": 1.3636363636363635,
+   "no_speech_prob": 0.01081009116023779,
+   "words": [
+    {
+     "word": " Sofiane,",
+     "start": 13.46,
+     "end": 13.9,
+     "probability": 0.96435546875,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " lui,",
+     "start": 13.96,
+     "end": 14.16,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " vient",
+     "start": 14.26,
+     "end": 14.48,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " de",
+     "start": 14.48,
+     "end": 14.62,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " débuter",
+     "start": 14.62,
+     "end": 15.06,
+     "probability": 0.99853515625,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " tout",
+     "start": 15.06,
+     "end": 15.26,
+     "probability": 0.99951171875,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " juste",
+     "start": 15.26,
+     "end": 15.52,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " avec",
+     "start": 15.52,
+     "end": 15.76,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    },
+    {
+     "word": " nous.",
+     "start": 15.76,
+     "end": 15.9,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      16.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 5.42,
+   "text": " Si votre activité repose sur les primes CEE, vos chantiers ne devraient pas dépendre du bouche à oreille.",
+   "tokens": [
+    50365,
+    4909,
+    10087,
+    2430,
+    5066,
+    1085,
+    541,
+    1022,
+    1512,
+    582,
+    1532,
+    383,
+    7258,
+    11,
+    13845,
+    28280,
+    4890,
+    408,
+    1905,
+    424,
+    1196,
+    1736,
+    45768,
+    265,
+    1581,
+    15345,
+    1876,
+    1531,
+    20865,
+    3409,
+    13,
+    50638
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08183453559875488,
+   "compression_ratio": 1.2357142857142858,
+   "no_speech_prob": 0.002322577638551593,
+   "words": [
+    {
+     "word": " Si",
+     "start": 16.0,
+     "end": 16.24,
+     "probability": 0.98779296875,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " votre",
+     "start": 16.24,
+     "end": 16.42,
+     "probability": 0.99951171875,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " activité",
+     "start": 16.42,
+     "end": 16.98,
+     "probability": 1.0,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " repose",
+     "start": 16.98,
+     "end": 17.48,
+     "probability": 1.0,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " sur",
+     "start": 17.48,
+     "end": 17.62,
+     "probability": 1.0,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " les",
+     "start": 17.62,
+     "end": 17.74,
+     "probability": 0.9990234375,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " primes",
+     "start": 17.74,
+     "end": 18.08,
+     "probability": 0.99853515625,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " CEE,",
+     "start": 18.08,
+     "end": 18.58,
+     "probability": 0.99609375,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " vos",
+     "start": 18.759999999999998,
+     "end": 19.18,
+     "probability": 0.99951171875,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " chantiers",
+     "start": 19.18,
+     "end": 19.6,
+     "probability": 0.99951171875,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " ne",
+     "start": 19.6,
+     "end": 19.68,
+     "probability": 1.0,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " devraient",
+     "start": 19.68,
+     "end": 19.94,
+     "probability": 1.0,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " pas",
+     "start": 19.94,
+     "end": 20.08,
+     "probability": 1.0,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " dépendre",
+     "start": 20.08,
+     "end": 20.62,
+     "probability": 1.0,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " du",
+     "start": 20.62,
+     "end": 20.740000000000002,
+     "probability": 0.998046875,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " bouche",
+     "start": 20.740000000000002,
+     "end": 21.08,
+     "probability": 0.99658203125,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " à",
+     "start": 21.08,
+     "end": 21.1,
+     "probability": 0.82861328125,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " oreille.",
+     "start": 21.1,
+     "end": 21.42,
+     "probability": 0.99755859375,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 5.6,
+   "end": 9.16,
+   "text": " Nous prenons 4 entreprises par mois, cliquez sur en savoir plus.",
+   "tokens": [
+    50668,
+    15343,
+    43149,
+    892,
+    1017,
+    41657,
+    971,
+    19230,
+    11,
+    44467,
+    89,
+    1022,
+    465,
+    19345,
+    1804,
+    13,
+    50830
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08183453559875488,
+   "compression_ratio": 1.2357142857142858,
+   "no_speech_prob": 0.002322577638551593,
+   "words": [
+    {
+     "word": " Nous",
+     "start": 21.6,
+     "end": 22.08,
+     "probability": 0.9990234375,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " prenons",
+     "start": 22.08,
+     "end": 22.5,
+     "probability": 1.0,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " 4",
+     "start": 22.5,
+     "end": 22.759999999999998,
+     "probability": 0.9462890625,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " entreprises",
+     "start": 22.759999999999998,
+     "end": 23.259999999999998,
+     "probability": 0.9990234375,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " par",
+     "start": 23.259999999999998,
+     "end": 23.48,
+     "probability": 0.99951171875,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " mois,",
+     "start": 23.48,
+     "end": 23.66,
+     "probability": 1.0,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " cliquez",
+     "start": 23.759999999999998,
+     "end": 24.259999999999998,
+     "probability": 0.7646484375,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " sur",
+     "start": 24.259999999999998,
+     "end": 24.48,
+     "probability": 0.998046875,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " en",
+     "start": 24.48,
+     "end": 24.72,
+     "probability": 0.4208984375,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " savoir",
+     "start": 24.72,
+     "end": 24.92,
+     "probability": 0.99951171875,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    },
+    {
+     "word": " plus.",
+     "start": 24.92,
+     "end": 25.16,
+     "probability": 0.99951171875,
+     "sg": [
+      16.0,
+      25.8
+     ]
+    }
+   ]
+  }
+ ]
+}

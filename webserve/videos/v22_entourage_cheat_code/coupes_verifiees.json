@@ -1,0 +1,165 @@
+[
+ {
+  "rush": "0067",
+  "cote": "DÉBUT",
+  "t": 97.27,
+  "note": "écoute auto : « Tu vas prendre un compte. » / avec le bout voisin « Tu vas prendre un compte. »"
+ },
+ {
+  "rush": "0067",
+  "cote": "DÉBUT",
+  "t": 107.02,
+  "note": "écoute auto : « Tu vois, tu vois, tu... » / avec le bout voisin « Ok ? Tu vas aller. »"
+ },
+ {
+  "rush": "0067",
+  "cote": "DÉBUT",
+  "t": 114.92,
+  "note": "écoute auto : « Tu veux réussir dans le business. 5, 5. » / avec le bout voisin « Tu veux réussir dans le business, tu fais 5. »"
+ },
+ {
+  "rush": "0067",
+  "cote": "DÉBUT",
+  "t": 130.32,
+  "note": "écoute auto : « Et donc, de ces... » / avec le bout voisin « Ok, ok. Et donc ? »"
+ },
+ {
+  "rush": "0067",
+  "cote": "FIN",
+  "t": 131.77,
+  "note": "écoute auto : « et donc de... » / avec le bout voisin « Et donc, de ces... »"
+ },
+ {
+  "rush": "0067",
+  "cote": "FIN",
+  "t": 135.54,
+  "note": "écoute auto : « tu vas pouvoir tirer » / avec le bout voisin « tu vas pouvoir tirer »"
+ },
+ {
+  "rush": "0067",
+  "cote": "DÉBUT",
+  "t": 145.86,
+  "note": "écoute auto : « Et... » / avec le bout voisin « et »"
+ },
+ {
+  "rush": "0067",
+  "cote": "DÉBUT",
+  "t": 153.48,
+  "note": "écoute auto : « Des gens qui donnent de la valeur. » / avec le bout voisin « des gens qui donnent de la valeur »"
+ },
+ {
+  "rush": "0067",
+  "cote": "DÉBUT",
+  "t": 181.6,
+  "note": "écoute auto : « Ça te donne exactement le même pouvoir. » / avec le bout voisin « ça te donne exactement le même pouvoir »"
+ },
+ {
+  "rush": "0067",
+  "cote": "FIN",
+  "t": 192.623,
+  "note": "écoute auto : « Là c'est un peu plus puissant. » / avec le bout voisin « là c'est plus puissant »"
+ },
+ {
+  "rush": "0067",
+  "cote": "DÉBUT",
+  "t": 194.11,
+  "note": "écoute auto : « Parce que c'est... » / avec le bout voisin « parce que c'est un format »"
+ },
+ {
+  "rush": "0067",
+  "cote": "FIN",
+  "t": 196.31,
+  "note": "écoute auto : « C'est un formalon. » / avec le bout voisin « C'est un formalon. D'accord ? »"
+ },
+ {
+  "rush": "0067",
+  "cote": "FIN",
+  "t": 92.36,
+  "note": "écoute isolée de la voix montée, 2 fenêtres (travail/derush/ecoutes_tab2_1105.txt) : « Les réseaux sociaux sont tes meilleurs amis » / « Ce sont tes meilleurs amis » : rien du « sont » abandonné (05/11)"
+ },
+ {
+  "rush": "0067",
+  "cote": "DÉBUT",
+  "t": 94.48,
+  "note": "écoute isolée de la voix montée, 2 fenêtres (travail/derush/ecoutes_tab2_1105.txt) : « Ce sont tes meilleurs amis » entier (05/11)"
+ },
+ {
+  "rush": "0067",
+  "cote": "FIN",
+  "t": 174.343,
+  "note": "écoute isolée de la voix montée, 2 fenêtres (travail/derush/ecoutes_tab2_1105.txt) : « le fait d'être submergé » : rien de rogné (05/11)"
+ },
+ {
+  "rush": "0067",
+  "cote": "FIN",
+  "t": 180.323,
+  "note": "écoute isolée de la voix montée, 2 fenêtres (travail/derush/ecoutes_tab2_1105.txt) : « …tous les jours sur ton téléphone, ça te donne… » : « téléphone » entier (05/11)"
+ },
+ {
+  "rush": "0067",
+  "cote": "DÉBUT",
+  "t": 196.63,
+  "note": "écoute isolée de la voix montée, 2 fenêtres (travail/derush/ecoutes_tab2_1105.txt) : « Format long, d'accord ? » / « D'accord ? » : rien de laissé avant (05/11)"
+ },
+ {
+  "rush": "0067",
+  "cote": "DÉBUT",
+  "t": 204.66,
+  "note": "écoute isolée de la voix montée, 2 fenêtres (travail/derush/ecoutes_tab2_1105.txt) : « …30 minutes, ok ? » : rien de laissé avant (05/11)"
+ },
+ {
+  "rush": "0067",
+  "cote": "DÉBUT",
+  "t": 211.76,
+  "note": "écoute isolée de la voix montée, 2 fenêtres (travail/derush/ecoutes_tab2_1105.txt) : « Sur une seule vidéo. Tu peux aller voir… » : propre (05/11)"
+ },
+ {
+  "rush": "0067",
+  "cote": "FIN",
+  "t": 92.36,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "prise 1 « dans la vraie vie, les réseaux sociaux… » (suspendue) -> prise 2 « ce sont tes meilleurs amis » ; voix fenêtre large : « …Les réseaux sociaux, ce sont tes meilleurs amis. Alors je vais t'expliquer » ; un souffle coupé entre deux prises, aucun mot tranché"
+ },
+ {
+  "rush": "0067",
+  "cote": "DÉBUT",
+  "t": 94.48,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "même raccord que la FIN à 92,36 : « ce sont tes meilleurs amis » commence après un souffle ; voix fenêtre large : « …les réseaux sociaux, ce sont tes meilleurs amis. Alors… » ; texte logique"
+ },
+ {
+  "rush": "0067",
+  "cote": "FIN",
+  "t": 174.343,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "« le fait » gardé puis « d'être submergé » (autre prise) ; voix en 2 fenêtres : « Donc littéralement… » / « …le fait d'être submergé de pensées » ; rien de redit, texte logique"
+ },
+ {
+  "rush": "0067",
+  "cote": "DÉBUT",
+  "t": 181.567,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "creux 181,40-181,62 (S) ; voix en 2 fenêtres : « …sur ton téléphone, ça te donne exactement le même pouvoir » ; texte logique"
+ },
+ {
+  "rush": "0067",
+  "cote": "DÉBUT",
+  "t": 211.76,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "voix en 2 fenêtres : « Ok ? Sur une seule vidéo. Tu peux aller voir les vidéos de tous les acteurs » / « Tu peux aller voir… » ; « Tu peux » entier, rien de redit"
+ },
+ {
+  "rush": "0067",
+  "cote": "FIN",
+  "t": 164.547,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "note": "coupe dans un vrai silence (164,50-164,58, S au profil 10 ms) après « …tu t'es abonné à eux » ; le « et… » retiré attaque 0,07 s plus loin ; voix : « …forcément, vu que tu t'es abonné à eux. Et tu es énormément impacté… » (un seul « et »)",
+  "preuve": "coupe dans un vrai silence (164,50-164,58, S au profil 10 ms) après « …tu t'es abonné à eux » ; le « et… » retiré attaque 0,07 s plus loin ; voix : « …forcément, vu que tu t'es abonné à eux. Et tu es énormément impacté… » (un seul « et »)"
+ }
+]

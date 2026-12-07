@@ -1,0 +1,1756 @@
+[
+ {
+  "id": 0,
+  "seek": 0,
+  "start": 0.0,
+  "end": 5.46,
+  "text": " Eh bien bonjour tout le monde, je me présente Steve, gérant de la société Toiture 84.",
+  "tokens": [
+   50365,
+   9663,
+   3610,
+   4428,
+   8696,
+   3486,
+   476,
+   10431,
+   11,
+   1506,
+   385,
+   11761,
+   1576,
+   7466,
+   11,
+   290,
+   4198,
+   394,
+   368,
+   635,
+   32120,
+   1407,
+   11156,
+   29018,
+   13,
+   50665
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.20318601989746093,
+  "compression_ratio": 1.5625,
+  "no_speech_prob": 0.06449756026268005,
+  "words": [
+   {
+    "word": " Eh",
+    "start": 0.0,
+    "end": 0.58,
+    "probability": 0.258056640625
+   },
+   {
+    "word": " bien",
+    "start": 0.58,
+    "end": 0.72,
+    "probability": 0.9921875
+   },
+   {
+    "word": " bonjour",
+    "start": 0.72,
+    "end": 1.28,
+    "probability": 0.72509765625
+   },
+   {
+    "word": " tout",
+    "start": 1.28,
+    "end": 1.36,
+    "probability": 0.9814453125
+   },
+   {
+    "word": " le",
+    "start": 1.36,
+    "end": 1.48,
+    "probability": 0.998046875
+   },
+   {
+    "word": " monde,",
+    "start": 1.48,
+    "end": 1.64,
+    "probability": 0.9990234375
+   },
+   {
+    "word": " je",
+    "start": 1.72,
+    "end": 2.08,
+    "probability": 0.9638671875
+   },
+   {
+    "word": " me",
+    "start": 2.08,
+    "end": 2.2,
+    "probability": 0.9951171875
+   },
+   {
+    "word": " présente",
+    "start": 2.2,
+    "end": 2.6,
+    "probability": 0.998046875
+   },
+   {
+    "word": " Steve,",
+    "start": 2.6,
+    "end": 3.04,
+    "probability": 0.299560546875
+   },
+   {
+    "word": " gérant",
+    "start": 3.24,
+    "end": 3.92,
+    "probability": 0.96337890625
+   },
+   {
+    "word": " de",
+    "start": 3.92,
+    "end": 4.02,
+    "probability": 0.99658203125
+   },
+   {
+    "word": " la",
+    "start": 4.02,
+    "end": 4.1,
+    "probability": 0.99560546875
+   },
+   {
+    "word": " société",
+    "start": 4.1,
+    "end": 4.44,
+    "probability": 0.99560546875
+   },
+   {
+    "word": " Toiture",
+    "start": 4.44,
+    "end": 5.22,
+    "probability": 0.91357421875
+   },
+   {
+    "word": " 84.",
+    "start": 5.22,
+    "end": 5.46,
+    "probability": 0.61181640625
+   }
+  ]
+ },
+ {
+  "id": 1,
+  "seek": 0,
+  "start": 6.04,
+  "end": 9.36,
+  "text": " Je fais un retour sur ma tiste, je fais un petit retour.",
+  "tokens": [
+   50665,
+   2588,
+   12153,
+   517,
+   28873,
+   1022,
+   463,
+   256,
+   8375,
+   11,
+   1506,
+   12153,
+   517,
+   9686,
+   28873,
+   13,
+   50865
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.20318601989746093,
+  "compression_ratio": 1.5625,
+  "no_speech_prob": 0.06449756026268005,
+  "words": [
+   {
+    "word": " Je",
+    "start": 6.04,
+    "end": 6.32,
+    "probability": 0.93798828125
+   },
+   {
+    "word": " fais",
+    "start": 6.32,
+    "end": 6.46,
+    "probability": 0.94970703125
+   },
+   {
+    "word": " un",
+    "start": 6.46,
+    "end": 6.62,
+    "probability": 0.998046875
+   },
+   {
+    "word": " retour",
+    "start": 6.62,
+    "end": 6.82,
+    "probability": 0.7080078125
+   },
+   {
+    "word": " sur",
+    "start": 6.82,
+    "end": 7.04,
+    "probability": 0.673828125
+   },
+   {
+    "word": " ma",
+    "start": 7.04,
+    "end": 7.16,
+    "probability": 0.476318359375
+   },
+   {
+    "word": " tiste,",
+    "start": 7.16,
+    "end": 7.56,
+    "probability": 0.7041015625
+   },
+   {
+    "word": " je",
+    "start": 7.7,
+    "end": 8.6,
+    "probability": 0.89599609375
+   },
+   {
+    "word": " fais",
+    "start": 8.6,
+    "end": 8.72,
+    "probability": 0.98046875
+   },
+   {
+    "word": " un",
+    "start": 8.72,
+    "end": 8.88,
+    "probability": 0.99853515625
+   },
+   {
+    "word": " petit",
+    "start": 8.88,
+    "end": 9.06,
+    "probability": 0.99853515625
+   },
+   {
+    "word": " retour.",
+    "start": 9.06,
+    "end": 9.36,
+    "probability": 0.9990234375
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "seek": 0,
+  "start": 9.72,
+  "end": 11.54,
+  "text": " Ça fait environ un mois qu'on travaille ensemble.",
+  "tokens": [
+   50865,
+   11527,
+   3887,
+   2571,
+   517,
+   19230,
+   421,
+   6,
+   266,
+   41072,
+   19492,
+   13,
+   50965
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.20318601989746093,
+  "compression_ratio": 1.5625,
+  "no_speech_prob": 0.06449756026268005,
+  "words": [
+   {
+    "word": " Ça",
+    "start": 9.72,
+    "end": 10.04,
+    "probability": 0.75146484375
+   },
+   {
+    "word": " fait",
+    "start": 10.04,
+    "end": 10.18,
+    "probability": 0.99755859375
+   },
+   {
+    "word": " environ",
+    "start": 10.18,
+    "end": 10.42,
+    "probability": 0.99609375
+   },
+   {
+    "word": " un",
+    "start": 10.42,
+    "end": 10.76,
+    "probability": 0.9677734375
+   },
+   {
+    "word": " mois",
+    "start": 10.76,
+    "end": 10.96,
+    "probability": 0.998046875
+   },
+   {
+    "word": " qu",
+    "start": 10.96,
+    "end": 11.06,
+    "probability": 0.986328125
+   },
+   {
+    "word": "'on",
+    "start": 11.06,
+    "end": 11.1,
+    "probability": 1.0
+   },
+   {
+    "word": " travaille",
+    "start": 11.1,
+    "end": 11.3,
+    "probability": 0.99755859375
+   },
+   {
+    "word": " ensemble.",
+    "start": 11.3,
+    "end": 11.54,
+    "probability": 0.9990234375
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "seek": 0,
+  "start": 11.98,
+  "end": 21.14,
+  "text": " Sur ces un mois, il m'a emmené 24 clients pour la couverture, pour la réfection de toiture, changement, réparation, entretien.",
+  "tokens": [
+   50965,
+   6732,
+   7879,
+   517,
+   19230,
+   11,
+   1930,
+   275,
+   6,
+   64,
+   846,
+   2558,
+   526,
+   4022,
+   6982,
+   2016,
+   635,
+   1384,
+   3281,
+   540,
+   11,
+   2016,
+   635,
+   3960,
+   1836,
+   313,
+   368,
+   281,
+   11156,
+   11,
+   1319,
+   518,
+   11,
+   3960,
+   2181,
+   399,
+   11,
+   948,
+   1505,
+   1053,
+   13,
+   51415
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.20318601989746093,
+  "compression_ratio": 1.5625,
+  "no_speech_prob": 0.06449756026268005,
+  "words": [
+   {
+    "word": " Sur",
+    "start": 11.98,
+    "end": 12.22,
+    "probability": 0.96240234375
+   },
+   {
+    "word": " ces",
+    "start": 12.22,
+    "end": 12.44,
+    "probability": 0.943359375
+   },
+   {
+    "word": " un",
+    "start": 12.44,
+    "end": 12.74,
+    "probability": 0.9091796875
+   },
+   {
+    "word": " mois,",
+    "start": 12.74,
+    "end": 13.0,
+    "probability": 0.9990234375
+   },
+   {
+    "word": " il",
+    "start": 13.12,
+    "end": 13.16,
+    "probability": 0.986328125
+   },
+   {
+    "word": " m",
+    "start": 13.16,
+    "end": 13.24,
+    "probability": 0.99072265625
+   },
+   {
+    "word": "'a",
+    "start": 13.24,
+    "end": 13.24,
+    "probability": 0.998046875
+   },
+   {
+    "word": " emmené",
+    "start": 13.24,
+    "end": 13.98,
+    "probability": 0.78076171875
+   },
+   {
+    "word": " 24",
+    "start": 13.98,
+    "end": 14.34,
+    "probability": 0.98486328125
+   },
+   {
+    "word": " clients",
+    "start": 14.34,
+    "end": 14.74,
+    "probability": 0.99560546875
+   },
+   {
+    "word": " pour",
+    "start": 14.74,
+    "end": 15.98,
+    "probability": 0.8828125
+   },
+   {
+    "word": " la",
+    "start": 15.98,
+    "end": 16.14,
+    "probability": 0.54833984375
+   },
+   {
+    "word": " couverture,",
+    "start": 16.14,
+    "end": 16.7,
+    "probability": 0.99951171875
+   },
+   {
+    "word": " pour",
+    "start": 16.74,
+    "end": 17.14,
+    "probability": 0.98876953125
+   },
+   {
+    "word": " la",
+    "start": 17.14,
+    "end": 17.34,
+    "probability": 0.99365234375
+   },
+   {
+    "word": " réfection",
+    "start": 17.34,
+    "end": 17.82,
+    "probability": 0.98095703125
+   },
+   {
+    "word": " de",
+    "start": 17.82,
+    "end": 17.88,
+    "probability": 0.99462890625
+   },
+   {
+    "word": " toiture,",
+    "start": 17.88,
+    "end": 18.18,
+    "probability": 0.986328125
+   },
+   {
+    "word": " changement,",
+    "start": 18.26,
+    "end": 18.82,
+    "probability": 0.9287109375
+   },
+   {
+    "word": " réparation,",
+    "start": 18.92,
+    "end": 20.5,
+    "probability": 0.99755859375
+   },
+   {
+    "word": " entretien.",
+    "start": 20.5,
+    "end": 21.14,
+    "probability": 0.99853515625
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "seek": 0,
+  "start": 21.4,
+  "end": 22.54,
+  "text": " C'est un peu varié.",
+  "tokens": [
+   51415,
+   383,
+   6,
+   377,
+   517,
+   5604,
+   3034,
+   526,
+   13,
+   51515
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.20318601989746093,
+  "compression_ratio": 1.5625,
+  "no_speech_prob": 0.06449756026268005,
+  "words": [
+   {
+    "word": " C",
+    "start": 21.4,
+    "end": 21.84,
+    "probability": 0.98876953125
+   },
+   {
+    "word": "'est",
+    "start": 21.84,
+    "end": 21.88,
+    "probability": 0.9990234375
+   },
+   {
+    "word": " un",
+    "start": 21.88,
+    "end": 21.98,
+    "probability": 0.99609375
+   },
+   {
+    "word": " peu",
+    "start": 21.98,
+    "end": 22.1,
+    "probability": 0.99853515625
+   },
+   {
+    "word": " varié.",
+    "start": 22.1,
+    "end": 22.54,
+    "probability": 0.99853515625
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "seek": 0,
+  "start": 23.3,
+  "end": 26.68,
+  "text": " Sur un mois, je suis très satisfait de son retour.",
+  "tokens": [
+   51515,
+   6732,
+   517,
+   19230,
+   11,
+   1506,
+   7624,
+   5732,
+   5519,
+   1001,
+   368,
+   1872,
+   28873,
+   13,
+   51715
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.20318601989746093,
+  "compression_ratio": 1.5625,
+  "no_speech_prob": 0.06449756026268005,
+  "words": [
+   {
+    "word": " Sur",
+    "start": 23.3,
+    "end": 23.74,
+    "probability": 0.93212890625
+   },
+   {
+    "word": " un",
+    "start": 23.74,
+    "end": 23.96,
+    "probability": 0.990234375
+   },
+   {
+    "word": " mois,",
+    "start": 23.96,
+    "end": 24.2,
+    "probability": 0.99755859375
+   },
+   {
+    "word": " je",
+    "start": 24.28,
+    "end": 24.34,
+    "probability": 0.998046875
+   },
+   {
+    "word": " suis",
+    "start": 24.34,
+    "end": 24.44,
+    "probability": 1.0
+   },
+   {
+    "word": " très",
+    "start": 24.44,
+    "end": 24.7,
+    "probability": 0.998046875
+   },
+   {
+    "word": " satisfait",
+    "start": 24.7,
+    "end": 25.24,
+    "probability": 0.9990234375
+   },
+   {
+    "word": " de",
+    "start": 25.24,
+    "end": 25.38,
+    "probability": 0.99951171875
+   },
+   {
+    "word": " son",
+    "start": 25.38,
+    "end": 26.42,
+    "probability": 0.9970703125
+   },
+   {
+    "word": " retour.",
+    "start": 26.42,
+    "end": 26.68,
+    "probability": 1.0
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "seek": 2668,
+  "start": 26.68,
+  "end": 29.96,
+  "text": " Franchement il bosse bien, c'est un gars très sérieux.",
+  "tokens": [
+   50365,
+   1526,
+   4778,
+   1712,
+   1930,
+   272,
+   14353,
+   3610,
+   11,
+   269,
+   6,
+   377,
+   517,
+   35542,
+   5732,
+   18416,
+   2449,
+   13,
+   50565
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.15882545127008194,
+  "compression_ratio": 1.695167286245353,
+  "no_speech_prob": 0.5100239515304565,
+  "words": [
+   {
+    "word": " Franchement",
+    "start": 26.68,
+    "end": 27.42,
+    "probability": 0.7705078125
+   },
+   {
+    "word": " il",
+    "start": 27.42,
+    "end": 27.56,
+    "probability": 0.6728515625
+   },
+   {
+    "word": " bosse",
+    "start": 27.56,
+    "end": 27.92,
+    "probability": 0.9619140625
+   },
+   {
+    "word": " bien,",
+    "start": 27.92,
+    "end": 28.1,
+    "probability": 0.99609375
+   },
+   {
+    "word": " c",
+    "start": 28.26,
+    "end": 28.44,
+    "probability": 0.974609375
+   },
+   {
+    "word": "'est",
+    "start": 28.44,
+    "end": 28.52,
+    "probability": 0.99951171875
+   },
+   {
+    "word": " un",
+    "start": 28.52,
+    "end": 28.54,
+    "probability": 0.99755859375
+   },
+   {
+    "word": " gars",
+    "start": 28.54,
+    "end": 28.7,
+    "probability": 0.994140625
+   },
+   {
+    "word": " très",
+    "start": 28.7,
+    "end": 29.46,
+    "probability": 0.9716796875
+   },
+   {
+    "word": " sérieux.",
+    "start": 29.46,
+    "end": 29.96,
+    "probability": 0.99609375
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "seek": 2668,
+  "start": 30.46,
+  "end": 35.68,
+  "text": " On a mis en avant des vidéos sur Facebook, promotionnelles pour mon entreprise.",
+  "tokens": [
+   50565,
+   1282,
+   257,
+   3346,
+   465,
+   13439,
+   730,
+   25417,
+   1022,
+   4384,
+   11,
+   15783,
+   8903,
+   279,
+   2016,
+   1108,
+   3962,
+   8900,
+   13,
+   50815
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.15882545127008194,
+  "compression_ratio": 1.695167286245353,
+  "no_speech_prob": 0.5100239515304565,
+  "words": [
+   {
+    "word": " On",
+    "start": 30.46,
+    "end": 30.9,
+    "probability": 0.97265625
+   },
+   {
+    "word": " a",
+    "start": 30.9,
+    "end": 31.04,
+    "probability": 0.98828125
+   },
+   {
+    "word": " mis",
+    "start": 31.04,
+    "end": 31.14,
+    "probability": 0.98974609375
+   },
+   {
+    "word": " en",
+    "start": 31.14,
+    "end": 31.24,
+    "probability": 0.9921875
+   },
+   {
+    "word": " avant",
+    "start": 31.24,
+    "end": 31.48,
+    "probability": 0.99853515625
+   },
+   {
+    "word": " des",
+    "start": 31.48,
+    "end": 31.62,
+    "probability": 0.9794921875
+   },
+   {
+    "word": " vidéos",
+    "start": 31.62,
+    "end": 31.9,
+    "probability": 0.98974609375
+   },
+   {
+    "word": " sur",
+    "start": 31.9,
+    "end": 32.1,
+    "probability": 0.98974609375
+   },
+   {
+    "word": " Facebook,",
+    "start": 32.1,
+    "end": 32.38,
+    "probability": 0.775390625
+   },
+   {
+    "word": " promotionnelles",
+    "start": 32.62,
+    "end": 34.78,
+    "probability": 0.94677734375
+   },
+   {
+    "word": " pour",
+    "start": 34.78,
+    "end": 34.96,
+    "probability": 0.79736328125
+   },
+   {
+    "word": " mon",
+    "start": 34.96,
+    "end": 35.18,
+    "probability": 0.97802734375
+   },
+   {
+    "word": " entreprise.",
+    "start": 35.18,
+    "end": 35.68,
+    "probability": 0.9921875
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "seek": 2668,
+  "start": 35.94,
+  "end": 39.56,
+  "text": " Il est vraiment à l'écoute, il vous appelle très souvent.",
+  "tokens": [
+   50815,
+   4416,
+   871,
+   8322,
+   1531,
+   287,
+   6,
+   9062,
+   14040,
+   11,
+   1930,
+   2630,
+   34216,
+   5732,
+   20847,
+   13,
+   51015
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.15882545127008194,
+  "compression_ratio": 1.695167286245353,
+  "no_speech_prob": 0.5100239515304565,
+  "words": [
+   {
+    "word": " Il",
+    "start": 35.94,
+    "end": 36.38,
+    "probability": 0.94091796875
+   },
+   {
+    "word": " est",
+    "start": 36.38,
+    "end": 36.56,
+    "probability": 0.99609375
+   },
+   {
+    "word": " vraiment",
+    "start": 36.56,
+    "end": 36.8,
+    "probability": 0.99365234375
+   },
+   {
+    "word": " à",
+    "start": 36.8,
+    "end": 37.04,
+    "probability": 0.97412109375
+   },
+   {
+    "word": " l",
+    "start": 37.04,
+    "end": 37.04,
+    "probability": 0.99462890625
+   },
+   {
+    "word": "'écoute,",
+    "start": 37.04,
+    "end": 37.7,
+    "probability": 0.99267578125
+   },
+   {
+    "word": " il",
+    "start": 37.74,
+    "end": 38.08,
+    "probability": 0.95849609375
+   },
+   {
+    "word": " vous",
+    "start": 38.08,
+    "end": 38.7,
+    "probability": 0.98486328125
+   },
+   {
+    "word": " appelle",
+    "start": 38.7,
+    "end": 38.98,
+    "probability": 0.98876953125
+   },
+   {
+    "word": " très",
+    "start": 38.98,
+    "end": 39.22,
+    "probability": 0.98779296875
+   },
+   {
+    "word": " souvent.",
+    "start": 39.22,
+    "end": 39.56,
+    "probability": 0.9990234375
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "seek": 2668,
+  "start": 39.92,
+  "end": 41.62,
+  "text": " Franchement c'est un gars très sérieux.",
+  "tokens": [
+   51015,
+   1526,
+   4778,
+   1712,
+   269,
+   6,
+   377,
+   517,
+   35542,
+   5732,
+   18416,
+   2449,
+   13,
+   51115
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.15882545127008194,
+  "compression_ratio": 1.695167286245353,
+  "no_speech_prob": 0.5100239515304565,
+  "words": [
+   {
+    "word": " Franchement",
+    "start": 39.92,
+    "end": 40.36,
+    "probability": 0.962890625
+   },
+   {
+    "word": " c",
+    "start": 40.36,
+    "end": 40.44,
+    "probability": 0.90087890625
+   },
+   {
+    "word": "'est",
+    "start": 40.44,
+    "end": 40.52,
+    "probability": 1.0
+   },
+   {
+    "word": " un",
+    "start": 40.52,
+    "end": 40.54,
+    "probability": 0.99853515625
+   },
+   {
+    "word": " gars",
+    "start": 40.54,
+    "end": 40.76,
+    "probability": 0.998046875
+   },
+   {
+    "word": " très",
+    "start": 40.76,
+    "end": 41.1,
+    "probability": 0.99462890625
+   },
+   {
+    "word": " sérieux.",
+    "start": 41.1,
+    "end": 41.62,
+    "probability": 0.9990234375
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "seek": 2668,
+  "start": 41.66,
+  "end": 45.16,
+  "text": " Je pense qu'on est fait pour bosser un petit moment ensemble.",
+  "tokens": [
+   51115,
+   2588,
+   11209,
+   421,
+   6,
+   266,
+   871,
+   3887,
+   2016,
+   5741,
+   260,
+   517,
+   9686,
+   1623,
+   19492,
+   13,
+   51315
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.15882545127008194,
+  "compression_ratio": 1.695167286245353,
+  "no_speech_prob": 0.5100239515304565,
+  "words": [
+   {
+    "word": " Je",
+    "start": 41.66,
+    "end": 42.06,
+    "probability": 0.92041015625
+   },
+   {
+    "word": " pense",
+    "start": 42.06,
+    "end": 42.3,
+    "probability": 0.9951171875
+   },
+   {
+    "word": " qu",
+    "start": 42.3,
+    "end": 42.46,
+    "probability": 0.96630859375
+   },
+   {
+    "word": "'on",
+    "start": 42.46,
+    "end": 42.5,
+    "probability": 0.9833984375
+   },
+   {
+    "word": " est",
+    "start": 42.5,
+    "end": 42.84,
+    "probability": 0.91943359375
+   },
+   {
+    "word": " fait",
+    "start": 42.84,
+    "end": 43.02,
+    "probability": 0.98583984375
+   },
+   {
+    "word": " pour",
+    "start": 43.02,
+    "end": 43.24,
+    "probability": 0.8134765625
+   },
+   {
+    "word": " bosser",
+    "start": 43.24,
+    "end": 44.48,
+    "probability": 0.970703125
+   },
+   {
+    "word": " un",
+    "start": 44.48,
+    "end": 44.54,
+    "probability": 0.99169921875
+   },
+   {
+    "word": " petit",
+    "start": 44.54,
+    "end": 44.66,
+    "probability": 0.98486328125
+   },
+   {
+    "word": " moment",
+    "start": 44.66,
+    "end": 44.86,
+    "probability": 0.98779296875
+   },
+   {
+    "word": " ensemble.",
+    "start": 44.86,
+    "end": 45.16,
+    "probability": 0.99658203125
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "seek": 2668,
+  "start": 45.760000000000005,
+  "end": 47.5,
+  "text": " Je suis très satisfait pour l'instant.",
+  "tokens": [
+   51315,
+   2588,
+   7624,
+   5732,
+   5519,
+   1001,
+   2016,
+   287,
+   6,
+   48142,
+   13,
+   51415
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.15882545127008194,
+  "compression_ratio": 1.695167286245353,
+  "no_speech_prob": 0.5100239515304565,
+  "words": [
+   {
+    "word": " Je",
+    "start": 45.760000000000005,
+    "end": 46.2,
+    "probability": 0.99169921875
+   },
+   {
+    "word": " suis",
+    "start": 46.2,
+    "end": 46.3,
+    "probability": 1.0
+   },
+   {
+    "word": " très",
+    "start": 46.3,
+    "end": 46.42,
+    "probability": 0.9970703125
+   },
+   {
+    "word": " satisfait",
+    "start": 46.42,
+    "end": 46.96,
+    "probability": 0.9951171875
+   },
+   {
+    "word": " pour",
+    "start": 46.96,
+    "end": 47.22,
+    "probability": 0.9287109375
+   },
+   {
+    "word": " l",
+    "start": 47.22,
+    "end": 47.32,
+    "probability": 0.99853515625
+   },
+   {
+    "word": "'instant.",
+    "start": 47.32,
+    "end": 47.5,
+    "probability": 1.0
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "seek": 2668,
+  "start": 47.68,
+  "end": 49.38,
+  "text": " Franchement si ça continue comme ça c'est super.",
+  "tokens": [
+   51415,
+   1526,
+   4778,
+   1712,
+   1511,
+   2788,
+   2354,
+   5173,
+   2788,
+   269,
+   6,
+   377,
+   1687,
+   13,
+   51515
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.15882545127008194,
+  "compression_ratio": 1.695167286245353,
+  "no_speech_prob": 0.5100239515304565,
+  "words": [
+   {
+    "word": " Franchement",
+    "start": 47.68,
+    "end": 48.12,
+    "probability": 0.91015625
+   },
+   {
+    "word": " si",
+    "start": 48.12,
+    "end": 48.34,
+    "probability": 0.8974609375
+   },
+   {
+    "word": " ça",
+    "start": 48.34,
+    "end": 48.46,
+    "probability": 0.97705078125
+   },
+   {
+    "word": " continue",
+    "start": 48.46,
+    "end": 48.62,
+    "probability": 0.9873046875
+   },
+   {
+    "word": " comme",
+    "start": 48.62,
+    "end": 48.8,
+    "probability": 0.9970703125
+   },
+   {
+    "word": " ça",
+    "start": 48.8,
+    "end": 48.92,
+    "probability": 0.99462890625
+   },
+   {
+    "word": " c",
+    "start": 48.92,
+    "end": 49.06,
+    "probability": 0.59423828125
+   },
+   {
+    "word": "'est",
+    "start": 49.06,
+    "end": 49.16,
+    "probability": 1.0
+   },
+   {
+    "word": " super.",
+    "start": 49.16,
+    "end": 49.38,
+    "probability": 0.99658203125
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "seek": 2668,
+  "start": 49.62,
+  "end": 52.92,
+  "text": " D'ailleurs il a une légère toute la partie réseaux sociaux.",
+  "tokens": [
+   51515,
+   413,
+   6,
+   19400,
+   1930,
+   257,
+   2251,
+   27122,
+   4212,
+   14953,
+   635,
+   17465,
+   34044,
+   7511,
+   47460,
+   13,
+   51715
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.15882545127008194,
+  "compression_ratio": 1.695167286245353,
+  "no_speech_prob": 0.5100239515304565,
+  "words": [
+   {
+    "word": " D",
+    "start": 49.62,
+    "end": 49.92,
+    "probability": 0.865234375
+   },
+   {
+    "word": "'ailleurs",
+    "start": 49.92,
+    "end": 50.06,
+    "probability": 0.998046875
+   },
+   {
+    "word": " il",
+    "start": 50.06,
+    "end": 50.68,
+    "probability": 0.80322265625
+   },
+   {
+    "word": " a",
+    "start": 50.68,
+    "end": 51.06,
+    "probability": 0.396484375
+   },
+   {
+    "word": " une",
+    "start": 51.06,
+    "end": 51.2,
+    "probability": 0.275146484375
+   },
+   {
+    "word": " légère",
+    "start": 51.2,
+    "end": 51.46,
+    "probability": 0.53857421875
+   },
+   {
+    "word": " toute",
+    "start": 51.46,
+    "end": 51.66,
+    "probability": 0.61865234375
+   },
+   {
+    "word": " la",
+    "start": 51.66,
+    "end": 51.82,
+    "probability": 0.99267578125
+   },
+   {
+    "word": " partie",
+    "start": 51.82,
+    "end": 52.16,
+    "probability": 0.99755859375
+   },
+   {
+    "word": " réseaux",
+    "start": 52.16,
+    "end": 52.66,
+    "probability": 0.91552734375
+   },
+   {
+    "word": " sociaux.",
+    "start": 52.66,
+    "end": 52.92,
+    "probability": 0.99951171875
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "seek": 5292,
+  "start": 52.92,
+  "end": 58.24,
+  "text": " et bientôt on va passer en plus de ça sur le truc que va me gérer aussi les",
+  "tokens": [
+   50365,
+   1030,
+   34653,
+   322,
+   2773,
+   18509,
+   465,
+   1804,
+   368,
+   2788,
+   1022,
+   476,
+   14805,
+   631,
+   2773,
+   385,
+   290,
+   21824,
+   6212,
+   1512,
+   50632
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.2777611304973734,
+  "compression_ratio": 1.4645161290322581,
+  "no_speech_prob": 0.029252847656607628,
+  "words": [
+   {
+    "word": " et",
+    "start": 52.92,
+    "end": 53.78,
+    "probability": 0.491455078125
+   },
+   {
+    "word": " bientôt",
+    "start": 53.78,
+    "end": 54.12,
+    "probability": 0.97265625
+   },
+   {
+    "word": " on",
+    "start": 54.12,
+    "end": 54.3,
+    "probability": 0.95556640625
+   },
+   {
+    "word": " va",
+    "start": 54.3,
+    "end": 54.4,
+    "probability": 0.994140625
+   },
+   {
+    "word": " passer",
+    "start": 54.4,
+    "end": 54.72,
+    "probability": 0.9912109375
+   },
+   {
+    "word": " en",
+    "start": 54.72,
+    "end": 54.9,
+    "probability": 0.81591796875
+   },
+   {
+    "word": " plus",
+    "start": 54.9,
+    "end": 55.22,
+    "probability": 0.9951171875
+   },
+   {
+    "word": " de",
+    "start": 55.22,
+    "end": 55.36,
+    "probability": 0.96875
+   },
+   {
+    "word": " ça",
+    "start": 55.36,
+    "end": 55.58,
+    "probability": 0.9140625
+   },
+   {
+    "word": " sur",
+    "start": 55.58,
+    "end": 56.12,
+    "probability": 0.5390625
+   },
+   {
+    "word": " le",
+    "start": 56.12,
+    "end": 56.24,
+    "probability": 0.82666015625
+   },
+   {
+    "word": " truc",
+    "start": 56.24,
+    "end": 56.66,
+    "probability": 0.98583984375
+   },
+   {
+    "word": " que",
+    "start": 56.66,
+    "end": 56.8,
+    "probability": 0.11944580078125
+   },
+   {
+    "word": " va",
+    "start": 56.8,
+    "end": 57.58,
+    "probability": 0.29541015625
+   },
+   {
+    "word": " me",
+    "start": 57.58,
+    "end": 57.66,
+    "probability": 0.97119140625
+   },
+   {
+    "word": " gérer",
+    "start": 57.66,
+    "end": 57.9,
+    "probability": 0.916015625
+   },
+   {
+    "word": " aussi",
+    "start": 57.9,
+    "end": 58.1,
+    "probability": 0.99169921875
+   },
+   {
+    "word": " les",
+    "start": 58.1,
+    "end": 58.24,
+    "probability": 0.89404296875
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "seek": 5292,
+  "start": 58.24,
+  "end": 63.64,
+  "text": " sites google ma page google et internet donc voilà c'était une petite vidéo pour",
+  "tokens": [
+   50632,
+   7533,
+   20742,
+   463,
+   3028,
+   20742,
+   1030,
+   4705,
+   5926,
+   14624,
+   269,
+   6,
+   9743,
+   2251,
+   18319,
+   11660,
+   2016,
+   50902
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.2777611304973734,
+  "compression_ratio": 1.4645161290322581,
+  "no_speech_prob": 0.029252847656607628,
+  "words": [
+   {
+    "word": " sites",
+    "start": 58.24,
+    "end": 58.48,
+    "probability": 0.99267578125
+   },
+   {
+    "word": " google",
+    "start": 58.48,
+    "end": 59.0,
+    "probability": 0.88037109375
+   },
+   {
+    "word": " ma",
+    "start": 59.0,
+    "end": 59.6,
+    "probability": 0.330322265625
+   },
+   {
+    "word": " page",
+    "start": 59.6,
+    "end": 59.82,
+    "probability": 0.5947265625
+   },
+   {
+    "word": " google",
+    "start": 59.82,
+    "end": 60.06,
+    "probability": 0.978515625
+   },
+   {
+    "word": " et",
+    "start": 60.06,
+    "end": 60.28,
+    "probability": 0.93701171875
+   },
+   {
+    "word": " internet",
+    "start": 60.28,
+    "end": 61.04,
+    "probability": 0.8994140625
+   },
+   {
+    "word": " donc",
+    "start": 61.04,
+    "end": 61.34,
+    "probability": 0.681640625
+   },
+   {
+    "word": " voilà",
+    "start": 61.34,
+    "end": 62.64,
+    "probability": 0.6728515625
+   },
+   {
+    "word": " c",
+    "start": 62.64,
+    "end": 62.8,
+    "probability": 0.9501953125
+   },
+   {
+    "word": "'était",
+    "start": 62.8,
+    "end": 62.9,
+    "probability": 0.8388671875
+   },
+   {
+    "word": " une",
+    "start": 62.9,
+    "end": 63.02,
+    "probability": 0.98876953125
+   },
+   {
+    "word": " petite",
+    "start": 63.02,
+    "end": 63.2,
+    "probability": 0.994140625
+   },
+   {
+    "word": " vidéo",
+    "start": 63.2,
+    "end": 63.46,
+    "probability": 0.99658203125
+   },
+   {
+    "word": " pour",
+    "start": 63.46,
+    "end": 63.64,
+    "probability": 0.9892578125
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "seek": 5292,
+  "start": 63.64,
+  "end": 67.6,
+  "text": " remercier pour le remercier et puis pour donner mon avis à plus",
+  "tokens": [
+   50902,
+   890,
+   260,
+   27674,
+   2016,
+   476,
+   890,
+   260,
+   27674,
+   1030,
+   9093,
+   2016,
+   20882,
+   1108,
+   34588,
+   1531,
+   1804,
+   51206
+  ],
+  "temperature": 0.0,
+  "avg_logprob": -0.2777611304973734,
+  "compression_ratio": 1.4645161290322581,
+  "no_speech_prob": 0.029252847656607628,
+  "words": [
+   {
+    "word": " remercier",
+    "start": 63.64,
+    "end": 64.0,
+    "probability": 0.75
+   },
+   {
+    "word": " pour",
+    "start": 64.0,
+    "end": 64.16,
+    "probability": 0.86083984375
+   },
+   {
+    "word": " le",
+    "start": 64.16,
+    "end": 64.28,
+    "probability": 0.90771484375
+   },
+   {
+    "word": " remercier",
+    "start": 64.28,
+    "end": 64.74,
+    "probability": 0.994140625
+   },
+   {
+    "word": " et",
+    "start": 64.74,
+    "end": 65.0,
+    "probability": 0.818359375
+   },
+   {
+    "word": " puis",
+    "start": 65.0,
+    "end": 65.14,
+    "probability": 0.86376953125
+   },
+   {
+    "word": " pour",
+    "start": 65.14,
+    "end": 65.32,
+    "probability": 0.85009765625
+   },
+   {
+    "word": " donner",
+    "start": 65.32,
+    "end": 65.72,
+    "probability": 0.81396484375
+   },
+   {
+    "word": " mon",
+    "start": 65.72,
+    "end": 65.96,
+    "probability": 0.99658203125
+   },
+   {
+    "word": " avis",
+    "start": 65.96,
+    "end": 66.18,
+    "probability": 0.9990234375
+   },
+   {
+    "word": " à",
+    "start": 66.18,
+    "end": 67.04,
+    "probability": 0.333740234375
+   },
+   {
+    "word": " plus",
+    "start": 67.04,
+    "end": 67.6,
+    "probability": 0.9248046875
+   }
+  ]
+ }
+]

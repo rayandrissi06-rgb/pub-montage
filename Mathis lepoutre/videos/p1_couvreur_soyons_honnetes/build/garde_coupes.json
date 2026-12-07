@@ -1,0 +1,41 @@
+{
+ "micro_cale.wav|DÉBUT|1284.809": {
+  "nature": "voix",
+  "crete_db": 0.5,
+  "ecart": 0.28,
+  "elan": [
+   1283.94,
+   1284.56
+  ],
+  "garde": "Et les mois creux reviennent quand même.",
+  "retire_seul": "reviennent",
+  "contexte": "Les mois creux reviennent et les mois creux reviennent quand même.",
+  "verdict": "ok"
+ },
+ "micro_cale.wav|FIN|1094.884": {
+  "nature": "voix",
+  "crete_db": 1.0,
+  "ecart": 0.27,
+  "elan": [
+   1095.12,
+   1095.68
+  ],
+  "garde": "de chantier signé en un mois.",
+  "retire_seul": "Steve ?",
+  "contexte": "de chantier signé en un mois. Steve, chez toi Turcadero.",
+  "verdict": "ok"
+ },
+ "micro_cale.wav|FIN|1421.979": {
+  "nature": "voix",
+  "crete_db": 6.7,
+  "ecart": 0.15,
+  "elan": [
+   1422.1,
+   1423.66
+  ],
+  "garde": "Vous êtes encore au stade de débutant.",
+  "retire_seul": "Je ne peux pas vous garantir de transformer.",
+  "contexte": "Si vous êtes encore au stade de débutant, je ne peux pas vous garantir de transformer mes visites.",
+  "verdict": "ok"
+ }
+}

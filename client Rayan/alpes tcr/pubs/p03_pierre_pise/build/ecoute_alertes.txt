@@ -1,0 +1,40 @@
+--- mot 7 « en » (1.41 s) attendu : maison en pierre ou en pisé et vous voulez
+    entier : Une maison en pierre ou en pisé et vous voulez...
+    avant  : Une maison en pierre ou en pomme.
+    après  : ou en pisé et vous voulez
+--- mot 29 « ne » (6.19 s) attendu : pierre ou en pisé ne se perce pas comme
+    entier : Empire ou Empysée ne se perce pas comme nous.
+    avant  : Empire ou Empysée
+    après  : ... ne se perce pas comme nous...
+--- mot 45 « toute » (10.87 s) attendu : mauvais renfort, et c'est toute la structure qui peut
+    entier : un mauvais renfort et c'est toute la structure qui peut être
+    avant  : un mauvais renfort et c'est tout
+    après  : C'est toute la structure qui peut être...
+--- mot 47 « structure » (11.23 s) attendu : et c'est toute la structure qui peut être fragilisée.
+    entier : Et c'est toute la structure qui peut être fragilisée.
+    avant  : Et c'est toute la structure
+    après  : de la structure qui peut être fragilisée.
+--- mot 61 « étudier » (15.68 s) attendu : des spécialités. L'équipe sait étudier la structure, poser les
+    entier : L'équipe sait étudier la structure, poser les moyens,
+    avant  : L'équipe s'est étudiée la technique.
+    après  : C'est étudier la structure, poser les moyens.
+--- mot 73 « des » (19.52 s) attendu : réaliser l'ouverture proprement, avec des finitions soignées qui respectent
+    entier : et réaliser l'ouverture proprement avec des finitions soignées qui respectent le
+    avant  : et réaliser l'ouverture proprement avec des
+    après  : avec définition soignée qui respecte le
+--- mot 100 « ouvertures » (28.86 s) attendu : des rénovations et des ouvertures de murs porteurs. L'entreprise
+    entier : des rénovations et des ouvertures de murs porteurs. L'entreprise est en train de se dérouler.
+    avant  : des rénovations et des ouvertures de
+    après  : et des ouvertures de murs porteurs.
+--- mot 112 « suivi » (32.60 s) attendu : décennale, et vous êtes suivi par un interlocuteur du
+    entier : en décennale. Et vous êtes suivi par un interlocuteur du...
+    avant  : en décennale. Vous êtes suivis par
+    après  : Vous êtes suivi par un interlocuteur du...
+--- mot 125 « de » (36.05 s) attendu : Vous avez un projet de rénovation ou d'extension ? Remplissez
+    entier : Vous avez un projet de rénovation ou d'extension ? Remplissez-le.
+    avant  : Vous avez un projet de réunion ?
+    après  : Projet de rénovation ou d'extension ? Remplissez le projet.
+--- mot 135 « recevrez » (39.10 s) attendu : formulaire ci-dessous, et vous recevrez votre devis sous 48
+    entier : C'est le formulaire ci-dessous et vous recevez votre devis sous 48 heures.
+    avant  : C'est le formulaire ci-dessous et vous recevez votre...
+    après  : Et vous recevez votre devis sous 48 heures.

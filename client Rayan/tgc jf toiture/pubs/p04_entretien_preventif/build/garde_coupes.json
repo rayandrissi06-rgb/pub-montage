@@ -1,0 +1,50 @@
+{
+ "jf_voix_AB.wav|FIN|192.330": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.0,
+  "ecart": 0.09,
+  "elan": [
+   192.39,
+   193.95
+  ],
+  "pause": 0.25,
+  "garde": "L'eau s'infiltre plus facilement.",
+  "retire_seul": "Et un jour, vous vous retrouvez avec une réunion.",
+  "contexte": "L'eau s'infiltre plus facilement et un jour vous vous retrouvez avec une réflexion complète.",
+  "verdict": "ok"
+ },
+ "jf_voix_AB.wav|FIN|250.130": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.7,
+  "ecart": 0.09,
+  "elan": [
+   250.19,
+   250.91
+  ],
+  "pause": 0.46,
+  "garde": "C'est bien moins cher qu'une rénovation.",
+  "retire_seul": "Il prononce...",
+  "contexte": "...bien moins cher qu'une rénovation. Et il prononce...",
+  "verdict": "ok"
+ },
+ "jf_voix_AB.wav|FIN|261.040": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.9,
+  "ecart": 0.12,
+  "elan": [
+   261.13,
+   262.66
+  ],
+  "pause": 0.17,
+  "garde": "C'est gratuit dans le formulaire ci-dessous.",
+  "retire_seul": "Et on vous dit exactement ce dont vous...",
+  "contexte": "C'est gratuit dans le formulaire ci-dessous et on vous dit exactement ce dont vous...",
+  "verdict": "ok"
+ }
+}

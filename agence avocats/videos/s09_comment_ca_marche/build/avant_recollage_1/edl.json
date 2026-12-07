@@ -1,0 +1,319 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2310.66,
+   "frames": 104,
+   "text": "Avocat indépendant, voici exactement comment nous vous apportons des dossiers."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2314.91,
+   "frames": 89,
+   "text": "Vous voulez savoir ce qui se passe, concrètement, une fois que vous êtes avec nous ?"
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2318.67,
+   "frames": 19,
+   "text": "Étape 1 : nous générons des prospects ciblés sur votre spécialité et votre zone."
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2319.53,
+   "frames": 98,
+   "text": "Étape 1 : nous générons des prospects ciblés sur votre spécialité et votre zone."
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2325.61,
+   "frames": 68,
+   "text": "Étape 2 : nous les contactons directement."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2358.62,
+   "frames": 93,
+   "text": "Étape 3 : nous qualifions chaque demande, en posant les bonnes questions."
+  },
+  {
+   "id": "S7",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2362.66,
+   "frames": 98,
+   "text": "Étape 4 : nous vérifions le besoin réel et le budget disponible."
+  },
+  {
+   "id": "S8",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2368.97,
+   "frames": 99,
+   "text": "Étape 5 : nous vous transmettons uniquement les dossiers qui passent tous ces filtres."
+  },
+  {
+   "id": "S9",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2372.61,
+   "frames": 20,
+   "text": "Étape 5 : nous vous transmettons uniquement les dossiers qui passent tous ces filtres."
+  },
+  {
+   "id": "S10",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2376.04,
+   "frames": 74,
+   "text": "Vous n'intervenez qu'à la fin, pour faire ce que vous faites le mieux."
+  },
+  {
+   "id": "S11",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2379.36,
+   "frames": 114,
+   "text": "Nous nous engageons sur un nombre défini de dossiers chaque mois, avec une garantie. C'est ce que vit Maître Daniel aujourd'hui. Donc cliquez ci-dessous pour voir si vous êtes éligible. 5 avocats par trimestre."
+  },
+  {
+   "id": "S12",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2383.7,
+   "frames": 49,
+   "text": "Nous nous engageons sur un nombre défini de dossiers chaque mois, avec une garantie. C'est ce que vit Maître Daniel aujourd'hui. Donc cliquez ci-dessous pour voir si vous êtes éligible. 5 avocats par trimestre."
+  },
+  {
+   "id": "S13",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2385.82,
+   "frames": 69,
+   "text": "Nous nous engageons sur un nombre défini de dossiers chaque mois, avec une garantie. C'est ce que vit Maître Daniel aujourd'hui. Donc cliquez ci-dessous pour voir si vous êtes éligible. 5 avocats par trimestre."
+  },
+  {
+   "id": "S14",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2388.39,
+   "frames": 49,
+   "text": "Nous nous engageons sur un nombre défini de dossiers chaque mois, avec une garantie. C'est ce que vit Maître Daniel aujourd'hui. Donc cliquez ci-dessous pour voir si vous êtes éligible. 5 avocats par trimestre."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    104
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.3,
+   "angle": "T"
+  },
+  {
+   "f": [
+    104,
+    193
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.1,
+   "angle": "F"
+  },
+  {
+   "f": [
+    193,
+    212
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.1,
+   "angle": "C"
+  },
+  {
+   "f": [
+    212,
+    310
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.1,
+   "angle": "F"
+  },
+  {
+   "f": [
+    310,
+    378
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.3,
+   "angle": "T"
+  },
+  {
+   "f": [
+    378,
+    471
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.1,
+   "angle": "C"
+  },
+  {
+   "f": [
+    471,
+    569
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.1,
+   "angle": "F"
+  },
+  {
+   "f": [
+    569,
+    668
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.3,
+   "angle": "T"
+  },
+  {
+   "f": [
+    668,
+    688
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.1,
+   "angle": "F"
+  },
+  {
+   "f": [
+    688,
+    762
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.1,
+   "angle": "C"
+  },
+  {
+   "f": [
+    762,
+    876
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.1,
+   "angle": "F"
+  },
+  {
+   "f": [
+    876,
+    925
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.3,
+   "angle": "T"
+  },
+  {
+   "f": [
+    925,
+    994
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.1,
+   "angle": "F"
+  },
+  {
+   "f": [
+    994,
+    1043
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.3,
+   "angle": "T"
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   3.4667,
+   0.0
+  ],
+  [
+   3.4667,
+   6.4333,
+   3.4667
+  ],
+  [
+   6.4333,
+   7.0667,
+   6.4333
+  ],
+  [
+   7.2933,
+   10.56,
+   7.0667
+  ],
+  [
+   10.5667,
+   12.8333,
+   10.3333
+  ],
+  [
+   12.8333,
+   15.9333,
+   12.6
+  ],
+  [
+   15.9333,
+   19.2,
+   15.7
+  ],
+  [
+   19.2,
+   22.5,
+   18.9667
+  ],
+  [
+   22.84,
+   23.5067,
+   22.2667
+  ],
+  [
+   23.5333,
+   26.0,
+   22.9333
+  ],
+  [
+   26.0667,
+   29.8667,
+   25.4
+  ],
+  [
+   30.4067,
+   32.04,
+   29.2
+  ],
+  [
+   32.5267,
+   34.8267,
+   30.8333
+  ],
+  [
+   35.0967,
+   36.73,
+   33.1333
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert"
+}

@@ -1,0 +1,302 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "frames": 1257
+  }
+ ],
+ "shots": [
+  {
+   "f": [
+    0,
+    85
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Client Mathis/Cameron/stock_pexels/pexels_9245565.mp4",
+   "look": "stock",
+   "in": 0.8,
+   "c0": [
+    0.68,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.66,
+    0.45,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    85,
+    153
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Client Mathis/Cameron/asset_num/p005.jpg",
+   "look": "photo",
+   "xf": 6,
+   "c0": [
+    0.5,
+    0.35,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.33,
+    1.08
+   ]
+  },
+  {
+   "f": [
+    153,
+    255
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Client Mathis/Cameron/asset_num/p007.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.08
+   ]
+  },
+  {
+   "f": [
+    255,
+    368
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Client Mathis/Cameron/stock_pexels/pexels_8242982.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.4,
+    0.58,
+    1.25
+   ],
+   "c1": [
+    0.42,
+    0.56,
+    1.3
+   ]
+  },
+  {
+   "f": [
+    368,
+    436
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Client Mathis/Cameron/stock_pexels/pexels_5018919.mp4",
+   "look": "stock",
+   "in": 0.2,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    436,
+    473
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Client Mathis/Cameron/asset_num/p008.jpg",
+   "look": "photo",
+   "xf": 6,
+   "c0": [
+    0.5,
+    0.55,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.55,
+    1.08
+   ]
+  },
+  {
+   "f": [
+    473,
+    509
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Client Mathis/Cameron/asset_num/p003.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.4,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.38,
+    1.08
+   ]
+  },
+  {
+   "f": [
+    509,
+    566
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Client Mathis/Cameron/stock_pexels/pexels_39918375.mp4",
+   "look": "stock",
+   "in": 0.5,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    566,
+    645
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    645,
+    675
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Client Mathis/Cameron/asset_num/p010.jpg",
+   "look": "photo",
+   "c0": [
+    0.36,
+    0.42,
+    1.15
+   ],
+   "c1": [
+    0.3,
+    0.38,
+    1.35
+   ]
+  },
+  {
+   "f": [
+    675,
+    749
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Client Mathis/Cameron/asset_num/p004.jpg",
+   "look": "photo",
+   "xf": 6,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    749,
+    775
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Client Mathis/Cameron/asset_num/p028.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.52,
+    0.42,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    775,
+    806
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Client Mathis/Cameron/asset_num/p034.jpg",
+   "look": "photo",
+   "xf": 6,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    806,
+    913
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Client Mathis/Cameron/asset_num/p017.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.42,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    913,
+    1064
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Client Mathis/Cameron/asset_num/p027.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.66,
+    1.25
+   ],
+   "c1": [
+    0.52,
+    0.66,
+    1.32
+   ]
+  },
+  {
+   "f": [
+    1064,
+    1178
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Client Mathis/Cameron/asset_num/p024.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    1178,
+    1257
+   ],
+   "src": "blank"
+  }
+ ]
+}

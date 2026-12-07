@@ -1,0 +1,146 @@
+{
+ "DJI_20261102162431_0064_D.MP4|DÉBUT|59.530": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.3,
+  "ecart": 0.19,
+  "elan": [
+   58.71,
+   59.37
+  ],
+  "pause": 0.25,
+  "garde": "Je me demande à ce moment-là si je suis en train de faire du business.",
+  "retire_seul": "Est-ce que je suis bien ?",
+  "contexte": "Est-ce que je suis bien ? Est-ce que je fais du business ? | 2e : Je me demande est-ce que je fais du business ?",
+  "verdict": "ok"
+ },
+ "DJI_20261102162431_0064_D.MP4|FIN|98.937": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.2,
+  "ecart": 0.27,
+  "elan": [
+   99.18,
+   99.74
+  ],
+  "pause": 0.547,
+  "garde": "Sous-titrage ST' 501",
+  "retire_seul": "Bien bien bon.",
+  "contexte": "que je t'ai oublié, ou tu es mi douche, mi douche, viens, viens, bon. | pause de 0.55 s",
+  "verdict": "ok"
+ },
+ "DJI_20261102162431_0064_D.MP4|DÉBUT|95.870": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.0,
+  "ecart": 0.18,
+  "elan": [
+   94.91,
+   95.72
+  ],
+  "pause": 0.22,
+  "garde": "C'est pas fait pour toi. Mets-toi sur le côté.",
+  "retire_seul": "Question, question, question.",
+  "contexte": "questions, questions, questions, c'est pas fait pour toi, mets toi sur le côté.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102162431_0064_D.MP4|FIN|103.080": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.6,
+  "ecart": 0.25,
+  "elan": [
+   103.3,
+   104.86
+  ],
+  "pause": 0.65,
+  "garde": "les gérés ça",
+  "retire_seul": "Il y a un gars qui est dans le milieu de ce que ça veut dire.",
+  "contexte": "laisse gérer ça, il y a un temps, je dois juste nous laisser gérer ça.",
+  "verdict": "ok"
+ },
+ "DJI_20261102162431_0064_D.MP4|DÉBUT|59.522": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.3,
+  "ecart": 0.18,
+  "elan": [
+   58.71,
+   59.37
+  ],
+  "pause": 0.248,
+  "garde": "Je me demande à ce moment-là si je fais du business.",
+  "retire_seul": "Est-ce que je suis bien ?",
+  "contexte": "Est-ce que je suis bien ? Est-ce que je fais du business ? | 2e : Je me demande est-ce que je fais du business ?",
+  "verdict": "ok"
+ },
+ "DJI_20261102162431_0064_D.MP4|FIN|69.963": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.3,
+  "ecart": 0.09,
+  "elan": [
+   70.02,
+   71.58
+  ],
+  "pause": 0.203,
+  "garde": "business model c'est meilleur.",
+  "retire_seul": "Est-ce que j'aurais pu faire ça ?",
+  "contexte": "business model c'est meilleur, est-ce que j'aurais peut-être pas dû faire ça, est-ce que j'aurais peut-être pas dû...",
+  "verdict": "ok"
+ },
+ "DJI_20261102162431_0064_D.MP4|DÉBUT|95.837": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -0.2,
+  "ecart": 0.12,
+  "elan": [
+   94.91,
+   95.75
+  ],
+  "pause": 0.193,
+  "garde": "C'est pas fait pour toi.",
+  "retire_seul": "Question, question, question.",
+  "contexte": "questions, questions, questions, c'est pas fait pour toi, mets toi sur le coup.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102162431_0064_D.MP4|DÉBUT|95.803": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -1.0,
+  "ecart": 0.08,
+  "elan": [
+   94.91,
+   95.75
+  ],
+  "pause": 0.187,
+  "garde": "C'est pas fait pour toi. Les taux sont...",
+  "retire_seul": "Question, question, question.",
+  "contexte": "questions, c'est pas fait pour toi.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102162431_0064_D.MP4|DÉBUT|95.770": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -1.2,
+  "ecart": 0.08,
+  "elan": [
+   94.91,
+   95.72
+  ],
+  "pause": 0.22,
+  "garde": "C'est pas fait pour toi",
+  "retire_seul": "Question, question, question.",
+  "contexte": "questions, c'est pas fait pour toi.",
+  "verdict": "coupé"
+ }
+}

@@ -1,0 +1,33 @@
+s17_garantie_sans_piege (script agence, accroche s17)
+agence avocats/videos/s17_garantie_sans_piege : 41.03 s -> 33.33 s (7.70 s de blanc en moins, 15 morceaux)
+  pause de 0.70 s dans la prise S1 (micro_cale 3245.08) ramenée à 0.24 s
+  pause de 0.54 s dans la prise S1 (micro_cale 3248.81) ramenée à 0.24 s
+  pause de 0.77 s dans la prise S1 (micro_cale 3249.94) ramenée à 0.24 s
+  pause de 0.47 s dans la prise S1 (micro_cale 3251.21) ramenée à 0.24 s
+  pause de 1.17 s dans la prise S1 (micro_cale 3252.47) ramenée à 0.24 s
+  pause de 0.64 s dans la prise S1 (micro_cale 3257.04) ramenée à 0.24 s
+  pause de 0.47 s dans la prise S1 (micro_cale 3259.76) ramenée à 0.24 s
+  S1 (micro_cale) : 0.24 s de blanc retirées aux bords
+  pause de 1.37 s dans la prise S2 (micro_cale 3266.94) ramenée à 0.24 s
+  pause de 1.74 s dans la prise S2 (micro_cale 3273.32) ramenée à 0.24 s
+  pause de 0.47 s dans la prise S2 (micro_cale 3275.90) ramenée à 0.24 s
+  pause de 0.59 s dans la prise S2 (micro_cale 3280.03) ramenée à 0.24 s
+  pause de 1.14 s dans la prise S2 (micro_cale 3281.29) ramenée à 0.24 s
+  S3 (micro_cale) : 0.26 s de blanc retirées aux bords
+
+COUPES (voix juste à côté ; > voix-20 dB = à corriger) :
+s17_garantie_sans_piege            15 morceaux, 0 coupe(s) hors silence
+TOTAL 0
+
+MOTS ÉTIRÉS (reprise cachée ? écouter le profil + bouts isolés) : Daniel.@22.40->Génération, (1.33 s)
+
+MOTS :
+0:Avocat,@0.07 1:une@0.50 2:garantie@0.77 3:sans@1.23 4:piège,@1.37 5:ça@1.80 6:existe.@2.00 7:Quand@2.53 8:on@2.67 9:propose@2.77 10:une@3.03 11:garantie,@3.17 12:la@3.77 13:première@3.93 14:question@4.30 15:est@4.73 16:toujours@5.00 17:la@5.20 18:même.@5.37 19:Où@5.80 20:est@6.00 21:le@6.03 22:piège?@6.10 23:Il@6.63 24:n'y@6.77 25:en@6.93 26:a@6.97 27:pas.@7.03 28:Il@7.33 29:y@7.50 30:a@7.60 31:juste@7.70 32:une@7.83 33:logique.@8.00 34:Nous@8.40 35:nous@8.53 36:engageons@8.67 37:sur@9.20 38:un@9.43 39:nombre@9.57 40:défini@9.77 41:de@10.27 42:nouveaux@10.37 43:dossiers@10.53 44:qualifiés@11.10 45:chaque@11.53 46:mois.@11.67 47:Et@12.03 48:si@12.17 49:les@12.30 50:résultats@12.47 51:prévus@12.83 52:ne@13.17 53:sont@13.47 54:pas@13.63 55:atteints,@13.83 56:notre@14.27 57:garantie@14.50 58:s'applique.@15.07 59:C'est@15.43 60:donc@15.53 61:nous@15.67 62:qui@15.90 63:portons@16.13 64:le@16.50 65:risque,@16.63 66:pas@17.00 67:vous.@17.30 68:Si@17.70 69:nous@17.80 70:prenons@17.97 71:cet@18.27 72:engagement,@18.40 73:c'est@18.90 74:parce@19.13 75:que@19.23 76:notre@19.40 77:système@19.57 78:a@20.03 79:fait@20.23 80:ses@20.40 81:preuves@20.50 82:avec@20.87 83:des@21.27 84:avocats@21.47 85:comme@21.87 86:Maître@22.07 87:Daniel.@22.40 88:Génération,@23.73 89:contact,@24.03 90:qualification,@24.67 91:vérification@25.70 92:du@26.40 93:besoin@26.77 94:et@27.03 95:du@27.23 96:budget,@27.37 97:tout@27.87 98:est@28.07 99:maîtrisé.@28.30 100:Cliquez@28.83 101:ci-dessous@29.10 102:pour@29.57 103:voir@29.67 104:si@29.87 105:vous@30.03 106:êtes@30.13 107:éligible.@30.27 108:Nous@30.90 109:accompagnons@30.93 110:que@31.67 111:5@31.77 112:avocats@32.03 113:par@32.43 114:trimestre.@32.57
+
+contrôle voix : tous les mots sont au niveau de Rayan 
+contrôle rushes : chaque morceau est au niveau de Rayan 
+
+REPRISES :
+  4.18-  4.89 [m1] « première question » | « question 1 »  >>> DOUBLON « question »
+ 31.81- 32.37 [m15] « merci » | « merci beaucoup »  >>> REPRISE (le bout précédent est le début de celui-ci) ; DOUBLON « merci »
+-> agence avocats/videos/s17_garantie_sans_piege/assets/voice.reprises.txt (2 signalés)

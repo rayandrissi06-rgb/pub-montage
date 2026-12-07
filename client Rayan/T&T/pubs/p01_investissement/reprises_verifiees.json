@@ -1,0 +1,6 @@
+[
+ {"t": 13.9, "verdict": "faux", "note": "DOUBLON « pas » (reprises_fines) : écoute isolée « des matériaux qui ne tiennent pas », un seul « pas »"},
+ {"t": 41.2, "verdict": "faux", "note": "« unique » entendu « Unis. Qu'est-ce que c'est que ça » sur le bout seul ; en contexte « Un interlocuteur unique. Parce qu'une belle rénovation »"},
+ {"t": 4.8, "verdict": "faux", "note": "« rénover » écrit « rénové » par Whisper (même son) ; « Sous-titrage » = invention de Whisper sur un silence (texte_attendu : 0 mot en plus)"},
+ {"t": 62.0, "verdict": "faux", "note": "« Cliquez sur « Faire » » : même motif que Maisons de Demain (bout coupé avant « en savoir plus »)"}
+]

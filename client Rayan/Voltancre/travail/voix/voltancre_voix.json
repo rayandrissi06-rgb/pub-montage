@@ -1,0 +1,998 @@
+[
+{
+"a": 0.11,
+"b": 1.98,
+"t": "Une bande de recharge chez vous dans le Genovois ?",
+"peak": -6.8
+},
+{
+"a": 2.22,
+"b": 3.79,
+"t": "Le plus souvent, le problème n'est pas la bande.",
+"peak": -8.1
+},
+{
+"a": 4.11,
+"b": 4.71,
+"t": "C'est l'installation.",
+"peak": -10.2
+},
+{
+"a": 5.17,
+"b": 5.8,
+"t": "Mal posé ?",
+"peak": -9.0
+},
+{
+"a": 6.05,
+"b": 6.92,
+"t": "Maldimensionnés,",
+"peak": -8.3
+},
+{
+"a": 7.11,
+"b": 9.2,
+"t": "Ou avec des frais qui apparaissent après la signature.",
+"peak": -7.2
+},
+{
+"a": 9.89,
+"b": 11.93,
+"t": "Vous voulez simplement recharger votre voiture chez vous ?",
+"peak": -6.6
+},
+{
+"a": 12.24,
+"b": 13.35,
+"t": "Vite et sans souci.",
+"peak": -9.8
+},
+{
+"a": 14.39,
+"b": 15.22,
+"t": "Pas découvrir un...",
+"peak": -7.2
+},
+{
+"a": 16.13,
+"b": 16.97,
+"t": "Vous voulez simplement...",
+"peak": -7.9
+},
+{
+"a": 17.62,
+"b": 19.39,
+"t": "Vous voulez simplement recharger votre voiture chez vous.",
+"peak": -7.0
+},
+{
+"a": 19.74,
+"b": 20.15,
+"t": "Vite !",
+"peak": -9.8
+},
+{
+"a": 20.43,
+"b": 21.0,
+"t": "Et sans souci.",
+"peak": -14.5
+},
+{
+"a": 21.44,
+"b": 25.17,
+"t": "Pas découvrir un tableau électrique non conforme ou une ligne en plus sur la facturation.",
+"peak": -6.6
+},
+{
+"a": 26.97,
+"b": 30.19,
+"t": "Pas découvrir un tableau électrique non conforme ou une ligne en plus sur la facture.",
+"peak": -7.2
+},
+{
+"a": 30.89,
+"b": 31.53,
+"t": "Chez Voltank,",
+"peak": -6.3
+},
+{
+"a": 31.86,
+"b": 32.82,
+"t": "Deux électronici...",
+"peak": -5.7
+},
+{
+"a": 38.75,
+"b": 39.46,
+"t": "Chez Voltancre,",
+"peak": -6.9
+},
+{
+"a": 39.72,
+"b": 41.81,
+"t": "Deux électro-techniciens avec plus de 20 ans.",
+"peak": -5.1
+},
+{
+"a": 45.53,
+"b": 46.18,
+"t": "Chez Voltancre.",
+"peak": -6.0
+},
+{
+"a": 46.46,
+"b": 46.61,
+"t": "C'est parti !",
+"peak": -19.0
+},
+{
+"a": 47.26,
+"b": 50.69,
+"t": "Chez Voltancre, deux électrotechniciens avec 30 ans d'expérience.",
+"peak": -5.4
+},
+{
+"a": 50.99,
+"b": 52.72,
+"t": "Habilité IRVE P1",
+"peak": -5.9
+},
+{
+"a": 53.05,
+"b": 54.03,
+"t": "P2 et P3",
+"peak": -9.0
+},
+{
+"a": 56.53,
+"b": 56.62,
+"t": "Merci.",
+"peak": -25.2
+},
+{
+"a": 57.15,
+"b": 61.73,
+"t": "Chez Voltancre, deux électro-techniciens avec 30 ans d'expérience habilités IRVE P1.",
+"peak": -5.2
+},
+{
+"a": 61.95,
+"b": 63.92,
+"t": "P2 et P3 installent votre borne.",
+"peak": -8.3
+},
+{
+"a": 64.43,
+"b": 65.53,
+"t": "Vous avez un devis instantané.",
+"peak": -6.0
+},
+{
+"a": 66.2,
+"b": 67.39,
+"t": "Une installation en deux jours.",
+"peak": -7.7
+},
+{
+"a": 67.83,
+"b": 68.73,
+"t": "La garantie décennale ?",
+"peak": -7.8
+},
+{
+"a": 69.17,
+"b": 70.35,
+"t": "Et un service après-vente si besoin.",
+"peak": -11.0
+},
+{
+"a": 72.78,
+"b": 73.94,
+"t": "Vous avez un véhicule électrique ?",
+"peak": -7.2
+},
+{
+"a": 74.38,
+"b": 75.43,
+"t": "Vous avez un véhicule électrique ?",
+"peak": -8.3
+},
+{
+"a": 76.43,
+"b": 77.62,
+"t": "Vous avez un véhicule électrique ?",
+"peak": -7.7
+},
+{
+"a": 77.98,
+"b": 80.03,
+"t": "Cliquez sur En savoir plus et recevez votre...",
+"peak": -7.9
+},
+{
+"a": 80.85,
+"b": 82.94,
+"t": "Cliquez sur En savoir plus et recevez votre devis.",
+"peak": -9.5
+},
+{
+"a": 83.78,
+"b": 85.8,
+"t": "Cliquez sur En savoir plus et recevez votre devis.",
+"peak": -9.2
+},
+{
+"a": 86.72,
+"b": 88.85,
+"t": "Une borne mal installée, c'est une recharge lente.",
+"peak": -7.7
+},
+{
+"a": 89.19,
+"b": 90.08,
+"t": "Un disjoncteur qui saute.",
+"peak": -10.8
+},
+{
+"a": 90.5,
+"b": 91.84,
+"t": "Parfois un risque de sécurité.",
+"peak": -8.8
+},
+{
+"a": 92.51,
+"b": 93.72,
+"t": "Et quand le tableau n'est pas aux normes,",
+"peak": -6.1
+},
+{
+"a": 94.03,
+"b": 95.21,
+"t": "C'est le surcoût qui arrive.",
+"peak": -10.1
+},
+{
+"a": 96.33,
+"b": 97.69,
+"t": "C'est le surcoût qui arrive après coup.",
+"peak": -8.3
+},
+{
+"a": 98.38,
+"b": 99.72,
+"t": "Voltank installe votre rôle.",
+"peak": -6.9
+},
+{
+"a": 101.98,
+"b": 102.57,
+"t": "Vol tankre",
+"peak": -7.1
+},
+{
+"a": 103.29,
+"b": 107.57,
+"t": "Volt-Ancre installe votre bande d'en-recharge et remet votre tableau électrique en conformité si nécessaire.",
+"peak": -6.6
+},
+{
+"a": 108.04,
+"b": 109.43,
+"t": "Deviens instantané, détaillé.",
+"peak": -7.0
+},
+{
+"a": 112.7,
+"b": 113.95,
+"t": "Deviens instantané et détaillé.",
+"peak": -9.0
+},
+{
+"a": 114.64,
+"b": 115.72,
+"t": "Installation en 2 jours.",
+"peak": -6.9
+},
+{
+"a": 116.3,
+"b": 118.68,
+"t": "Matériel conforme aux normes françaises et européennes.",
+"peak": -5.9
+},
+{
+"a": 119.13,
+"b": 121.22,
+"t": "Garantie décennale et contraintes de maintenance possibles.",
+"peak": -7.6
+},
+{
+"a": 122.03,
+"b": 122.27,
+"t": "Aide.",
+"peak": -6.6
+},
+{
+"a": 124.99,
+"b": 127.1,
+"t": "Garantie décennale et contrat de maintenance possible.",
+"peak": -7.0
+},
+{
+"a": 127.93,
+"b": 129.2,
+"t": "Aide aux démarches administratives.",
+"peak": -5.8
+},
+{
+"a": 129.51,
+"b": 130.28,
+"t": "Programme à venir",
+"peak": -9.0
+},
+{
+"a": 133.33,
+"b": 133.43,
+"t": "Merci.",
+"peak": -31.0
+},
+{
+"a": 133.83,
+"b": 134.98,
+"t": "Aide aux démarches administratives.",
+"peak": -7.8
+},
+{
+"a": 135.19,
+"b": 135.76,
+"t": "Programme à devenir.",
+"peak": -12.1
+},
+{
+"a": 138.03,
+"b": 139.15,
+"t": "Aide aux démarches administratives.",
+"peak": -8.0
+},
+{
+"a": 142.75,
+"b": 143.86,
+"t": "Aide aux démarches administratives",
+"peak": -6.6
+},
+{
+"a": 144.08,
+"b": 144.75,
+"t": "Programme Azunir",
+"peak": -9.5
+},
+{
+"a": 145.62,
+"b": 146.83,
+"t": "Particulièrement en Haute-Savoie,",
+"peak": -7.3
+},
+{
+"a": 148.24,
+"b": 149.48,
+"t": "Particulièrement en Haute-Savoie,",
+"peak": -7.5
+},
+{
+"a": 149.86,
+"b": 150.52,
+"t": "Wilbens",
+"peak": -7.1
+},
+{
+"a": 152.73,
+"b": 153.34,
+"t": "Valérie",
+"peak": -6.4
+},
+{
+"a": 154.3,
+"b": 155.1,
+"t": "Et tout le jeu de voix...",
+"peak": -6.8
+},
+{
+"a": 157.14,
+"b": 158.09,
+"t": "Qui veulent installer une bande ?",
+"peak": -6.9
+},
+{
+"a": 158.68,
+"b": 159.79,
+"t": "Qui veulent installer une bande rouge.",
+"peak": -7.5
+},
+{
+"a": 160.31,
+"b": 161.54,
+"t": "Ils veulent installer une banque chez eux.",
+"peak": -7.5
+},
+{
+"a": 162.16,
+"b": 162.34,
+"t": "C'est parti !",
+"peak": -10.8
+},
+{
+"a": 162.84,
+"b": 166.28,
+"t": "Cliquez sur En savoir plus, décrivez votre logement et recevez votre DEI.",
+"peak": -7.1
+},
+{
+"a": 166.76,
+"b": 168.9,
+"t": "Un devis aujourd'hui, cette zone born installée en deux jours,",
+"peak": -6.8
+},
+{
+"a": 169.18,
+"b": 169.91,
+"t": "Dès que vous êtes prêts.",
+"peak": -8.6
+},
+{
+"a": 170.37,
+"b": 172.65,
+"t": "Et finis les recharges sur prise standard pendant des heures.",
+"peak": -8.4
+},
+{
+"a": 174.28,
+"b": 174.54,
+"t": "Ok.",
+"peak": -21.7
+},
+{
+"a": 175.13,
+"b": 175.57,
+"t": "Script 2",
+"peak": -12.0
+},
+{
+"a": 176.16,
+"b": 178.6,
+"t": "Vous gérez des immeubles ou des locaux d'entreprise en Haute-Savoie ?",
+"peak": -5.5
+},
+{
+"a": 179.06,
+"b": 181.22,
+"t": "Équipez plusieurs places en bande de recharge.",
+"peak": -6.6
+},
+{
+"a": 182.22,
+"b": 185.32,
+"t": "Équiper plusieurs places en bande de recharge ne doit pas devenir un chantier sans fin.",
+"peak": -6.3
+},
+{
+"a": 185.97,
+"b": 191.24,
+"t": "Entre les demandes des résidents, la conformité électrique et les coûts qui dérapent, beaucoup de gestionnaires repoussent le sujet.",
+"peak": -6.2
+},
+{
+"a": 191.6,
+"b": 193.3,
+"t": "Pourtant, la demande de recharge ne va pas baisser.",
+"peak": -7.5
+},
+{
+"a": 194.12,
+"b": 195.14,
+"t": "Voltankr installe vos roues.",
+"peak": -5.9
+},
+{
+"a": 195.67,
+"b": 198.48,
+"t": "Volt Ancre installe vos bornes avec une structure d'entreprise solide.",
+"peak": -6.4
+},
+{
+"a": 198.86,
+"b": 200.54,
+"t": "Habilitation IRVE P1",
+"peak": -7.8
+},
+{
+"a": 200.86,
+"b": 201.23,
+"t": "P2",
+"peak": -10.1
+},
+{
+"a": 201.52,
+"b": 201.89,
+"t": "P3",
+"peak": -7.7
+},
+{
+"a": 202.37,
+"b": 203.72,
+"t": "Addition au programme à venir.",
+"peak": -8.1
+},
+{
+"a": 204.62,
+"b": 205.45,
+"t": "Garantie décennale.",
+"peak": -7.0
+},
+{
+"a": 206.3,
+"b": 207.79,
+"t": "Contrat de maintenance et de vira...",
+"peak": -7.6
+},
+{
+"a": 208.05,
+"b": 209.49,
+"t": "Contraintes de maintenance et devis rapides.",
+"peak": -7.4
+},
+{
+"a": 210.04,
+"b": 212.46,
+"t": "Vous avez un interlocuteur qui suit le projet, du début au fin.",
+"peak": -7.6
+},
+{
+"a": 212.64,
+"b": 212.95,
+"t": "A la fin.",
+"peak": -12.6
+},
+{
+"a": 213.66,
+"b": 214.79,
+"t": "Un parc de bornes à installer.",
+"peak": -7.2
+},
+{
+"a": 215.07,
+"b": 217.3,
+"t": "Cliquez sur en savoir plus et décrivez votre besoin.",
+"peak": -8.1
+},
+{
+"a": 217.85,
+"b": 219.85,
+"t": "Sur un projet multi-sites, les risques sont connus.",
+"peak": -9.6
+},
+{
+"a": 220.29,
+"b": 220.84,
+"t": "Installation",
+"peak": -8.5
+},
+{
+"a": 222.18,
+"b": 223.15,
+"t": "Installation hétérogène",
+"peak": -7.8
+},
+{
+"a": 223.6,
+"b": 224.48,
+"t": "Table non conforme.",
+"peak": -8.7
+},
+{
+"a": 224.81,
+"b": 226.5,
+"t": "Absence de suivi après la pause.",
+"peak": -9.0
+},
+{
+"a": 226.77,
+"b": 227.42,
+"t": "Et frais imprévus.",
+"peak": -12.5
+},
+{
+"a": 227.89,
+"b": 228.67,
+"t": "Voltons au début.",
+"peak": -6.2
+},
+{
+"a": 229.11,
+"b": 229.83,
+"t": "Volton crée des points.",
+"peak": -7.5
+},
+{
+"a": 230.55,
+"b": 232.35,
+"t": "Voltank redéploie et entretient vos bouts.",
+"peak": -7.5
+},
+{
+"a": 232.9,
+"b": 235.08,
+"t": "VoltAnkre déploie et entretient vos bandes de recharge.",
+"peak": -5.6
+},
+{
+"a": 235.59,
+"b": 237.15,
+"t": "Installation dans plusieurs immeubles ou sites.",
+"peak": -7.4
+},
+{
+"a": 237.79,
+"b": 239.41,
+"t": "Mise en conformité des tableaux électriques.",
+"peak": -8.1
+},
+{
+"a": 239.88,
+"b": 241.36,
+"t": "De vie rapide, sans frais cachés.",
+"peak": -7.1
+},
+{
+"a": 242.66,
+"b": 244.36,
+"t": "Contraintes de maintenance et services après-vente.",
+"peak": -8.0
+},
+{
+"a": 245.24,
+"b": 246.67,
+"t": "Accompagnement administratif",
+"peak": -7.8
+},
+{
+"a": 248.15,
+"b": 249.57,
+"t": "Régis privé, syndic.",
+"peak": -8.6
+},
+{
+"a": 250.65,
+"b": 251.3,
+"t": "Régis privé",
+"peak": -9.0
+},
+{
+"a": 251.54,
+"b": 254.15,
+"t": "Syndic et PME en Haute-Savoie avec un parc de bornes installé.",
+"peak": -7.5
+},
+{
+"a": 254.7,
+"b": 255.78,
+"t": "Pas adapté aux demandes de...",
+"peak": -8.2
+},
+{
+"a": 256.86,
+"b": 258.66,
+"t": "Pas adapté aux demandes, sans projet défini.",
+"peak": -7.4
+},
+{
+"a": 259.49,
+"b": 260.75,
+"t": "Cliquez sur En savoir plus.",
+"peak": -8.0
+},
+{
+"a": 261.2,
+"b": 263.3,
+"t": "Décrivez votre site et recevez un devis adapté.",
+"peak": -7.1
+},
+{
+"a": 263.94,
+"b": 265.16,
+"t": "Plus tôt on cadre le projet,",
+"peak": -7.2
+},
+{
+"a": 265.45,
+"b": 267.33,
+"t": "Plus vite on planifie les chantiers sans gêner.",
+"peak": -10.6
+},
+{
+"a": 267.84,
+"b": 268.56,
+"t": "Sans gêner vos...",
+"peak": -12.2
+},
+{
+"a": 269.4,
+"b": 270.55,
+"t": "Plus tôt on cadre le projet,",
+"peak": -7.5
+},
+{
+"a": 270.8,
+"b": 272.15,
+"t": "Plus vite on planifie les projets.",
+"peak": -8.6
+},
+{
+"a": 273.03,
+"b": 274.24,
+"t": "Plus vite on cadre le projet,",
+"peak": -9.4
+},
+{
+"a": 274.51,
+"b": 276.76,
+"t": "Plus vite, on planifie les chantiers sans gêner vos occupants.",
+"peak": -9.2
+},
+{
+"a": 278.08,
+"b": 279.27,
+"t": "Plus vite on cadre le projet,",
+"peak": -8.7
+},
+{
+"a": 279.57,
+"b": 281.77,
+"t": "Plus vite, on planifie les chantiers sans gêner vos occupants.",
+"peak": -8.0
+},
+{
+"a": 283.03,
+"b": 283.95,
+"t": "Installation électrique",
+"peak": -7.1
+},
+{
+"a": 284.24,
+"b": 285.35,
+"t": "Donc maintenant le...",
+"peak": -13.1
+},
+{
+"a": 286.02,
+"b": 286.55,
+"t": "Script 3",
+"peak": -9.6
+},
+{
+"a": 287.84,
+"b": 291.4,
+"t": "Installation électrique, bord de recharge ou mise en conformité de tableau en Haute-Savoie,",
+"peak": -7.5
+},
+{
+"a": 291.71,
+"b": 294.08,
+"t": "Voici comment choisir un électricien sans mauvaise surprise.",
+"peak": -8.3
+},
+{
+"a": 294.62,
+"b": 296.19,
+"t": "Un devis flou, du matériel douteux.",
+"peak": -7.7
+},
+{
+"a": 296.77,
+"b": 298.05,
+"t": "Personne n'a appelé après le chantier.",
+"peak": -8.8
+},
+{
+"a": 298.57,
+"b": 300.41,
+"t": "Voilà ce qui fait peur à la plupart des clients.",
+"peak": -6.3
+},
+{
+"a": 300.7,
+"b": 301.22,
+"t": "Et ils ont raison.",
+"peak": -9.4
+},
+{
+"a": 302.41,
+"b": 303.0,
+"t": "Et ils ont raison.",
+"peak": -9.6
+},
+{
+"a": 303.58,
+"b": 306.93,
+"t": "Voltancre, c'est l'association de deux électrotechniciens qui ont 30 ans de métier.",
+"peak": -6.3
+},
+{
+"a": 307.29,
+"b": 308.38,
+"t": "Des habilitations reconnues.",
+"peak": -6.9
+},
+{
+"a": 308.73,
+"b": 309.61,
+"t": "Du matériel aux normes.",
+"peak": -5.9
+},
+{
+"a": 309.89,
+"b": 312.23,
+"t": "La garantie décennale est un vrai service après-vente.",
+"peak": -7.3
+},
+{
+"a": 312.86,
+"b": 313.78,
+"t": "Un devis instantané.",
+"peak": -7.8
+},
+{
+"a": 314.08,
+"b": 315.63,
+"t": "Un chantier en deux jours pour une borne.",
+"peak": -8.9
+},
+{
+"a": 317.13,
+"b": 318.07,
+"t": "Votre projet est défini ?",
+"peak": -6.3
+},
+{
+"a": 318.3,
+"b": 320.41,
+"t": "Cliquez sur « En savoir plus » et recevez votre devis.",
+"peak": -8.5
+},
+{
+"a": 321.94,
+"b": 323.1,
+"t": "On verra ça en cours de chantier.",
+"peak": -9.1
+},
+{
+"a": 323.57,
+"b": 324.97,
+"t": "C'est la phrase qui fait grimper les...",
+"peak": -8.3
+},
+{
+"a": 325.43,
+"b": 326.77,
+"t": "C'est de la phrase qui fait grimper.",
+"peak": -7.7
+},
+{
+"a": 327.07,
+"b": 328.86,
+"t": "C'est la phrase qui fait grimper les factures.",
+"peak": -7.4
+},
+{
+"a": 329.46,
+"b": 330.37,
+"t": "Un bon électricien",
+"peak": -7.7
+},
+{
+"a": 331.12,
+"b": 334.15,
+"t": "Un bon électricien chiffre tout dès le départ et reste joignable ensuite.",
+"peak": -7.2
+},
+{
+"a": 334.64,
+"b": 336.24,
+"t": "Devie instantanée, claire et complète.",
+"peak": -7.2
+},
+{
+"a": 337.47,
+"b": 338.89,
+"t": "Installation de borne IRVE",
+"peak": -7.8
+},
+{
+"a": 339.49,
+"b": 341.72,
+"t": "Remise en conformité de tableau, réfection.",
+"peak": -6.9
+},
+{
+"a": 343.81,
+"b": 345.11,
+"t": "Remise en conformité des tableaux.",
+"peak": -7.3
+},
+{
+"a": 346.05,
+"b": 348.9,
+"t": "Remise en conformité de tableau, réfection d'installation complète.",
+"peak": -7.2
+},
+{
+"a": 349.58,
+"b": 351.64,
+"t": "Matériel conforme aux normes françaises et européennes.",
+"peak": -7.0
+},
+{
+"a": 352.1,
+"b": 353.0,
+"t": "Service après-vente",
+"peak": -7.7
+},
+{
+"a": 353.19,
+"b": 354.06,
+"t": "Et contraintes de maintenance.",
+"peak": -11.1
+},
+{
+"a": 354.58,
+"b": 355.28,
+"t": "Garantie décennale.",
+"peak": -9.1
+},
+{
+"a": 356.14,
+"b": 356.8,
+"t": "Particuliers",
+"peak": -8.0
+},
+{
+"a": 358.51,
+"b": 360.95,
+"t": "Particuliers, régie et PME dans le Genevois et au...",
+"peak": -6.8
+},
+{
+"a": 362.12,
+"b": 363.55,
+"t": "Particuliers, régie en paix.",
+"peak": -7.8
+},
+{
+"a": 364.6,
+"b": 367.46,
+"t": "Particuliers, régiers PME dans le Genevois et en Haute-Savoie.",
+"peak": -7.2
+},
+{
+"a": 368.0,
+"b": 370.0,
+"t": "Pas pour vous si vous cherchez uniquement le prix le plus bas.",
+"peak": -8.2
+},
+{
+"a": 370.4,
+"b": 371.51,
+"t": "Cliquez sur En savoir plus.",
+"peak": -8.9
+},
+{
+"a": 371.69,
+"b": 372.47,
+"t": "De vie instantanée.",
+"peak": -11.3
+},
+{
+"a": 373.03,
+"b": 377.33,
+"t": "Une installation faite proprement aujourd'hui, c'est un tableau aux normes et une recharge fiable pour des années.",
+"peak": -7.3
+}
+]

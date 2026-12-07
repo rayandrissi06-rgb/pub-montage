@@ -1,0 +1,8 @@
+dérush : un seul passage (12:55-18:00), dernières bonnes prises ; « Avant d'aller plus loin » redit ; « On libère 3 places unies » raté -> « 3 places disponibles par mois » ; « lisez la suite » gardé (fin grammaticale de sa phrase en « si »)
+preuve : comme les pubs 1 et 2 (Lenny, Steve aux bornes vérifiées et retourné, Ménard)
+reprises (prep) : Lenny « vous voyez bien » faux (2 fenêtres)
+regard : caméra 1 sur « Je ne vous enverrai pas une liste de prospects à trier » et l'appel final
+
+04/11 16:00 — passe des coupes : 0 doublement ; texte attendu = écarts d'orthographe seulement ; alertes et « !! » réécoutés isolés (2 fenêtres) : tous bons (verdicts dans reprises_verifiees.json / coupes_verifiees.json).
+
+04/11 18:35 — v2 (blancs resserrés, recollages des ressauts) : passes refaites ; 0 doublement ; texte complet = orthographe seulement ; alertes réécoutées isolées (2 fenêtres) : toutes fausses. DÉBUT « Lenny » (30,27) : réécouté depuis la coupe : « Lennie, patron de… » entier.

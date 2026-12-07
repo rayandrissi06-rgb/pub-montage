@@ -1,0 +1,315 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 1511.16,
+   "frames": 119,
+   "text": "Des boutiques, il y en a déjà partout. Tu crois vraiment qu'il reste une place pour toi ?"
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 1561.12,
+   "frames": 105,
+   "text": "De la concurrence, oui. Mais est-ce que ça veut dire qu'il n'y a plus de place ?"
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 1599.68,
+   "frames": 157,
+   "text": "En plus de 8 ans d'e-commerce, j'ai généré plusieurs millions d'euros de chiffre d'affaires et créé deux marques à succès."
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 1689.1,
+   "frames": 204,
+   "text": "Et parmi les personnes que j'ai accompagnées, Théo est passé d'une boutique pas rentable à plus de 10 000 euros net en moins de 4 mois."
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 1816.31,
+   "frames": 185,
+   "text": "Mathis, lui, a surmonté sa peur de se lancer pour atteindre plus de 300 000 euros par mois en moins de 4 mois."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 1837.23,
+   "frames": 166,
+   "text": "La question, c'est comment donner au client une raison d'acheter chez toi. C'est ce qu'on travaille avec mon plan, ton produit, ton offre et tes tests pour avancer."
+  },
+  {
+   "id": "S7",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 1842.94,
+   "frames": 65,
+   "text": "La question, c'est comment donner au client une raison d'acheter chez toi. C'est ce qu'on travaille avec mon plan, ton produit, ton offre et tes tests pour avancer."
+  },
+  {
+   "id": "S8",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 1870.18,
+   "frames": 200,
+   "text": "Si tu veux faire comme eux, réserve un appel via le lien, on regarde ton projet, tes blocages et si je peux t'aider à démarrer."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    119
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    106,
+    152,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    119,
+    224
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    224,
+    381
+   ],
+   "type": "cam",
+   "cam": 3,
+   "zoom": 1.1,
+   "angle": "C",
+   "crop": [
+    43,
+    69,
+    980,
+    1744
+   ]
+  },
+  {
+   "f": [
+    381,
+    427
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    427,
+    508
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    108,
+    149,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    508,
+    585
+   ],
+   "type": "cam",
+   "cam": 3,
+   "zoom": 1.1,
+   "angle": "C",
+   "crop": [
+    42,
+    68,
+    980,
+    1744
+   ]
+  },
+  {
+   "f": [
+    585,
+    639
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    639,
+    770
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    109,
+    152,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    770,
+    856
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    856,
+    936
+   ],
+   "type": "cam",
+   "cam": 3,
+   "zoom": 1.1,
+   "angle": "C",
+   "crop": [
+    42,
+    70,
+    980,
+    1744
+   ]
+  },
+  {
+   "f": [
+    936,
+    1001
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  },
+  {
+   "f": [
+    1001,
+    1106
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.24,
+   "angle": "T",
+   "crop": [
+    109,
+    151,
+    870,
+    1548
+   ]
+  },
+  {
+   "f": [
+    1106,
+    1201
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "angle": "F",
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ]
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   3.9667,
+   0.0
+  ],
+  [
+   3.9667,
+   7.4667,
+   3.9667
+  ],
+  [
+   7.4667,
+   12.7,
+   7.4667
+  ],
+  [
+   12.7,
+   19.5,
+   12.7
+  ],
+  [
+   19.5,
+   25.6667,
+   19.5
+  ],
+  [
+   25.6667,
+   31.2,
+   25.6667
+  ],
+  [
+   31.3767,
+   33.5433,
+   31.2
+  ],
+  [
+   33.5333,
+   39.7333,
+   33.3667
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert"
+}

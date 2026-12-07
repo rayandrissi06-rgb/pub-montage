@@ -1,0 +1,175 @@
+{
+ "Script Cameron.m4a|FIN|255.390": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.5,
+  "ecart": 0.04,
+  "elan": [
+   255.4,
+   256.41
+  ],
+  "pause": 0.1,
+  "garde": "C'est le réflexe de beaucoup de monde.",
+  "retire_seul": "La mousse arrive.",
+  "contexte": "C'est le réflexe de beaucoup de monde. La mousse arrive, la mousse n'arrive pas.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|257.780": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.0,
+  "ecart": 0.04,
+  "elan": [
+   257.79,
+   259.35
+  ],
+  "pause": 0.35,
+  "garde": "La mousse arrive.",
+  "retire_seul": "On monte avec le nettoyeur haute pression.",
+  "contexte": "la mousse arrive on monte avec le nettoyeur haute pression et on projette",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|DÉBUT|256.380": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.0,
+  "ecart": 0.27,
+  "elan": [
+   255.36,
+   256.14
+  ],
+  "pause": 0.67,
+  "garde": "La mousse arrive, on monte.",
+  "retire_seul": "La mousse arrive.",
+  "contexte": "La mousse arrive, la mousse arrive, on monte.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|268.690": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.0,
+  "ecart": 0.23,
+  "elan": [
+   268.89,
+   269.8
+  ],
+  "pause": 0.32,
+  "garde": "et les rend plus poreuses.",
+  "retire_seul": "Donc la mousse revient.",
+  "contexte": "et les rend plus poreuses. Donc la mousse revient.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|273.520": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -25.8,
+  "ecart": 0.12,
+  "elan": [
+   273.61,
+   273.84
+  ],
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|DÉBUT|272.420": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.7,
+  "ecart": 0.29,
+  "elan": [
+   270.6,
+   272.16
+  ],
+  "pause": 0.37,
+  "garde": "Donc la mousse revient vite et le",
+  "retire_seul": "Hello Saint-Phylte",
+  "contexte": "Donc la mousse revient vite. Et l'eau s'infiltre. Donc la mousse revient vite. | 2e : Donc la mousse revient vite. Et l'eau s'infiltre. Donc la mousse revient vite.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|282.520": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.4,
+  "ecart": 0.04,
+  "elan": [
+   282.53,
+   284.09
+  ],
+  "pause": 0.14,
+  "garde": "Professionnel fabriqué en France,",
+  "retire_seul": "Puis contrôle des tuiles et de l'eau.",
+  "contexte": "professionnel fabriqué en France, puis contrôle des tuiles et de lasinguerie.",
+  "verdict": "coupé",
+  "cheval": "puis"
+ },
+ "Script Cameron.m4a|DÉBUT|279.170": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.6,
+  "ecart": 0.27,
+  "elan": [
+   277.99,
+   278.93
+  ],
+  "pause": 0.33,
+  "garde": "Brossage et démoussage avec un produit",
+  "retire_seul": "Brossage",
+  "contexte": "Et autrement, brossage et démoussage avec un produit.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|289.870": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.7,
+  "ecart": 0.2,
+  "elan": [
+   290.04,
+   291.51
+  ],
+  "pause": 0.29,
+  "garde": "C'est la créance de père en fils.",
+  "retire_seul": "Et en ce moment...",
+  "contexte": "de père en fils. Et en ce moment,",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|300.120": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.1,
+  "ecart": 0.19,
+  "elan": [
+   300.28,
+   301.72
+  ],
+  "pause": 0.27,
+  "garde": "Cherbourg, ici ni sur mer.",
+  "retire_seul": "Remplissez le formulaire ci-dessous.",
+  "contexte": "Cherbourg et Issy-Nissourmer remplissent le formulaire ci-dessous. | 2e : Cherbourg et Isigny-sur-Mer, remplissez le formulaire ci-dessous. Remplissez le formulaire.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|282.490": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.3,
+  "ecart": 0.08,
+  "elan": [
+   282.54,
+   284.1
+  ],
+  "pause": 0.15,
+  "garde": "Professionnel fabriqué en France",
+  "retire_seul": "Puis contrôle des tuiles et de l'eau.",
+  "contexte": "professionnel fabriqué en France, puis contrôle des tuiles et de la zinguerie.",
+  "verdict": "ok"
+ }
+}

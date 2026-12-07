@@ -1,0 +1,6 @@
+[
+ {"t": 14.12, "verdict": "faux", "note": "texte_attendu EN PLUS « et » : bout de silence + attaque de « Une phrase » ; passage 12,6-15,6 entendu sans « et »"},
+ {"t": 21.34, "verdict": "faux", "note": "texte_attendu EN PLUS « vous » / reprises_fines DOUBLON « pas » : 20,2-22,5, 20,9-22,5, 21,2-22,5 -> un seul « pas, vous cherchez »"},
+ {"t": 17.97, "verdict": "faux", "note": "relecture « Tel délai » = « Quel délai » (entendu avec le contexte de la prise)"},
+ {"t": 50.96, "verdict": "faux", "note": "relecture fin de morceau « ne » / « vous rattrapent » : la phrase entière entendue « avant que les délais ne vous rattrapent »"}
+]

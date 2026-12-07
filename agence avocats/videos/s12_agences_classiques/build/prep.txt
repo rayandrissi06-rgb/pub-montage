@@ -1,0 +1,32 @@
+s12_agences_classiques (script agence, accroche s12)
+agence avocats/videos/s12_agences_classiques : 41.60 s -> 35.70 s (5.90 s de blanc en moins, 16 morceaux)
+  pause de 0.52 s dans la prise S2 (micro_cale 2681.04) ramenée à 0.24 s
+  pause de 0.54 s dans la prise S2 (micro_cale 2682.43) ramenée à 0.24 s
+  pause de 0.45 s dans la prise S2 (micro_cale 2683.89) ramenée à 0.24 s
+  pause de 1.08 s dans la prise S2 (micro_cale 2685.05) ramenée à 0.24 s
+  pause de 0.44 s dans la prise S2 (micro_cale 2690.33) ramenée à 0.24 s
+  S2 (micro_cale) : 0.04 s de blanc retirées aux bords
+  pause de 0.50 s dans la prise S3 (micro_cale 2698.15) ramenée à 0.24 s
+  pause de 0.48 s dans la prise S3 (micro_cale 2702.54) ramenée à 0.24 s
+  pause de 0.45 s dans la prise S3 (micro_cale 2705.46) ramenée à 0.24 s
+  pause de 0.46 s dans la prise S3 (micro_cale 2708.52) ramenée à 0.24 s
+  pause de 0.89 s dans la prise S3 (micro_cale 2709.78) ramenée à 0.24 s
+  pause de 1.37 s dans la prise S3 (micro_cale 2712.39) ramenée à 0.24 s
+  pause de 0.48 s dans la prise S3 (micro_cale 2715.74) ramenée à 0.24 s
+  pause de 1.21 s dans la prise S3 (micro_cale 2717.21) ramenée à 0.24 s
+  S3 (micro_cale) : 0.16 s de blanc retirées aux bords
+
+COUPES (voix juste à côté ; > voix-20 dB = à corriger) :
+s12_agences_classiques             16 morceaux, 0 coupe(s) hors silence
+TOTAL 0
+
+MOTS ÉTIRÉS (reprise cachée ? écouter le profil + bouts isolés) : aucun
+
+MOTS :
+0:Avocats,@0.07 1:voici@0.63 2:ce@0.83 3:que@0.93 4:les@1.03 5:agences@1.13 6:classiques@1.47 7:ne@1.87 8:vous@1.97 9:diront@2.17 10:jamais.@2.60 11:Ce@3.07 12:que@3.13 13:les@3.23 14:agences@3.33 15:classiques@3.70 16:ne@4.13 17:vous@4.20 18:diront@4.37 19:pas.@4.70 20:Elles@5.13 21:vendent@5.30 22:les@5.57 23:leads@5.63 24:et@5.90 25:ce@6.23 26:qui@6.27 27:se@6.50 28:passe@6.60 29:après,@6.73 30:ce@7.13 31:n'est@7.43 32:plus@7.57 33:leur@7.63 34:problème.@7.77 35:Vous@8.37 36:recevez@8.47 37:une@8.77 38:liste@8.83 39:de@9.17 40:noms,@9.20 41:vous@9.47 42:vous@9.73 43:appelez.@9.87 44:Certains@10.53 45:ne@10.77 46:répondent@10.80 47:pas,@11.10 48:d'autres@11.33 49:n'ont@11.73 50:aucun@11.97 51:budget,@12.10 52:d'autres@12.63 53:ne@12.90 54:savent@13.00 55:même@13.27 56:pas@13.40 57:ce@13.63 58:qu'ils@13.77 59:veulent.@13.87 60:Notre@14.27 61:approche@14.37 62:est@14.93 63:à@15.10 64:l'opposé.@15.27 65:Nous@15.77 66:prenons@15.97 67:en@16.37 68:charge@16.53 69:tout@16.83 70:le@16.97 71:parcours@17.13 72:de@17.60 73:la@17.73 74:génération@17.83 75:à@18.43 76:la@19.00 77:qualification@19.10 78:en@19.47 79:passant@20.07 80:par@20.43 81:la@20.57 82:vérification@20.70 83:du@21.00 84:besoin@21.30 85:et@21.60 86:du@21.97 87:budget@22.10 88:et@22.40 89:nous@22.77 90:nous@22.87 91:engageons@23.07 92:sur@23.57 93:un@23.73 94:nombre@23.87 95:défini@24.03 96:de@24.53 97:dossiers@24.63 98:qualifiés.@24.87 99:Pas@25.47 100:de@25.60 101:simple@25.73 102:contact.@26.00 103:Si@26.53 104:ce@26.67 105:n'est@26.73 106:pas@26.90 107:atteint,@27.00 108:notre@27.40 109:garantie@27.63 110:s'applique.@28.13 111:Maître@28.60 112:Daniel@28.83 113:a@29.13 114:connu@29.47 115:l'autre@29.83 116:modèle@29.97 117:avant@30.37 118:de@30.97 119:venir@31.13 120:nous@31.30 121:voir.@31.53 122:Cliquez@31.97 123:ci-dessous@32.27 124:pour@32.73 125:voir@32.90 126:si@33.10 127:vous@33.27 128:êtes@33.37 129:éligible.@33.63 130:5@34.13 131:avocats@34.40 132:par@34.83 133:trimestre.@35.07
+
+ATTENTION mots faibles (voix de l'équipe ?) : [('diront', 2.18), ("n'ont", 13.4), ('Si', 29.62), ('trimestre.', 40.82)]
+contrôle rushes : chaque morceau est au niveau de Rayan 
+
+REPRISES :
+-> agence avocats/videos/s12_agences_classiques/assets/voice.reprises.txt (0 signalés)

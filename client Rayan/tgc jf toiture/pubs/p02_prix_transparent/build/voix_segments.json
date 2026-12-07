@@ -1,0 +1,222 @@
+{
+ "dur": 45.471,
+ "decoupe": "exacte",
+ "segments": [
+  {
+   "k": 114,
+   "text": "Combien coûte vraiment une toiture autour d'Aix et de Marseille ?",
+   "t0": 0.25,
+   "t1": 2.322,
+   "raw": [
+    277.92,
+    280.0
+   ],
+   "gain": -3.4,
+   "gap": 0.25
+  },
+  {
+   "k": 11,
+   "text": "Vous avez demandé des devis et vous avez reçu trois prix complètement différents, sans explication.",
+   "t0": 2.742,
+   "t1": 6.89,
+   "raw": [
+    25.79,
+    29.94
+   ],
+   "gain": -1.0,
+   "gap": 0.42
+  },
+  {
+   "k": 13,
+   "text": "Impossible de savoir qui dit vrai,",
+   "t0": 7.17,
+   "t1": 8.526,
+   "raw": [
+    31.83,
+    33.19
+   ],
+   "gain": 0.1,
+   "gap": 0.28
+  },
+  {
+   "k": 14,
+   "text": "ni ce qui est compris.",
+   "t0": 8.666,
+   "t1": 9.577,
+   "raw": [
+    33.58,
+    34.5
+   ],
+   "gain": 3.4,
+   "gap": 0.14
+  },
+  {
+   "k": 17,
+   "text": "Sachez qu'en France,",
+   "t0": 9.997,
+   "t1": 10.998,
+   "raw": [
+    37.51,
+    38.52
+   ],
+   "gain": 2.3,
+   "gap": 0.42
+  },
+  {
+   "k": 18,
+   "text": "une réfection de toiture coûte en général entre 100",
+   "t0": 11.078,
+   "t1": 13.712,
+   "raw": [
+    38.6,
+    41.24
+   ],
+   "gain": 0.4,
+   "gap": 0.08
+  },
+  {
+   "k": 19,
+   "text": "et 250 euros le mètre carré,",
+   "t0": 13.812,
+   "t1": 15.124,
+   "raw": [
+    41.44,
+    42.76
+   ],
+   "gain": 1.6,
+   "gap": 0.1
+  },
+  {
+   "k": 20,
+   "text": "selon le matériau et l'état du support.",
+   "t0": 15.264,
+   "t1": 17.057,
+   "raw": [
+    43.36,
+    45.16
+   ],
+   "gain": -1.5,
+   "gap": 0.14
+  },
+  {
+   "k": 21,
+   "text": "Si on vous propose un prix très en dessous, méfiez-vous :",
+   "t0": 17.337,
+   "t1": 19.699,
+   "raw": [
+    48.37,
+    50.74
+   ],
+   "gain": -0.0,
+   "gap": 0.28
+  },
+  {
+   "k": 22,
+   "text": "c'est souvent un travail bâclé ou des suppléments qui arrivent après.",
+   "t0": 19.909,
+   "t1": 22.615,
+   "raw": [
+    50.95,
+    53.66
+   ],
+   "gain": 1.1,
+   "gap": 0.21
+  },
+  {
+   "k": 28,
+   "text": "On passe voir votre toit, on vous explique ce qu'il faut vraiment faire et ce qui peut attendre,",
+   "t0": 23.035,
+   "t1": 27.067,
+   "raw": [
+    72.56,
+    76.6
+   ],
+   "gain": 0.0,
+   "gap": 0.42
+  },
+  {
+   "k": 30,
+   "text": "et vous recevez un devis détaillé, ligne par ligne.",
+   "t0": 27.207,
+   "t1": 29.459,
+   "raw": [
+    78.0,
+    80.26
+   ],
+   "gain": 0.8,
+   "gap": 0.14
+  },
+  {
+   "k": 32,
+   "text": "Pas de surprise une fois les travaux lancés,",
+   "t0": 29.739,
+   "t1": 31.313,
+   "raw": [
+    82.05,
+    83.64
+   ],
+   "gain": -0.4,
+   "gap": 0.28
+  },
+  {
+   "k": 33,
+   "text": "pas de rallonge de dernière minute.",
+   "t0": 31.453,
+   "t1": 32.714,
+   "raw": [
+    84.02,
+    85.29
+   ],
+   "gain": -1.2,
+   "gap": 0.14
+  },
+  {
+   "k": 34,
+   "text": "Qualité, rapidité, sérieux :",
+   "t0": 33.134,
+   "t1": 35.489,
+   "raw": [
+    85.78,
+    88.14
+   ],
+   "gain": -0.2,
+   "gap": 0.42
+  },
+  {
+   "k": 36,
+   "text": "on prend le temps de vous écouter avant de vous chiffrer quoi que ce soit.",
+   "t0": 35.709,
+   "t1": 38.378,
+   "raw": [
+    90.92,
+    93.6
+   ],
+   "gain": -0.1,
+   "gap": 0.22
+  },
+  {
+   "k": 37,
+   "text": "Décrivez-nous votre projet dans le formulaire ci-dessous,",
+   "t0": 38.798,
+   "t1": 41.211,
+   "raw": [
+    94.03,
+    96.45
+   ],
+   "gain": -1.0,
+   "gap": 0.42
+  },
+  {
+   "k": 38,
+   "text": "et vous recevez votre devis gratuit sous 24 à 48 heures.",
+   "t0": 41.271,
+   "t1": 44.411,
+   "raw": [
+    96.5,
+    99.65
+   ],
+   "gain": 1.6,
+   "gap": 0.06
+  }
+ ]
+}

@@ -1,0 +1,417 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "frames": 1413
+  }
+ ],
+ "shots": [
+  {
+   "f": [
+    0,
+    85
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/stock_alpes/mixkit_4526.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    85,
+    149
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/stock_alpes/mixkit_4508.mp4",
+   "look": "stock",
+   "in": 0.5,
+   "c0": [
+    0.5,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.45,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    149,
+    200
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/stock_alpes/mixkit_241.mp4",
+   "look": "stock",
+   "in": 2.0,
+   "c0": [
+    0.38,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.38,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    200,
+    298
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/stock_alpes/mixkit_4533.mp4",
+   "look": "stock",
+   "in": 4.0,
+   "c0": [
+    0.6,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.6,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    298,
+    364
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/stock_alpes/mixkit_25592.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.5,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.45,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    364,
+    429
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    429,
+    505
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/VID-20260130-WA0015.mp4",
+   "look": "chantier",
+   "in": 8.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    505,
+    551
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251217_154138.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.55,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    551,
+    631
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/stock_alpes/mixkit_25595.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    631,
+    655
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/Screenshot_20250423_131659_Samsung Internet.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    655,
+    681
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251001_110042.jpg",
+   "look": "photo",
+   "xf": 4,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    681,
+    716
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251224_100938.jpg",
+   "look": "photo",
+   "xf": 4,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    716,
+    738
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/Screenshot_20251207_092029_Samsung Internet.jpg",
+   "look": "photo",
+   "xf": 4,
+   "c0": [
+    0.5,
+    0.42,
+    1.1
+   ],
+   "c1": [
+    0.5,
+    0.42,
+    1.15
+   ]
+  },
+  {
+   "f": [
+    738,
+    763
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251212_083632.jpg",
+   "look": "photo",
+   "xf": 4,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    763,
+    859
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20250630_085635.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    859,
+    926
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20250513_151137.mp4",
+   "look": "chantier",
+   "in": 4.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    926,
+    958
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/VID-20260722-WA0002.mp4",
+   "look": "chantier",
+   "in": 2.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    958,
+    1043
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251212_120723.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    1043,
+    1091
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20250702_152028.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    1091,
+    1127
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/Screenshot_20250423_131627_Samsung Internet.jpg",
+   "look": "photo",
+   "xf": 6,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    1127,
+    1236
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/20251002_144037.mp4",
+   "look": "chantier",
+   "in": 12.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    1236,
+    1304
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/alpes tcr/asset/Alpes TCR Assets/Screenshot_20260415_184441_Samsung Internet.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.4,
+    1.12
+   ],
+   "c1": [
+    0.5,
+    0.38,
+    1.18
+   ]
+  },
+  {
+   "f": [
+    1304,
+    1413
+   ],
+   "src": "blank"
+  }
+ ]
+}

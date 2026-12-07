@@ -1,0 +1,74 @@
+  0.15-  2.71 [m0] Vous travaillez dans la restauration, le BTP ou la carrosserie ?
+               entendu : Vous travaillez dans la restauration, le BTP ou la carrosserie ?
+  2.99-  4.94 [m1] Et vous vous posez des questions sur votre titre de séjour ?
+               entendu : Et vous vous posez des questions sur votre titre de séjour ?
+  5.22-  6.33 [m2] Vous êtes cuisinier, maçon,
+               entendu : Vous êtes cuisinier, maçon.
+  6.43-  7.87 [m3] peintre en bâtiment, carrossier,
+               entendu : Peintre en bâtiment carrossier.
+  8.01-  9.53 [m4] ou vous exercez un autre métier qui recrute.
+               entendu : Ou vous exercez un autre métier qui recrute ?
+  9.81- 12.71 [m5] Vous travaillez, vous avez acquis de l'expérience, votre employeur compte sur vous.
+               entendu : Vous travaillez, vous avez acquis de l'expérience, votre employeur compte sur vous.
+ 12.99- 15.41 [m6] Mais côté papiers, vous ne savez toujours pas quelle démarche entreprendre.
+               entendu : Mais côté papier, vous ne savez toujours pas quelle démarche entreprendre.
+ 15.73- 16.99 [m7] Faut-il demander un titre de séjour ?
+               entendu : Faut-il demander un titre de séjour ?
+ 17.27- 18.90 [m9] Votre métier peut-il être pris en compte ?
+               entendu : Votre métier peut-il être pris en compte ?
+ 19.18- 20.32 [m10] Quel justificatif préparer ?
+               entendu : Quel justificatif préparer ?
+ 20.61- 22.48 [m11] Votre employeur doit-il intervenir dans la démarche ?
+               entendu : Votre employeur doit-il intervenir dans la démarche ?
+ 22.76- 23.32 [m12] Et surtout,
+               entendu : Et surtout,
+ 23.46- 25.38 [m13] comment éviter de déposer un dossier incomplet,
+               entendu : Comment éviter de déposer un dossier incomplet ?
+ 25.52- 28.09 [m14] ou de vous engager dans une procédure sans en connaître les conséquences ?
+               entendu : Ou de vous engager dans une procédure sans en connaître les conséquences.
+ 28.45- 32.32 [m15] Chaque situation est différente. Votre métier, votre expérience professionnelle, vos justificatifs
+               entendu : Chaque situation est différente, votre métier, votre expérience professionnelle, vos justificatifs
+ 32.42- 33.44 [m16] et votre parcours en France
+               entendu : Et votre parcours en France ?
+ 33.53- 35.30 [m17] peuvent avoir une importance déterminante.
+               entendu : peuvent avoir une importance déterminante.
+ 35.72- 36.95 [m18] C'est pour vous aider à y voir clair
+               entendu : C'est pour vous aider à y voir clair.
+ 37.05- 38.10 [m19] que Maître Sihem Chaib
+               entendu : Que maître CM Shape
+               >>> texte différent (0.73)
+               >>> fin ? « chaib » / entendu « shape »
+ 38.16- 38.61 [m20] Hidouci,
+               entendu : Idoussi
+               >>> texte différent (0.71)
+ 38.75- 39.87 [m21] avocate en Île-de-France,
+               entendu : Avocate en Ile-de-France,
+ 40.01- 41.99 [m22] propose une consultation individuelle de 30 minutes.
+               entendu : Propose une consultation individuelle de 30 minutes.
+ 42.27- 45.40 [m23] Vous lui exposez votre situation, elle analyse votre dossier, vous explique
+               entendu : Vous lui exposez votre situation, elle analyse votre dossier et vous explique.
+ 45.50- 46.49 [m24] les démarches envisageables,
+               entendu : Les démarches envisageables.
+ 46.63- 47.08 [m25] et vous
+               entendu : Et vous ?
+ 47.18- 49.33 [m26] indique les prochaines étapes adaptées à votre cas.
+               entendu : J'indique les prochaines étapes adaptées à votre cas.
+ 49.61- 51.02 [m27] La consultation est à 120 euros.
+               entendu : La consultation est à 120 euros.
+ 51.28- 51.89 [m28] Au cabinet,
+               entendu : Au cabinet,
+ 52.03- 52.54 [m29] en vidéo
+               entendu : En visio.
+               >>> texte différent (0.75)
+ 52.64- 53.32 [m30] ou par téléphone,
+               entendu : Ou par téléphone.
+ 53.46- 54.34 [m31] selon votre préférence.
+               entendu : Selon votre préférence.
+ 54.70- 56.68 [m32] Vous souhaitez savoir quelles démarches sont possibles dans vos situations ?
+               entendu : Vous souhaitez savoir quelles démarches sont possibles dans votre situation ?
+ 56.93- 57.66 [m33] Cliquez ci-dessous
+               entendu : Cliquez ci-dessous.
+ 57.76- 58.67 [m34] pour réserver votre créneau.
+               entendu : Pour réserver votre créneau.
+
+3 morceau(x) signalé(s) — chacun vérifié à part (outils/ecouter.py) avant le rendu.

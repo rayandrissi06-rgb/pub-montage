@@ -1,0 +1,22 @@
+[
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "reprises_fines : 10 morceaux",
+  "note": "OK : inventions sur les fins de fenêtre (« ni ce qui est vrai », « selon le mathématicien ») ; texte complet : 167 attendus / 168 entendus (« d'une » pour « de »), pas de « 100 » en double",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/jf_voix_scripts_2-4.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt, BT services/outils/ecoute_alertes.py)"
+ },
+ {
+  "t": 0.3,
+  "verdict": "OK",
+  "cas": "texte_attendu : « toiture » (accroche réenregistrée le 06/11 soir, m114 de travail/jf_voix_AB.wav)",
+  "note": "ancienne prise « une voiture » (m7) remplacée ; nouvelle prise : « toiture » entendu 3/3 (2 prises), texte_attendu 167/167 sans écart"
+ },
+ {
+  "t": 13.41,
+  "verdict": "OK",
+  "cas": "« entre 100 et… / et 250 euros » (m18 | m19), fins_morceaux « m18 FIN coupée »",
+  "note": "le 1er « et » (hésitation) retiré au creux de 5 ms (40,935 s, -34 dB) ; raccord monté entendu « entre 100 et 250 euros le mètre carré »",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/jf_voix_scripts_2-4.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt, BT services/outils/ecoute_alertes.py)"
+ }
+]

@@ -1,0 +1,15 @@
+Relecture de la voix — vidéo 04 (après corrections du 2026-10-16), d'après build/reprises.txt
+
+Corrigé (retours de l'utilisateur + crible) — webserve/kit_ws/retoucher.py, mots reposés avec recaler_mots.py :
+  0:39    « Tu envoies 300… Tu envoies 300 messages » : le faux départ (petit morceau à part) retiré
+  0:44    « Mais si tu… / Mais si tu vends un… / Mais si tu… / Mais si tu vends un service high ticket » : les 3 faux départs retirés
+  1:07    « un business sain » entendu « simple » : morceau S11 rallongé de 0,27 s (fin du « ain » nasal)
+  1:27    « Fais en sorte que les personnes viennent, fais en sorte que… » : 1re tentative retirée
+  (rappel : « sain » de « C'est le minimum pour un business qui est sain » rallongé avant la 1re livraison)
+
+Plus aucune REPRISE signalée.
+Fausses alertes (vérifiées) : raccords 0:07, 0:51, 1:12, 1:14, 1:18, 1:35, 1:38 « MOT ROGNÉ ? » = transcription vide ou bruitée
+  (restaurant) ; ces raccords n'ont pas bougé et ont été réécoutés sans consigne : « totalement pauvre. Aujourd'hui, j'ai »,
+  « au rendez-vous. Tu préfères », « sur ton agenda. Il veut que tu payes ton loyer », « un point c'est tout. Alors arrête »,
+  « sur ton agenda, essaie de faire en sorte », « problématiques et si tu veux », « process de show-up (« choix ») pour transformer » :
+  tous les mots entendus en entier.

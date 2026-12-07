@@ -1,0 +1,230 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "frames": 1809
+  }
+ ],
+ "shots": [
+  {
+   "f": [
+    0,
+    39
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/avocat /broll/mixkit_4118.mp4",
+   "look": "stock",
+   "in": 20.0,
+   "c0": [
+    0.42,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.45,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    39,
+    60
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/avocat /broll/mixkit_1436.mp4",
+   "look": "stock",
+   "xf": 6,
+   "in": 2.0,
+   "c0": [
+    0.4,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.42,
+    0.5,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    60,
+    88
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/avocat /broll/mixkit_4716.mp4",
+   "look": "stock",
+   "xf": 6,
+   "in": 2.0,
+   "c0": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.48,
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    88,
+    155
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/avocat /broll/mixkit_1440.mp4",
+   "look": "stock",
+   "in": 3.0,
+   "c0": [
+    0.48,
+    0.42,
+    1.0
+   ],
+   "c1": [
+    0.48,
+    0.42,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    155,
+    238
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    238,
+    292
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/avocat /broll/mixkit_4705.mp4",
+   "look": "stock",
+   "in": 3.0,
+   "c0": [
+    0.55,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.55,
+    0.45,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    292,
+    341
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/avocat /broll/mixkit_43055.mp4",
+   "look": "stock",
+   "in": 2.0,
+   "c0": [
+    0.55,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.55,
+    0.5,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    341,
+    388
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/avocat /broll/mixkit_43048.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.47,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.47,
+    0.45,
+    1.06
+   ]
+  },
+  {
+   "f": [
+    388,
+    470
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/avocat /broll/mixkit_8744.mp4",
+   "look": "stock",
+   "in": 2.0,
+   "c0": [
+    0.42,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.42,
+    0.45,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    470,
+    764
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    764,
+    852
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/avocat /broll/mixkit_4701.mp4",
+   "look": "stock",
+   "in": 2.0,
+   "c0": [
+    0.64,
+    0.42,
+    1.0
+   ],
+   "c1": [
+    0.66,
+    0.42,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    852,
+    1266
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    1266,
+    1344
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/avocat /broll/mixkit_241.mp4",
+   "look": "stock",
+   "in": 6.0,
+   "c0": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.08
+   ]
+  },
+  {
+   "f": [
+    1344,
+    1809
+   ],
+   "src": "blank"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "text": " Ok donc super content on est ici sur un chantier généré par un de nos...",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 3.1,
+   "text": " Ok donc super content on est ici sur un chantier généré par un de nos...",
+   "tokens": [
+    50364,
+    3477,
+    5926,
+    1687,
+    2701,
+    322,
+    871,
+    11575,
+    1022,
+    517,
+    28280,
+    811,
+    14575,
+    29071,
+    971,
+    517,
+    368,
+    3269,
+    485,
+    50514
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.38930057343982516,
+   "compression_ratio": 1.0273972602739727,
+   "no_speech_prob": 0.06019143387675285,
+   "words": [
+    {
+     "word": " Ok",
+     "start": 0.0,
+     "end": 0.38,
+     "probability": 0.385498046875
+    },
+    {
+     "word": " donc",
+     "start": 0.38,
+     "end": 0.6,
+     "probability": 0.64111328125
+    },
+    {
+     "word": " super",
+     "start": 0.6,
+     "end": 0.88,
+     "probability": 0.8662109375
+    },
+    {
+     "word": " content",
+     "start": 0.88,
+     "end": 1.1,
+     "probability": 0.94970703125
+    },
+    {
+     "word": " on",
+     "start": 1.1,
+     "end": 1.22,
+     "probability": 0.4189453125
+    },
+    {
+     "word": " est",
+     "start": 1.22,
+     "end": 1.32,
+     "probability": 0.98681640625
+    },
+    {
+     "word": " ici",
+     "start": 1.32,
+     "end": 1.44,
+     "probability": 0.82470703125
+    },
+    {
+     "word": " sur",
+     "start": 1.44,
+     "end": 1.54,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " un",
+     "start": 1.54,
+     "end": 1.68,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " chantier",
+     "start": 1.68,
+     "end": 1.92,
+     "probability": 0.982421875
+    },
+    {
+     "word": " généré",
+     "start": 1.92,
+     "end": 2.28,
+     "probability": 0.94287109375
+    },
+    {
+     "word": " par",
+     "start": 2.28,
+     "end": 2.54,
+     "probability": 0.99609375
+    },
+    {
+     "word": " un",
+     "start": 2.54,
+     "end": 2.66,
+     "probability": 0.93408203125
+    },
+    {
+     "word": " de",
+     "start": 2.66,
+     "end": 2.78,
+     "probability": 0.94921875
+    },
+    {
+     "word": " nos...",
+     "start": 2.78,
+     "end": 3.1,
+     "probability": 0.6796875
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

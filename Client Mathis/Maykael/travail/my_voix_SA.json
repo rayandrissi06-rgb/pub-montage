@@ -1,0 +1,760 @@
+[
+{
+"a": 0.4,
+"b": 1.78,
+"t": "Ok, script 1.",
+"peak": -12.8
+},
+{
+"a": 3.62,
+"b": 4.16,
+"t": "Propriétaire",
+"peak": -12.8
+},
+{
+"a": 4.47,
+"b": 6.85,
+"t": "Si vous voulez traiter votre toiture pas cher, cette vidéo est pour vous.",
+"peak": -15.0
+},
+{
+"a": 8.56,
+"b": 9.11,
+"t": "Propriétaire",
+"peak": -11.9
+},
+{
+"a": 9.42,
+"b": 9.91,
+"t": "Si vous voulez...",
+"peak": -17.5
+},
+{
+"a": 11.62,
+"b": 12.14,
+"t": "Propriétaire",
+"peak": -13.5
+},
+{
+"a": 12.38,
+"b": 15.0,
+"t": "Si vous voulez traiter votre toiture pas cher, cette vidéo est pour vous.",
+"peak": -13.8
+},
+{
+"a": 15.56,
+"b": 16.56,
+"t": "Un client a appelé Mickaël.",
+"peak": -14.0
+},
+{
+"a": 16.87,
+"b": 19.8,
+"t": "Couvreur averné sur scène pour lui demander un traitement de toiture pas cher.",
+"peak": -14.9
+},
+{
+"a": 20.27,
+"b": 20.9,
+"t": "Allô Javel ?",
+"peak": -15.1
+},
+{
+"a": 21.27,
+"b": 22.26,
+"t": "Mickael a refusé.",
+"peak": -15.2
+},
+{
+"a": 23.75,
+"b": 24.79,
+"t": "Un client a appelé Mickaël.",
+"peak": -11.4
+},
+{
+"a": 25.07,
+"b": 26.21,
+"t": "Couvreur à vernis sur scène.",
+"peak": -13.8
+},
+{
+"a": 28.22,
+"b": 29.19,
+"t": "Un client a appelé Mickaël.",
+"peak": -11.9
+},
+{
+"a": 29.56,
+"b": 30.75,
+"t": "Couvreur à vernis sur scène.",
+"peak": -11.7
+},
+{
+"a": 31.0,
+"b": 31.47,
+"t": "Pour lui de mon.",
+"peak": -12.9
+},
+{
+"a": 31.87,
+"b": 33.19,
+"t": "Ah ouais putain merde, fais mal",
+"peak": -18.3
+},
+{
+"a": 34.55,
+"b": 35.31,
+"t": "Un client a appelé Mickey.",
+"peak": -11.6
+},
+{
+"a": 35.91,
+"b": 36.6,
+"t": "Un client APMIC",
+"peak": -12.3
+},
+{
+"a": 37.71,
+"b": 38.63,
+"t": "Un client a appelé Mickaël.",
+"peak": -12.0
+},
+{
+"a": 38.9,
+"b": 42.51,
+"t": "Couvreur à verneuil sur scène pour lui demander un traitement de toiture pas cher, à l'eau de Javel.",
+"peak": -13.2
+},
+{
+"a": 43.08,
+"b": 43.91,
+"t": "Mickaël a refusé.",
+"peak": -14.1
+},
+{
+"a": 44.43,
+"b": 45.93,
+"t": "Il ne lui a pas fait de grandes promesses.",
+"peak": -11.0
+},
+{
+"a": 46.18,
+"b": 46.96,
+"t": "Il lui a dit la vérité.",
+"peak": -13.1
+},
+{
+"a": 47.29,
+"b": 48.57,
+"t": "L'eau de Javel abîme les tuiles.",
+"peak": -11.0
+},
+{
+"a": 48.83,
+"b": 51.08,
+"t": "Et le client aurait payé beaucoup plus cher en réparation.",
+"peak": -11.4
+},
+{
+"a": 51.62,
+"b": 52.76,
+"t": "Chez MY Rénovation.",
+"peak": -13.0
+},
+{
+"a": 53.03,
+"b": 55.41,
+"t": "Mickael n'utilise que du produit professionnel d'Alep.",
+"peak": -11.6
+},
+{
+"a": 55.96,
+"b": 57.03,
+"t": "Et il est agréé pour ça.",
+"peak": -15.2
+},
+{
+"a": 57.61,
+"b": 58.88,
+"t": "Ensuite, il s'occupe de tout.",
+"peak": -16.2
+},
+{
+"a": 59.28,
+"b": 60.33,
+"t": "Brossage de la toiture.",
+"peak": -12.8
+},
+{
+"a": 60.69,
+"b": 61.64,
+"t": "Nettoyage des gouttières",
+"peak": -11.5
+},
+{
+"a": 62.09,
+"b": 63.27,
+"t": "Pulvérisation du traitement",
+"peak": -11.9
+},
+{
+"a": 63.55,
+"b": 65.68,
+"t": "Forfait à partir de 12 euros du mètre carré.",
+"peak": -12.2
+},
+{
+"a": 66.35,
+"b": 66.47,
+"t": "Non.",
+"peak": -23.8
+},
+{
+"a": 68.47,
+"b": 68.57,
+"t": "Merci.",
+"peak": -24.0
+},
+{
+"a": 68.89,
+"b": 69.55,
+"t": "Il s'occupe de tout.",
+"peak": -13.8
+},
+{
+"a": 70.01,
+"b": 71.02,
+"t": "Brossage de la toiture.",
+"peak": -12.6
+},
+{
+"a": 71.35,
+"b": 72.35,
+"t": "Nettoyage des gouttières",
+"peak": -10.3
+},
+{
+"a": 72.82,
+"b": 73.79,
+"t": "Pulvérisation du traitement",
+"peak": -12.8
+},
+{
+"a": 74.42,
+"b": 76.05,
+"t": "Forfait à partir de 12 euros du mètre carré.",
+"peak": -12.1
+},
+{
+"a": 76.61,
+"b": 77.46,
+"t": "Assurance décennale",
+"peak": -11.9
+},
+{
+"a": 78.08,
+"b": 79.35,
+"t": "Deux vis sous 24 à 4.",
+"peak": -12.1
+},
+{
+"a": 79.82,
+"b": 79.92,
+"t": "Merci.",
+"peak": -26.8
+},
+{
+"a": 81.26,
+"b": 82.1,
+"t": "Assurance décennale.",
+"peak": -10.7
+},
+{
+"a": 82.31,
+"b": 84.01,
+"t": "Devis sous 24 à 48 heures.",
+"peak": -13.7
+},
+{
+"a": 84.57,
+"b": 86.18,
+"t": "Si vous voulez un travail fait proprement,",
+"peak": -13.1
+},
+{
+"a": 86.37,
+"b": 88.77,
+"t": "Vous êtes exactement le client que Mickaël veut rencontrer.",
+"peak": -14.0
+},
+{
+"a": 89.24,
+"b": 91.17,
+"t": "Remplissez le formulaire ci-dessous et il vous reste un petit moment pour vous faire un petit déjeuner.",
+"peak": -13.8
+},
+{
+"a": 91.9,
+"b": 93.12,
+"t": "Et il vous rappelle personnellement.",
+"peak": -12.2
+},
+{
+"a": 94.37,
+"b": 95.05,
+"t": "OK, script 2.",
+"peak": -15.7
+},
+{
+"a": 96.37,
+"b": 96.6,
+"t": "...",
+"peak": -29.4
+},
+{
+"a": 97.22,
+"b": 97.87,
+"t": "Ouais.",
+"peak": -21.0
+},
+{
+"a": 98.92,
+"b": 103.98,
+"t": "Tiens, laisse-moi voir. Là, le truc, laisse-moi voir. Ça ne l'engage rien.",
+"peak": -19.2
+},
+{
+"a": 107.273,
+"b": 107.823,
+"t": "Propriétaire",
+"peak": -13.0,
+"_B": true
+},
+{
+"a": 108.133,
+"b": 110.733,
+"t": "Un devis de toiture à moitié prix, vous devriez vous méfier.",
+"peak": -14.1,
+"_B": true
+},
+{
+"a": 111.323,
+"b": 114.523,
+"t": "Quand on propose un prix très bas pour une toiture, il a presque toujours une raison.",
+"peak": -13.2,
+"_B": true
+},
+{
+"a": 115.153,
+"b": 116.313,
+"t": "Un produit inadapté.",
+"peak": -14.5,
+"_B": true
+},
+{
+"a": 117.073,
+"b": 118.043,
+"t": "Un produit inadopté ?",
+"peak": -14.9,
+"_B": true
+},
+{
+"a": 118.613,
+"b": 119.693,
+"t": "Un travail fait trop vite.",
+"peak": -14.1,
+"_B": true
+},
+{
+"a": 119.913,
+"b": 121.313,
+"t": "Ou des suppléments qui arrivent après.",
+"peak": -15.2,
+"_B": true
+},
+{
+"a": 121.983,
+"b": 125.223,
+"t": "C'est pour ça que Mickaël, de MxRénovation, fait les choses autrement.",
+"peak": -13.3,
+"_B": true
+},
+{
+"a": 125.693,
+"b": 126.673,
+"t": "Ils passent sur place.",
+"peak": -11.3,
+"_B": true
+},
+{
+"a": 127.053,
+"b": 128.143,
+"t": "Il examine votre toiture.",
+"peak": -12.8,
+"_B": true
+},
+{
+"a": 128.683,
+"b": 129.483,
+"t": "Il prend des photos.",
+"peak": -13.8,
+"_B": true
+},
+{
+"a": 129.873,
+"b": 130.973,
+"t": "Puis il vous donne un prix clair.",
+"peak": -14.3,
+"_B": true
+},
+{
+"a": 131.283,
+"b": 132.053,
+"t": "Le jour même,",
+"peak": -14.2,
+"_B": true
+},
+{
+"a": 132.263,
+"b": 133.603,
+"t": "Ou sous 24 à 48 heures.",
+"peak": -15.9,
+"_B": true
+},
+{
+"a": 134.123,
+"b": 135.313,
+"t": "Nettoyage avec brossage",
+"peak": -12.2,
+"_B": true
+},
+{
+"a": 135.683,
+"b": 137.073,
+"t": "Gouttière et traitement d'Alep.",
+"peak": -12.7,
+"_B": true
+},
+{
+"a": 137.353,
+"b": 138.883,
+"t": "A partir de 12€ du mètre carré.",
+"peak": -14.0,
+"_B": true
+},
+{
+"a": 139.583,
+"b": 140.023,
+"t": "Réactif.",
+"peak": -13.8,
+"_B": true
+},
+{
+"a": 140.423,
+"b": 140.963,
+"t": "Ponctuel",
+"peak": -13.2,
+"_B": true
+},
+{
+"a": 141.283,
+"b": 141.783,
+"t": "Sérieux ?",
+"peak": -13.9,
+"_B": true
+},
+{
+"a": 142.293,
+"b": 142.393,
+"t": "Donc,",
+"peak": -26.9,
+"_B": true
+},
+{
+"a": 142.733,
+"b": 143.253,
+"t": "Réactif",
+"peak": -12.0,
+"_B": true
+},
+{
+"a": 143.713,
+"b": 144.293,
+"t": "ponctuelle",
+"peak": -12.6,
+"_B": true
+},
+{
+"a": 144.563,
+"b": 145.043,
+"t": "Sérieux ?",
+"peak": -14.3,
+"_B": true
+},
+{
+"a": 145.273,
+"b": 146.303,
+"t": "Et assuré en décennal.",
+"peak": -16.2,
+"_B": true
+},
+{
+"a": 146.993,
+"b": 150.423,
+"t": "Mickaël travaille dans un rayon de 40 km autour de Verneuil-sur-Seine.",
+"peak": -14.1,
+"_B": true
+},
+{
+"a": 151.573,
+"b": 153.703,
+"t": "Michael travaille dans un rayon de 40 km.",
+"peak": -15.0,
+"_B": true
+},
+{
+"a": 154.573,
+"b": 157.703,
+"t": "Mickael travaille dans un rayon de 40 km autour de Verneuil-sur-Seine.",
+"peak": -16.1,
+"_B": true
+},
+{
+"a": 158.113,
+"b": 159.583,
+"t": "Remplissez le formulaire ci-dessous.",
+"peak": -16.4,
+"_B": true
+},
+{
+"a": 159.833,
+"b": 160.713,
+"t": "Et il vous dit ce que votre",
+"peak": -16.3,
+"_B": true
+},
+{
+"a": 161.873,
+"b": 163.133,
+"t": "Et il vous dit ce que votre toit...",
+"peak": -14.5,
+"_B": true
+},
+{
+"a": 164.293,
+"b": 166.103,
+"t": "Et il vous dit ce que votre toit demande vraiment.",
+"peak": -15.2,
+"_B": true
+},
+{
+"a": 167.593,
+"b": 169.533,
+"t": "Et ils vous disent ce que votre toit demande vraiment.",
+"peak": -12.5,
+"_B": true
+},
+{
+"a": 171.473,
+"b": 173.253,
+"t": "Et il vous dit ce que votre toit demande vraiment.",
+"peak": -13.5,
+"_B": true
+},
+{
+"a": 174.483,
+"b": 175.533,
+"t": "Ok, script 3 maintenant.",
+"peak": -17.0,
+"_B": true
+},
+{
+"a": 176.363,
+"b": 176.993,
+"t": "Propriétaire",
+"peak": -12.4,
+"_B": true
+},
+{
+"a": 177.903,
+"b": 178.493,
+"t": "Propriétaire",
+"peak": -8.4,
+"_B": true
+},
+{
+"a": 179.973,
+"b": 180.523,
+"t": "Propriétaire.",
+"peak": -9.8,
+"_B": true
+},
+{
+"a": 180.873,
+"b": 184.083,
+"t": "Si un artisan vous a déjà fait attendre un devis pendant des semaines et qu'il...",
+"peak": -12.4,
+"_B": true
+},
+{
+"a": 184.843,
+"b": 184.993,
+"t": "Donc,",
+"peak": -19.2,
+"_B": true
+},
+{
+"a": 186.173,
+"b": 188.163,
+"t": "Si un artisan vous a déjà fait attendre un devis",
+"peak": -13.7,
+"_B": true
+},
+{
+"a": 188.803,
+"b": 191.513,
+"t": "Si un artisan vous a déjà fait attendre un devis pendant des semaines,",
+"peak": -11.8,
+"_B": true
+},
+{
+"a": 191.703,
+"b": 192.753,
+"t": "Écoutez-moi 30 secondes.",
+"peak": -15.6,
+"_B": true
+},
+{
+"a": 193.253,
+"b": 194.493,
+"t": "Chez MYRénovation,",
+"peak": -14.3,
+"_B": true
+},
+{
+"a": 194.783,
+"b": 195.523,
+"t": "On ne vous fait pas de...",
+"peak": -13.2,
+"_B": true
+},
+{
+"a": 196.493,
+"b": 199.193,
+"t": "Chez MYC Renovation, on ne vous fait pas de grandes promesses.",
+"peak": -14.1,
+"_B": true
+},
+{
+"a": 199.503,
+"b": 200.673,
+"t": "On vous fait un engagement.",
+"peak": -18.0,
+"_B": true
+},
+{
+"a": 201.233,
+"b": 202.343,
+"t": "Quand vous remplissez le formulaire,",
+"peak": -15.2,
+"_B": true
+},
+{
+"a": 202.663,
+"b": 204.543,
+"t": "C'est Michael lui-même qui vous rappelle.",
+"peak": -16.8,
+"_B": true
+},
+{
+"a": 204.923,
+"b": 205.653,
+"t": "Ils se déplacent.",
+"peak": -14.1,
+"_B": true
+},
+{
+"a": 205.883,
+"b": 206.883,
+"t": "Il examine la toiture.",
+"peak": -12.4,
+"_B": true
+},
+{
+"a": 207.153,
+"b": 209.423,
+"t": "Et vous recevez un devis sous 24 à 48 heures.",
+"peak": -12.9,
+"_B": true
+},
+{
+"a": 209.983,
+"b": 210.493,
+"t": "Couverture",
+"peak": -14.0,
+"_B": true
+},
+{
+"a": 210.813,
+"b": 211.173,
+"t": "Peinture",
+"peak": -13.3,
+"_B": true
+},
+{
+"a": 211.503,
+"b": 214.963,
+"t": "Nettoyage et traitement de toiture avec des produits professionnels uniquement.",
+"peak": -15.7,
+"_B": true
+},
+{
+"a": 215.673,
+"b": 217.023,
+"t": "Mickael est assuré indestinable.",
+"peak": -15.1,
+"_B": true
+},
+{
+"a": 217.653,
+"b": 219.103,
+"t": "Mickaël est assuré en décennal.",
+"peak": -17.1,
+"_B": true
+},
+{
+"a": 219.513,
+"b": 223.383,
+"t": "Et il reste dans un rayon de 40 km autour de Verneuil-sur-Seine pour être ponctuel.",
+"peak": -15.1,
+"_B": true
+},
+{
+"a": 223.933,
+"b": 226.073,
+"t": "Remplissez le formulaire ci-dessous en 30 secondes.",
+"peak": -17.7,
+"_B": true
+},
+{
+"a": 227.323,
+"b": 229.523,
+"t": "Remplissez le formulaire ci-dessous en 30 secondes.",
+"peak": -18.0,
+"_B": true
+},
+{
+"a": 229.713,
+"b": 230.093,
+"t": "Sous-Bom-Cou-Ca-Ca-Ca",
+"peak": -17.0,
+"_B": true
+},
+{
+"a": 230.283,
+"b": 230.493,
+"t": "Merci d'",
+"peak": -30.8,
+"_B": true
+}
+]

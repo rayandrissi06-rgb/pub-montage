@@ -1,0 +1,202 @@
+[
+ {
+  "t0": 6.2,
+  "t1": 6.6,
+  "morceau": "S2",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Je suis Rayan",
+  "i0": 21,
+  "i1": 23
+ },
+ {
+  "t0": 7.0,
+  "t1": 7.3,
+  "morceau": "S2",
+  "sens": "gauche",
+  "silence": false,
+  "mots": "je dirige",
+  "i0": 24,
+  "i1": 25
+ },
+ {
+  "t0": 11.4,
+  "t1": 11.7,
+  "morceau": "S3",
+  "sens": "bas",
+  "silence": false,
+  "mots": "le bâtiment,",
+  "i0": 42,
+  "i1": 43
+ },
+ {
+  "t0": 12.2,
+  "t1": 12.4,
+  "morceau": "S3",
+  "sens": "droite",
+  "silence": false,
+  "mots": "travailles",
+  "i0": 45,
+  "i1": 45
+ },
+ {
+  "t0": 13.1,
+  "t1": 13.5,
+  "morceau": "S4",
+  "sens": "bas",
+  "silence": false,
+  "mots": "Tu es sur",
+  "i0": 47,
+  "i1": 49
+ },
+ {
+  "t0": 14.1,
+  "t1": 14.4,
+  "morceau": "S4",
+  "sens": "droite",
+  "silence": false,
+  "mots": "toute la",
+  "i0": 52,
+  "i1": 53
+ },
+ {
+  "t0": 16.1,
+  "t1": 16.3,
+  "morceau": "S4",
+  "sens": "droite",
+  "silence": false,
+  "mots": "temps de",
+  "i0": 62,
+  "i1": 63
+ },
+ {
+  "t0": 19.2,
+  "t1": 19.4,
+  "morceau": "S5",
+  "sens": "bas",
+  "silence": false,
+  "mots": "te promettant",
+  "i0": 72,
+  "i1": 73
+ },
+ {
+  "t0": 27.9,
+  "t1": 28.2,
+  "morceau": "S6",
+  "sens": "bas",
+  "silence": false,
+  "mots": "Les leads",
+  "i0": 99,
+  "i1": 100
+ },
+ {
+  "t0": 33.7,
+  "t1": 34.0,
+  "morceau": "S8",
+  "sens": "bas",
+  "silence": false,
+  "mots": "Et quand tu",
+  "i0": 118,
+  "i1": 120
+ },
+ {
+  "t0": 36.9,
+  "t1": 37.1,
+  "morceau": "S9",
+  "sens": "droite",
+  "silence": false,
+  "mots": "beaucoup",
+  "i0": 132,
+  "i1": 132
+ },
+ {
+  "t0": 37.4,
+  "t1": 37.8,
+  "morceau": "S9",
+  "sens": "droite",
+  "silence": false,
+  "mots": "d'artisans",
+  "i0": 133,
+  "i1": 133
+ },
+ {
+  "t0": 60.1,
+  "t1": 60.3,
+  "morceau": "S13",
+  "sens": "gauche",
+  "silence": false,
+  "mots": "ou",
+  "i0": 202,
+  "i1": 202
+ },
+ {
+  "t0": 62.2,
+  "t1": 62.4,
+  "morceau": "S14",
+  "sens": "droite",
+  "silence": false,
+  "mots": "fais des",
+  "i0": 210,
+  "i1": 211
+ },
+ {
+  "t0": 73.6,
+  "t1": 73.9,
+  "morceau": "S16",
+  "sens": "droite",
+  "silence": false,
+  "mots": "C'est gratuit",
+  "i0": 249,
+  "i1": 250
+ },
+ {
+  "t0": 74.8,
+  "t1": 75.5,
+  "morceau": "S16",
+  "sens": "droite",
+  "silence": false,
+  "mots": "c'est la première fois,",
+  "i0": 253,
+  "i1": 256
+ },
+ {
+  "t0": 77.4,
+  "t1": 77.6,
+  "morceau": "S17",
+  "sens": "droite",
+  "silence": false,
+  "mots": "10 places",
+  "i0": 262,
+  "i1": 263
+ },
+ {
+  "t0": 80.8,
+  "t1": 81.0,
+  "morceau": "S17",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Candidature",
+  "i0": 273,
+  "i1": 273
+ },
+ {
+  "t0": 83.9,
+  "t1": 84.0,
+  "morceau": "S18",
+  "sens": "gauche",
+  "silence": true,
+  "mots": "",
+  "i0": null,
+  "i1": null
+ },
+ {
+  "t0": 84.3,
+  "t1": 84.5,
+  "morceau": "S18",
+  "sens": "gauche",
+  "silence": true,
+  "mots": "",
+  "i0": null,
+  "i1": null
+ }
+]

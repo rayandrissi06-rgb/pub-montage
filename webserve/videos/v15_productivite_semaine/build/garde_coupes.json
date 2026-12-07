@@ -1,0 +1,66 @@
+{
+ "DJI_20261102152655_0022_D-005.MP4|DÉBUT|285.160": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.0,
+  "ecart": 0.14,
+  "elan": [
+   283.79,
+   285.05
+  ],
+  "pause": 0.23,
+  "garde": "dans les prochaines nuits tout tout",
+  "retire_seul": "dans les prochaines minutes où je vais...",
+  "contexte": "prochaines minutes. | 2e : dans les prochaines minutes je vais tout",
+  "verdict": "ok"
+ },
+ "DJI_20261102152655_0022_D-005.MP4|DÉBUT|351.410": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 8.3,
+  "ecart": 0.23,
+  "elan": [
+   349.83,
+   351.21
+  ],
+  "pause": 0.39,
+  "garde": "Je vais littéralement t'enlever la main.",
+  "retire_seul": "Je vais littéralement t'emmener de ma soeur.",
+  "contexte": "Je vais littéralement tomber de ma semaine la semaine prochaine.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102152655_0022_D-005.MP4|DÉBUT|379.480": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 5.4,
+  "ecart": 0.27,
+  "elan": [
+   378.43,
+   379.24
+  ],
+  "pause": 0.34,
+  "garde": "Alors c'est parti, on commence.",
+  "retire_seul": "Alors c'est parti.",
+  "contexte": "Alors c'est parti, c'est parti, c'est parti.",
+  "verdict": "ok"
+ },
+ "DJI_20261102152655_0022_D-005.MP4|DÉBUT|351.377": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 8.3,
+  "ecart": 0.2,
+  "elan": [
+   349.83,
+   351.21
+  ],
+  "pause": 0.393,
+  "garde": "Je vais littéralement tomber de ma semaine la semaine prochaine.",
+  "retire_seul": "Je vais littéralement t'emmener de ma soeur.",
+  "contexte": "Je vais littéralement tomber de ma semaine la semaine prochaine.",
+  "verdict": "ok"
+ }
+}

@@ -1,0 +1,20 @@
+[
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "reprises_fines / ecoute_alertes : 12 morceaux",
+  "note": "test des 2 fenêtres : aucune reprise ; « personne n'a appelé » = « personne à appeler » (choix forcé partagé, homophones)"
+ },
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "texte_attendu : 6 écarts",
+  "note": "« bord » (borne de recharge, prononciation rapide), 2/deux, pluriels, Gennevois, « contraintes » (l'utilisateur (06/11 21:05) : « non c'est bon, fais avec ce que t'as déjà » -> prises gardées, sous-titres « contrat »)"
+ },
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "doublons : 23 pauses, 0 ; fins de mots : souffle à -40 / -59 dB",
+  "note": "inspirations ramenées à 0,15 s, queues coupées"
+ }
+]

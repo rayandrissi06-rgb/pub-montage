@@ -1,0 +1,80 @@
+/* GhattRenov — pubs Meta 9:16 au style de la vidéo de référence (analyse/style_reference.md) : prises de vue réelles plein cadre,
+   capitales fines très espacées (Montserrat 300), téléphone à l'interface d'app claire (Inter), logo-fenêtre, carton bleu pâle.
+   Couleurs : theme.json (provisoires : palette de la référence, en attendant la charte du client). */
+@font-face { font-family: "Mont"; src: url("Montserrat.ttf") format("truetype"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "Ui"; src: url("Inter.ttf") format("truetype"); font-weight: 100 900; font-display: block; }
+:root { --nuit: #15283d; --accent: #d4ec4c; --pale: #adc2e2; --bleu: #1f5bd7; --vert: #1f9d63; --orange: #e98a2a; --rouge: #d8463f;
+        --encre: #16202c; --gris: #7b8593; --fond-app: #f3f5f8; --filet: #e3e7ed; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0e1013; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #0e1013; font-family: "Mont", Arial, sans-serif; }
+#camwrap { position: absolute; inset: 0; }
+#cam { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+#ov { position: absolute; inset: 0; pointer-events: none; }
+#fontwarm { position: absolute; left: -9999px; top: 0; opacity: 0.01; }
+.lay { position: absolute; inset: 0; }
+
+/* ---------- logo (emblème « maison » + nom) ---------- */
+.cover { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+.emb { position: absolute; overflow: visible; }
+
+/* ---------- capitales fines espacées (comme « WINDOWS / ROOFING… » de la référence) ---------- */
+.lab { position: absolute; left: 0; width: 1080px; text-align: center; color: #fff; font-family: "Mont"; font-weight: 300;
+       text-transform: uppercase; letter-spacing: 0.30em; line-height: 1.32; }
+.lab .ln { display: block; white-space: nowrap; }
+.lab.ombre .ln { text-shadow: 0 2px 22px rgba(6, 12, 22, 0.7), 0 1px 4px rgba(6, 12, 22, 0.55); }
+.lab .b { font-weight: 700; }
+.lab .petit { font-size: 0.56em; letter-spacing: 0.42em; font-weight: 500; }
+.voile { position: absolute; left: 0; right: 0; pointer-events: none; }
+
+/* ---------- avant / après ---------- */
+.tag { position: absolute; top: 330px; padding: 12px 22px 11px; border-radius: 40px; background: rgba(12, 20, 32, 0.55);
+       color: #fff; font-family: "Mont"; font-weight: 600; font-size: 30px; letter-spacing: 0.32em; }
+
+/* ---------- pastille de notification (corps de métier en attente) ---------- */
+.chip { position: absolute; left: 110px; width: 860px; display: flex; align-items: center; gap: 26px; padding: 26px 34px;
+        border-radius: 34px; background: rgba(250, 251, 253, 0.92); box-shadow: 0 18px 50px rgba(6, 12, 22, 0.35); font-family: "Ui"; }
+.chip .ic { width: 84px; height: 84px; border-radius: 22px; background: #fdf0e1; display: flex; align-items: center; justify-content: center; flex: none; }
+.chip .tx b { display: block; font-size: 38px; font-weight: 700; color: var(--encre); }
+.chip .tx span { display: block; font-size: 32px; font-weight: 500; color: var(--orange); margin-top: 4px; }
+
+/* ---------- téléphone ---------- */
+.ph { position: absolute; }
+.ph-sh { position: absolute; left: 6%; right: 6%; bottom: -40px; height: 120px; border-radius: 50%; background: rgba(4, 8, 14, 0.55); filter: blur(40px); }
+.ph-body { position: absolute; inset: 0; border-radius: 92px; background: linear-gradient(145deg, #3a3d42, #101114 40%, #1c1e22 75%, #46494f);
+           padding: 16px; box-shadow: 0 40px 90px rgba(4, 8, 14, 0.5), inset 0 0 0 2px rgba(255, 255, 255, 0.10); }
+.ph-scr { position: relative; width: 100%; height: 100%; border-radius: 77px; overflow: hidden; background: var(--fond-app); font-family: "Ui"; color: var(--encre); }
+.ph-isl { position: absolute; left: 50%; top: 22px; width: 170px; height: 50px; margin-left: -85px; border-radius: 30px; background: #050506; z-index: 9; }
+.ph-st { position: absolute; left: 0; right: 0; top: 0; height: 92px; display: flex; justify-content: space-between; align-items: center; padding: 6px 54px 0 64px;
+         font-weight: 700; font-size: 27px; z-index: 8; color: var(--encre); }
+.ph-st i { display: inline-block; margin-left: 8px; background: var(--encre); border-radius: 3px; }
+.ph-glare { position: absolute; inset: 0; border-radius: 77px; pointer-events: none; z-index: 10;
+            background: linear-gradient(115deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0) 30%, rgba(255, 255, 255, 0) 70%, rgba(255, 255, 255, 0.05) 100%); }
+.scr { position: absolute; left: 0; top: 0; width: 100%; height: 100%; padding: 104px 34px 40px; overflow: hidden; background: var(--fond-app); }
+.scr h1 { font-size: 46px; font-weight: 800; letter-spacing: -0.01em; }
+.scr h2 { font-size: 23px; font-weight: 700; color: var(--gris); text-transform: uppercase; letter-spacing: 0.12em; margin: 30px 4px 14px; }
+.scr .sub { font-size: 27px; color: var(--gris); font-weight: 500; margin-top: 6px; }
+.card { background: #fff; border-radius: 30px; padding: 26px 26px; box-shadow: 0 2px 10px rgba(16, 32, 44, 0.06); margin-bottom: 18px; position: relative; }
+.row { display: flex; align-items: center; gap: 20px; background: #fff; border-radius: 26px; padding: 20px 22px; margin-bottom: 14px;
+       box-shadow: 0 2px 10px rgba(16, 32, 44, 0.06); position: relative; }
+.row .ic { width: 66px; height: 66px; border-radius: 18px; background: #e9effb; flex: none; display: flex; align-items: center; justify-content: center; }
+.row .nm { font-size: 30px; font-weight: 700; flex: 1; }
+.row .nm small { display: block; font-size: 23px; font-weight: 500; color: var(--gris); margin-top: 3px; }
+.row .rt { font-size: 24px; font-weight: 600; color: var(--gris); }
+.bar { height: 16px; border-radius: 8px; background: #dfe5ee; }
+.pill { display: inline-block; padding: 8px 16px 7px; border-radius: 30px; font-size: 22px; font-weight: 700; }
+.pill.ok { background: #e2f4ea; color: var(--vert); }
+.pill.att { background: #fdf0e1; color: var(--orange); }
+.pill.ko { background: #fbe5e3; color: var(--rouge); }
+.pill.bl { background: #e6edfc; color: var(--bleu); }
+.btn { display: flex; align-items: center; justify-content: center; height: 88px; border-radius: 22px; background: var(--bleu); color: #fff;
+       font-size: 32px; font-weight: 700; }
+.tap { position: absolute; width: 110px; height: 110px; margin: -55px 0 0 -55px; border-radius: 50%; background: rgba(255, 255, 255, 0.55);
+       box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.9); }
+
+/* ---------- carton final (bleu pâle de la référence) ---------- */
+.endbg { position: absolute; inset: 0; background: var(--pale); }
+.endl { position: absolute; left: 0; width: 1080px; text-align: center; color: #fff; font-family: "Mont"; font-weight: 400; font-size: 58px;
+        letter-spacing: 0.30em; text-transform: uppercase; white-space: nowrap; }
+.sig { position: absolute; left: 0; width: 1080px; text-align: center; color: var(--nuit); font-family: "Mont"; font-weight: 700; font-size: 30px;
+       letter-spacing: 0.36em; }

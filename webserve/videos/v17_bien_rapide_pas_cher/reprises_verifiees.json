@@ -1,0 +1,7 @@
+[
+ {
+  "t": 22.76,
+  "verdict": "faux",
+  "note": "bout de 0,43 s (« d'avoir quelque chose ») transcrit seul « je vous remercie » = hallucination de Whisper sur un bout trop court ; le montage dit une seule fois « c'est d'avoir quelque chose de pas cher » (mots du grand modèle 22,5-23,4 ; doublons.py : 0 doublement) (05/11)"
+ }
+]

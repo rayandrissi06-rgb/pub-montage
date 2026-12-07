@@ -1,0 +1,56 @@
+  0.25-  2.94 [m172] Sortez devant chez vous et regardez votre toit pendant 10 secondes.
+               entendu : Sortez devant chez vous et regardez votre toit pendant 10 secondes.
+  3.21-  4.36 [m175] Voici ce qu'il faut chercher.
+               entendu : Voici ce qu'il faut chercher.
+  4.54-  4.97 [m174] Une tuile
+               entendu : Une suite de répétitions.
+               >>> texte différent (0.42)
+               >>> fin ? « tuile » / entendu « répétitions »
+  4.97-  5.64 [m176] qui a glissé.
+               entendu : ... qui a glissé.
+  5.92-  7.36 [m177] Une zone verte ou noircie.
+               entendu : Une zone verte ou noircie.
+  7.58- 10.04 [m178] Une gouttière qui penche, ou un solin qui se décolle.
+               entendu : Une gouttière qui penche ou un solin qui se décolle ?
+ 10.22- 11.59 [m179] Ce ne sont pas des détails :
+               entendu : Ce ne sont pas des détails.
+ 11.71- 14.17 [m180] ce sont les premiers signes d'une infiltration à venir,
+               entendu : Ce sont les premiers signes d'une infiltration à venir.
+ 14.23- 15.61 [m181] et ils sont visibles de la rue.
+               entendu : Et ils sont visibles de la rue.
+ 16.03- 19.98 [m182] Cameron, couvreur chez PRO&TOIT depuis 20 ans, de père en fils, vous le dit :
+               entendu : Cameron, couvreur chez Pro et Toi depuis 20 ans, de père en fils vous le dit.
+ 20.20- 21.46 [m183] plus on repère tôt,
+               entendu : Plus on repère tôt, plus on s'en bat.
+               >>> texte différent (0.68)
+               >>> fin ? « tôt » / entendu « bat »
+ 21.52- 22.46 [m184] moins ça coûte.
+               entendu : Moins ça coûte.
+ 22.74- 24.08 [m185] Si vous avez vu l'un de ces signes,
+               entendu : Si vous avez vu l'un de ces signes,
+ 24.14- 25.94 [m117] il se déplace gratuitement,
+               entendu : Il se déplace gratuitement.
+ 26.08- 27.49 [m186] examine votre toiture,
+               entendu : Examinez votre toiture.
+ 27.55- 29.67 [m187] et vous remet un devis gratuit, clair
+               entendu : Et vous remet un devis gratuit, clair et gratuit.
+               >>> fin ? « clair » / entendu « gratuit »
+ 29.73- 30.33 [m188] et détaillé.
+               entendu : Et détaillés.
+ 30.61- 32.74 [m190] Assuré en décennale et intervention rapide.
+               entendu : Assurée en décennale et intervention rapide.
+ 33.16- 34.46 [m191] Autour de Saint-Lô,
+               entendu : Autant de Saint-Lô,
+               >>> début ? « autour » / entendu « autant »
+ 34.52- 35.33 [m192] Granville,
+               entendu : Grandville
+ 35.39- 36.23 [m130] Cherbourg
+               entendu : Cherbourg
+ 36.29- 37.49 [m131] et Isigny-sur-Mer,
+               entendu : Et ici, mission mère.
+               >>> texte différent (0.56)
+               >>> fin ? « mer » / entendu « mère »
+ 37.63- 39.12 [m195] remplissez le formulaire ci-dessous.
+               entendu : Remplissez le formulaire ci-dessous.
+
+5 morceau(x) signalé(s) — chacun vérifié à part (outils/ecouter.py) avant le rendu.

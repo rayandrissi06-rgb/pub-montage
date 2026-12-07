@@ -1,0 +1,305 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2406.95,
+   "frames": 124,
+   "text": "Avocat, sur 100 personnes qui recherchent un avocat, combien signeront vraiment ?"
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2412.07,
+   "frames": 123,
+   "text": "Sur 100 personnes qui cherchent un avocat, combien ont vraiment un projet concret ?"
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2419.77,
+   "frames": 60,
+   "text": "Combien ont le budget pour payer des honoraires ?"
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2422.2767,
+   "frames": 128,
+   "text": "Très peu. Et pourtant, la plupart des avocats passent leur temps à répondre à tout le monde."
+  },
+  {
+   "id": "S7",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2430.16,
+   "frames": 66,
+   "text": "Notre travail, c'est de faire le tri avant tout. Nous générons les prospects, nous les contactons, nous qualifions leurs demandes, nous vérifions le besoin et le budget,"
+  },
+  {
+   "id": "S8",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2432.61,
+   "frames": 76,
+   "text": "Notre travail, c'est de faire le tri avant tout. Nous générons les prospects, nous les contactons, nous qualifions leurs demandes, nous vérifions le besoin et le budget,"
+  },
+  {
+   "id": "S9",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2435.31,
+   "frames": 98,
+   "text": "Notre travail, c'est de faire le tri avant tout. Nous générons les prospects, nous les contactons, nous qualifions leurs demandes, nous vérifions le besoin et le budget,"
+  },
+  {
+   "id": "S10",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2443.75,
+   "frames": 91,
+   "text": "puis nous ne vous transmettons que ceux qui sont réellement prêts à avancer."
+  },
+  {
+   "id": "S11",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2447.3467,
+   "frames": 113,
+   "text": "Maître Daniel a repris des soirées entières depuis qu'il ne répond plus aux curieux. Le volume de dossiers qualifiés est garanti chaque mois. Cliquez ci-dessous pour voir si vous êtes éligible. Seulement 5 places par trimestre."
+  },
+  {
+   "id": "S12",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2451.62,
+   "frames": 79,
+   "text": "Maître Daniel a repris des soirées entières depuis qu'il ne répond plus aux curieux. Le volume de dossiers qualifiés est garanti chaque mois. Cliquez ci-dessous pour voir si vous êtes éligible. Seulement 5 places par trimestre."
+  },
+  {
+   "id": "S13",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2454.9367,
+   "frames": 70,
+   "text": "Maître Daniel a repris des soirées entières depuis qu'il ne répond plus aux curieux. Le volume de dossiers qualifiés est garanti chaque mois. Cliquez ci-dessous pour voir si vous êtes éligible. Seulement 5 places par trimestre."
+  },
+  {
+   "id": "S14",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2457.52,
+   "frames": 64,
+   "text": "Maître Daniel a repris des soirées entières depuis qu'il ne répond plus aux curieux. Le volume de dossiers qualifiés est garanti chaque mois. Cliquez ci-dessous pour voir si vous êtes éligible. Seulement 5 places par trimestre."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    80
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.3,
+   "angle": "T"
+  },
+  {
+   "f": [
+    80,
+    118
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.1,
+   "angle": "F"
+  },
+  {
+   "f": [
+    118,
+    241
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.1,
+   "angle": "C"
+  },
+  {
+   "f": [
+    241,
+    301
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.1,
+   "angle": "F"
+  },
+  {
+   "f": [
+    301,
+    317
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.3,
+   "angle": "T"
+  },
+  {
+   "f": [
+    317,
+    419
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.1,
+   "angle": "C"
+  },
+  {
+   "f": [
+    419,
+    485
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.1,
+   "angle": "F"
+  },
+  {
+   "f": [
+    485,
+    561
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.3,
+   "angle": "T"
+  },
+  {
+   "f": [
+    561,
+    659
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.1,
+   "angle": "F"
+  },
+  {
+   "f": [
+    659,
+    750
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.1,
+   "angle": "C"
+  },
+  {
+   "f": [
+    750,
+    862
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.1,
+   "angle": "F"
+  },
+  {
+   "f": [
+    862,
+    941
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.3,
+   "angle": "T"
+  },
+  {
+   "f": [
+    941,
+    1010
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.1,
+   "angle": "F"
+  },
+  {
+   "f": [
+    1010,
+    1074
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.3,
+   "angle": "T"
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   2.6667,
+   0.0
+  ],
+  [
+   2.84,
+   4.1067,
+   2.8334
+  ],
+  [
+   4.1,
+   8.2,
+   4.1333
+  ],
+  [
+   8.2,
+   10.2,
+   8.2333
+  ],
+  [
+   10.2,
+   10.7333,
+   10.2666
+  ],
+  [
+   11.02,
+   14.42,
+   11.1
+  ],
+  [
+   14.4333,
+   16.6333,
+   14.5
+  ],
+  [
+   16.8833,
+   19.4167,
+   16.7
+  ],
+  [
+   19.5833,
+   22.85,
+   19.2333
+  ],
+  [
+   22.8667,
+   25.9,
+   22.5
+  ],
+  [
+   25.9,
+   29.6333,
+   25.5666
+  ],
+  [
+   30.14,
+   32.7733,
+   29.2999
+  ],
+  [
+   33.49,
+   35.79,
+   31.9666
+  ],
+  [
+   36.04,
+   37.74,
+   34.2666
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert"
+}

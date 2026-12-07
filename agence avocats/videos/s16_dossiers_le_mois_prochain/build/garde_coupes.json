@@ -1,0 +1,47 @@
+{
+ "micro_cale.wav|FIN|3151.900": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -20.3,
+  "ecart": 0.09,
+  "elan": [
+   3151.96,
+   3152.04
+  ],
+  "verdict": "ok"
+ },
+ "micro_cale.wav|DÉBUT|3167.173": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.7,
+  "ecart": 0.2,
+  "elan": [
+   3165.89,
+   3167.0
+  ],
+  "pause": 0.297,
+  "garde": "Notre équipe s'occupe de tout.",
+  "retire_seul": "Notre équipe.",
+  "contexte": "Notre équipe s'occupe de tout.",
+  "verdict": "ok"
+ },
+ "micro_cale.wav|DÉBUT|3180.290": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.0,
+  "ecart": 0.08,
+  "elan": [
+   3179.14,
+   3180.24
+  ],
+  "pause": 0.13,
+  "garde": "Et comme nous nous engageons sur un nombre délicat,",
+  "retire_seul": "Et comme nous...",
+  "contexte": "Et comme nous nous engageons sur un nombre de...",
+  "verdict": "coupé",
+  "cheval": "engageons"
+ }
+}

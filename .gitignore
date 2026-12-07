@@ -1,0 +1,26 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+.env
+
+# environnements Python : installer.sh les recrée
+work/.venv/
+work/outils/*/venv/
+work/models/medium-mlx/*.npz
+work/models/medium-mlx/*.safetensors
+
+# médias : trop lourds pour git (B-roll et références : ./telecharger_medias.sh)
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.LRF
+*.m4a
+*.mkv
+*.wav
+*.mp3
+/broll/
+# sauf les bibliothèques du kit, qui font partie de l'outil
+!kit/music_lib/**
+!kit/sfx_lib/**

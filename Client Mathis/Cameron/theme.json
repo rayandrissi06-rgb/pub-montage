@@ -1,0 +1,31 @@
+{
+ "nom": "PRO&TOIT",
+ "couleurs": {
+  "nuit": "#141617",
+  "nuit2": "#26292b",
+  "or": "#12a19b",
+  "orf": "#0b6d68",
+  "orpale": "#cdeeea",
+  "toile": "#f3f4f2",
+  "alerte": "#e0461f"
+ },
+ "transition": "toit",
+ "zone": "couverture · manche",
+ "logos": {
+  "coin_clair": "logo_coin_light.png",
+  "coin_sombre": "logo_full_dark.png",
+  "grand_clair": "logo_full_light.png",
+  "grand_sombre": "logo_full_dark.png",
+  "marque_clair": "logo_mark_light.png",
+  "marque_sombre": "logo_mark_dark.png"
+ },
+ "coin": {
+  "w": 300,
+  "left": 72,
+  "top": 306
+ },
+ "grand_w": 560,
+ "fin_w": 440,
+ "fin_zdy": 245,
+ "css": "style.css"
+}

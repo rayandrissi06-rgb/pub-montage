@@ -1,0 +1,14 @@
+# Chaîne de la voix des pubs ScaleLabs (lue par kit/bake_voice.py ; lignes collées bout à bout, # = commentaire).
+# 2026-11-05, retour de l'utilisateur : « la voix par rapport à la réf, pas naturelle, on dirait t'as fait un truc ». Le micro du
+# tournage est très sourd (-12 dB à 4 kHz, -20 dB à 14 kHz par rapport à 1 kHz) ; l'ancienne chaîne le laissait tel quel et son
+# débruiteur (afftdn) rognait encore les aigus et avalait les syllabes faibles (le « va » de « valent », pub 8, 24 s).
+# Calage mix contre mix (même musique) sur ref/ScaleLabs_Pub5 et Pub7 : graves +7 dB à 100 Hz, présence +5 dB à 2,5 kHz, aigus +4 dB ;
+# dé-esseur (les « s » du micro sortaient ~3 dB au-dessus de la réf). Pub 8 mesurée : voyelles à ±1,2 dB de la réf dans toutes
+# les bandes, crêtes des « s » -1,2 dB / voyelles (réf -0,6 à -1,5). PAS de débruiteur. Entrée = micro_cale (+10 dB).
+# Pub 16 seule (2026-11-05) : micro plus clair à ce moment de la session -> aigus des voyelles +2,5/+3,6 dB au-dessus de la réf avec la chaîne commune ; aigus baissés de 3 dB.
+highpass=f=55,
+firequalizer=gain_entry='entry(0,0);entry(55,0);entry(100,7);entry(160,3);entry(250,-1.4);entry(400,-0.3);entry(630,-1.1);entry(1000,0);entry(1600,2.2);entry(2500,5.2);entry(4000,1.6);entry(6300,0.9);entry(10000,1.2);entry(14000,0.8);entry(20000,0)',
+deesser=i=0.6:m=0.6:f=0.5,
+acompressor=threshold=-24dB:ratio=4:attack=6:release=90:makeup=4dB,
+loudnorm=I=-15.5:TP=-1.5:LRA=5:linear=true,
+alimiter=limit=0.84:attack=3:release=60:level=disabled

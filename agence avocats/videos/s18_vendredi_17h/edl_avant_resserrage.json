@@ -1,0 +1,31 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3367.71,
+   "frames": 612,
+   "text": "Avocat indépendant, votre vendredi 17h ressemble à quoi ? Vendredi, 17h. Pour la plupart des avocats indépendants, c'est le moment où l'on se demande si la semaine suivante sera aussi chargée, ou si elle sera creuse. Maître Daniel, lui, a un autre vendredi : il sait que les dossiers qualifiés arriveront, parce que notre équipe travaille pour lui en continu."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3392.8,
+   "frames": 594,
+   "text": "Elle génère les prospects, les contacte, qualifie les demandes, vérifie le besoin et le budget, et ne lui transmet que ce qui est prêt. Un week-end sans arrière-pensée, c'est aussi ça, la valeur d'un système. Tout est garanti, avec un volume défini chaque mois. Donc cliquez ci-dessous pour voir si vous êtes éligible. 5 places par trimestre."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    1206
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  }
+ ]
+}

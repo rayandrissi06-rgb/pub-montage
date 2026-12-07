@@ -1,0 +1,41 @@
+{
+ "nom": "SCH Avocat — Maître Sihem Chaib Hidouci",
+ "couleurs": {
+  "nuit": "#232326",
+  "nuit2": "#323237",
+  "or": "#c8a97f",
+  "orf": "#8a6b42",
+  "orpale": "#efe5d6",
+  "toile": "#f5f2ec",
+  "alerte": "#b0362b"
+ },
+ "transition": "volet",
+ "zone": "<span class=\"zname\">Maître Sihem Chaib Hidouci</span><span class=\"zsub\">Avocate au Barreau de Paris · Droit des étrangers</span>",
+ "bouton": "Réserver un créneau",
+ "logos": {
+  "coin_clair": "logo_coin_light.png",
+  "coin_sombre": "logo_coin_dark.png",
+  "grand_clair": "logo_full_light.png",
+  "grand_sombre": "logo_full_dark.png",
+  "marque_clair": "logo_mark_light.png",
+  "marque_sombre": "logo_mark_dark.png"
+ },
+ "coin": {
+  "w": 128,
+  "left": 70,
+  "top": 236
+ },
+ "grand_w": 520,
+ "fin_w": 400,
+ "fin_zdy": 470,
+ "polices": [
+  "Barlow-400.woff2",
+  "Barlow-500.woff2",
+  "Barlow-600.woff2",
+  "Barlow-700.woff2",
+  "BarlowSemiCondensed-700.woff2",
+  "CormorantGaramond-600i.woff2"
+ ],
+ "fontwarm": "<span style=\"font-family:Barlow;font-weight:400\">a</span><span style=\"font-family:Barlow;font-weight:600\">a</span><span style=\"font-family:Barlow;font-weight:700\">a</span><span style=\"font-family:BarlowSC;font-weight:700\">A</span><span style=\"font-family:Cormorant;font-style:italic;font-weight:600\">a</span>",
+ "css": "style.css"
+}

@@ -1,0 +1,148 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1265.409,
+   "frames": 513,
+   "text": "Couvreur, soyons honnêtes : les tempêtes passent, les devis s'accumulent, mais le cash n'arrive pas toujours. Vous le savez mieux que personne : après un épisode de vent ou de grêle, le téléphone sonne, les demandes affluent et vous passez des heures à chiffrer. Puis la moitié des devis ne signent jamais,"
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1284.809,
+   "frames": 50,
+   "text": "et les mois creux reviennent quand même."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1327.677,
+   "frames": 118,
+   "text": "Le problème, ce n'est pas votre savoir-faire, c'est qu'il manque un système derrière."
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1334.437,
+   "frames": 180,
+   "text": "Nous ne vous envoyons pas des prospects. On met en place un système qui transforme la demande locale en chiffre d'affaires réel."
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1372.505,
+   "frames": 119,
+   "text": "Publicité, appel, relance, organisation."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1381.035,
+   "frames": 184,
+   "text": "On gère tout pour que votre calendrier se remplisse de visites qualifiées. Et quand c'est bien fait, voici ce que ça rapporte."
+  },
+  {
+   "id": "S7",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1088.737,
+   "frames": 184,
+   "text": "Lenny, patron de Pruvost Couverture à Marseille : 72 650 euros de chantiers signés en un mois."
+  },
+  {
+   "id": "S8",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/temoins/lenny.wav",
+   "in": 2.38,
+   "frames": 172,
+   "text": "Ça fait trois semaines que je travaille avec Mathis. Vous voyez bien, on est encore sur un toit. Il nous a rapporté déjà pas mal de chantiers.",
+   "temoin": "lenny",
+   "video": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/ressource/ADS Podcast Studio/Lenny - Couvreur Pruvost - temoignage sur le toit.mp4",
+   "reel": true
+  },
+  {
+   "id": "S9",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 2447.29,
+   "frames": 178,
+   "text": "Steve, de chez Toitures 84, a généré 31 000 euros de chantiers en 19 jours avec notre système."
+  },
+  {
+   "id": "S10",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/temoins/steve.wav",
+   "in": 11.98,
+   "frames": 88,
+   "text": "Sur ces un mois, il m'a ramené 24 clients",
+   "temoin": "steve",
+   "video": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/ressource/ADS Podcast Studio/Steve - Toitures 84 - temoignage.mov",
+   "reel": true
+  },
+  {
+   "id": "S11",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/temoins/steve.wav",
+   "in": 15.58,
+   "frames": 104,
+   "text": "pour la couverture, pour la réfection de toiture, changement, réparation,",
+   "temoin": "steve",
+   "video": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/ressource/ADS Podcast Studio/Steve - Toitures 84 - temoignage.mov",
+   "reel": true
+  },
+  {
+   "id": "S12",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/temoins/steve.wav",
+   "in": 19.9,
+   "frames": 44,
+   "text": "entretien.",
+   "temoin": "steve",
+   "video": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/ressource/ADS Podcast Studio/Steve - Toitures 84 - temoignage.mov",
+   "reel": true
+  },
+  {
+   "id": "S13",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 2455.14,
+   "frames": 129,
+   "text": "Ménard Couverture : plus de 38 000 euros de chantiers signés dès le premier mois."
+  },
+  {
+   "id": "S14",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1409.693,
+   "frames": 367,
+   "text": "Soyons clairs : je ne cherche pas des profils qui démarrent de zéro. Je cherche de belles entreprises de toiture, déjà bien installées, avec un bon service et une bonne expertise commerciale. Je ne vends pas de rêve. Si vous êtes encore au stade de débutant,"
+  },
+  {
+   "id": "S15",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1427.473,
+   "frames": 227,
+   "text": "je ne peux pas vous garantir de transformer mes visites en chantiers signés, et encore moins de garantir la qualité d'un chantier que je ne réalise pas."
+  },
+  {
+   "id": "S16",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1449.342,
+   "frames": 125,
+   "text": "Si vous pensez être ce profil, remplissez le formulaire ci-dessous et on en discute."
+  },
+  {
+   "id": "S17",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 293.52,
+   "frames": 61,
+   "text": "3 places seulement, audit gratuit."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    2843
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "voltancre_voix.m4a|FIN|179.030": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.4,
+  "ecart": 0.04,
+  "elan": [
+   179.04,
+   180.6
+  ],
+  "pause": 0.47,
+  "garde": "beaucoup d'entreprises en Haute-Savoie",
+  "retire_seul": "équipe et plusieurs places en bande de",
+  "contexte": "Beaucoup d'entreprises en Haute-Savoie équipaient plusieurs places en bande de recharge. | 2e : Beaucoup d'entreprises en Haute-Savoie équipaient plusieurs places en bande de recharge.",
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|DÉBUT|176.100": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -21.1,
+  "ecart": 0.25,
+  "elan": [
+   175.77,
+   175.88
+  ],
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|FIN|198.580": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -26.1,
+  "ecart": 0.07,
+  "elan": [
+   198.62,
+   198.83
+  ],
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|DÉBUT|195.280": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.4,
+  "ecart": 0.14,
+  "elan": [
+   194.09,
+   195.17
+  ],
+  "pause": 0.3,
+  "garde": "Voltank installe vos bornes",
+  "retire_seul": "Voltank installe vos roues.",
+  "contexte": "Voltankr installe vos rots, Voltankr installe vos bornes",
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|DÉBUT|198.810": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -25.5,
+  "ecart": 0.15,
+  "elan": [
+   198.56,
+   198.69
+  ],
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|FIN|206.270": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.8,
+  "ecart": 0.04,
+  "elan": [
+   206.28,
+   207.84
+  ],
+  "pause": 0.85,
+  "garde": "Garantie décennale ?",
+  "retire_seul": "Contrat de maintenance et de vira...",
+  "contexte": "Garantie décennale, contrat de maintenance et devis...",
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|DÉBUT|207.820": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.8,
+  "ecart": 0.03,
+  "elan": [
+   206.31,
+   207.82
+  ],
+  "pause": 0.27,
+  "garde": "Contraintes de maintenance et devis rapides.",
+  "retire_seul": "Contrat de maintenance et de vira...",
+  "contexte": "Contrat de maintenance et devis rapide",
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|FIN|220.260": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 4.2,
+  "ecart": 0.04,
+  "elan": [
+   220.27,
+   221.74
+  ],
+  "pause": 0.41,
+  "garde": "Les risques sont connus.",
+  "retire_seul": "Installation",
+  "contexte": "Les risques sont connus. Installation.",
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|FIN|227.860": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 5.1,
+  "ecart": 0.03,
+  "elan": [
+   227.86,
+   228.73
+  ],
+  "pause": 0.44,
+  "garde": "et frais imprévus.",
+  "retire_seul": "Voltant au début.",
+  "contexte": "... et frais imprévus. Volte-encre des ponts. | 2e : Pause et frais imprévus. Volte-encre-dépôt. Volte-encre-dépôt.",
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|DÉBUT|232.510": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.9,
+  "ecart": 0.15,
+  "elan": [
+   230.83,
+   232.39
+  ],
+  "pause": 0.26,
+  "garde": "Voltank redéploie et entreprise.",
+  "retire_seul": "Tant que déploie et entretient vos bouts.",
+  "contexte": "Voltancre déploie et entretient vos... Voltancre déploie et entretient... | 2e : Voltancre déploie et entretient vos... Voltancre déploie et entretient vos...",
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|FIN|241.440": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -26.6,
+  "ecart": 0.23,
+  "elan": [
+   241.64,
+   242.36
+  ],
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|FIN|244.450": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -25.9,
+  "ecart": 0.27,
+  "elan": [
+   244.69,
+   244.88
+  ],
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|DÉBUT|250.570": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -25.8,
+  "ecart": 0.2,
+  "elan": [
+   250.27,
+   250.4
+  ],
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|FIN|270.710": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.3,
+  "ecart": 0.1,
+  "elan": [
+   270.78,
+   272.28
+  ],
+  "pause": 0.26,
+  "garde": "Plus tôt on cadre le projet,",
+  "retire_seul": "Plus vite on planifie les projets.",
+  "contexte": "Plus tôt on cadre le projet, plus vite on planifie les projets.",
+  "verdict": "ok"
+ },
+ "voltancre_voix.m4a|DÉBUT|279.530": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.2,
+  "ecart": 0.25,
+  "elan": [
+   278.06,
+   279.31
+  ],
+  "pause": 0.3,
+  "garde": "Plus vite, on planifie les chantiers sans jeter de l'argent.",
+  "retire_seul": "Plus vite on cadre le projet,",
+  "contexte": "Plus vite on cadre le projet, plus vite on planifie les chantiers sans jeter de l'argent.",
+  "verdict": "ok"
+ }
+}

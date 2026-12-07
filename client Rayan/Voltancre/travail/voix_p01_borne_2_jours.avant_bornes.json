@@ -1,0 +1,231 @@
+{
+ "src": "client Rayan/Voltancre/voix off/voltancre_voix.m4a",
+ "morceaux": "client Rayan/Voltancre/travail/voix/voltancre_voix.json",
+ "tempo": 1.0,
+ "_note": "voix enregistrée par l'utilisateur (06/11 20:16, « Spot & Choo’s Canggu 8.m4a » -> voix off/voltancre_voix.m4a : 3 scripts à la suite) ; script 1 « Votre borne en 2 jours, sans frais cachés » ; dernière bonne prise de chaque phrase",
+ "keep": [
+  [
+   0,
+   "Une borne de recharge chez vous, dans le Genevois ?",
+   {
+    "_note": "Whisper écrit « bande » (accent sur « borne de ») : à faire écouter"
+   }
+  ],
+  [
+   1,
+   "Le plus souvent, le problème n'est pas la borne,"
+  ],
+  [
+   2,
+   "c'est l'installation :"
+  ],
+  [
+   3,
+   "mal posée,"
+  ],
+  [
+   4,
+   "mal dimensionnée,"
+  ],
+  [
+   5,
+   "ou avec des frais qui apparaissent après la signature."
+  ],
+  [
+   10,
+   "Vous voulez simplement recharger votre voiture chez vous,",
+   {
+    "gap": 0.42
+   }
+  ],
+  [
+   11,
+   "vite"
+  ],
+  [
+   12,
+   "et sans souci."
+  ],
+  [
+   14,
+   "Pas découvrir un tableau électrique non conforme ou une ligne en plus sur la facture."
+  ],
+  [
+   25,
+   "Chez Voltancre, deux électrotechniciens avec 30 ans d'expérience, habilités IRVE P1,",
+   {
+    "gap": 0.42
+   }
+  ],
+  [
+   26,
+   "P2 et P3, installent votre borne."
+  ],
+  [
+   27,
+   "Vous avez un devis instantané,"
+  ],
+  [
+   28,
+   "une installation en 2 jours,"
+  ],
+  [
+   29,
+   "la garantie décennale",
+   {
+    "a_fixe": 67.69,
+    "_note_a": "06/11 : inspiration raccourcie (tête de 0.38 s -> 0,15 s)",
+    "b_fixe": 68.86,
+    "_note_b": "06/11 : queue de silence coupée (0.34 s) 0,10 s après le mot"
+   }
+  ],
+  [
+   30,
+   "et un service après-vente si besoin."
+  ],
+  [
+   33,
+   "Vous avez un véhicule électrique ?",
+   {
+    "gap": 0.42
+   }
+  ],
+  [
+   36,
+   "Cliquez sur « En savoir plus » et recevez votre devis."
+  ],
+  [
+   37,
+   "Une borne mal installée, c'est une recharge lente,",
+   {
+    "gap": 0.42
+   }
+  ],
+  [
+   38,
+   "un disjoncteur qui saute,"
+  ],
+  [
+   39,
+   "parfois un risque de sécurité."
+  ],
+  [
+   40,
+   "Et quand le tableau n'est pas aux normes,"
+  ],
+  [
+   42,
+   "c'est le surcoût qui arrive après coup."
+  ],
+  [
+   45,
+   "Voltancre installe votre borne de recharge et remet votre tableau électrique en conformité si nécessaire.",
+   {
+    "gap": 0.42
+   }
+  ],
+  [
+   47,
+   "Devis instantané et détaillé."
+  ],
+  [
+   48,
+   "Installation en 2 jours."
+  ],
+  [
+   49,
+   "Matériel conforme aux normes françaises et européennes.",
+   {
+    "a_fixe": 116.16,
+    "_note_a": "06/11 : inspiration raccourcie (tête de 0.40 s -> 0,15 s)"
+   }
+  ],
+  [
+   52,
+   "Garantie décennale et contrat de maintenance possible."
+  ],
+  [
+   53,
+   "Aide aux démarches administratives,"
+  ],
+  [
+   54,
+   "programme ADVENIR.",
+   {
+    "_note": "1re prise (« à venir ») : m57 « à devenir », m60 « Azunir » (choix forcé)",
+    "b_fixe": 130.5,
+    "_note_b": "06/11 : queue de silence coupée (0.56 s) 0,10 s après le mot"
+   }
+  ],
+  [
+   62,
+   "Particuliers en Haute-Savoie,",
+   {
+    "gap": 0.42,
+    "a_fixe": 148.1,
+    "_note_a": "06/11 : inspiration raccourcie (tête de 0.40 s -> 0,15 s)"
+   }
+  ],
+  [
+   63,
+   "Vulbens,",
+   {
+    "b_fixe": 150.65,
+    "_note_b": "06/11 : queue de silence coupée (0.37 s) 0,10 s après le mot"
+   }
+  ],
+  [
+   64,
+   "Valleiry",
+   {
+    "b_fixe": 153.47,
+    "_note_b": "06/11 : queue de silence coupée (0.53 s) 0,10 s après le mot"
+   }
+  ],
+  [
+   65,
+   "et tout le Genevois",
+   {
+    "b_fixe": 155.58,
+    "_note_b": "06/11 : queue de silence coupée (1.30 s) 0,10 s après le mot"
+   }
+  ],
+  [
+   68,
+   "qui veulent installer une borne chez eux.",
+   {
+    "a_fixe": 160.17,
+    "_note_a": "06/11 : inspiration raccourcie (tête de 0.37 s -> 0,15 s)"
+   }
+  ],
+  [
+   70,
+   "Cliquez sur « En savoir plus », décrivez votre logement et recevez votre devis.",
+   {
+    "gap": 0.42,
+    "a_fixe": 162.7,
+    "_note_a": "06/11 : inspiration raccourcie (tête de 0.40 s -> 0,15 s)"
+   }
+  ],
+  [
+   71,
+   "Un devis aujourd'hui, c'est une borne installée en 2 jours,",
+   {
+    "a_fixe": 166.62,
+    "_note_a": "06/11 : inspiration raccourcie (tête de 0.37 s -> 0,15 s)"
+   }
+  ],
+  [
+   72,
+   "dès que vous êtes prêt,"
+  ],
+  [
+   73,
+   "et fini les recharges sur prise standard pendant des heures.",
+   {
+    "b_note": "07/11 : fin dans le silence après « heures » (174,25 mordait sur « Ok, script 2 », attaque 174,24)",
+    "b_fixe": 174.05
+   }
+  ]
+ ]
+}

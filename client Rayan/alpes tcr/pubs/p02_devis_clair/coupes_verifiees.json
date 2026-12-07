@@ -1,0 +1,23 @@
+[
+ {
+  "t_rush": 140.68,
+  "cas": "m63 FIN au ras",
+  "verdict": "OK",
+  "note": "coupe au creux mesuré (profil 10 ms) ou son résiduel inaudible (-41 à -63 dB, voix -14 dB) ; raccord monté entendu entier (texte_attendu)",
+  "methode": "BT services/outils/fins_morceaux.py (rush débruité), 06/11"
+ },
+ {
+  "t_rush": 137.88,
+  "cas": "m63 DÉBUT entamé (-54 dB)",
+  "verdict": "OK",
+  "note": "coupe au creux mesuré (profil 10 ms) ou son résiduel inaudible (-41 à -63 dB, voix -14 dB) ; raccord monté entendu entier (texte_attendu)",
+  "methode": "BT services/outils/fins_morceaux.py (rush débruité), 06/11"
+ },
+ {
+  "t_rush": 146.89,
+  "cas": "m67 FIN au ras (coupe voulue au creux -41 dB avant la reprise)",
+  "verdict": "OK",
+  "note": "coupe au creux mesuré (profil 10 ms) ou son résiduel inaudible (-41 à -63 dB, voix -14 dB) ; raccord monté entendu entier (texte_attendu)",
+  "methode": "BT services/outils/fins_morceaux.py (rush débruité), 06/11"
+ }
+]

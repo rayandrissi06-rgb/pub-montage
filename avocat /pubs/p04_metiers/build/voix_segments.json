@@ -1,0 +1,414 @@
+{
+ "dur": 60.316,
+ "segments": [
+  {
+   "k": 0,
+   "text": "Vous travaillez dans la restauration, le BTP ou la carrosserie ?",
+   "t0": 0.15,
+   "t1": 2.711,
+   "raw": [
+    2.23,
+    4.97
+   ],
+   "gain": -1.9,
+   "gap": 0.15
+  },
+  {
+   "k": 1,
+   "text": "Et vous vous posez des questions sur votre titre de séjour ?",
+   "t0": 2.991,
+   "t1": 4.941,
+   "raw": [
+    5.38,
+    7.48
+   ],
+   "gain": 1.0,
+   "gap": 0.28
+  },
+  {
+   "k": 2,
+   "text": "Vous êtes cuisinier, maçon,",
+   "t0": 5.221,
+   "t1": 6.335,
+   "raw": [
+    7.94,
+    9.15
+   ],
+   "gain": 0.3,
+   "gap": 0.28
+  },
+  {
+   "k": 3,
+   "text": "peintre en bâtiment, carrossier,",
+   "t0": 6.429,
+   "t1": 7.867,
+   "raw": [
+    9.25,
+    10.8
+   ],
+   "gain": 0.1,
+   "gap": 0.094
+  },
+  {
+   "k": 4,
+   "text": "ou vous exercez un autre métier qui recrute.",
+   "t0": 8.007,
+   "t1": 9.533,
+   "raw": [
+    11.38,
+    13.03
+   ],
+   "gain": -1.5,
+   "gap": 0.14
+  },
+  {
+   "k": 5,
+   "text": "Vous travaillez, vous avez acquis de l'expérience, votre employeur compte sur vous.",
+   "t0": 9.813,
+   "t1": 12.707,
+   "raw": [
+    13.34,
+    16.44
+   ],
+   "gain": 0.6,
+   "gap": 0.28
+  },
+  {
+   "k": 6,
+   "text": "Mais côté papiers, vous ne savez toujours pas quelle démarche entreprendre.",
+   "t0": 12.987,
+   "t1": 15.412,
+   "raw": [
+    16.8,
+    19.39
+   ],
+   "gain": -0.5,
+   "gap": 0.28
+  },
+  {
+   "k": 7,
+   "text": "Faut-il demander un titre de séjour ?",
+   "t0": 15.732,
+   "t1": 16.987,
+   "raw": [
+    19.73,
+    21.08
+   ],
+   "gain": 1.4,
+   "gap": 0.32
+  },
+  {
+   "k": 9,
+   "text": "Votre métier peut-il être pris en compte ?",
+   "t0": 17.267,
+   "t1": 18.9,
+   "raw": [
+    22.93,
+    24.68
+   ],
+   "gain": -0.1,
+   "gap": 0.28
+  },
+  {
+   "k": 10,
+   "text": "Quel justificatif préparer ?",
+   "t0": 19.18,
+   "t1": 20.325,
+   "raw": [
+    24.99,
+    26.23
+   ],
+   "gain": -0.1,
+   "gap": 0.28
+  },
+  {
+   "k": 11,
+   "text": "Votre employeur doit-il intervenir dans la démarche ?",
+   "t0": 20.605,
+   "t1": 22.48,
+   "raw": [
+    26.58,
+    28.6
+   ],
+   "gain": 0.2,
+   "gap": 0.28
+  },
+  {
+   "k": 12,
+   "text": "Et surtout,",
+   "t0": 22.76,
+   "t1": 23.317,
+   "raw": [
+    28.96,
+    29.58
+   ],
+   "gain": 0.6,
+   "gap": 0.28
+  },
+  {
+   "k": 13,
+   "text": "comment éviter de déposer un dossier incomplet,",
+   "t0": 23.457,
+   "t1": 25.384,
+   "raw": [
+    29.83,
+    31.9
+   ],
+   "gain": -0.0,
+   "gap": 0.14
+  },
+  {
+   "k": 14,
+   "text": "ou de vous engager dans une procédure sans en connaître les conséquences ?",
+   "t0": 25.524,
+   "t1": 28.09,
+   "raw": [
+    32.17,
+    34.92
+   ],
+   "gain": 3.3,
+   "gap": 0.14
+  },
+  {
+   "k": 15,
+   "text": "Chaque situation est différente. Votre métier, votre expérience professionnelle, vos justificatifs",
+   "t0": 28.45,
+   "t1": 32.316,
+   "raw": [
+    35.37,
+    39.5
+   ],
+   "gain": 0.4,
+   "gap": 0.36
+  },
+  {
+   "k": 16,
+   "text": "et votre parcours en France",
+   "t0": 32.416,
+   "t1": 33.435,
+   "raw": [
+    39.75,
+    40.86
+   ],
+   "gain": -0.6,
+   "gap": 0.1
+  },
+  {
+   "k": 17,
+   "text": "peuvent avoir une importance déterminante.",
+   "t0": 33.535,
+   "t1": 35.302,
+   "raw": [
+    41.17,
+    43.06
+   ],
+   "gain": -1.0,
+   "gap": 0.1
+  },
+  {
+   "k": 18,
+   "text": "C'est pour vous aider à y voir clair",
+   "t0": 35.722,
+   "t1": 36.945,
+   "raw": [
+    43.59,
+    44.91
+   ],
+   "gain": -4.3,
+   "gap": 0.42
+  },
+  {
+   "k": 19,
+   "text": "que Maître Sihem Chaib",
+   "t0": 37.045,
+   "t1": 38.096,
+   "raw": [
+    45.14,
+    46.29
+   ],
+   "gain": -1.9,
+   "gap": 0.1
+  },
+  {
+   "k": 20,
+   "text": "Hidouci,",
+   "t0": 38.156,
+   "t1": 38.61,
+   "raw": [
+    46.32,
+    46.84
+   ],
+   "gain": 0.0,
+   "gap": 0.06
+  },
+  {
+   "k": 21,
+   "text": "avocate en Île-de-France,",
+   "t0": 38.75,
+   "t1": 39.874,
+   "raw": [
+    47.03,
+    48.24
+   ],
+   "gain": -1.5,
+   "gap": 0.14
+  },
+  {
+   "k": 22,
+   "text": "propose une consultation individuelle de 30 minutes.",
+   "t0": 40.014,
+   "t1": 41.992,
+   "raw": [
+    48.61,
+    50.73
+   ],
+   "gain": -0.1,
+   "gap": 0.14
+  },
+  {
+   "k": 23,
+   "text": "Vous lui exposez votre situation, elle analyse votre dossier, vous explique",
+   "t0": 42.272,
+   "t1": 45.404,
+   "raw": [
+    51.2,
+    54.56
+   ],
+   "gain": 1.2,
+   "gap": 0.28
+  },
+  {
+   "k": 24,
+   "text": "les démarches envisageables,",
+   "t0": 45.504,
+   "t1": 46.488,
+   "raw": [
+    54.84,
+    55.91
+   ],
+   "gain": -1.1,
+   "gap": 0.1
+  },
+  {
+   "k": 25,
+   "text": "et vous",
+   "t0": 46.628,
+   "t1": 47.082,
+   "raw": [
+    56.41,
+    56.93
+   ],
+   "gain": 2.4,
+   "gap": 0.14
+  },
+  {
+   "k": 26,
+   "text": "indique les prochaines étapes adaptées à votre cas.",
+   "t0": 47.182,
+   "t1": 49.334,
+   "raw": [
+    57.14,
+    59.44
+   ],
+   "gain": 2.0,
+   "gap": 0.1
+  },
+  {
+   "k": 27,
+   "text": "La consultation est à 120 euros.",
+   "t0": 49.614,
+   "t1": 51.017,
+   "raw": [
+    59.93,
+    61.45
+   ],
+   "gain": -0.3,
+   "gap": 0.28
+  },
+  {
+   "k": 28,
+   "text": "Au cabinet,",
+   "t0": 51.281,
+   "t1": 51.887,
+   "raw": [
+    61.73,
+    62.4
+   ],
+   "gain": -1.9,
+   "gap": 0.264
+  },
+  {
+   "k": 29,
+   "text": "en vidéo",
+   "t0": 52.027,
+   "t1": 52.541,
+   "raw": [
+    62.64,
+    63.22
+   ],
+   "gain": -1.0,
+   "gap": 0.14
+  },
+  {
+   "k": 30,
+   "text": "ou par téléphone,",
+   "t0": 52.641,
+   "t1": 53.324,
+   "raw": [
+    63.34,
+    64.1
+   ],
+   "gain": -0.7,
+   "gap": 0.1
+  },
+  {
+   "k": 31,
+   "text": "selon votre préférence.",
+   "t0": 53.464,
+   "t1": 54.342,
+   "raw": [
+    64.3,
+    65.26
+   ],
+   "gain": 3.8,
+   "gap": 0.14
+  },
+  {
+   "k": 32,
+   "text": "Vous souhaitez savoir quelles démarches sont possibles dans vos situations ?",
+   "t0": 54.702,
+   "t1": 56.678,
+   "raw": [
+    65.81,
+    67.93
+   ],
+   "gain": 0.3,
+   "gap": 0.36
+  },
+  {
+   "k": 33,
+   "text": "Cliquez ci-dessous",
+   "t0": 56.932,
+   "t1": 57.655,
+   "raw": [
+    68.2,
+    68.99
+   ],
+   "gain": 1.1,
+   "gap": 0.255
+  },
+  {
+   "k": 34,
+   "text": "pour réserver votre créneau.",
+   "t0": 57.755,
+   "t1": 58.666,
+   "raw": [
+    69.15,
+    70.15
+   ],
+   "gain": 5.0,
+   "gap": 0.1
+  }
+ ],
+ "dur_voix": 59.016
+}

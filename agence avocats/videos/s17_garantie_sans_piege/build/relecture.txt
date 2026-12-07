@@ -1,0 +1,11 @@
+4.18-4.89 DOUBLON « question » : faux — 3.5-5.5 isolé = « La première question est toujours la même » (un seul)
+31.81-32.37 REPRISE/DOUBLON « merci » : faux — 30.6-33.4 isolé = « Nous accompagnons que 5 avocats par trimestre. » ; 2e fenêtre 31.6 = fin de « accompagnons »
+dérush : « Nous accompagnons. » (faux départ 3284.56-3285.16) retiré ; 1re préparation interrompue (ffmpeg 228) puis refaite entière
+mot étiré « Daniel. -> Génération » : faux — profil : « Daniel » fini 22.84, silence -62/-76 dB 22.88-23.06, UN seul « Génération » 23.08-23.90 (Géné-ra-tion), silence, « contact » 24.16
+elle dit « Nous accompagnons que » (sans « n' », deux écoutes isolées) : sous-titre tel quel
+reprises : « question » et « merci » faux (écoute isolée)
+passe coupes : ressauts 5,83 7,40 14,47 24,13 28,03 recollés ; « !! » fin 16,20 (« s'applique. » entier) -> coupe portée sur le zéro +0,05 s ; « que » de « parce que notre » unique (profil) ; propre, 0 doublement, texte 120/120
+
+2026-11-05 : nouvelle chaîne de voix (agence avocats/voix_chaine.txt), montage inchangé ; reprises_fines relancé : 1 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json).
+
+2026-11-14 : voix v3 (voix_chaine.txt : compresseur doux et continu calé sur la voix isolée de la réf), montage inchangé ; reprises_fines relancé : 1 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json) ; masquage par la musique : aucun.

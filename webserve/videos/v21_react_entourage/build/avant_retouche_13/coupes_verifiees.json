@@ -1,0 +1,86 @@
+[
+ {
+  "rush": "0066",
+  "cote": "DÉBUT",
+  "t": 81.64,
+  "note": "« peut-être 19 ans » : vrai silence 81,60-81,68 sur le rush débruité (-31/-46) avant la coupe (profil du rush / dérush, 05/11)"
+ },
+ {
+  "rush": "0066",
+  "cote": "DÉBUT",
+  "t": 84.93,
+  "note": "« En soi, par rapport au Français moyen » : ce qui s'arrête avant = « …par mois. » (morceau d'avant) (profil du rush / dérush, 05/11)"
+ },
+ {
+  "rush": "0066",
+  "cote": "FIN",
+  "t": 93.03,
+  "note": "« …justement, » : ce qui reprend 0,02 s après = le « Par… » abandonné (retiré) ; « par quelqu'un… » suit (profil du rush / dérush, 05/11)"
+ },
+ {
+  "rush": "0066",
+  "cote": "FIN",
+  "t": 152.507,
+  "note": "« …c'est l'entourage. » : ce qui reprend 0,21 s après = « Non et non mais non » (retiré) (profil du rush / dérush, 05/11)"
+ },
+ {
+  "rush": "0066",
+  "cote": "FIN",
+  "t": 80.067,
+  "note": "« …il a… » (fin de la 1re prise) : ce qui reprend 0,19 s après = la redite « je sais pas quel âge il a là… » (retirée) (05/11)"
+ },
+ {
+  "rush": "0066",
+  "cote": "FIN",
+  "t": 93.197,
+  "note": "« …justement, » : ce qui reprend 0,13 s après = le « Par… » abandonné (retiré) (05/11)"
+ },
+ {
+  "rush": "0066",
+  "cote": "FIN",
+  "t": 130.76,
+  "note": "« …beaucoup plus loin que lui. » : -30 dB à la coupe (rush débruité), la suite (« il est blâmé… ») est retirée (05/11)"
+ },
+ {
+  "rush": "0066",
+  "cote": "DÉBUT",
+  "t": 81.64,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "creux 81,58-81,68 (-33/-42), « peut-être » attaque à 81,70 après la coupe ; voix : « …je sais pas quel âge il a, il a… peut-être 19 ans » ; plan du reel sur le raccord ; texte logique"
+ },
+ {
+  "rush": "0066",
+  "cote": "FIN",
+  "t": 93.197,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "coupe dans le creux 93,15-93,40 (S) après « justement, » ; le « Par… » abandonné retiré ; voix en 2 fenêtres : « Une leçon de morale justement par quelqu'un qui est bien au-dessus de lui » (un seul « par »)"
+ },
+ {
+  "rush": "0066",
+  "cote": "FIN",
+  "t": 152.74,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "fin de vidéo : « l'entourage. » fini à 152,44, partie calme 152,45-152,80 gardée comme fin tenue ; la redite « Dans énormément de cas… » qui suit (152,81) est retirée ; voix : « …c'est l'entourage. »"
+ },
+ {
+  "rush": "0066",
+  "cote": "DÉBUT",
+  "t": 73.567,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "note": "début de la réaction : silence -41/-42 dB 73,56-73,62 avant la coupe, petit claquement 73,64 puis la voyelle de « Là » à 73,74 (intacte) ; le retiré = 1re prise abandonnée « Là, les gars, et… » finie 0,22 s avant ; voix : « Là, les gars, c'est l'image parfaite de la force de l'entourage »",
+  "preuve": "début de la réaction : silence -41/-42 dB 73,56-73,62 avant la coupe, petit claquement 73,64 puis la voyelle de « Là » à 73,74 (intacte) ; le retiré = 1re prise abandonnée « Là, les gars, et… » finie 0,22 s avant ; voix : « Là, les gars, c'est l'image parfaite de la force de l'entourage »"
+ },
+ {
+  "rush": "0066",
+  "cote": "FIN",
+  "t": 80.267,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "note": "fin de « il a… » à 79,92, silence -36/-44 dB 79,96-80,36 ; coupe à 80,267 dans ce silence (pause rallongée à la demande « pas fluide ») ; la redite « je sais pas quel âge il a là… » retirée attaque à 80,38 ; voix : « il a… peut-être 19 ans »",
+  "preuve": "fin de « il a… » à 79,92, silence -36/-44 dB 79,96-80,36 ; coupe à 80,267 dans ce silence (pause rallongée à la demande « pas fluide ») ; la redite « je sais pas quel âge il a là… » retirée attaque à 80,38 ; voix : « il a… peut-être 19 ans »"
+ }
+]

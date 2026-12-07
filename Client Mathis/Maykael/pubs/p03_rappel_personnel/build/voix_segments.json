@@ -1,0 +1,198 @@
+{
+ "dur": 34.598,
+ "decoupe": "exacte",
+ "segments": [
+  {
+   "k": 91,
+   "text": "Propriétaire,",
+   "t0": 0.25,
+   "t1": 1.154,
+   "raw": [
+    179.93,
+    180.84
+   ],
+   "gain": -2.2,
+   "gap": 0.25
+  },
+  {
+   "k": 95,
+   "text": "si un artisan vous a déjà fait attendre un devis pendant des semaines,",
+   "t0": 1.294,
+   "t1": 4.22,
+   "raw": [
+    188.74,
+    191.67
+   ],
+   "gain": -2.1,
+   "gap": 0.14
+  },
+  {
+   "k": 96,
+   "text": "écoutez-moi 30 secondes.",
+   "t0": 4.28,
+   "t1": 5.482,
+   "raw": [
+    191.67,
+    192.88
+   ],
+   "gain": 0.9,
+   "gap": 0.06
+  },
+  {
+   "k": 99,
+   "text": "Chez M.Y Rénovation, on ne vous fait pas de grandes promesses,",
+   "t0": 5.902,
+   "t1": 8.918,
+   "raw": [
+    196.4,
+    199.42
+   ],
+   "gain": -0.8,
+   "gap": 0.42
+  },
+  {
+   "k": 100,
+   "text": "on vous fait un engagement :",
+   "t0": 8.978,
+   "t1": 10.289,
+   "raw": [
+    199.46,
+    200.78
+   ],
+   "gain": 2.7,
+   "gap": 0.06
+  },
+  {
+   "k": 101,
+   "text": "quand vous remplissez le formulaire,",
+   "t0": 10.509,
+   "t1": 11.953,
+   "raw": [
+    201.19,
+    202.64
+   ],
+   "gain": -1.6,
+   "gap": 0.22
+  },
+  {
+   "k": 102,
+   "text": "c'est Mickaël lui-même qui vous rappelle.",
+   "t0": 12.013,
+   "t1": 14.031,
+   "raw": [
+    202.64,
+    204.66
+   ],
+   "gain": 0.8,
+   "gap": 0.06
+  },
+  {
+   "k": 103,
+   "text": "Il se déplace,",
+   "t0": 14.251,
+   "t1": 15.183,
+   "raw": [
+    204.88,
+    205.82
+   ],
+   "gain": -0.1,
+   "gap": 0.22
+  },
+  {
+   "k": 104,
+   "text": "il examine la toiture,",
+   "t0": 15.243,
+   "t1": 16.32,
+   "raw": [
+    205.84,
+    206.92
+   ],
+   "gain": -3.5,
+   "gap": 0.06
+  },
+  {
+   "k": 105,
+   "text": "et vous recevez un devis sous 24 à 48 heures.",
+   "t0": 16.46,
+   "t1": 18.952,
+   "raw": [
+    207.12,
+    209.62
+   ],
+   "gain": -0.7,
+   "gap": 0.14
+  },
+  {
+   "k": 106,
+   "text": "Couverture,",
+   "t0": 19.312,
+   "t1": 20.028,
+   "raw": [
+    209.93,
+    210.65
+   ],
+   "gain": -0.2,
+   "gap": 0.36
+  },
+  {
+   "k": 107,
+   "text": "peinture,",
+   "t0": 20.138,
+   "t1": 20.674,
+   "raw": [
+    210.76,
+    211.3
+   ],
+   "gain": 0.1,
+   "gap": 0.11
+  },
+  {
+   "k": 108,
+   "text": "nettoyage et traitement de toiture, avec des produits professionnels uniquement.",
+   "t0": 20.814,
+   "t1": 24.449,
+   "raw": [
+    211.46,
+    215.1
+   ],
+   "gain": 0.9,
+   "gap": 0.14
+  },
+  {
+   "k": 110,
+   "text": "Mickaël est assuré en décennale,",
+   "t0": 24.809,
+   "t1": 26.675,
+   "raw": [
+    217.61,
+    219.48
+   ],
+   "gain": 1.9,
+   "gap": 0.36
+  },
+  {
+   "k": 111,
+   "text": "et il reste dans un rayon de 40 kilomètres autour de Verneuil-sur-Seine pour être ponctuel.",
+   "t0": 26.735,
+   "t1": 30.738,
+   "raw": [
+    219.48,
+    223.49
+   ],
+   "gain": 0.8,
+   "gap": 0.06
+  },
+  {
+   "k": 113,
+   "text": "Remplissez le formulaire ci-dessous en 30 secondes.",
+   "t0": 31.158,
+   "t1": 33.505,
+   "raw": [
+    227.25,
+    229.61
+   ],
+   "gain": 2.9,
+   "gap": 0.42
+  }
+ ]
+}

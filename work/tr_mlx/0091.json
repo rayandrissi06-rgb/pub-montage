@@ -1,0 +1,1070 @@
+{
+ "text": " Je t'ai déjà dit que je serais bien dit. En fait, là je peux même plus y aller. Mais par contre, il y a un client. Je rappelle le client. Je lui demande si tu y es. Attends, je l'appelle de suite. Re-formez-toi. Parce que je viens d'y aller là, tu t'as l'air, tu étais là-haut. Tu m'appelles, c'est peut-être que je t'ai rappelé. Attends, je te rappelle le client, je te rappelle dans 5 minutes. Ok ? Vas-y. Là, je te mets un peu plus loin. Si je deviens trop gédé. Oh, c'est pas cool !",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 2.06,
+   "text": " Je t'ai déjà dit que je serais bien dit.",
+   "tokens": [
+    50364,
+    2588,
+    256,
+    6,
+    1301,
+    12027,
+    6176,
+    631,
+    1506,
+    816,
+    1527,
+    3610,
+    6176,
+    13,
+    50464
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4755919986300998,
+   "compression_ratio": 1.685512367491166,
+   "no_speech_prob": 0.558180570602417,
+   "words": [
+    {
+     "word": " Je",
+     "start": 0.0,
+     "end": 0.06,
+     "probability": 0.1593017578125
+    },
+    {
+     "word": " t",
+     "start": 0.06,
+     "end": 0.16,
+     "probability": 0.193115234375
+    },
+    {
+     "word": "'ai",
+     "start": 0.16,
+     "end": 0.16,
+     "probability": 0.7119140625
+    },
+    {
+     "word": " déjà",
+     "start": 0.16,
+     "end": 0.24,
+     "probability": 0.368896484375
+    },
+    {
+     "word": " dit",
+     "start": 0.24,
+     "end": 0.36,
+     "probability": 0.457763671875
+    },
+    {
+     "word": " que",
+     "start": 0.36,
+     "end": 0.72,
+     "probability": 0.3330078125
+    },
+    {
+     "word": " je",
+     "start": 0.72,
+     "end": 1.3,
+     "probability": 0.58349609375
+    },
+    {
+     "word": " serais",
+     "start": 1.3,
+     "end": 1.48,
+     "probability": 0.646484375
+    },
+    {
+     "word": " bien",
+     "start": 1.48,
+     "end": 1.8,
+     "probability": 0.158203125
+    },
+    {
+     "word": " dit.",
+     "start": 1.8,
+     "end": 2.06,
+     "probability": 0.249755859375
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 2.58,
+   "end": 4.24,
+   "text": " En fait, là je peux même plus y aller.",
+   "tokens": [
+    50464,
+    2193,
+    3887,
+    11,
+    3684,
+    1506,
+    14844,
+    5698,
+    1804,
+    288,
+    8722,
+    13,
+    50564
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4755919986300998,
+   "compression_ratio": 1.685512367491166,
+   "no_speech_prob": 0.558180570602417,
+   "words": [
+    {
+     "word": " En",
+     "start": 2.58,
+     "end": 2.58,
+     "probability": 0.11114501953125
+    },
+    {
+     "word": " fait,",
+     "start": 2.58,
+     "end": 2.8,
+     "probability": 0.97021484375
+    },
+    {
+     "word": " là",
+     "start": 3.32,
+     "end": 3.46,
+     "probability": 0.402587890625
+    },
+    {
+     "word": " je",
+     "start": 3.46,
+     "end": 3.5,
+     "probability": 0.46826171875
+    },
+    {
+     "word": " peux",
+     "start": 3.5,
+     "end": 3.66,
+     "probability": 0.61279296875
+    },
+    {
+     "word": " même",
+     "start": 3.66,
+     "end": 3.88,
+     "probability": 0.97607421875
+    },
+    {
+     "word": " plus",
+     "start": 3.88,
+     "end": 4.0,
+     "probability": 0.9775390625
+    },
+    {
+     "word": " y",
+     "start": 4.0,
+     "end": 4.12,
+     "probability": 0.96875
+    },
+    {
+     "word": " aller.",
+     "start": 4.12,
+     "end": 4.24,
+     "probability": 0.9951171875
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 4.42,
+   "end": 5.9,
+   "text": " Mais par contre, il y a un client.",
+   "tokens": [
+    50564,
+    6313,
+    971,
+    14927,
+    11,
+    1930,
+    288,
+    257,
+    517,
+    6423,
+    13,
+    50664
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4755919986300998,
+   "compression_ratio": 1.685512367491166,
+   "no_speech_prob": 0.558180570602417,
+   "words": [
+    {
+     "word": " Mais",
+     "start": 4.42,
+     "end": 4.42,
+     "probability": 0.75634765625
+    },
+    {
+     "word": " par",
+     "start": 4.42,
+     "end": 4.58,
+     "probability": 0.935546875
+    },
+    {
+     "word": " contre,",
+     "start": 4.58,
+     "end": 4.9,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " il",
+     "start": 5.44,
+     "end": 5.48,
+     "probability": 0.35546875
+    },
+    {
+     "word": " y",
+     "start": 5.48,
+     "end": 5.48,
+     "probability": 0.96337890625
+    },
+    {
+     "word": " a",
+     "start": 5.48,
+     "end": 5.54,
+     "probability": 0.99072265625
+    },
+    {
+     "word": " un",
+     "start": 5.54,
+     "end": 5.74,
+     "probability": 0.9189453125
+    },
+    {
+     "word": " client.",
+     "start": 5.74,
+     "end": 5.9,
+     "probability": 0.99658203125
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 6.12,
+   "end": 7.54,
+   "text": " Je rappelle le client. Je lui demande si tu y es.",
+   "tokens": [
+    50664,
+    2588,
+    43736,
+    476,
+    6423,
+    13,
+    2588,
+    8783,
+    26982,
+    1511,
+    2604,
+    288,
+    785,
+    13,
+    50764
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4755919986300998,
+   "compression_ratio": 1.685512367491166,
+   "no_speech_prob": 0.558180570602417,
+   "words": [
+    {
+     "word": " Je",
+     "start": 6.12,
+     "end": 6.22,
+     "probability": 0.43896484375
+    },
+    {
+     "word": " rappelle",
+     "start": 6.22,
+     "end": 6.46,
+     "probability": 0.286865234375
+    },
+    {
+     "word": " le",
+     "start": 6.46,
+     "end": 6.64,
+     "probability": 0.97705078125
+    },
+    {
+     "word": " client.",
+     "start": 6.64,
+     "end": 6.8,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " Je",
+     "start": 7.0,
+     "end": 7.0,
+     "probability": 0.2432861328125
+    },
+    {
+     "word": " lui",
+     "start": 7.0,
+     "end": 7.0,
+     "probability": 0.4453125
+    },
+    {
+     "word": " demande",
+     "start": 7.0,
+     "end": 7.16,
+     "probability": 0.4970703125
+    },
+    {
+     "word": " si",
+     "start": 7.16,
+     "end": 7.42,
+     "probability": 0.4443359375
+    },
+    {
+     "word": " tu",
+     "start": 7.42,
+     "end": 7.5,
+     "probability": 0.282958984375
+    },
+    {
+     "word": " y",
+     "start": 7.5,
+     "end": 7.54,
+     "probability": 0.1357421875
+    },
+    {
+     "word": " es.",
+     "start": 7.54,
+     "end": 7.54,
+     "probability": 0.630859375
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 10.36,
+   "end": 11.6,
+   "text": " Attends, je l'appelle de suite.",
+   "tokens": [
+    50864,
+    7298,
+    2581,
+    11,
+    1506,
+    287,
+    6,
+    25543,
+    368,
+    14205,
+    13,
+    50964
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4755919986300998,
+   "compression_ratio": 1.685512367491166,
+   "no_speech_prob": 0.558180570602417,
+   "words": [
+    {
+     "word": " Attends,",
+     "start": 10.36,
+     "end": 10.68,
+     "probability": 0.9296875
+    },
+    {
+     "word": " je",
+     "start": 10.76,
+     "end": 10.78,
+     "probability": 0.9814453125
+    },
+    {
+     "word": " l",
+     "start": 10.78,
+     "end": 10.92,
+     "probability": 0.53955078125
+    },
+    {
+     "word": "'appelle",
+     "start": 10.92,
+     "end": 11.04,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " de",
+     "start": 11.04,
+     "end": 11.22,
+     "probability": 0.6494140625
+    },
+    {
+     "word": " suite.",
+     "start": 11.22,
+     "end": 11.6,
+     "probability": 0.9951171875
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 0,
+   "start": 12.16,
+   "end": 13.22,
+   "text": " Re-formez-toi.",
+   "tokens": [
+    50964,
+    1300,
+    12,
+    837,
+    4371,
+    12,
+    49222,
+    13,
+    51064
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4755919986300998,
+   "compression_ratio": 1.685512367491166,
+   "no_speech_prob": 0.558180570602417,
+   "words": [
+    {
+     "word": " Re",
+     "start": 12.16,
+     "end": 12.48,
+     "probability": 0.280029296875
+    },
+    {
+     "word": "-formez",
+     "start": 12.48,
+     "end": 12.7,
+     "probability": 0.312744140625
+    },
+    {
+     "word": "-toi.",
+     "start": 12.7,
+     "end": 13.22,
+     "probability": 0.833984375
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 0,
+   "start": 13.44,
+   "end": 14.98,
+   "text": " Parce que je viens d'y aller là, tu t'as l'air, tu étais là-haut.",
+   "tokens": [
+    51064,
+    20429,
+    631,
+    1506,
+    36421,
+    274,
+    6,
+    88,
+    8722,
+    3684,
+    11,
+    2604,
+    256,
+    6,
+    296,
+    287,
+    6,
+    1246,
+    11,
+    2604,
+    21325,
+    271,
+    3684,
+    12,
+    71,
+    1375,
+    13,
+    51164
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4755919986300998,
+   "compression_ratio": 1.685512367491166,
+   "no_speech_prob": 0.558180570602417,
+   "words": [
+    {
+     "word": " Parce",
+     "start": 13.44,
+     "end": 13.6,
+     "probability": 0.425048828125
+    },
+    {
+     "word": " que",
+     "start": 13.6,
+     "end": 13.6,
+     "probability": 0.98681640625
+    },
+    {
+     "word": " je",
+     "start": 13.6,
+     "end": 13.68,
+     "probability": 0.939453125
+    },
+    {
+     "word": " viens",
+     "start": 13.68,
+     "end": 13.82,
+     "probability": 0.974609375
+    },
+    {
+     "word": " d",
+     "start": 13.82,
+     "end": 13.9,
+     "probability": 0.67626953125
+    },
+    {
+     "word": "'y",
+     "start": 13.9,
+     "end": 13.98,
+     "probability": 0.994140625
+    },
+    {
+     "word": " aller",
+     "start": 13.98,
+     "end": 14.08,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " là,",
+     "start": 14.08,
+     "end": 14.26,
+     "probability": 0.302978515625
+    },
+    {
+     "word": " tu",
+     "start": 14.26,
+     "end": 14.32,
+     "probability": 0.42431640625
+    },
+    {
+     "word": " t",
+     "start": 14.32,
+     "end": 14.42,
+     "probability": 0.51220703125
+    },
+    {
+     "word": "'as",
+     "start": 14.42,
+     "end": 14.46,
+     "probability": 0.67138671875
+    },
+    {
+     "word": " l",
+     "start": 14.46,
+     "end": 14.48,
+     "probability": 0.235107421875
+    },
+    {
+     "word": "'air,",
+     "start": 14.48,
+     "end": 14.56,
+     "probability": 0.86474609375
+    },
+    {
+     "word": " tu",
+     "start": 14.66,
+     "end": 14.68,
+     "probability": 0.7080078125
+    },
+    {
+     "word": " étais",
+     "start": 14.68,
+     "end": 14.74,
+     "probability": 0.8251953125
+    },
+    {
+     "word": " là",
+     "start": 14.74,
+     "end": 14.9,
+     "probability": 0.966796875
+    },
+    {
+     "word": "-haut.",
+     "start": 14.9,
+     "end": 14.98,
+     "probability": 0.67919921875
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 0,
+   "start": 15.74,
+   "end": 17.84,
+   "text": " Tu m'appelles, c'est peut-être que je t'ai rappelé.",
+   "tokens": [
+    51164,
+    7836,
+    275,
+    6,
+    1746,
+    19787,
+    11,
+    269,
+    6,
+    377,
+    5977,
+    12,
+    9498,
+    631,
+    1506,
+    256,
+    6,
+    1301,
+    8125,
+    338,
+    526,
+    13,
+    51264
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4755919986300998,
+   "compression_ratio": 1.685512367491166,
+   "no_speech_prob": 0.558180570602417,
+   "words": [
+    {
+     "word": " Tu",
+     "start": 15.74,
+     "end": 16.06,
+     "probability": 0.1064453125
+    },
+    {
+     "word": " m",
+     "start": 16.06,
+     "end": 16.22,
+     "probability": 0.91455078125
+    },
+    {
+     "word": "'appelles,",
+     "start": 16.22,
+     "end": 16.34,
+     "probability": 0.97607421875
+    },
+    {
+     "word": " c",
+     "start": 16.44,
+     "end": 16.46,
+     "probability": 0.39013671875
+    },
+    {
+     "word": "'est",
+     "start": 16.46,
+     "end": 16.46,
+     "probability": 0.98828125
+    },
+    {
+     "word": " peut",
+     "start": 16.46,
+     "end": 16.7,
+     "probability": 0.255126953125
+    },
+    {
+     "word": "-être",
+     "start": 16.7,
+     "end": 16.7,
+     "probability": 0.9580078125
+    },
+    {
+     "word": " que",
+     "start": 16.7,
+     "end": 16.82,
+     "probability": 0.341552734375
+    },
+    {
+     "word": " je",
+     "start": 16.82,
+     "end": 16.92,
+     "probability": 0.84619140625
+    },
+    {
+     "word": " t",
+     "start": 16.92,
+     "end": 16.98,
+     "probability": 0.9697265625
+    },
+    {
+     "word": "'ai",
+     "start": 16.98,
+     "end": 17.02,
+     "probability": 0.95263671875
+    },
+    {
+     "word": " rappelé.",
+     "start": 17.02,
+     "end": 17.84,
+     "probability": 0.8408203125
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "seek": 0,
+   "start": 18.44,
+   "end": 20.56,
+   "text": " Attends, je te rappelle le client, je te rappelle dans 5 minutes.",
+   "tokens": [
+    51264,
+    7298,
+    2581,
+    11,
+    1506,
+    535,
+    43736,
+    476,
+    6423,
+    11,
+    1506,
+    535,
+    43736,
+    2680,
+    1025,
+    2077,
+    13,
+    51364
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4755919986300998,
+   "compression_ratio": 1.685512367491166,
+   "no_speech_prob": 0.558180570602417,
+   "words": [
+    {
+     "word": " Attends,",
+     "start": 18.44,
+     "end": 18.76,
+     "probability": 0.7568359375
+    },
+    {
+     "word": " je",
+     "start": 18.76,
+     "end": 18.84,
+     "probability": 0.88818359375
+    },
+    {
+     "word": " te",
+     "start": 18.84,
+     "end": 18.98,
+     "probability": 0.36279296875
+    },
+    {
+     "word": " rappelle",
+     "start": 18.98,
+     "end": 19.08,
+     "probability": 0.95166015625
+    },
+    {
+     "word": " le",
+     "start": 19.08,
+     "end": 19.2,
+     "probability": 0.91943359375
+    },
+    {
+     "word": " client,",
+     "start": 19.2,
+     "end": 19.44,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " je",
+     "start": 19.5,
+     "end": 19.54,
+     "probability": 0.888671875
+    },
+    {
+     "word": " te",
+     "start": 19.54,
+     "end": 19.62,
+     "probability": 0.98681640625
+    },
+    {
+     "word": " rappelle",
+     "start": 19.62,
+     "end": 19.82,
+     "probability": 0.7783203125
+    },
+    {
+     "word": " dans",
+     "start": 19.82,
+     "end": 20.0,
+     "probability": 0.52880859375
+    },
+    {
+     "word": " 5",
+     "start": 20.0,
+     "end": 20.16,
+     "probability": 0.6982421875
+    },
+    {
+     "word": " minutes.",
+     "start": 20.16,
+     "end": 20.56,
+     "probability": 0.92578125
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "seek": 0,
+   "start": 22.02,
+   "end": 22.66,
+   "text": " Ok ?",
+   "tokens": [
+    51364,
+    3477,
+    2506,
+    51464
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4755919986300998,
+   "compression_ratio": 1.685512367491166,
+   "no_speech_prob": 0.558180570602417,
+   "words": [
+    {
+     "word": " Ok",
+     "start": 22.02,
+     "end": 22.34,
+     "probability": 0.7421875
+    },
+    {
+     "word": " ?",
+     "start": 22.34,
+     "end": 22.66,
+     "probability": 0.65771484375
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "seek": 0,
+   "start": 22.66,
+   "end": 23.54,
+   "text": " Vas-y.",
+   "tokens": [
+    51464,
+    23299,
+    12,
+    88,
+    13,
+    51564
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4755919986300998,
+   "compression_ratio": 1.685512367491166,
+   "no_speech_prob": 0.558180570602417,
+   "words": [
+    {
+     "word": " Vas",
+     "start": 22.66,
+     "end": 22.86,
+     "probability": 0.93896484375
+    },
+    {
+     "word": "-y.",
+     "start": 22.86,
+     "end": 23.54,
+     "probability": 0.994140625
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "seek": 0,
+   "start": 24.62,
+   "end": 26.26,
+   "text": " Là, je te mets un peu plus loin.",
+   "tokens": [
+    51564,
+    22237,
+    11,
+    1506,
+    535,
+    37231,
+    517,
+    5604,
+    1804,
+    25048,
+    13,
+    51664
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4755919986300998,
+   "compression_ratio": 1.685512367491166,
+   "no_speech_prob": 0.558180570602417,
+   "words": [
+    {
+     "word": " Là,",
+     "start": 24.62,
+     "end": 24.8,
+     "probability": 0.6552734375
+    },
+    {
+     "word": " je",
+     "start": 24.84,
+     "end": 24.86,
+     "probability": 0.984375
+    },
+    {
+     "word": " te",
+     "start": 24.86,
+     "end": 25.02,
+     "probability": 0.9453125
+    },
+    {
+     "word": " mets",
+     "start": 25.02,
+     "end": 25.12,
+     "probability": 0.94482421875
+    },
+    {
+     "word": " un",
+     "start": 25.12,
+     "end": 25.28,
+     "probability": 0.97021484375
+    },
+    {
+     "word": " peu",
+     "start": 25.28,
+     "end": 25.38,
+     "probability": 0.90576171875
+    },
+    {
+     "word": " plus",
+     "start": 25.38,
+     "end": 25.54,
+     "probability": 0.1497802734375
+    },
+    {
+     "word": " loin.",
+     "start": 25.54,
+     "end": 26.26,
+     "probability": 0.1219482421875
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "seek": 0,
+   "start": 27.42,
+   "end": 28.66,
+   "text": " Si je deviens trop gédé.",
+   "tokens": [
+    51664,
+    4909,
+    1506,
+    1905,
+    24594,
+    9006,
+    290,
+    7811,
+    526,
+    13,
+    51764
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.4755919986300998,
+   "compression_ratio": 1.685512367491166,
+   "no_speech_prob": 0.558180570602417,
+   "words": [
+    {
+     "word": " Si",
+     "start": 27.42,
+     "end": 27.74,
+     "probability": 0.298828125
+    },
+    {
+     "word": " je",
+     "start": 27.74,
+     "end": 27.92,
+     "probability": 0.8212890625
+    },
+    {
+     "word": " deviens",
+     "start": 27.92,
+     "end": 28.16,
+     "probability": 0.65283203125
+    },
+    {
+     "word": " trop",
+     "start": 28.16,
+     "end": 28.42,
+     "probability": 0.33056640625
+    },
+    {
+     "word": " gédé.",
+     "start": 28.42,
+     "end": 28.66,
+     "probability": 0.3232421875
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "seek": 2866,
+   "start": 28.66,
+   "end": 29.8,
+   "text": " Oh, c'est pas cool !",
+   "tokens": [
+    50364,
+    876,
+    11,
+    269,
+    6,
+    377,
+    1736,
+    1627,
+    2298,
+    50426
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -1.193294265053489,
+   "compression_ratio": 0.7142857142857143,
+   "no_speech_prob": 0.48062750697135925,
+   "words": [
+    {
+     "word": " Oh,",
+     "start": 28.66,
+     "end": 29.08,
+     "probability": 0.0955810546875
+    },
+    {
+     "word": " c",
+     "start": 29.22,
+     "end": 29.28,
+     "probability": 0.233154296875
+    },
+    {
+     "word": "'est",
+     "start": 29.28,
+     "end": 29.48,
+     "probability": 0.9794921875
+    },
+    {
+     "word": " pas",
+     "start": 29.48,
+     "end": 29.66,
+     "probability": 0.07373046875
+    },
+    {
+     "word": " cool",
+     "start": 29.66,
+     "end": 29.8,
+     "probability": 0.1883544921875
+    },
+    {
+     "word": " !",
+     "start": 29.8,
+     "end": 29.8,
+     "probability": 0.439208984375
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

@@ -1,0 +1,7 @@
+Relecture de la voix — vidéo 05 v4 (2026-10-20), coupes reprises une à une au vrai silence (controle_coupes.py) après la v3 livrée
+reprises.py : 0 alerte REPRISE. Raccord « signé pour | la première » (2:08) signalé « mot rogné ? » : Whisper entend « je suis en
+Tchétchénie » pour « chantier signé » (déjà vu en v3) ; mot entier.
+reprises_fines.py : « 24 | 24 heures après le lancement des campagnes » (Ilyas, rush 0011) réécouté en bouts courts : 914,53-914,92
+= « 24 heures », 915,00-915,50 = « après le lancement » -> dit une seule fois (Whisper complète le 2e bout). « bonjour à tous | tous »
+(rush 0007) : 33,64-34,47 = « Bonjour à tous », 34,45-34,98 = « je suis l'associé » -> une seule fois. « merci » x7 : bruits de salle
+de 0,3 s, inventés par Whisper.

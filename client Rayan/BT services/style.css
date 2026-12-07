@@ -1,0 +1,4 @@
+/* BT Services — zone sûre Meta (guide de l'utilisateur, 2026-11-04) : rien à lire sous y 1250 ni au-dessus de y 300.
+   Les sous-titres du moteur partent de top 1150 et descendent (deux lignes -> ~1300) : ici ils sont ANCRÉS PAR LE BAS, la ligne
+   du grand mot finit à y 1250 et la petite ligne monte au-dessus. */
+.cap { top: auto !important; bottom: 670px; }

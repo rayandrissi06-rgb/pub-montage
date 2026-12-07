@@ -1,0 +1,3357 @@
+{
+ "text": " ... Fais-toi plaisir, achète des vêtements, achète des parfums, demain tu vas mourir et tu vas tout laisser ici. Pas me dire, ouais, moi je vais mettre de côté, ouais, mets de côté, mais... investis, investis, fais de l'argent pour amener plus d'argent. Fais rentrer plus d'argent que ce que tu dépenses combien ? 2000, fais rentrer 4. Tu dépenses 4, fais rentrer 8. C'est comme ça la vie. Pas me dire, ouais, je vais mettre de côté... les 500 euros que tu mets de côté, non, moi je préfère... les dépenser pour mon état psychologique. Amam, salle de sport, vêtements, tout. Je dépense tout, je me fais plaisir. Je ne sais pas dans ce cas je vais mourir, c'est tout. Ou c'est le droit au bout. Les amis, les amis, les amis, les amis, ce qui vient... Les amis, les amis, ce qui vient de dire là c'est... Les amis, ce qui vient de dire là c'est très important que vous l'appliquiez mais pas pour les raisons que vous pensez. Les amis, ce qui vient de dire là c'est très important que vous l'appliquiez mais pas pour les raisons que vous pensez. La manière dont vous voyez de l'argent va directement impacter à quel point votre poche sera remplie. Ce qui décrit l'arme, c'est une mentalité d'abondance. La raison sur un point, c'est qu'économiser de l'argent ne changera absolument rien à ta situation financière. La seule chose qui peut changer la donne, c'est ton niveau de revenu. Tu vas me dire oui mais Raze, en quoi dépenser plus d'argent ? ça va me faire en gagner plus. Parce qu'en fait quand tu rentres dans cette mentalité d'abondance, à ce moment là l'argent c'est plus une ressource rare pour toi. C'est facile pour toi dans ton esprit de le faire rentrer, de le faire sortir. C'est pas grave de le faire sortir parce que tu te concentres sur ce qui le fait rentrer en volume. En fait, tu vas te retrouver obligé d'aligner tes finances avec ta mentalité pour ne pas ouvrir de faim, tout simplement.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 3.219999999999999,
+   "end": 3.5,
+   "text": " ...",
+   "tokens": [
+    50364,
+    1097,
+    50602
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2900681420770615,
+   "compression_ratio": 1.9379084967320261,
+   "no_speech_prob": 0.6204226613044739,
+   "words": [
+    {
+     "word": " ...",
+     "start": 3.219999999999999,
+     "end": 3.5,
+     "probability": 0.0178680419921875
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 4.879999999999999,
+   "end": 7.1,
+   "text": " Fais-toi plaisir, achète des vêtements, achète des parfums,",
+   "tokens": [
+    50602,
+    479,
+    1527,
+    12,
+    49222,
+    32756,
+    11,
+    2800,
+    22279,
+    730,
+    371,
+    15519,
+    6400,
+    11,
+    2800,
+    22279,
+    730,
+    19743,
+    8099,
+    11,
+    50714
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2900681420770615,
+   "compression_ratio": 1.9379084967320261,
+   "no_speech_prob": 0.6204226613044739,
+   "words": [
+    {
+     "word": " Fais",
+     "start": 4.879999999999999,
+     "end": 5.16,
+     "probability": 0.3466796875
+    },
+    {
+     "word": "-toi",
+     "start": 5.16,
+     "end": 5.36,
+     "probability": 0.7294921875
+    },
+    {
+     "word": " plaisir,",
+     "start": 5.36,
+     "end": 5.7,
+     "probability": 0.9853515625
+    },
+    {
+     "word": " achète",
+     "start": 5.82,
+     "end": 5.98,
+     "probability": 0.9248046875
+    },
+    {
+     "word": " des",
+     "start": 5.98,
+     "end": 6.14,
+     "probability": 0.9658203125
+    },
+    {
+     "word": " vêtements,",
+     "start": 6.14,
+     "end": 6.38,
+     "probability": 0.978515625
+    },
+    {
+     "word": " achète",
+     "start": 6.48,
+     "end": 6.66,
+     "probability": 0.8388671875
+    },
+    {
+     "word": " des",
+     "start": 6.66,
+     "end": 6.84,
+     "probability": 0.9765625
+    },
+    {
+     "word": " parfums,",
+     "start": 6.84,
+     "end": 7.1,
+     "probability": 0.982421875
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 7.16,
+   "end": 8.98,
+   "text": " demain tu vas mourir et tu vas tout laisser ici.",
+   "tokens": [
+    50714,
+    44389,
+    2604,
+    11481,
+    22235,
+    347,
+    1030,
+    2604,
+    11481,
+    3486,
+    34463,
+    11575,
+    13,
+    50814
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2900681420770615,
+   "compression_ratio": 1.9379084967320261,
+   "no_speech_prob": 0.6204226613044739,
+   "words": [
+    {
+     "word": " demain",
+     "start": 7.16,
+     "end": 7.3,
+     "probability": 0.845703125
+    },
+    {
+     "word": " tu",
+     "start": 7.3,
+     "end": 7.44,
+     "probability": 0.87158203125
+    },
+    {
+     "word": " vas",
+     "start": 7.44,
+     "end": 7.56,
+     "probability": 0.97900390625
+    },
+    {
+     "word": " mourir",
+     "start": 7.56,
+     "end": 7.76,
+     "probability": 0.96826171875
+    },
+    {
+     "word": " et",
+     "start": 7.76,
+     "end": 7.84,
+     "probability": 0.732421875
+    },
+    {
+     "word": " tu",
+     "start": 7.84,
+     "end": 7.92,
+     "probability": 0.89697265625
+    },
+    {
+     "word": " vas",
+     "start": 7.92,
+     "end": 8.0,
+     "probability": 0.96533203125
+    },
+    {
+     "word": " tout",
+     "start": 8.0,
+     "end": 8.14,
+     "probability": 0.90478515625
+    },
+    {
+     "word": " laisser",
+     "start": 8.14,
+     "end": 8.36,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " ici.",
+     "start": 8.36,
+     "end": 8.98,
+     "probability": 0.98095703125
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 9.3,
+   "end": 12.02,
+   "text": " Pas me dire, ouais, moi je vais mettre de côté, ouais, mets de côté, mais...",
+   "tokens": [
+    50814,
+    14199,
+    385,
+    1264,
+    11,
+    30570,
+    11,
+    7748,
+    1506,
+    9369,
+    14997,
+    368,
+    18437,
+    11,
+    30570,
+    11,
+    37231,
+    368,
+    18437,
+    11,
+    2420,
+    485,
+    50950
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2900681420770615,
+   "compression_ratio": 1.9379084967320261,
+   "no_speech_prob": 0.6204226613044739,
+   "words": [
+    {
+     "word": " Pas",
+     "start": 9.3,
+     "end": 9.34,
+     "probability": 0.5556640625
+    },
+    {
+     "word": " me",
+     "start": 9.34,
+     "end": 9.42,
+     "probability": 0.93896484375
+    },
+    {
+     "word": " dire,",
+     "start": 9.42,
+     "end": 9.52,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " ouais,",
+     "start": 9.54,
+     "end": 9.68,
+     "probability": 0.400634765625
+    },
+    {
+     "word": " moi",
+     "start": 9.68,
+     "end": 9.82,
+     "probability": 0.693359375
+    },
+    {
+     "word": " je",
+     "start": 9.82,
+     "end": 10.0,
+     "probability": 0.6650390625
+    },
+    {
+     "word": " vais",
+     "start": 10.0,
+     "end": 10.04,
+     "probability": 0.326416015625
+    },
+    {
+     "word": " mettre",
+     "start": 10.04,
+     "end": 10.18,
+     "probability": 0.34130859375
+    },
+    {
+     "word": " de",
+     "start": 10.18,
+     "end": 10.32,
+     "probability": 0.78515625
+    },
+    {
+     "word": " côté,",
+     "start": 10.32,
+     "end": 10.44,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " ouais,",
+     "start": 10.5,
+     "end": 10.66,
+     "probability": 0.89453125
+    },
+    {
+     "word": " mets",
+     "start": 10.7,
+     "end": 10.78,
+     "probability": 0.71630859375
+    },
+    {
+     "word": " de",
+     "start": 10.78,
+     "end": 10.96,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " côté,",
+     "start": 10.96,
+     "end": 11.14,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " mais...",
+     "start": 11.78,
+     "end": 12.02,
+     "probability": 0.615234375
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 12.02,
+   "end": 14.52,
+   "text": " investis, investis, fais de l'argent pour amener plus d'argent.",
+   "tokens": [
+    50950,
+    1963,
+    271,
+    11,
+    1963,
+    271,
+    11,
+    12153,
+    368,
+    287,
+    6,
+    29757,
+    2016,
+    669,
+    7971,
+    1804,
+    274,
+    6,
+    29757,
+    13,
+    51100
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2900681420770615,
+   "compression_ratio": 1.9379084967320261,
+   "no_speech_prob": 0.6204226613044739,
+   "words": [
+    {
+     "word": " investis,",
+     "start": 12.02,
+     "end": 12.38,
+     "probability": 0.7451171875
+    },
+    {
+     "word": " investis,",
+     "start": 12.5,
+     "end": 12.78,
+     "probability": 0.982421875
+    },
+    {
+     "word": " fais",
+     "start": 12.86,
+     "end": 12.92,
+     "probability": 0.61767578125
+    },
+    {
+     "word": " de",
+     "start": 12.92,
+     "end": 13.02,
+     "probability": 0.98193359375
+    },
+    {
+     "word": " l",
+     "start": 13.02,
+     "end": 13.12,
+     "probability": 0.99853515625
+    },
+    {
+     "word": "'argent",
+     "start": 13.12,
+     "end": 13.26,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " pour",
+     "start": 13.26,
+     "end": 13.46,
+     "probability": 0.9287109375
+    },
+    {
+     "word": " amener",
+     "start": 13.46,
+     "end": 13.7,
+     "probability": 0.6689453125
+    },
+    {
+     "word": " plus",
+     "start": 13.7,
+     "end": 14.08,
+     "probability": 0.84375
+    },
+    {
+     "word": " d",
+     "start": 14.08,
+     "end": 14.28,
+     "probability": 0.974609375
+    },
+    {
+     "word": "'argent.",
+     "start": 14.28,
+     "end": 14.52,
+     "probability": 0.998046875
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 0,
+   "start": 14.92,
+   "end": 16.92,
+   "text": " Fais rentrer plus d'argent que ce que tu dépenses combien ?",
+   "tokens": [
+    51100,
+    479,
+    1527,
+    6214,
+    9797,
+    1804,
+    274,
+    6,
+    29757,
+    631,
+    1769,
+    631,
+    2604,
+    27998,
+    9085,
+    48975,
+    2506,
+    51204
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2900681420770615,
+   "compression_ratio": 1.9379084967320261,
+   "no_speech_prob": 0.6204226613044739,
+   "words": [
+    {
+     "word": " Fais",
+     "start": 14.92,
+     "end": 15.04,
+     "probability": 0.91259765625
+    },
+    {
+     "word": " rentrer",
+     "start": 15.04,
+     "end": 15.3,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " plus",
+     "start": 15.3,
+     "end": 15.52,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " d",
+     "start": 15.52,
+     "end": 15.64,
+     "probability": 0.9970703125
+    },
+    {
+     "word": "'argent",
+     "start": 15.64,
+     "end": 15.76,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " que",
+     "start": 15.76,
+     "end": 15.9,
+     "probability": 0.5185546875
+    },
+    {
+     "word": " ce",
+     "start": 15.9,
+     "end": 15.98,
+     "probability": 0.869140625
+    },
+    {
+     "word": " que",
+     "start": 15.98,
+     "end": 16.12,
+     "probability": 0.986328125
+    },
+    {
+     "word": " tu",
+     "start": 16.12,
+     "end": 16.3,
+     "probability": 0.8896484375
+    },
+    {
+     "word": " dépenses",
+     "start": 16.3,
+     "end": 16.6,
+     "probability": 0.97021484375
+    },
+    {
+     "word": " combien",
+     "start": 16.6,
+     "end": 16.8,
+     "probability": 0.71728515625
+    },
+    {
+     "word": " ?",
+     "start": 16.8,
+     "end": 16.92,
+     "probability": 0.8017578125
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 0,
+   "start": 16.92,
+   "end": 17.94,
+   "text": " 2000, fais rentrer 4.",
+   "tokens": [
+    51204,
+    8132,
+    11,
+    12153,
+    6214,
+    9797,
+    1017,
+    13,
+    51274
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2900681420770615,
+   "compression_ratio": 1.9379084967320261,
+   "no_speech_prob": 0.6204226613044739,
+   "words": [
+    {
+     "word": " 2000,",
+     "start": 16.92,
+     "end": 17.2,
+     "probability": 0.671875
+    },
+    {
+     "word": " fais",
+     "start": 17.22,
+     "end": 17.32,
+     "probability": 0.97705078125
+    },
+    {
+     "word": " rentrer",
+     "start": 17.32,
+     "end": 17.6,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " 4.",
+     "start": 17.6,
+     "end": 17.94,
+     "probability": 0.82666015625
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 0,
+   "start": 18.28,
+   "end": 20.46,
+   "text": " Tu dépenses 4, fais rentrer 8. C'est comme ça la vie.",
+   "tokens": [
+    51274,
+    7836,
+    27998,
+    9085,
+    1017,
+    11,
+    12153,
+    6214,
+    9797,
+    1649,
+    13,
+    383,
+    6,
+    377,
+    5173,
+    2788,
+    635,
+    4941,
+    13,
+    51390
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2900681420770615,
+   "compression_ratio": 1.9379084967320261,
+   "no_speech_prob": 0.6204226613044739,
+   "words": [
+    {
+     "word": " Tu",
+     "start": 18.28,
+     "end": 18.46,
+     "probability": 0.9462890625
+    },
+    {
+     "word": " dépenses",
+     "start": 18.46,
+     "end": 18.74,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " 4,",
+     "start": 18.74,
+     "end": 18.88,
+     "probability": 0.98681640625
+    },
+    {
+     "word": " fais",
+     "start": 18.92,
+     "end": 19.0,
+     "probability": 0.994140625
+    },
+    {
+     "word": " rentrer",
+     "start": 19.0,
+     "end": 19.3,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " 8.",
+     "start": 19.3,
+     "end": 19.56,
+     "probability": 0.9853515625
+    },
+    {
+     "word": " C",
+     "start": 19.7,
+     "end": 19.84,
+     "probability": 0.99609375
+    },
+    {
+     "word": "'est",
+     "start": 19.84,
+     "end": 19.86,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " comme",
+     "start": 19.86,
+     "end": 20.02,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " ça",
+     "start": 20.02,
+     "end": 20.16,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " la",
+     "start": 20.16,
+     "end": 20.3,
+     "probability": 0.515625
+    },
+    {
+     "word": " vie.",
+     "start": 20.3,
+     "end": 20.46,
+     "probability": 0.9990234375
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "seek": 0,
+   "start": 20.56,
+   "end": 22.08,
+   "text": " Pas me dire, ouais, je vais mettre de côté...",
+   "tokens": [
+    51390,
+    14199,
+    385,
+    1264,
+    11,
+    30570,
+    11,
+    1506,
+    9369,
+    14997,
+    368,
+    18437,
+    485,
+    51460
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2900681420770615,
+   "compression_ratio": 1.9379084967320261,
+   "no_speech_prob": 0.6204226613044739,
+   "words": [
+    {
+     "word": " Pas",
+     "start": 20.56,
+     "end": 20.7,
+     "probability": 0.96826171875
+    },
+    {
+     "word": " me",
+     "start": 20.7,
+     "end": 20.8,
+     "probability": 0.98486328125
+    },
+    {
+     "word": " dire,",
+     "start": 20.8,
+     "end": 20.86,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " ouais,",
+     "start": 20.88,
+     "end": 20.94,
+     "probability": 0.8037109375
+    },
+    {
+     "word": " je",
+     "start": 20.94,
+     "end": 21.02,
+     "probability": 0.95361328125
+    },
+    {
+     "word": " vais",
+     "start": 21.02,
+     "end": 21.06,
+     "probability": 0.8310546875
+    },
+    {
+     "word": " mettre",
+     "start": 21.06,
+     "end": 21.22,
+     "probability": 0.96337890625
+    },
+    {
+     "word": " de",
+     "start": 21.22,
+     "end": 21.38,
+     "probability": 0.98876953125
+    },
+    {
+     "word": " côté...",
+     "start": 21.38,
+     "end": 22.08,
+     "probability": 0.6201171875
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "seek": 0,
+   "start": 22.08,
+   "end": 24.26,
+   "text": " les 500 euros que tu mets de côté, non, moi je préfère...",
+   "tokens": [
+    51460,
+    1512,
+    5923,
+    14160,
+    631,
+    2604,
+    37231,
+    368,
+    18437,
+    11,
+    2107,
+    11,
+    7748,
+    1506,
+    31139,
+    4212,
+    485,
+    51570
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2900681420770615,
+   "compression_ratio": 1.9379084967320261,
+   "no_speech_prob": 0.6204226613044739,
+   "words": [
+    {
+     "word": " les",
+     "start": 22.08,
+     "end": 22.18,
+     "probability": 0.11553955078125
+    },
+    {
+     "word": " 500",
+     "start": 22.18,
+     "end": 22.4,
+     "probability": 0.7802734375
+    },
+    {
+     "word": " euros",
+     "start": 22.4,
+     "end": 22.48,
+     "probability": 0.62841796875
+    },
+    {
+     "word": " que",
+     "start": 22.48,
+     "end": 22.56,
+     "probability": 0.72607421875
+    },
+    {
+     "word": " tu",
+     "start": 22.56,
+     "end": 22.62,
+     "probability": 0.8310546875
+    },
+    {
+     "word": " mets",
+     "start": 22.62,
+     "end": 22.72,
+     "probability": 0.9150390625
+    },
+    {
+     "word": " de",
+     "start": 22.72,
+     "end": 22.9,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " côté,",
+     "start": 22.9,
+     "end": 23.04,
+     "probability": 0.990234375
+    },
+    {
+     "word": " non,",
+     "start": 23.14,
+     "end": 23.28,
+     "probability": 0.955078125
+    },
+    {
+     "word": " moi",
+     "start": 23.32,
+     "end": 23.46,
+     "probability": 0.9033203125
+    },
+    {
+     "word": " je",
+     "start": 23.46,
+     "end": 23.5,
+     "probability": 0.8876953125
+    },
+    {
+     "word": " préfère...",
+     "start": 23.5,
+     "end": 24.26,
+     "probability": 0.68017578125
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "seek": 0,
+   "start": 24.26,
+   "end": 25.92,
+   "text": " les dépenser pour mon état psychologique.",
+   "tokens": [
+    51570,
+    1512,
+    27998,
+    30041,
+    2016,
+    1108,
+    4823,
+    267,
+    4681,
+    43136,
+    13,
+    51670
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2900681420770615,
+   "compression_ratio": 1.9379084967320261,
+   "no_speech_prob": 0.6204226613044739,
+   "words": [
+    {
+     "word": " les",
+     "start": 24.26,
+     "end": 24.52,
+     "probability": 0.96728515625
+    },
+    {
+     "word": " dépenser",
+     "start": 24.52,
+     "end": 24.78,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " pour",
+     "start": 24.78,
+     "end": 24.98,
+     "probability": 0.99072265625
+    },
+    {
+     "word": " mon",
+     "start": 24.98,
+     "end": 25.1,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " état",
+     "start": 25.1,
+     "end": 25.26,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " psychologique.",
+     "start": 25.26,
+     "end": 25.92,
+     "probability": 0.9970703125
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "seek": 0,
+   "start": 26.599999999999998,
+   "end": 28.76,
+   "text": " Amam, salle de sport, vêtements, tout.",
+   "tokens": [
+    51670,
+    2012,
+    335,
+    11,
+    262,
+    11780,
+    368,
+    7282,
+    11,
+    371,
+    15519,
+    6400,
+    11,
+    3486,
+    13,
+    51810
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2900681420770615,
+   "compression_ratio": 1.9379084967320261,
+   "no_speech_prob": 0.6204226613044739,
+   "words": [
+    {
+     "word": " Amam,",
+     "start": 26.599999999999998,
+     "end": 26.88,
+     "probability": 0.1031494140625
+    },
+    {
+     "word": " salle",
+     "start": 27.26,
+     "end": 27.4,
+     "probability": 0.984375
+    },
+    {
+     "word": " de",
+     "start": 27.4,
+     "end": 27.64,
+     "probability": 0.98828125
+    },
+    {
+     "word": " sport,",
+     "start": 27.64,
+     "end": 27.82,
+     "probability": 0.94970703125
+    },
+    {
+     "word": " vêtements,",
+     "start": 28.04,
+     "end": 28.44,
+     "probability": 0.94287109375
+    },
+    {
+     "word": " tout.",
+     "start": 28.46,
+     "end": 28.76,
+     "probability": 0.99267578125
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "seek": 2876,
+   "start": 28.76,
+   "end": 31.16,
+   "text": " Je dépense tout, je me fais plaisir.",
+   "tokens": [
+    50364,
+    2588,
+    27998,
+    1288,
+    3486,
+    11,
+    1506,
+    385,
+    12153,
+    32756,
+    13,
+    50486
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3095432356292126,
+   "compression_ratio": 2.543010752688172,
+   "no_speech_prob": 0.48709720373153687,
+   "words": [
+    {
+     "word": " Je",
+     "start": 28.76,
+     "end": 29.14,
+     "probability": 0.315673828125
+    },
+    {
+     "word": " dépense",
+     "start": 29.14,
+     "end": 29.48,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " tout,",
+     "start": 29.48,
+     "end": 29.8,
+     "probability": 0.9853515625
+    },
+    {
+     "word": " je",
+     "start": 30.32,
+     "end": 30.44,
+     "probability": 0.57666015625
+    },
+    {
+     "word": " me",
+     "start": 30.44,
+     "end": 30.58,
+     "probability": 0.583984375
+    },
+    {
+     "word": " fais",
+     "start": 30.58,
+     "end": 30.68,
+     "probability": 0.9296875
+    },
+    {
+     "word": " plaisir.",
+     "start": 30.68,
+     "end": 31.16,
+     "probability": 0.99267578125
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "seek": 2876,
+   "start": 31.56,
+   "end": 33.44,
+   "text": " Je ne sais pas dans ce cas je vais mourir, c'est tout.",
+   "tokens": [
+    50486,
+    2588,
+    408,
+    11757,
+    1736,
+    2680,
+    1769,
+    3058,
+    1506,
+    9369,
+    22235,
+    347,
+    11,
+    269,
+    6,
+    377,
+    3486,
+    13,
+    50622
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3095432356292126,
+   "compression_ratio": 2.543010752688172,
+   "no_speech_prob": 0.48709720373153687,
+   "words": [
+    {
+     "word": " Je",
+     "start": 31.56,
+     "end": 31.72,
+     "probability": 0.6318359375
+    },
+    {
+     "word": " ne",
+     "start": 31.72,
+     "end": 31.96,
+     "probability": 0.7060546875
+    },
+    {
+     "word": " sais",
+     "start": 31.96,
+     "end": 31.96,
+     "probability": 0.95947265625
+    },
+    {
+     "word": " pas",
+     "start": 31.96,
+     "end": 32.12,
+     "probability": 0.99072265625
+    },
+    {
+     "word": " dans",
+     "start": 32.12,
+     "end": 32.18,
+     "probability": 0.2490234375
+    },
+    {
+     "word": " ce",
+     "start": 32.18,
+     "end": 32.26,
+     "probability": 0.6396484375
+    },
+    {
+     "word": " cas",
+     "start": 32.26,
+     "end": 32.34,
+     "probability": 0.904296875
+    },
+    {
+     "word": " je",
+     "start": 32.34,
+     "end": 32.44,
+     "probability": 0.385498046875
+    },
+    {
+     "word": " vais",
+     "start": 32.44,
+     "end": 32.58,
+     "probability": 0.96484375
+    },
+    {
+     "word": " mourir,",
+     "start": 32.58,
+     "end": 32.96,
+     "probability": 0.95849609375
+    },
+    {
+     "word": " c",
+     "start": 33.16,
+     "end": 33.24,
+     "probability": 0.87060546875
+    },
+    {
+     "word": "'est",
+     "start": 33.24,
+     "end": 33.24,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " tout.",
+     "start": 33.24,
+     "end": 33.44,
+     "probability": 0.96240234375
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "seek": 2876,
+   "start": 34.08,
+   "end": 35.02,
+   "text": " Ou c'est le droit au bout.",
+   "tokens": [
+    50622,
+    11710,
+    269,
+    6,
+    377,
+    476,
+    25971,
+    1609,
+    15738,
+    13,
+    50722
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3095432356292126,
+   "compression_ratio": 2.543010752688172,
+   "no_speech_prob": 0.48709720373153687,
+   "words": [
+    {
+     "word": " Ou",
+     "start": 34.08,
+     "end": 34.22,
+     "probability": 0.356689453125
+    },
+    {
+     "word": " c",
+     "start": 34.22,
+     "end": 34.42,
+     "probability": 0.943359375
+    },
+    {
+     "word": "'est",
+     "start": 34.42,
+     "end": 34.42,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " le",
+     "start": 34.42,
+     "end": 34.5,
+     "probability": 0.297119140625
+    },
+    {
+     "word": " droit",
+     "start": 34.5,
+     "end": 34.6,
+     "probability": 0.82080078125
+    },
+    {
+     "word": " au",
+     "start": 34.6,
+     "end": 34.78,
+     "probability": 0.54296875
+    },
+    {
+     "word": " bout.",
+     "start": 34.78,
+     "end": 35.02,
+     "probability": 0.63037109375
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "seek": 2876,
+   "start": 42.2,
+   "end": 45.42,
+   "text": " Les amis, les amis, les amis, les amis, ce qui vient...",
+   "tokens": [
+    51030,
+    6965,
+    32929,
+    11,
+    1512,
+    32929,
+    11,
+    1512,
+    32929,
+    11,
+    1512,
+    32929,
+    11,
+    1769,
+    1956,
+    22876,
+    485,
+    51196
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3095432356292126,
+   "compression_ratio": 2.543010752688172,
+   "no_speech_prob": 0.48709720373153687,
+   "words": [
+    {
+     "word": " Les",
+     "start": 42.2,
+     "end": 42.42,
+     "probability": 0.86767578125
+    },
+    {
+     "word": " amis,",
+     "start": 42.42,
+     "end": 42.7,
+     "probability": 0.9775390625
+    },
+    {
+     "word": " les",
+     "start": 43.02,
+     "end": 43.14,
+     "probability": 0.349609375
+    },
+    {
+     "word": " amis,",
+     "start": 43.14,
+     "end": 43.46,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " les",
+     "start": 43.86,
+     "end": 43.98,
+     "probability": 0.69677734375
+    },
+    {
+     "word": " amis,",
+     "start": 43.98,
+     "end": 44.68,
+     "probability": 0.998046875
+    },
+    {
+     "word": " les",
+     "start": 44.68,
+     "end": 44.68,
+     "probability": 0.50146484375
+    },
+    {
+     "word": " amis,",
+     "start": 44.68,
+     "end": 44.78,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " ce",
+     "start": 44.88,
+     "end": 44.88,
+     "probability": 0.638671875
+    },
+    {
+     "word": " qui",
+     "start": 44.88,
+     "end": 44.98,
+     "probability": 0.603515625
+    },
+    {
+     "word": " vient...",
+     "start": 44.98,
+     "end": 45.42,
+     "probability": 0.58837890625
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "seek": 2876,
+   "start": 45.42,
+   "end": 48.08,
+   "text": " Les amis, les amis, ce qui vient de dire là c'est...",
+   "tokens": [
+    51196,
+    6965,
+    32929,
+    11,
+    1512,
+    32929,
+    11,
+    1769,
+    1956,
+    22876,
+    368,
+    1264,
+    3684,
+    269,
+    6,
+    377,
+    485,
+    51326
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3095432356292126,
+   "compression_ratio": 2.543010752688172,
+   "no_speech_prob": 0.48709720373153687,
+   "words": [
+    {
+     "word": " Les",
+     "start": 45.42,
+     "end": 45.72,
+     "probability": 0.49609375
+    },
+    {
+     "word": " amis,",
+     "start": 45.72,
+     "end": 45.92,
+     "probability": 0.998046875
+    },
+    {
+     "word": " les",
+     "start": 46.3,
+     "end": 46.42,
+     "probability": 0.34423828125
+    },
+    {
+     "word": " amis,",
+     "start": 46.42,
+     "end": 46.62,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " ce",
+     "start": 46.68,
+     "end": 46.74,
+     "probability": 0.86376953125
+    },
+    {
+     "word": " qui",
+     "start": 46.74,
+     "end": 46.84,
+     "probability": 0.875
+    },
+    {
+     "word": " vient",
+     "start": 46.84,
+     "end": 46.96,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " de",
+     "start": 46.96,
+     "end": 47.06,
+     "probability": 0.919921875
+    },
+    {
+     "word": " dire",
+     "start": 47.06,
+     "end": 47.16,
+     "probability": 0.98779296875
+    },
+    {
+     "word": " là",
+     "start": 47.16,
+     "end": 47.3,
+     "probability": 0.912109375
+    },
+    {
+     "word": " c",
+     "start": 47.3,
+     "end": 47.42,
+     "probability": 0.449951171875
+    },
+    {
+     "word": "'est...",
+     "start": 47.42,
+     "end": 48.08,
+     "probability": 0.90380859375
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "seek": 2876,
+   "start": 48.08,
+   "end": 50.22,
+   "text": " Les amis, ce qui vient de dire là c'est très important que vous l'appliquiez",
+   "tokens": [
+    51326,
+    6965,
+    32929,
+    11,
+    1769,
+    1956,
+    22876,
+    368,
+    1264,
+    3684,
+    269,
+    6,
+    377,
+    5732,
+    1021,
+    631,
+    2630,
+    287,
+    6,
+    1746,
+    2081,
+    358,
+    18812,
+    51436
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3095432356292126,
+   "compression_ratio": 2.543010752688172,
+   "no_speech_prob": 0.48709720373153687,
+   "words": [
+    {
+     "word": " Les",
+     "start": 48.08,
+     "end": 48.3,
+     "probability": 0.84228515625
+    },
+    {
+     "word": " amis,",
+     "start": 48.3,
+     "end": 48.44,
+     "probability": 0.998046875
+    },
+    {
+     "word": " ce",
+     "start": 48.52,
+     "end": 48.54,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " qui",
+     "start": 48.54,
+     "end": 48.62,
+     "probability": 0.90087890625
+    },
+    {
+     "word": " vient",
+     "start": 48.62,
+     "end": 48.72,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " de",
+     "start": 48.72,
+     "end": 48.88,
+     "probability": 0.9814453125
+    },
+    {
+     "word": " dire",
+     "start": 48.88,
+     "end": 48.88,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " là",
+     "start": 48.88,
+     "end": 49.0,
+     "probability": 0.98876953125
+    },
+    {
+     "word": " c",
+     "start": 49.0,
+     "end": 49.08,
+     "probability": 0.80615234375
+    },
+    {
+     "word": "'est",
+     "start": 49.08,
+     "end": 49.14,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " très",
+     "start": 49.14,
+     "end": 49.4,
+     "probability": 0.9580078125
+    },
+    {
+     "word": " important",
+     "start": 49.4,
+     "end": 49.66,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " que",
+     "start": 49.66,
+     "end": 49.74,
+     "probability": 0.9580078125
+    },
+    {
+     "word": " vous",
+     "start": 49.74,
+     "end": 49.82,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " l",
+     "start": 49.82,
+     "end": 49.94,
+     "probability": 0.986328125
+    },
+    {
+     "word": "'appliquiez",
+     "start": 49.94,
+     "end": 50.22,
+     "probability": 0.90625
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "seek": 2876,
+   "start": 50.22,
+   "end": 52.32,
+   "text": " mais pas pour les raisons que vous pensez.",
+   "tokens": [
+    51436,
+    2420,
+    1736,
+    2016,
+    1512,
+    4000,
+    892,
+    631,
+    2630,
+    11209,
+    89,
+    13,
+    51536
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3095432356292126,
+   "compression_ratio": 2.543010752688172,
+   "no_speech_prob": 0.48709720373153687,
+   "words": [
+    {
+     "word": " mais",
+     "start": 50.22,
+     "end": 50.38,
+     "probability": 0.63525390625
+    },
+    {
+     "word": " pas",
+     "start": 50.38,
+     "end": 50.56,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " pour",
+     "start": 50.56,
+     "end": 50.72,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " les",
+     "start": 50.72,
+     "end": 50.78,
+     "probability": 0.98779296875
+    },
+    {
+     "word": " raisons",
+     "start": 50.78,
+     "end": 50.96,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " que",
+     "start": 50.96,
+     "end": 51.08,
+     "probability": 0.9013671875
+    },
+    {
+     "word": " vous",
+     "start": 51.08,
+     "end": 51.16,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " pensez.",
+     "start": 51.16,
+     "end": 52.32,
+     "probability": 0.9853515625
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "seek": 2876,
+   "start": 52.86,
+   "end": 55.12,
+   "text": " Les amis, ce qui vient de dire là c'est très important que vous l'appliquiez",
+   "tokens": [
+    51560,
+    6965,
+    32929,
+    11,
+    1769,
+    1956,
+    22876,
+    368,
+    1264,
+    3684,
+    269,
+    6,
+    377,
+    5732,
+    1021,
+    631,
+    2630,
+    287,
+    6,
+    1746,
+    2081,
+    358,
+    18812,
+    51680
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3095432356292126,
+   "compression_ratio": 2.543010752688172,
+   "no_speech_prob": 0.48709720373153687,
+   "words": [
+    {
+     "word": " Les",
+     "start": 52.86,
+     "end": 53.02,
+     "probability": 0.97119140625
+    },
+    {
+     "word": " amis,",
+     "start": 53.02,
+     "end": 53.2,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " ce",
+     "start": 53.22,
+     "end": 53.38,
+     "probability": 0.998046875
+    },
+    {
+     "word": " qui",
+     "start": 53.38,
+     "end": 53.46,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " vient",
+     "start": 53.46,
+     "end": 53.6,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " de",
+     "start": 53.6,
+     "end": 53.74,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " dire",
+     "start": 53.74,
+     "end": 53.74,
+     "probability": 0.998046875
+    },
+    {
+     "word": " là",
+     "start": 53.74,
+     "end": 53.86,
+     "probability": 0.99609375
+    },
+    {
+     "word": " c",
+     "start": 53.86,
+     "end": 54.0,
+     "probability": 0.982421875
+    },
+    {
+     "word": "'est",
+     "start": 54.0,
+     "end": 54.0,
+     "probability": 1.0
+    },
+    {
+     "word": " très",
+     "start": 54.0,
+     "end": 54.3,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " important",
+     "start": 54.3,
+     "end": 54.58,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " que",
+     "start": 54.58,
+     "end": 54.64,
+     "probability": 0.99609375
+    },
+    {
+     "word": " vous",
+     "start": 54.64,
+     "end": 54.7,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " l",
+     "start": 54.7,
+     "end": 54.8,
+     "probability": 0.9970703125
+    },
+    {
+     "word": "'appliquiez",
+     "start": 54.8,
+     "end": 55.12,
+     "probability": 0.99462890625
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "seek": 2876,
+   "start": 55.12,
+   "end": 56.54,
+   "text": " mais pas pour les raisons que vous pensez.",
+   "tokens": [
+    51680,
+    2420,
+    1736,
+    2016,
+    1512,
+    4000,
+    892,
+    631,
+    2630,
+    11209,
+    89,
+    13,
+    51780
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3095432356292126,
+   "compression_ratio": 2.543010752688172,
+   "no_speech_prob": 0.48709720373153687,
+   "words": [
+    {
+     "word": " mais",
+     "start": 55.12,
+     "end": 55.28,
+     "probability": 0.96826171875
+    },
+    {
+     "word": " pas",
+     "start": 55.28,
+     "end": 55.4,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " pour",
+     "start": 55.4,
+     "end": 55.56,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " les",
+     "start": 55.56,
+     "end": 55.64,
+     "probability": 0.99609375
+    },
+    {
+     "word": " raisons",
+     "start": 55.64,
+     "end": 55.86,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " que",
+     "start": 55.86,
+     "end": 55.9,
+     "probability": 0.98779296875
+    },
+    {
+     "word": " vous",
+     "start": 55.9,
+     "end": 56.02,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " pensez.",
+     "start": 56.02,
+     "end": 56.54,
+     "probability": 0.9970703125
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "seek": 5876,
+   "start": 64.2,
+   "end": 73.2,
+   "text": " La manière dont vous voyez de l'argent va directement impacter à quel point votre",
+   "tokens": [
+    50364,
+    2369,
+    22267,
+    9400,
+    2630,
+    31503,
+    368,
+    287,
+    6,
+    29757,
+    2773,
+    37297,
+    704,
+    14125,
+    1531,
+    7178,
+    935,
+    10087,
+    51080
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2367550532023112,
+   "compression_ratio": 1.4497354497354498,
+   "no_speech_prob": 0.7792761921882629,
+   "words": [
+    {
+     "word": " La",
+     "start": 64.2,
+     "end": 64.56,
+     "probability": 0.40185546875
+    },
+    {
+     "word": " manière",
+     "start": 64.56,
+     "end": 64.9,
+     "probability": 0.97412109375
+    },
+    {
+     "word": " dont",
+     "start": 64.9,
+     "end": 67.86,
+     "probability": 0.83837890625
+    },
+    {
+     "word": " vous",
+     "start": 67.86,
+     "end": 67.98,
+     "probability": 0.89208984375
+    },
+    {
+     "word": " voyez",
+     "start": 67.98,
+     "end": 68.2,
+     "probability": 0.984375
+    },
+    {
+     "word": " de",
+     "start": 68.2,
+     "end": 68.3,
+     "probability": 0.77880859375
+    },
+    {
+     "word": " l",
+     "start": 68.3,
+     "end": 68.4,
+     "probability": 0.99755859375
+    },
+    {
+     "word": "'argent",
+     "start": 68.4,
+     "end": 68.5,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " va",
+     "start": 68.5,
+     "end": 71.3,
+     "probability": 0.95556640625
+    },
+    {
+     "word": " directement",
+     "start": 71.3,
+     "end": 71.74,
+     "probability": 0.9736328125
+    },
+    {
+     "word": " impacter",
+     "start": 71.74,
+     "end": 72.42,
+     "probability": 0.84619140625
+    },
+    {
+     "word": " à",
+     "start": 72.42,
+     "end": 72.7,
+     "probability": 0.8798828125
+    },
+    {
+     "word": " quel",
+     "start": 72.7,
+     "end": 72.82,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " point",
+     "start": 72.82,
+     "end": 72.92,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " votre",
+     "start": 72.92,
+     "end": 73.2,
+     "probability": 0.98779296875
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "seek": 5876,
+   "start": 73.2,
+   "end": 74.44,
+   "text": " poche sera remplie.",
+   "tokens": [
+    51080,
+    714,
+    1876,
+    15021,
+    36576,
+    414,
+    13,
+    51140
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2367550532023112,
+   "compression_ratio": 1.4497354497354498,
+   "no_speech_prob": 0.7792761921882629,
+   "words": [
+    {
+     "word": " poche",
+     "start": 73.2,
+     "end": 73.6,
+     "probability": 0.998046875
+    },
+    {
+     "word": " sera",
+     "start": 73.6,
+     "end": 73.86,
+     "probability": 0.826171875
+    },
+    {
+     "word": " remplie.",
+     "start": 73.86,
+     "end": 74.44,
+     "probability": 0.74609375
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "seek": 5876,
+   "start": 74.66,
+   "end": 76.74,
+   "text": " Ce qui décrit l'arme, c'est une mentalité d'abondance.",
+   "tokens": [
+    51140,
+    8257,
+    1956,
+    9198,
+    3210,
+    287,
+    6,
+    35890,
+    11,
+    269,
+    6,
+    377,
+    2251,
+    4973,
+    5066,
+    274,
+    6,
+    455,
+    684,
+    719,
+    13,
+    51264
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2367550532023112,
+   "compression_ratio": 1.4497354497354498,
+   "no_speech_prob": 0.7792761921882629,
+   "words": [
+    {
+     "word": " Ce",
+     "start": 74.66,
+     "end": 74.7,
+     "probability": 0.498291015625
+    },
+    {
+     "word": " qui",
+     "start": 74.7,
+     "end": 74.82,
+     "probability": 0.921875
+    },
+    {
+     "word": " décrit",
+     "start": 74.82,
+     "end": 75.1,
+     "probability": 0.958984375
+    },
+    {
+     "word": " l",
+     "start": 75.1,
+     "end": 75.22,
+     "probability": 0.6455078125
+    },
+    {
+     "word": "'arme,",
+     "start": 75.22,
+     "end": 75.32,
+     "probability": 0.76806640625
+    },
+    {
+     "word": " c",
+     "start": 75.46,
+     "end": 75.52,
+     "probability": 0.98583984375
+    },
+    {
+     "word": "'est",
+     "start": 75.52,
+     "end": 75.54,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " une",
+     "start": 75.54,
+     "end": 75.62,
+     "probability": 0.92041015625
+    },
+    {
+     "word": " mentalité",
+     "start": 75.62,
+     "end": 76.06,
+     "probability": 0.9921875
+    },
+    {
+     "word": " d",
+     "start": 76.06,
+     "end": 76.24,
+     "probability": 0.99609375
+    },
+    {
+     "word": "'abondance.",
+     "start": 76.24,
+     "end": 76.74,
+     "probability": 0.99658203125
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "seek": 5876,
+   "start": 77.0,
+   "end": 80.28,
+   "text": " La raison sur un point, c'est qu'économiser de l'argent ne changera absolument rien",
+   "tokens": [
+    51264,
+    2369,
+    28402,
+    1022,
+    517,
+    935,
+    11,
+    269,
+    6,
+    377,
+    421,
+    6,
+    526,
+    2291,
+    6694,
+    368,
+    287,
+    6,
+    29757,
+    408,
+    1534,
+    1663,
+    34508,
+    13355,
+    51444
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2367550532023112,
+   "compression_ratio": 1.4497354497354498,
+   "no_speech_prob": 0.7792761921882629,
+   "words": [
+    {
+     "word": " La",
+     "start": 77.0,
+     "end": 77.08,
+     "probability": 0.54833984375
+    },
+    {
+     "word": " raison",
+     "start": 77.08,
+     "end": 77.26,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " sur",
+     "start": 77.26,
+     "end": 77.42,
+     "probability": 0.7724609375
+    },
+    {
+     "word": " un",
+     "start": 77.42,
+     "end": 77.56,
+     "probability": 0.89111328125
+    },
+    {
+     "word": " point,",
+     "start": 77.56,
+     "end": 77.88,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " c",
+     "start": 78.06,
+     "end": 78.08,
+     "probability": 0.9833984375
+    },
+    {
+     "word": "'est",
+     "start": 78.08,
+     "end": 78.14,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " qu",
+     "start": 78.14,
+     "end": 78.22,
+     "probability": 0.82666015625
+    },
+    {
+     "word": "'économiser",
+     "start": 78.22,
+     "end": 78.62,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " de",
+     "start": 78.62,
+     "end": 78.74,
+     "probability": 0.984375
+    },
+    {
+     "word": " l",
+     "start": 78.74,
+     "end": 78.8,
+     "probability": 0.99853515625
+    },
+    {
+     "word": "'argent",
+     "start": 78.8,
+     "end": 78.9,
+     "probability": 1.0
+    },
+    {
+     "word": " ne",
+     "start": 78.9,
+     "end": 79.08,
+     "probability": 0.97412109375
+    },
+    {
+     "word": " changera",
+     "start": 79.08,
+     "end": 79.38,
+     "probability": 0.93896484375
+    },
+    {
+     "word": " absolument",
+     "start": 79.38,
+     "end": 80.02,
+     "probability": 0.97802734375
+    },
+    {
+     "word": " rien",
+     "start": 80.02,
+     "end": 80.28,
+     "probability": 0.98779296875
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "seek": 5876,
+   "start": 80.28,
+   "end": 81.36,
+   "text": " à ta situation financière.",
+   "tokens": [
+    51444,
+    1531,
+    1846,
+    2590,
+    24323,
+    4212,
+    13,
+    51494
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2367550532023112,
+   "compression_ratio": 1.4497354497354498,
+   "no_speech_prob": 0.7792761921882629,
+   "words": [
+    {
+     "word": " à",
+     "start": 80.28,
+     "end": 80.54,
+     "probability": 0.73388671875
+    },
+    {
+     "word": " ta",
+     "start": 80.54,
+     "end": 80.6,
+     "probability": 0.81982421875
+    },
+    {
+     "word": " situation",
+     "start": 80.6,
+     "end": 81.04,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " financière.",
+     "start": 81.04,
+     "end": 81.36,
+     "probability": 0.998046875
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "seek": 8136,
+   "start": 83.2,
+   "end": 90.2,
+   "text": " La seule chose qui peut changer la donne, c'est ton niveau de revenu.",
+   "tokens": [
+    50364,
+    2369,
+    18800,
+    5111,
+    1956,
+    5977,
+    22822,
+    635,
+    21837,
+    11,
+    269,
+    6,
+    377,
+    2952,
+    19144,
+    368,
+    6158,
+    84,
+    13,
+    50806
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3803853534516834,
+   "compression_ratio": 1.1565217391304348,
+   "no_speech_prob": 0.7268512845039368,
+   "words": [
+    {
+     "word": " La",
+     "start": 83.2,
+     "end": 83.7,
+     "probability": 0.2314453125
+    },
+    {
+     "word": " seule",
+     "start": 83.7,
+     "end": 83.96,
+     "probability": 0.98486328125
+    },
+    {
+     "word": " chose",
+     "start": 83.96,
+     "end": 85.04,
+     "probability": 0.96435546875
+    },
+    {
+     "word": " qui",
+     "start": 85.04,
+     "end": 85.1,
+     "probability": 0.970703125
+    },
+    {
+     "word": " peut",
+     "start": 85.1,
+     "end": 85.24,
+     "probability": 0.97265625
+    },
+    {
+     "word": " changer",
+     "start": 85.24,
+     "end": 87.02,
+     "probability": 0.97412109375
+    },
+    {
+     "word": " la",
+     "start": 87.02,
+     "end": 87.2,
+     "probability": 0.9443359375
+    },
+    {
+     "word": " donne,",
+     "start": 87.2,
+     "end": 87.34,
+     "probability": 0.9833984375
+    },
+    {
+     "word": " c",
+     "start": 89.58,
+     "end": 89.58,
+     "probability": 0.69970703125
+    },
+    {
+     "word": "'est",
+     "start": 89.58,
+     "end": 89.62,
+     "probability": 0.998046875
+    },
+    {
+     "word": " ton",
+     "start": 89.62,
+     "end": 89.72,
+     "probability": 0.984375
+    },
+    {
+     "word": " niveau",
+     "start": 89.72,
+     "end": 89.96,
+     "probability": 0.9677734375
+    },
+    {
+     "word": " de",
+     "start": 89.96,
+     "end": 90.1,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " revenu.",
+     "start": 90.1,
+     "end": 90.35,
+     "probability": 0.876953125
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "seek": 8136,
+   "start": 106.52,
+   "end": 111.34,
+   "text": " Tu vas me dire oui mais Raze, en quoi dépenser plus d'argent ?",
+   "tokens": [
+    50806,
+    7836,
+    11481,
+    385,
+    1264,
+    14367,
+    2420,
+    497,
+    13660,
+    11,
+    465,
+    11714,
+    27998,
+    30041,
+    1804,
+    274,
+    6,
+    29757,
+    2506,
+    51860
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.3803853534516834,
+   "compression_ratio": 1.1565217391304348,
+   "no_speech_prob": 0.7268512845039368,
+   "words": [
+    {
+     "word": " Tu",
+     "start": 106.52,
+     "end": 106.6,
+     "probability": 0.7998046875
+    },
+    {
+     "word": " vas",
+     "start": 106.6,
+     "end": 106.66,
+     "probability": 0.98095703125
+    },
+    {
+     "word": " me",
+     "start": 106.66,
+     "end": 106.72,
+     "probability": 0.9677734375
+    },
+    {
+     "word": " dire",
+     "start": 106.72,
+     "end": 107.0,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " oui",
+     "start": 107.0,
+     "end": 108.58,
+     "probability": 0.453125
+    },
+    {
+     "word": " mais",
+     "start": 108.58,
+     "end": 108.78,
+     "probability": 0.8095703125
+    },
+    {
+     "word": " Raze,",
+     "start": 108.78,
+     "end": 109.1,
+     "probability": 0.54931640625
+    },
+    {
+     "word": " en",
+     "start": 109.6,
+     "end": 110.54,
+     "probability": 0.7783203125
+    },
+    {
+     "word": " quoi",
+     "start": 110.54,
+     "end": 110.64,
+     "probability": 0.998046875
+    },
+    {
+     "word": " dépenser",
+     "start": 110.64,
+     "end": 111.0,
+     "probability": 0.716796875
+    },
+    {
+     "word": " plus",
+     "start": 111.0,
+     "end": 111.26,
+     "probability": 0.94189453125
+    },
+    {
+     "word": " d",
+     "start": 111.26,
+     "end": 111.34,
+     "probability": 0.96533203125
+    },
+    {
+     "word": "'argent",
+     "start": 111.34,
+     "end": 111.34,
+     "probability": 0.986328125
+    },
+    {
+     "word": " ?",
+     "start": 111.34,
+     "end": 111.34,
+     "probability": 0.244384765625
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "seek": 11134,
+   "start": 111.34,
+   "end": 114.9,
+   "text": " ça va me faire en gagner plus. Parce qu'en fait quand tu rentres dans cette mentalité d'abondance,",
+   "tokens": [
+    50364,
+    2788,
+    2773,
+    385,
+    4865,
+    465,
+    45343,
+    1804,
+    13,
+    20429,
+    421,
+    6,
+    268,
+    3887,
+    6932,
+    2604,
+    6214,
+    495,
+    2680,
+    5550,
+    4973,
+    5066,
+    274,
+    6,
+    455,
+    684,
+    719,
+    11,
+    50526
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.21990084884190322,
+   "compression_ratio": 1.7079207920792079,
+   "no_speech_prob": 0.7269588112831116,
+   "words": [
+    {
+     "word": " ça",
+     "start": 111.34,
+     "end": 111.58,
+     "probability": 0.66552734375
+    },
+    {
+     "word": " va",
+     "start": 111.58,
+     "end": 111.7,
+     "probability": 0.97314453125
+    },
+    {
+     "word": " me",
+     "start": 111.7,
+     "end": 111.76,
+     "probability": 0.95654296875
+    },
+    {
+     "word": " faire",
+     "start": 111.76,
+     "end": 111.86,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " en",
+     "start": 111.86,
+     "end": 112.04,
+     "probability": 0.96875
+    },
+    {
+     "word": " gagner",
+     "start": 112.04,
+     "end": 112.16,
+     "probability": 0.9462890625
+    },
+    {
+     "word": " plus.",
+     "start": 112.16,
+     "end": 112.6,
+     "probability": 0.994140625
+    },
+    {
+     "word": " Parce",
+     "start": 112.82,
+     "end": 112.9,
+     "probability": 0.39453125
+    },
+    {
+     "word": " qu",
+     "start": 112.9,
+     "end": 112.92,
+     "probability": 0.765625
+    },
+    {
+     "word": "'en",
+     "start": 112.92,
+     "end": 112.94,
+     "probability": 0.99609375
+    },
+    {
+     "word": " fait",
+     "start": 112.94,
+     "end": 113.06,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " quand",
+     "start": 113.06,
+     "end": 113.18,
+     "probability": 0.67431640625
+    },
+    {
+     "word": " tu",
+     "start": 113.18,
+     "end": 113.34,
+     "probability": 0.99609375
+    },
+    {
+     "word": " rentres",
+     "start": 113.34,
+     "end": 113.54,
+     "probability": 0.96875
+    },
+    {
+     "word": " dans",
+     "start": 113.54,
+     "end": 113.72,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " cette",
+     "start": 113.72,
+     "end": 113.86,
+     "probability": 0.998046875
+    },
+    {
+     "word": " mentalité",
+     "start": 113.86,
+     "end": 114.26,
+     "probability": 0.99609375
+    },
+    {
+     "word": " d",
+     "start": 114.26,
+     "end": 114.42,
+     "probability": 0.9970703125
+    },
+    {
+     "word": "'abondance,",
+     "start": 114.42,
+     "end": 114.9,
+     "probability": 0.9970703125
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "seek": 11134,
+   "start": 115.14,
+   "end": 122.08,
+   "text": " à ce moment là l'argent c'est plus une ressource rare pour toi. C'est facile pour toi dans ton",
+   "tokens": [
+    50526,
+    1531,
+    1769,
+    1623,
+    3684,
+    287,
+    6,
+    29757,
+    269,
+    6,
+    377,
+    1804,
+    2251,
+    24689,
+    2948,
+    5892,
+    2016,
+    15648,
+    13,
+    383,
+    6,
+    377,
+    23670,
+    2016,
+    15648,
+    2680,
+    2952,
+    50892
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.21990084884190322,
+   "compression_ratio": 1.7079207920792079,
+   "no_speech_prob": 0.7269588112831116,
+   "words": [
+    {
+     "word": " à",
+     "start": 115.14,
+     "end": 115.22,
+     "probability": 0.98681640625
+    },
+    {
+     "word": " ce",
+     "start": 115.22,
+     "end": 115.3,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " moment",
+     "start": 115.3,
+     "end": 115.46,
+     "probability": 0.998046875
+    },
+    {
+     "word": " là",
+     "start": 115.46,
+     "end": 115.66,
+     "probability": 0.54833984375
+    },
+    {
+     "word": " l",
+     "start": 115.66,
+     "end": 115.82,
+     "probability": 0.58056640625
+    },
+    {
+     "word": "'argent",
+     "start": 115.82,
+     "end": 116.04,
+     "probability": 1.0
+    },
+    {
+     "word": " c",
+     "start": 116.04,
+     "end": 116.2,
+     "probability": 0.73828125
+    },
+    {
+     "word": "'est",
+     "start": 116.2,
+     "end": 116.24,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " plus",
+     "start": 116.24,
+     "end": 116.32,
+     "probability": 0.970703125
+    },
+    {
+     "word": " une",
+     "start": 116.32,
+     "end": 116.52,
+     "probability": 0.712890625
+    },
+    {
+     "word": " ressource",
+     "start": 116.52,
+     "end": 117.06,
+     "probability": 0.990234375
+    },
+    {
+     "word": " rare",
+     "start": 117.06,
+     "end": 117.34,
+     "probability": 0.98681640625
+    },
+    {
+     "word": " pour",
+     "start": 117.34,
+     "end": 117.6,
+     "probability": 0.98681640625
+    },
+    {
+     "word": " toi.",
+     "start": 117.6,
+     "end": 117.76,
+     "probability": 0.998046875
+    },
+    {
+     "word": " C",
+     "start": 118.08,
+     "end": 118.08,
+     "probability": 0.9697265625
+    },
+    {
+     "word": "'est",
+     "start": 118.08,
+     "end": 118.48,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " facile",
+     "start": 118.48,
+     "end": 118.74,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " pour",
+     "start": 118.74,
+     "end": 118.94,
+     "probability": 0.990234375
+    },
+    {
+     "word": " toi",
+     "start": 118.94,
+     "end": 119.36,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " dans",
+     "start": 119.36,
+     "end": 121.88,
+     "probability": 0.6962890625
+    },
+    {
+     "word": " ton",
+     "start": 121.88,
+     "end": 122.08,
+     "probability": 0.99755859375
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "seek": 11134,
+   "start": 122.08,
+   "end": 126.6,
+   "text": " esprit de le faire rentrer, de le faire sortir. C'est pas grave de le faire sortir parce que tu",
+   "tokens": [
+    50892,
+    785,
+    24047,
+    368,
+    476,
+    4865,
+    6214,
+    9797,
+    11,
+    368,
+    476,
+    4865,
+    26906,
+    13,
+    383,
+    6,
+    377,
+    1736,
+    12525,
+    368,
+    476,
+    4865,
+    26906,
+    6992,
+    631,
+    2604,
+    51114
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.21990084884190322,
+   "compression_ratio": 1.7079207920792079,
+   "no_speech_prob": 0.7269588112831116,
+   "words": [
+    {
+     "word": " esprit",
+     "start": 122.08,
+     "end": 122.44,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " de",
+     "start": 122.44,
+     "end": 122.6,
+     "probability": 0.9345703125
+    },
+    {
+     "word": " le",
+     "start": 122.6,
+     "end": 122.76,
+     "probability": 0.98828125
+    },
+    {
+     "word": " faire",
+     "start": 122.76,
+     "end": 122.96,
+     "probability": 0.998046875
+    },
+    {
+     "word": " rentrer,",
+     "start": 122.96,
+     "end": 123.52,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " de",
+     "start": 123.62,
+     "end": 123.68,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " le",
+     "start": 123.68,
+     "end": 123.8,
+     "probability": 0.98779296875
+    },
+    {
+     "word": " faire",
+     "start": 123.8,
+     "end": 123.98,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " sortir.",
+     "start": 123.98,
+     "end": 124.56,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " C",
+     "start": 124.96,
+     "end": 124.96,
+     "probability": 0.444091796875
+    },
+    {
+     "word": "'est",
+     "start": 124.96,
+     "end": 125.04,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " pas",
+     "start": 125.04,
+     "end": 125.22,
+     "probability": 0.998046875
+    },
+    {
+     "word": " grave",
+     "start": 125.22,
+     "end": 125.32,
+     "probability": 0.9921875
+    },
+    {
+     "word": " de",
+     "start": 125.32,
+     "end": 125.44,
+     "probability": 0.99609375
+    },
+    {
+     "word": " le",
+     "start": 125.44,
+     "end": 125.52,
+     "probability": 0.96630859375
+    },
+    {
+     "word": " faire",
+     "start": 125.52,
+     "end": 125.64,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " sortir",
+     "start": 125.64,
+     "end": 126.02,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " parce",
+     "start": 126.02,
+     "end": 126.26,
+     "probability": 0.82763671875
+    },
+    {
+     "word": " que",
+     "start": 126.26,
+     "end": 126.4,
+     "probability": 0.990234375
+    },
+    {
+     "word": " tu",
+     "start": 126.4,
+     "end": 126.6,
+     "probability": 0.98876953125
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "seek": 11134,
+   "start": 126.6,
+   "end": 128.7,
+   "text": " te concentres sur ce qui le fait rentrer en volume.",
+   "tokens": [
+    51114,
+    535,
+    5512,
+    495,
+    1022,
+    1769,
+    1956,
+    476,
+    3887,
+    6214,
+    9797,
+    465,
+    5523,
+    13,
+    51222
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.21990084884190322,
+   "compression_ratio": 1.7079207920792079,
+   "no_speech_prob": 0.7269588112831116,
+   "words": [
+    {
+     "word": " te",
+     "start": 126.6,
+     "end": 126.74,
+     "probability": 0.9375
+    },
+    {
+     "word": " concentres",
+     "start": 126.74,
+     "end": 127.16,
+     "probability": 0.92724609375
+    },
+    {
+     "word": " sur",
+     "start": 127.16,
+     "end": 127.32,
+     "probability": 0.86962890625
+    },
+    {
+     "word": " ce",
+     "start": 127.32,
+     "end": 127.38,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " qui",
+     "start": 127.38,
+     "end": 127.5,
+     "probability": 0.91943359375
+    },
+    {
+     "word": " le",
+     "start": 127.5,
+     "end": 127.56,
+     "probability": 0.58740234375
+    },
+    {
+     "word": " fait",
+     "start": 127.56,
+     "end": 127.68,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " rentrer",
+     "start": 127.68,
+     "end": 128.14,
+     "probability": 0.98486328125
+    },
+    {
+     "word": " en",
+     "start": 128.14,
+     "end": 128.44,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " volume.",
+     "start": 128.44,
+     "end": 128.7,
+     "probability": 0.9833984375
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "seek": 12870,
+   "start": 140.08,
+   "end": 150.06,
+   "text": " En fait, tu vas te retrouver obligé d'aligner tes finances avec ta mentalité pour ne pas",
+   "tokens": [
+    50364,
+    2193,
+    3887,
+    11,
+    2604,
+    11481,
+    535,
+    36511,
+    9270,
+    526,
+    274,
+    6,
+    304,
+    36596,
+    20018,
+    25123,
+    4163,
+    1846,
+    4973,
+    5066,
+    2016,
+    408,
+    1736,
+    51430
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2672887113359239,
+   "compression_ratio": 1.1826923076923077,
+   "no_speech_prob": 0.5610325932502747,
+   "words": [
+    {
+     "word": " En",
+     "start": 140.08,
+     "end": 140.52,
+     "probability": 0.45068359375
+    },
+    {
+     "word": " fait,",
+     "start": 140.52,
+     "end": 140.84,
+     "probability": 0.98876953125
+    },
+    {
+     "word": " tu",
+     "start": 142.58,
+     "end": 142.8,
+     "probability": 0.8349609375
+    },
+    {
+     "word": " vas",
+     "start": 142.8,
+     "end": 142.96,
+     "probability": 0.982421875
+    },
+    {
+     "word": " te",
+     "start": 142.96,
+     "end": 143.08,
+     "probability": 0.884765625
+    },
+    {
+     "word": " retrouver",
+     "start": 143.08,
+     "end": 143.42,
+     "probability": 0.98876953125
+    },
+    {
+     "word": " obligé",
+     "start": 143.42,
+     "end": 143.84,
+     "probability": 0.96630859375
+    },
+    {
+     "word": " d",
+     "start": 143.84,
+     "end": 144.0,
+     "probability": 0.99072265625
+    },
+    {
+     "word": "'aligner",
+     "start": 144.0,
+     "end": 144.32,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " tes",
+     "start": 144.32,
+     "end": 144.54,
+     "probability": 0.98828125
+    },
+    {
+     "word": " finances",
+     "start": 144.54,
+     "end": 144.94,
+     "probability": 0.994140625
+    },
+    {
+     "word": " avec",
+     "start": 144.94,
+     "end": 148.76,
+     "probability": 0.771484375
+    },
+    {
+     "word": " ta",
+     "start": 148.76,
+     "end": 148.94,
+     "probability": 0.98388671875
+    },
+    {
+     "word": " mentalité",
+     "start": 148.94,
+     "end": 149.58,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " pour",
+     "start": 149.58,
+     "end": 149.92,
+     "probability": 0.82763671875
+    },
+    {
+     "word": " ne",
+     "start": 149.92,
+     "end": 150.04,
+     "probability": 0.304443359375
+    },
+    {
+     "word": " pas",
+     "start": 150.04,
+     "end": 150.06,
+     "probability": 0.99853515625
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "seek": 12870,
+   "start": 150.06,
+   "end": 151.18,
+   "text": " ouvrir de faim, tout simplement.",
+   "tokens": [
+    51430,
+    21157,
+    10949,
+    368,
+    2050,
+    332,
+    11,
+    3486,
+    24208,
+    13,
+    51488
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2672887113359239,
+   "compression_ratio": 1.1826923076923077,
+   "no_speech_prob": 0.5610325932502747,
+   "words": [
+    {
+     "word": " ouvrir",
+     "start": 150.06,
+     "end": 150.28,
+     "probability": 0.73828125
+    },
+    {
+     "word": " de",
+     "start": 150.28,
+     "end": 150.42,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " faim,",
+     "start": 150.42,
+     "end": 150.62,
+     "probability": 0.95068359375
+    },
+    {
+     "word": " tout",
+     "start": 150.72,
+     "end": 150.9,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " simplement.",
+     "start": 150.9,
+     "end": 151.18,
+     "probability": 0.99951171875
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

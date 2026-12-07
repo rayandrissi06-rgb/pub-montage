@@ -1,0 +1,27 @@
+s18_vendredi_17h (script agence, accroche s18)
+agence avocats/videos/s18_vendredi_17h : 40.20 s -> 35.57 s (4.63 s de blanc en moins, 10 morceaux)
+  pause de 0.77 s dans la prise S1 (micro_cale 3371.50) ramenée à 0.24 s
+  pause de 0.56 s dans la prise S1 (micro_cale 3373.34) ramenée à 0.24 s
+  pause de 0.69 s dans la prise S1 (micro_cale 3378.79) ramenée à 0.24 s
+  pause de 1.18 s dans la prise S1 (micro_cale 3380.42) ramenée à 0.24 s
+  pause de 0.47 s dans la prise S2 (micro_cale 3397.91) ramenée à 0.24 s
+  pause de 1.28 s dans la prise S2 (micro_cale 3400.41) ramenée à 0.24 s
+  pause de 0.63 s dans la prise S2 (micro_cale 3404.97) ramenée à 0.24 s
+  pause de 0.80 s dans la prise S2 (micro_cale 3408.19) ramenée à 0.24 s
+  S2 (micro_cale) : 0.17 s de blanc retirées aux bords
+
+COUPES (voix juste à côté ; > voix-20 dB = à corriger) :
+s18_vendredi_17h                   10 morceaux, 0 coupe(s) hors silence
+TOTAL 0
+
+MOTS ÉTIRÉS (reprise cachée ? écouter le profil + bouts isolés) : vendredi@1.27->17h (1.10 s)
+
+MOTS :
+0:Avocat@0.07 1:indépendant,@0.43 2:votre@0.97 3:vendredi@1.27 4:17h@2.37 5:ressemble@2.87 6:à@3.47 7:quoi?@3.57 8:Vendredi@4.03 9:17h,@4.57 10:pour@5.10 11:la@5.33 12:plupart@5.43 13:des@5.63 14:avocats@5.83 15:indépendants,@6.23 16:c'est@6.80 17:le@7.10 18:moment@7.17 19:où@7.40 20:l'on@7.77 21:se@7.97 22:demande@8.07 23:si@8.37 24:la@8.60 25:semaine@8.73 26:suivante@9.00 27:sera@9.40 28:aussi@9.57 29:chargée,@9.77 30:ou@10.30 31:si@10.50 32:elle@10.83 33:sera@10.93 34:creuse.@11.10 35:Maître@11.67 36:Daniel,@11.83 37:lui,@12.23 38:a@12.50 39:un@12.67 40:autre@12.77 41:vendredi,@12.97 42:il@13.63 43:sait@13.97 44:que@14.20 45:les@14.33 46:dossiers@14.50 47:qualifiés@14.87 48:arriveront,@15.30 49:parce@15.87 50:que@16.23 51:notre@16.40 52:équipe@16.50 53:travaille@16.97 54:pour@17.10 55:lui@17.40 56:en@17.53 57:continu.@17.60 58:Elle@18.20 59:génère@18.30 60:les@18.60 61:prospects,@18.67 62:les@19.20 63:contacts,@19.37 64:qualifie@20.27 65:les@20.60 66:demandes,@20.73 67:vérifie@21.43 68:le@21.80 69:besoin@21.93 70:et@22.30 71:le@22.67 72:budget,@22.73 73:et@23.20 74:ne@23.53 75:lui@23.87 76:transmet@24.00 77:que@24.47 78:ce@24.63 79:qui@25.03 80:est@25.20 81:prêt.@25.23 82:Un@25.67 83:week-end@25.80 84:sans@26.20 85:arrière-pensée,@26.30 86:c'est@27.03 87:aussi@27.30 88:ça,@27.43 89:la@27.70 90:valeur@28.07 91:d'un@28.37 92:système.@28.53 93:Tout@29.33 94:est@29.50 95:garanti@29.67 96:avec@30.13 97:un@30.37 98:volume@30.63 99:défini@30.87 100:chaque@31.40 101:mois.@31.60 102:Cliquez@32.13 103:ci-dessous@32.47 104:pour@32.87 105:voir@32.97 106:si@33.20 107:vous@33.30 108:êtes@33.40 109:éligible,@33.53 110:5@34.10 111:places@34.40 112:par@34.60 113:trimestre.@34.80
+
+ATTENTION mots faibles (voix de l'équipe ?) : [("l'on", 8.61), ('se', 8.82), ('demande', 8.9), ('si', 9.22), ('parce', 18.1), ('continu.', 19.86), ('pour', 37.32), ('5', 38.56)]
+contrôle rushes : chaque morceau est au niveau de Rayan 
+
+REPRISES :
+ 26.94- 27.39 [m12] « merci » | « merci »  >>> REPRISE (le bout précédent est le début de celui-ci) ; DOUBLON « merci »
+-> agence avocats/videos/s18_vendredi_17h/assets/voice.reprises.txt (1 signalés)

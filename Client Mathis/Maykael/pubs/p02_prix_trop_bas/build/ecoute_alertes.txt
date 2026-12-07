@@ -1,0 +1,12 @@
+--- mot 34 « fait » (9.68 s) attendu : produit inadapté, un travail fait trop vite, ou des
+    entier : Un produit inadapté, un travail fait trop vite ou des chiffres trop bas.
+    avant  : Un produit inadapté, un travail fait.
+    après  : Un travail fait trop vite ou des sujets qui sont trop rapides.
+--- mot 57 « sur » (16.70 s) attendu : choses autrement. Il passe sur place, il examine votre
+    entier : les choses autrement. Il passe sur place, il examine votre
+    avant  : les choses autrement. Il passe sur
+    après  : passe sur place, il examine votre
+--- mot 110 « de » (36.17 s) attendu : travaille dans un rayon de 40 kilomètres autour de
+    entier : Elle travaille dans un rayon de 40 km autour de 20.
+    avant  : Elle travaille dans un rayon de...
+    après  : 40 km autour de Vincennes.

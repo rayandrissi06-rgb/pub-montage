@@ -1,0 +1,221 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3143.31,
+   "frames": 126,
+   "text": "Avocat indépendant, et si vous receviez 27 nouveaux dossiers qualifiés le mois prochain ? Tous avec un besoin réel, un projet concret et un budget vérifié. Pas des curieux, pas des dossiers flous : des dossiers qualifiés. C'est ce que notre système apporte à des avocats indépendants comme Maître Daniel."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3148.1,
+   "frames": 114,
+   "text": "Avocat indépendant, et si vous receviez 27 nouveaux dossiers qualifiés le mois prochain ? Tous avec un besoin réel, un projet concret et un budget vérifié. Pas des curieux, pas des dossiers flous : des dossiers qualifiés. C'est ce que notre système apporte à des avocats indépendants comme Maître Daniel."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3152.55,
+   "frames": 60,
+   "text": "Avocat indépendant, et si vous receviez 27 nouveaux dossiers qualifiés le mois prochain ? Tous avec un besoin réel, un projet concret et un budget vérifié. Pas des curieux, pas des dossiers flous : des dossiers qualifiés. C'est ce que notre système apporte à des avocats indépendants comme Maître Daniel."
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3154.79,
+   "frames": 32,
+   "text": "Avocat indépendant, et si vous receviez 27 nouveaux dossiers qualifiés le mois prochain ? Tous avec un besoin réel, un projet concret et un budget vérifié. Pas des curieux, pas des dossiers flous : des dossiers qualifiés. C'est ce que notre système apporte à des avocats indépendants comme Maître Daniel."
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3157.35,
+   "frames": 111,
+   "text": "Avocat indépendant, et si vous receviez 27 nouveaux dossiers qualifiés le mois prochain ? Tous avec un besoin réel, un projet concret et un budget vérifié. Pas des curieux, pas des dossiers flous : des dossiers qualifiés. C'est ce que notre système apporte à des avocats indépendants comme Maître Daniel."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3167.1733,
+   "frames": 40,
+   "text": "Notre équipe s'occupe de tout : génération des prospects, prise de contact, qualification, vérification du besoin et du budget, transmission. Vous vous concentrez sur votre métier."
+  },
+  {
+   "id": "S7",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3168.72,
+   "frames": 185,
+   "text": "Notre équipe s'occupe de tout : génération des prospects, prise de contact, qualification, vérification du besoin et du budget, transmission. Vous vous concentrez sur votre métier."
+  },
+  {
+   "id": "S8",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3175.36,
+   "frames": 53,
+   "text": "Notre équipe s'occupe de tout : génération des prospects, prise de contact, qualification, vérification du besoin et du budget, transmission. Vous vous concentrez sur votre métier."
+  },
+  {
+   "id": "S9",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3180.29,
+   "frames": 134,
+   "text": "Et comme nous nous engageons sur un nombre défini de dossiers chaque mois, vous savez à quoi vous attendre. Cliquez ci-dessous pour voir si vous êtes éligible. 5 places par trimestre, pas plus."
+  },
+  {
+   "id": "S10",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3185.32,
+   "frames": 125,
+   "text": "Et comme nous nous engageons sur un nombre défini de dossiers chaque mois, vous savez à quoi vous attendre. Cliquez ci-dessous pour voir si vous êtes éligible. 5 places par trimestre, pas plus."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    126
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    126,
+    240
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.12
+  },
+  {
+   "f": [
+    240,
+    300
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    300,
+    332
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.12
+  },
+  {
+   "f": [
+    332,
+    443
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    443,
+    480
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.12
+  },
+  {
+   "f": [
+    480,
+    665
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    665,
+    718
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.12
+  },
+  {
+   "f": [
+    718,
+    852
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    852,
+    976
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.12
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   4.2,
+   0.0
+  ],
+  [
+   4.79,
+   8.59,
+   4.2
+  ],
+  [
+   9.24,
+   11.24,
+   8.0
+  ],
+  [
+   11.48,
+   12.5467,
+   10.0
+  ],
+  [
+   14.04,
+   17.74,
+   11.0667
+  ],
+  [
+   17.7333,
+   18.9667,
+   14.8334
+  ],
+  [
+   19.2133,
+   25.38,
+   16.1
+  ],
+  [
+   25.8533,
+   27.62,
+   22.2667
+  ],
+  [
+   27.6333,
+   32.1,
+   24.0333
+  ],
+  [
+   32.6633,
+   36.7967,
+   28.5
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert"
+}

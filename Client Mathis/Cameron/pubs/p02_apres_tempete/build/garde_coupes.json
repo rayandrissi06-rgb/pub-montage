@@ -1,0 +1,114 @@
+{
+ "Script Cameron.m4a|FIN|180.390": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.3,
+  "ecart": 0.04,
+  "elan": [
+   180.4,
+   181.44
+  ],
+  "pause": 0.55,
+  "garde": "et qu'il a vu votre toit.",
+  "retire_seul": "Il propose de monter de...",
+  "contexte": "...et qu'il a vu votre toit. Il propose de monter...",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|197.990": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.2,
+  "ecart": 0.27,
+  "elan": [
+   198.23,
+   198.66
+  ],
+  "pause": 0.37,
+  "garde": "Lui est couvreur chez Pro et Toi.",
+  "retire_seul": "Depuis",
+  "contexte": "Lui est couvreur chez Pro et Toi. Depuis...",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|DÉBUT|201.130": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.6,
+  "ecart": 0.03,
+  "elan": [
+   200.16,
+   201.13
+  ],
+  "pause": 0.38,
+  "garde": "Depuis 20 ans de permanence.",
+  "retire_seul": "De père en fils.",
+  "contexte": "20 ans de père en fils, depuis 20 ans de père en fils.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|204.750": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.6,
+  "ecart": 0.04,
+  "elan": [
+   204.76,
+   206.32
+  ],
+  "pause": 0.39,
+  "garde": "assuré en décennales.",
+  "retire_seul": "et ils travaillent dans votre région,",
+  "contexte": "Assuré en décennale. Et il travaille dans votre région, pas de passage.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|215.550": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.8,
+  "ecart": 0.04,
+  "elan": [
+   215.56,
+   216.33
+  ],
+  "pause": 0.42,
+  "garde": "examine la toiture",
+  "retire_seul": "Et vous remet un...",
+  "contexte": "examine la toiture et vous remet un",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|DÉBUT|225.480": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 6.6,
+  "ecart": 0.18,
+  "elan": [
+   223.89,
+   225.33
+  ],
+  "pause": 0.27,
+  "garde": "Vous savez à qui vous avez à faire.",
+  "retire_seul": "Vous savez à...",
+  "contexte": "Vous savez à qui vous avez affaire.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|231.380": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.3,
+  "ecart": 0.04,
+  "elan": [
+   231.39,
+   232.95
+  ],
+  "pause": 0.32,
+  "garde": "...et ici Nice en mer...",
+  "retire_seul": "Remplissez le formulaire ci-dessous",
+  "contexte": "...et ici, ni sur mer, remplissez le formulaire ci-dessous et...",
+  "verdict": "ok"
+ }
+}

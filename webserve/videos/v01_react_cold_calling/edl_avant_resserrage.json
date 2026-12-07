@@ -1,0 +1,153 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "webserve/travail/evan/evan_reel.mp4",
+   "in": 0.0,
+   "frames": 556,
+   "text": "[reel d'Evan] J'en suis pas fier mais j'ai les couilles de l'assumer. … mon nombre de rendez-vous, il explosait.",
+   "evan": true,
+   "pre": "volume=-4.3dB"
+  },
+  {
+   "id": "S2",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181939_0001_D.MP4",
+   "in": 38.76,
+   "frames": 294,
+   "text": "Vous ne vous rendez pas compte à quel point la technique qu'il vient de révéler, elle est surpuissante, mais pas exactement dans la forme dans laquelle lui il l'a présenté. Lui il dit ça comme ça parce que c'est contre-intuitif et que ça fait réagir les gens."
+  },
+  {
+   "id": "S3",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181939_0001_D.MP4",
+   "in": 57.33,
+   "frames": 194,
+   "text": "Mais derrière ça se cache une très grosse leçon en vente. Il a mis son interlocuteur en face de son problème."
+  },
+  {
+   "id": "S4",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181939_0001_D.MP4",
+   "in": 64.11,
+   "frames": 147,
+   "text": "Et en cold calling, j'ai dû faire exactement la même chose pour générer des dizaines de milliers d'euros sur le modèle agence."
+  },
+  {
+   "id": "S5",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181939_0001_D.MP4",
+   "in": 76.47,
+   "frames": 170,
+   "text": "Mais la grande différence, c'est que j'ai dû apprendre à faire ça en un seul appel de 20 secondes, 30 secondes, 40 secondes."
+  },
+  {
+   "id": "S6",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181939_0001_D.MP4",
+   "in": 96.66,
+   "frames": 146,
+   "text": "Et surtout, j'ai dû apprendre à faire ressortir le problème de mon interlocuteur en posant des questions"
+  },
+  {
+   "id": "S7",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181939_0001_D.MP4",
+   "in": 101.72,
+   "frames": 53,
+   "text": "pour qu'il me les révèle lui-même."
+  },
+  {
+   "id": "S8",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181939_0001_D.MP4",
+   "in": 109.65,
+   "frames": 56,
+   "text": "Et ça, c'est un exercice qui est tout à fait différent"
+  },
+  {
+   "id": "S9",
+   "src": "webserve/rush/Déjà montés/DJI_20261013181939_0001_D.MP4",
+   "in": 111.81,
+   "frames": 145,
+   "text": "et ça permettrait derrière d'apporter la solution pour laquelle il me payait par la suite."
+  }
+ ],
+ "grade": "curves=all='0/0.02 0.25/0.19 0.5/0.45 0.75/0.72 1/0.92',eq=saturation=0.78:contrast=1.03,colorbalance=rs=0.01:bs=0.03:rh=0.03:bh=-0.02,vignette=PI/4.8",
+ "grades": {
+  "0001": "curves=all='0/0.02 0.25/0.19 0.5/0.45 0.75/0.72 1/0.92',eq=saturation=0.78:contrast=1.03,colorbalance=rs=0.01:bs=0.03:rh=0.03:bh=-0.02,vignette=PI/4.8",
+  "0003": "curves=all='0/0.02 0.25/0.19 0.5/0.45 0.75/0.72 1/0.92',eq=saturation=0.78:contrast=1.03,colorbalance=rs=0.01:bs=0.03:rh=0.03:bh=-0.02,vignette=PI/4.8",
+  "0005": "curves=all='0/0 0.25/0.16 0.5/0.42 0.75/0.70 1/0.90',eq=saturation=0.72:contrast=1.05,colorbalance=rs=-0.01:bs=0.04:rh=0.04:gh=0.01:bh=-0.03,vignette=PI/4.5",
+  "0009": "curves=all='0/0 0.25/0.16 0.5/0.42 0.75/0.70 1/0.90',eq=saturation=0.72:contrast=1.05,colorbalance=rs=-0.01:bs=0.04:rh=0.04:gh=0.01:bh=-0.03,vignette=PI/4.5",
+  "0013": "curves=all='0/0 0.25/0.16 0.5/0.42 0.75/0.70 1/0.90',eq=saturation=0.72:contrast=1.05,colorbalance=rs=-0.01:bs=0.04:rh=0.04:gh=0.01:bh=-0.03,vignette=PI/4.5",
+  "evan_reel": "curves=all='0/0.02 0.25/0.20 0.5/0.46 0.75/0.73 1/0.93',eq=saturation=0.80:contrast=1.03,colorbalance=rs=0.0:bs=0.03:rh=0.02:bh=-0.02,vignette=PI/4.8"
+ },
+ "shots": [
+  {
+   "f": [
+    0,
+    556
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    556,
+    850
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    850,
+    1044
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1044,
+    1191
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1191,
+    1361
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1361,
+    1507
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1507,
+    1560
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1560,
+    1616
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  },
+  {
+   "f": [
+    1616,
+    1761
+   ],
+   "type": "cam",
+   "zoom": 1.0
+  }
+ ]
+}

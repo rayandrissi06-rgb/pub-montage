@@ -1,0 +1,15 @@
+s01b_tu_ne_sais_pas_quoi_vendre (script s01, accroche B)
+client jordan webserve/videos/s01b_tu_ne_sais_pas_quoi_vendre : 40.07 s -> 39.60 s (0.47 s de blanc en moins, 8 morceaux)
+  pause de 0.57 s dans la prise S3 (micro_cale 442.82) ramenée à 0.24 s
+  pause de 0.42 s dans la prise S4 (micro_cale 466.78) ramenée à 0.24 s
+
+MOTS :
+0:Tu@0.03 1:ne@0.07 2:sais@0.13 3:pas@0.33 4:quoi@0.50 5:vendre,@0.63 6:tu@0.97 7:n'as@1.10 8:jamais@1.27 9:créé@1.53 10:de@1.83 11:boutique@1.90 12:et@2.27 13:tu@2.37 14:ne@2.47 15:connais@2.53 16:rien@2.73 17:à@2.97 18:la@3.10 19:publicité.@3.13 20:Regarde@4.07 21:comment@4.47 22:on@4.67 23:va@4.77 24:organiser@4.83 25:ton@5.27 26:démarrage.@5.40 27:Pour@5.90 28:lancer@5.97 29:ta@6.23 30:boutique,@6.30 31:il@6.70 32:faut@6.87 33:trois@7.03 34:choses.@7.23 35:Un@7.53 36:produit@7.73 37:qui@8.03 38:répond@8.20 39:à@8.37 40:une@8.53 41:demande,@8.63 42:une@9.03 43:boutique@9.23 44:qui@9.67 45:donne@9.73 46:envie@9.87 47:d'acheter@10.20 48:et@10.60 49:des@10.93 50:clients@11.07 51:intéressés.@11.40 52:Ces@12.30 53:étapes,@12.33 54:je@12.80 55:les@12.87 56:ai@12.93 57:réunies@13.10 58:dans@13.40 59:un@13.53 60:plan@13.63 61:issu@13.83 62:de@14.20 63:plus@14.23 64:de@14.47 65:8@14.60 66:ans@14.90 67:d'e-commerce.@15.13 68:Quoi@15.80 69:faire,@16.03 70:dans@16.30 71:quel@16.43 72:ordre@16.67 73:et@17.07 74:quoi@17.30 75:vérifier?@17.47 76:Parce@18.13 77:que@18.23 78:trouver@18.43 79:un@18.80 80:bon@19.00 81:produit,@19.17 82:c'est@19.60 83:facile@19.80 84:à@19.97 85:dire,@20.13 86:mais@20.37 87:quand@20.50 88:tu@20.70 89:débutes,@20.83 90:comment@21.27 91:tu@21.63 92:le@21.90 93:reconnais?@22.00 94:Et@22.43 95:comment@22.90 96:tu@23.07 97:sais@23.27 98:si@23.47 99:tu@23.67 100:fais@23.80 101:le@24.00 102:bon@24.07 103:choix?@24.20 104:L'objectif,@24.60 105:c'est@25.17 106:que@25.33 107:tu@25.37 108:puisses@25.50 109:enfin@25.80 110:construire@26.07 111:ta@26.60 112:boutique@26.67 113:et@27.07 114:comprendre@27.10 115:tes@27.40 116:décisions@27.70 117:au@28.20 118:lieu@28.73 119:de@28.90 120:rester@28.97 121:bloqué@29.20 122:sur@29.67 123:par@30.17 124:où@30.43 125:commencer,@30.60 126:quoi@31.17 127:faire.@31.33 128:Si@31.77 129:tu@31.83 130:veux@31.93 131:avancer@32.10 132:sur@32.40 133:ton@32.53 134:projet,@32.67 135:réserve@33.03 136:un@33.50 137:appel@33.60 138:via@33.80 139:le@34.07 140:lien.@34.20 141:On@34.53 142:regarde@34.87 143:la@35.13 144:situation,@35.30 145:tes@35.90 146:blocages@36.03 147:et@36.43 148:les@36.50 149:premières@36.57 150:étapes@37.00 151:à@37.40 152:poser@37.70 153:et@37.97 154:on@38.20 155:voit@38.37 156:si@38.60 157:je@38.83 158:peux@38.93 159:t'accompagner.@39.07
+
+ATTENTION mots faibles (voix de l'équipe ?) : [('de', 14.48)]
+contrôle rushes : chaque morceau est au niveau de Rayan 
+
+REPRISES :
+ 18.17- 20.60 [m5] « parce que » | « que trouver un bon produit c'est facile à dire mais »  >>> DOUBLON « que »
+ 34.93- 35.97 [m10] « on regarde la situation » | « situation 2 »  >>> DOUBLON « situation »
+-> client jordan webserve/videos/s01b_tu_ne_sais_pas_quoi_vendre/assets/voice.reprises.txt (2 signalés)

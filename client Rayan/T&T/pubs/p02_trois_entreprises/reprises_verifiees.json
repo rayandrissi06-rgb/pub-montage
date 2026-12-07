@@ -1,0 +1,4 @@
+[
+ {"t": 3.9, "verdict": "faux", "note": "DOUBLON « trois » (reprises_fines) : écoute isolée « vous appelez trois entreprises », un seul « trois »"},
+ {"t": 15.9, "verdict": "faux", "note": "« Cliquez sur « Faire » » aux deux appels : bout coupé avant « en savoir plus » (texte_attendu : 0 écart)"}
+]

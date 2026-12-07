@@ -1,0 +1,293 @@
+{
+ "dur": 47.103,
+ "segments": [
+  {
+   "k": 44,
+   "text": "Un devis trop flou, ou trop cher sans explication ?",
+   "t0": 0.25,
+   "t1": 2.62,
+   "raw": [
+    96.59,
+    98.99
+   ],
+   "gain": -0.9,
+   "gap": 0.25
+  },
+  {
+   "k": 45,
+   "text": "Voilà pourquoi tant de projets tournent mal.",
+   "t0": 2.9,
+   "t1": 4.598,
+   "raw": [
+    99.33,
+    101.07
+   ],
+   "gain": -1.6,
+   "gap": 0.28
+  },
+  {
+   "k": 46,
+   "text": "Vous recevez un document de trois lignes,",
+   "t0": 5.018,
+   "t1": 6.567,
+   "raw": [
+    101.53,
+    103.12
+   ],
+   "gain": -1.0,
+   "gap": 0.42
+  },
+  {
+   "k": 47,
+   "text": "un prix global",
+   "t0": 6.707,
+   "t1": 7.565,
+   "raw": [
+    103.28,
+    104.18
+   ],
+   "gain": -2.6,
+   "gap": 0.14
+  },
+  {
+   "k": 48,
+   "text": "et aucune idée de ce qui est vraiment compris.",
+   "t0": 7.665,
+   "t1": 9.711,
+   "raw": [
+    106.34,
+    108.42
+   ],
+   "gain": -0.5,
+   "gap": 0.1
+  },
+  {
+   "k": 49,
+   "text": "Et au moment des travaux, les suppléments arrivent.",
+   "t0": 9.991,
+   "t1": 11.76,
+   "raw": [
+    108.83,
+    110.64
+   ],
+   "gain": -1.7,
+   "gap": 0.28
+  },
+  {
+   "k": 50,
+   "text": "Chez Alpes TCR,",
+   "t0": 12.18,
+   "t1": 13.214,
+   "raw": [
+    111.21,
+    112.29
+   ],
+   "gain": -1.4,
+   "gap": 0.42
+  },
+  {
+   "k": 51,
+   "text": "on fait l'inverse.",
+   "t0": 13.354,
+   "t1": 14.131,
+   "raw": [
+    112.5,
+    113.32
+   ],
+   "gain": 4.7,
+   "gap": 0.14
+  },
+  {
+   "k": 52,
+   "text": "On étudie votre projet,",
+   "t0": 14.371,
+   "t1": 15.705,
+   "raw": [
+    113.56,
+    114.94
+   ],
+   "gain": 1.1,
+   "gap": 0.24
+  },
+  {
+   "k": 53,
+   "text": "on se déplace,",
+   "t0": 15.845,
+   "t1": 16.844,
+   "raw": [
+    115.11,
+    116.14
+   ],
+   "gain": 1.0,
+   "gap": 0.14
+  },
+  {
+   "k": 54,
+   "text": "on vous explique chaque poste,",
+   "t0": 16.904,
+   "t1": 18.295,
+   "raw": [
+    116.15,
+    117.58
+   ],
+   "gain": 0.8,
+   "gap": 0.06
+  },
+  {
+   "k": 55,
+   "text": "et on vous remet un devis transparent sous 48 heures.",
+   "t0": 18.435,
+   "t1": 20.689,
+   "raw": [
+    117.9,
+    120.19
+   ],
+   "gain": 2.0,
+   "gap": 0.14
+  },
+  {
+   "k": 56,
+   "text": "Construction neuve, agrandissement, terrasse,",
+   "t0": 21.109,
+   "t1": 23.791,
+   "raw": [
+    120.96,
+    123.69
+   ],
+   "gain": -0.4,
+   "gap": 0.42
+  },
+  {
+   "k": 57,
+   "text": "piscine,",
+   "t0": 23.931,
+   "t1": 24.533,
+   "raw": [
+    123.83,
+    124.47
+   ],
+   "gain": 1.2,
+   "gap": 0.14
+  },
+  {
+   "k": 58,
+   "text": "façade :",
+   "t0": 24.673,
+   "t1": 25.268,
+   "raw": [
+    124.63,
+    125.27
+   ],
+   "gain": 0.0,
+   "gap": 0.14
+  },
+  {
+   "k": 59,
+   "text": "quel que soit le projet, vous savez où va chaque euro avant de signer.",
+   "t0": 25.488,
+   "t1": 28.267,
+   "raw": [
+    125.53,
+    128.35
+   ],
+   "gain": -0.0,
+   "gap": 0.22
+  },
+  {
+   "k": 60,
+   "text": "Alpes TCR travaille dans le respect des DTU,",
+   "t0": 28.687,
+   "t1": 30.787,
+   "raw": [
+    129.78,
+    131.92
+   ],
+   "gain": -0.3,
+   "gap": 0.42
+  },
+  {
+   "k": 61,
+   "text": "avec des matériaux de qualité, et un chantier propre du début à la fin.",
+   "t0": 30.927,
+   "t1": 34.539,
+   "raw": [
+    132.32,
+    135.97
+   ],
+   "gain": 0.5,
+   "gap": 0.14
+  },
+  {
+   "k": 63,
+   "text": "Que votre projet soit modeste ou plus confortable,",
+   "t0": 34.819,
+   "t1": 37.573,
+   "raw": [
+    137.88,
+    140.68
+   ],
+   "gain": 0.4,
+   "gap": 0.28
+  },
+  {
+   "k": 64,
+   "text": "vous avez le même sérieux,",
+   "t0": 37.633,
+   "t1": 38.731,
+   "raw": [
+    140.68,
+    141.82
+   ],
+   "gain": -0.5,
+   "gap": 0.06
+  },
+  {
+   "k": 65,
+   "text": "la même écoute",
+   "t0": 38.871,
+   "t1": 39.67,
+   "raw": [
+    142.16,
+    142.99
+   ],
+   "gain": -1.3,
+   "gap": 0.14
+  },
+  {
+   "k": 66,
+   "text": "et la même exigence.",
+   "t0": 39.77,
+   "t1": 40.836,
+   "raw": [
+    143.13,
+    144.24
+   ],
+   "gain": 1.1,
+   "gap": 0.1
+  },
+  {
+   "k": 67,
+   "text": "Décrivez votre projet dans le formulaire ci-dessous,",
+   "t0": 41.256,
+   "t1": 43.373,
+   "raw": [
+    144.73,
+    146.89
+   ],
+   "gain": 1.3,
+   "gap": 0.42
+  },
+  {
+   "k": 68,
+   "text": "vous recevrez un chiffrage clair, sans surprise.",
+   "t0": 43.513,
+   "t1": 46.002,
+   "raw": [
+    148.75,
+    151.27
+   ],
+   "gain": 2.3,
+   "gap": 0.14
+  }
+ ]
+}

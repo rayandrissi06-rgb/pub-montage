@@ -1,0 +1,9 @@
+[
+ {
+  "t_rush": 323.73,
+  "cas": "m142 FIN au ras",
+  "verdict": "OK",
+  "note": "coupe au creux mesuré (profil 10 ms) ou son résiduel inaudible (-41 à -63 dB, voix -14 dB) ; raccord monté entendu entier (texte_attendu)",
+  "methode": "BT services/outils/fins_morceaux.py (rush débruité), 06/11"
+ }
+]

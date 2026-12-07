@@ -1,0 +1,36 @@
+{
+ "fins": [
+  {
+   "morceau": "S6",
+   "rush_in": 137.4,
+   "src": "DJI_20261114164418_0027_D.MP4",
+   "gel": 5,
+   "t": 28.733,
+   "coupe": 28.9,
+   "dernier_mot": "perdu.",
+   "pendant_mot": false
+  },
+  {
+   "morceau": "S9",
+   "rush_in": 163.34,
+   "src": "DJI_20261114164418_0027_D.MP4",
+   "gel": 7,
+   "t": 42.333,
+   "coupe": 42.567,
+   "dernier_mot": "attendent.",
+   "pendant_mot": false
+  },
+  {
+   "morceau": "S10",
+   "rush_in": 172.96,
+   "src": "DJI_20261114164418_0027_D.MP4",
+   "gel": 26,
+   "t": 47.6,
+   "coupe": 48.467,
+   "dernier_mot": "agence.",
+   "pendant_mot": true
+  }
+ ],
+ "debuts": [],
+ "milieux": []
+}

@@ -1,0 +1,9 @@
+[
+ {
+  "t_rush": 143.94,
+  "cas": "m58 FIN au ras / m59 DÉBUT au ras",
+  "verdict": "OK",
+  "note": "coupe commune entre deux morceaux consécutifs, au point le plus bas du silence (-69 dB)",
+  "methode": "BT services/outils/fins_morceaux.py (rush débruité), 06/11"
+ }
+]

@@ -1,0 +1,14 @@
+Relecture V04 (2026-10-20) — 22 points écoutés, raccords testés montés, contrôle de texte complet
+- « ok ? » final (après « si ton offre était le problème ») : rendu muet (gain -60 dB, 187,45-187,95 s) ; vérifié : fin propre.
+- « …par mois et | tu as la sensation » : début du 2e morceau au vrai silence (63,58, -54 dB), « tu as » entier (63,62) ; le faux
+  départ « que tu as une… » est bien retiré.
+- « pied » (dit bas, +10 dB) : entendu (« c'est d'avoir un pied dans la porte »).
+- « Qu'est-ce qu'une bonne offre ? » doublé par la retranscription : une seule fois au profil (5 syllabes, 30,16-31,06) — inventé.
+- « il faut qu'il y ait le… mot sans » : hésitation en écrivant, pas de reprise.
+- sous-titres : bons, Hormozi, 50 000 euros et tu as la sensation, commente FAST sous, cap, offre (« or »), privatif, pied, dix fois
+  moins chère, high ticket, commente FAST, x2, nombres réunis.
+- [ANNULÉ sur demande de l'utilisateur : « évite de couper des phrases… accélère plutôt »] LIMITE 3 MIN : 3 min 08 -> 2 min 55 en retirant 3 phrases entières, coupes au vrai silence, raccords testés montés :
+  « Et même si tu fais aujourd'hui 20, 30, 40 000 euros par mois, très souvent ton offre est le point bloquant. » (redit l'accroche) ;
+  « Donc, écoute bien jusqu'à la fin parce que c'est l'ensemble de ces leviers… » (relance) ; « Réduire le temps de transformation. »
+  (redit). Non retirables proprement (collées à la suivante) : « Je ne cesserai de le répéter. », « …mille et une manières… ».
+- LIMITE 3 MIN, version retenue : montage complet (3 min 08) accéléré ×1,06 à l'export (export_tab.py -> accelerer.py), aucune phrase retirée.

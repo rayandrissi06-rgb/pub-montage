@@ -1,0 +1,374 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3242.69,
+   "frames": 77,
+   "text": "Avocat, une garantie sans piège, ça existe. Quand on propose une garantie, la première question est toujours la même : où est le piège ? Il n'y en a pas, il y a juste une logique. Nous nous engageons sur un nombre défini de nouveaux dossiers qualifiés chaque mois, et si les résultats prévus ne sont pas atteints, notre garantie s'applique."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3245.67,
+   "frames": 132,
+   "text": "Avocat, une garantie sans piège, ça existe. Quand on propose une garantie, la première question est toujours la même : où est le piège ? Il n'y en a pas, il y a juste une logique. Nous nous engageons sur un nombre défini de nouveaux dossiers qualifiés chaque mois, et si les résultats prévus ne sont pas atteints, notre garantie s'applique."
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3250.6,
+   "frames": 62,
+   "text": "Avocat, une garantie sans piège, ça existe. Quand on propose une garantie, la première question est toujours la même : où est le piège ? Il n'y en a pas, il y a juste une logique. Nous nous engageons sur un nombre défini de nouveaux dossiers qualifiés chaque mois, et si les résultats prévus ne sont pas atteints, notre garantie s'applique."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3253.53,
+   "frames": 109,
+   "text": "Avocat, une garantie sans piège, ça existe. Quand on propose une garantie, la première question est toujours la même : où est le piège ? Il n'y en a pas, il y a juste une logique. Nous nous engageons sur un nombre défini de nouveaux dossiers qualifiés chaque mois, et si les résultats prévus ne sont pas atteints, notre garantie s'applique."
+  },
+  {
+   "id": "S7",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3257.57,
+   "frames": 109,
+   "text": "Avocat, une garantie sans piège, ça existe. Quand on propose une garantie, la première question est toujours la même : où est le piège ? Il n'y en a pas, il y a juste une logique. Nous nous engageons sur un nombre défini de nouveaux dossiers qualifiés chaque mois, et si les résultats prévus ne sont pas atteints, notre garantie s'applique."
+  },
+  {
+   "id": "S9",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3264.72,
+   "frames": 70,
+   "text": "C'est donc nous qui portons le risque, pas vous. Si nous prenons cet engagement, c'est parce que notre système a fait ses preuves, avec des avocats comme Maître Daniel. Génération, contact, qualification, vérification du besoin et du budget : tout est maîtrisé. Cliquez ci-dessous pour voir si vous êtes éligible."
+  },
+  {
+   "id": "S10",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3268.2,
+   "frames": 158,
+   "text": "C'est donc nous qui portons le risque, pas vous. Si nous prenons cet engagement, c'est parce que notre système a fait ses preuves, avec des avocats comme Maître Daniel. Génération, contact, qualification, vérification du besoin et du budget : tout est maîtrisé. Cliquez ci-dessous pour voir si vous êtes éligible."
+  },
+  {
+   "id": "S11",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3274.95,
+   "frames": 193,
+   "text": "C'est donc nous qui portons le risque, pas vous. Si nous prenons cet engagement, c'est parce que notre système a fait ses preuves, avec des avocats comme Maître Daniel. Génération, contact, qualification, vérification du besoin et du budget : tout est maîtrisé. Cliquez ci-dessous pour voir si vous êtes éligible."
+  },
+  {
+   "id": "S14",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3282.32,
+   "frames": 62,
+   "text": "C'est donc nous qui portons le risque, pas vous. Si nous prenons cet engagement, c'est parce que notre système a fait ses preuves, avec des avocats comme Maître Daniel. Génération, contact, qualification, vérification du besoin et du budget : tout est maîtrisé. Cliquez ci-dessous pour voir si vous êtes éligible."
+  },
+  {
+   "id": "S15",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3285.7,
+   "frames": 78,
+   "text": "Nous accompagnons que 5 avocats par trimestre."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    77
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.9,
+   "face_x": 0.5,
+   "face_y": 0.31,
+   "angle": "S",
+   "crop": [
+    328,
+    562,
+    568,
+    1010
+   ]
+  },
+  {
+   "f": [
+    77,
+    209
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.45,
+   "face_x": 0.5,
+   "face_y": 0.285,
+   "angle": "L",
+   "crop": [
+    239,
+    496,
+    744,
+    1324
+   ]
+  },
+  {
+   "f": [
+    209,
+    271
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.65,
+   "face_x": 0.5,
+   "face_y": 0.3,
+   "angle": "M",
+   "crop": [
+    285,
+    524,
+    654,
+    1162
+   ]
+  },
+  {
+   "f": [
+    271,
+    380
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.9,
+   "face_x": 0.5,
+   "face_y": 0.31,
+   "angle": "S",
+   "crop": [
+    326,
+    555,
+    568,
+    1010
+   ]
+  },
+  {
+   "f": [
+    380,
+    489
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.45,
+   "face_x": 0.5,
+   "face_y": 0.285,
+   "angle": "L",
+   "crop": [
+    243,
+    507,
+    744,
+    1324
+   ]
+  },
+  {
+   "f": [
+    489,
+    559
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.65,
+   "face_x": 0.5,
+   "face_y": 0.3,
+   "angle": "M",
+   "crop": [
+    296,
+    532,
+    654,
+    1162
+   ]
+  },
+  {
+   "f": [
+    559,
+    664
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.9,
+   "face_x": 0.5,
+   "face_y": 0.31,
+   "angle": "S",
+   "crop": [
+    336,
+    549,
+    568,
+    1010
+   ]
+  },
+  {
+   "f": [
+    664,
+    717
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.45,
+   "face_x": 0.5,
+   "face_y": 0.285,
+   "angle": "L",
+   "crop": [
+    259,
+    486,
+    744,
+    1324
+   ]
+  },
+  {
+   "f": [
+    717,
+    804
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.45,
+   "face_x": 0.45,
+   "face_y": 0.285,
+   "angle": "C",
+   "crop": [
+    142,
+    414,
+    744,
+    1324
+   ]
+  },
+  {
+   "f": [
+    804,
+    910
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.9,
+   "face_x": 0.5,
+   "face_y": 0.31,
+   "angle": "S",
+   "crop": [
+    347,
+    570,
+    568,
+    1010
+   ]
+  },
+  {
+   "f": [
+    910,
+    972
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.45,
+   "face_x": 0.5,
+   "face_y": 0.285,
+   "angle": "L",
+   "crop": [
+    244,
+    495,
+    744,
+    1324
+   ]
+  },
+  {
+   "f": [
+    972,
+    1050
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.9,
+   "face_x": 0.5,
+   "face_y": 0.31,
+   "angle": "S",
+   "crop": [
+    340,
+    557,
+    568,
+    1010
+   ]
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   2.5333,
+   0.0
+  ],
+  [
+   2.98,
+   6.2467,
+   2.5666
+  ],
+  [
+   6.55,
+   7.3833,
+   6.1333
+  ],
+  [
+   7.91,
+   8.6433,
+   6.9666
+  ],
+  [
+   8.88,
+   9.9133,
+   7.9333
+  ],
+  [
+   10.84,
+   14.4733,
+   9.0333
+  ],
+  [
+   14.88,
+   17.2133,
+   12.6666
+  ],
+  [
+   17.43,
+   18.43,
+   15.2
+  ],
+  [
+   18.6667,
+   21.0,
+   16.3
+  ],
+  [
+   22.1467,
+   27.4133,
+   18.6333
+  ],
+  [
+   28.8967,
+   29.9633,
+   23.9
+  ],
+  [
+   30.2067,
+   34.1067,
+   25.1999
+  ],
+  [
+   34.4567,
+   35.3567,
+   29.4332
+  ],
+  [
+   36.2667,
+   38.3,
+   30.3332
+  ],
+  [
+   38.3,
+   40.7667,
+   32.3999
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert",
+ "style": "ref",
+ "queue": 19
+}

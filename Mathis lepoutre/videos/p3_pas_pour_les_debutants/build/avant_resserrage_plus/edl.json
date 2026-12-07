@@ -1,0 +1,722 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 810.308,
+   "frames": 57,
+   "text": "Cette pub n'est pas pour les couvreurs qui débutent. Elle est pour ceux qui ont déjà une vraie entreprise. Si vous avez des équipes, un savoir-faire reconnu et un service qui tient la route, mais que votre activité dépend encore des tempêtes, du bouche-à-oreille et de la chance, lisez la suite."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 812.388,
+   "frames": 77,
+   "text": "Cette pub n'est pas pour les couvreurs qui débutent. Elle est pour ceux qui ont déjà une vraie entreprise. Si vous avez des équipes, un savoir-faire reconnu et un service qui tient la route, mais que votre activité dépend encore des tempêtes, du bouche-à-oreille et de la chance, lisez la suite."
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 815.478,
+   "frames": 292,
+   "text": "Cette pub n'est pas pour les couvreurs qui débutent. Elle est pour ceux qui ont déjà une vraie entreprise. Si vous avez des équipes, un savoir-faire reconnu et un service qui tient la route, mais que votre activité dépend encore des tempêtes, du bouche-à-oreille et de la chance, lisez la suite."
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 854.536,
+   "frames": 75,
+   "text": "Je ne vous enverrai pas une liste de prospects à trier."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 935.293,
+   "frames": 139,
+   "text": "Je vous installe un système complet qui transforme la demande locale en chiffre d'affaires réel : publicité, relance, appel, organisation."
+  },
+  {
+   "id": "S7",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 940.253,
+   "frames": 102,
+   "text": "Je vous installe un système complet qui transforme la demande locale en chiffre d'affaires réel : publicité, relance, appel, organisation."
+  },
+  {
+   "id": "S8",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 959.062,
+   "frames": 102,
+   "text": "On s'occupe de tout, vous vous concentrez sur ce que vous faites de mieux."
+  },
+  {
+   "id": "S9",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 974.192,
+   "frames": 72,
+   "text": "Quand le système tourne, voici ce que ça rapporte."
+  },
+  {
+   "id": "S10",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1088.817,
+   "frames": 182,
+   "text": "Lenny, patron de Pruvost Couverture à Marseille : 72 650 euros de chantiers signés en un mois."
+  },
+  {
+   "id": "S11",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/temoins/lenny.wav",
+   "in": 2.38,
+   "frames": 172,
+   "text": "Ça fait trois semaines que je travaille avec Mathis. Vous voyez bien, on est encore sur un toit. Il nous a rapporté déjà pas mal de chantiers.",
+   "temoin": "lenny",
+   "video": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/ressource/ADS Podcast Studio/Lenny - Couvreur Pruvost - temoignage sur le toit.mp4",
+   "reel": true
+  },
+  {
+   "id": "S12",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 2447.29,
+   "frames": 178,
+   "text": "Steve, de chez Toitures 84, a généré 31 000 euros de chantiers en 19 jours avec notre système."
+  },
+  {
+   "id": "S13",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/temoins/steve.wav",
+   "in": 11.98,
+   "frames": 88,
+   "text": "Sur ces un mois, il m'a ramené 24 clients",
+   "temoin": "steve",
+   "video": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/ressource/ADS Podcast Studio/Steve - Toitures 84 - temoignage.mov",
+   "reel": true
+  },
+  {
+   "id": "S14",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/temoins/steve.wav",
+   "in": 15.58,
+   "frames": 104,
+   "text": "pour la couverture, pour la réfection de toiture, changement, réparation,",
+   "temoin": "steve",
+   "video": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/ressource/ADS Podcast Studio/Steve - Toitures 84 - temoignage.mov",
+   "reel": true
+  },
+  {
+   "id": "S15",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/temoins/steve.wav",
+   "in": 19.9,
+   "frames": 44,
+   "text": "entretien.",
+   "temoin": "steve",
+   "video": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/ressource/ADS Podcast Studio/Steve - Toitures 84 - temoignage.mov",
+   "reel": true
+  },
+  {
+   "id": "S16",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 2455.4,
+   "frames": 122,
+   "text": "Ménard Couverture : plus de 38 000 euros de chantiers signés dès le premier mois."
+  },
+  {
+   "id": "S17",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 994.841,
+   "frames": 212,
+   "text": "Avant d'aller plus loin, une précision : je cherche de belles entreprises de toiture, déjà bien installées, avec une bonne expertise commerciale. Je ne promets pas de miracle."
+  },
+  {
+   "id": "S18",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1001.8977,
+   "frames": 48,
+   "text": "Avant d'aller plus loin, une précision : je cherche de belles entreprises de toiture, déjà bien installées, avec une bonne expertise commerciale. Je ne promets pas de miracle."
+  },
+  {
+   "id": "S19",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1011.94,
+   "frames": 167,
+   "text": "Si vous êtes encore au stade de la création, je ne peux pas vous garantir que vous transformerez mes visites en chantiers, ni que le travail sera bien fait."
+  },
+  {
+   "id": "S20",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1017.71,
+   "frames": 51,
+   "text": "Si vous êtes encore au stade de la création, je ne peux pas vous garantir que vous transformerez mes visites en chantiers, ni que le travail sera bien fait."
+  },
+  {
+   "id": "S21",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1038.039,
+   "frames": 117,
+   "text": "Si vous vous reconnaissez, remplissez le formulaire ci-dessous et on en discute."
+  },
+  {
+   "id": "S23",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/travail/voix/micro_cale.wav",
+   "in": 1075.827,
+   "frames": 86,
+   "text": "3 places disponibles par mois. Audit gratuit."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    57
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.25,
+   "face_x": 0.5,
+   "face_y": 0.44,
+   "angle": "S",
+   "crop": [
+    666,
+    55,
+    486,
+    864
+   ]
+  },
+  {
+   "f": [
+    57,
+    134
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0,
+   "face_x": 0.5,
+   "angle": "L",
+   "crop": [
+    606,
+    0,
+    608,
+    1080
+   ]
+  },
+  {
+   "f": [
+    134,
+    256
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "face_x": 0.42,
+   "angle": "C",
+   "crop": [
+    664,
+    0,
+    608,
+    1080
+   ]
+  },
+  {
+   "f": [
+    256,
+    334
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.25,
+   "face_x": 0.5,
+   "face_y": 0.44,
+   "angle": "S",
+   "crop": [
+    672,
+    45,
+    486,
+    864
+   ]
+  },
+  {
+   "f": [
+    334,
+    426
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0,
+   "face_x": 0.5,
+   "angle": "L",
+   "crop": [
+    617,
+    0,
+    608,
+    1080
+   ]
+  },
+  {
+   "f": [
+    426,
+    501
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "face_x": 0.42,
+   "angle": "C",
+   "regard": 1,
+   "crop": [
+    731,
+    0,
+    608,
+    1080
+   ]
+  },
+  {
+   "f": [
+    501,
+    640
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.25,
+   "face_x": 0.5,
+   "face_y": 0.44,
+   "angle": "S",
+   "crop": [
+    670,
+    56,
+    486,
+    864
+   ]
+  },
+  {
+   "f": [
+    640,
+    742
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0,
+   "face_x": 0.5,
+   "angle": "L",
+   "crop": [
+    610,
+    0,
+    608,
+    1080
+   ]
+  },
+  {
+   "type": "broll",
+   "angle": "B",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/Mathis lepoutre/broll/mixkit_1436.mp4",
+   "t0": 2.0,
+   "cx": 0.18,
+   "mode": "plein",
+   "f": [
+    742,
+    844
+   ]
+  },
+  {
+   "f": [
+    844,
+    916
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.25,
+   "face_x": 0.5,
+   "face_y": 0.44,
+   "angle": "S",
+   "crop": [
+    675,
+    47,
+    486,
+    864
+   ]
+  },
+  {
+   "f": [
+    916,
+    996
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0,
+   "face_x": 0.5,
+   "angle": "L",
+   "crop": [
+    650,
+    0,
+    608,
+    1080
+   ]
+  },
+  {
+   "f": [
+    996,
+    1098
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.25,
+   "face_x": 0.44,
+   "face_y": 0.44,
+   "angle": "CS",
+   "crop": [
+    721,
+    29,
+    486,
+    864
+   ]
+  },
+  {
+   "f": [
+    1098,
+    1270
+   ],
+   "type": "temoin",
+   "nom": "lenny",
+   "angle": "TEM"
+  },
+  {
+   "f": [
+    1270,
+    1327
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.25,
+   "face_x": 0.5,
+   "face_y": 0.44,
+   "angle": "S",
+   "crop": [
+    652,
+    0,
+    486,
+    864
+   ]
+  },
+  {
+   "f": [
+    1327,
+    1448
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0,
+   "face_x": 0.5,
+   "angle": "L",
+   "crop": [
+    582,
+    0,
+    608,
+    1080
+   ]
+  },
+  {
+   "f": [
+    1448,
+    1536
+   ],
+   "type": "temoin",
+   "nom": "steve",
+   "angle": "TEM"
+  },
+  {
+   "f": [
+    1536,
+    1640
+   ],
+   "type": "temoin",
+   "nom": "steve",
+   "angle": "TEM"
+  },
+  {
+   "f": [
+    1640,
+    1684
+   ],
+   "type": "temoin",
+   "nom": "steve",
+   "angle": "TEM"
+  },
+  {
+   "f": [
+    1684,
+    1806
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "face_x": 0.42,
+   "angle": "C",
+   "crop": [
+    726,
+    0,
+    608,
+    1080
+   ]
+  },
+  {
+   "f": [
+    1806,
+    1926
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.25,
+   "face_x": 0.5,
+   "face_y": 0.44,
+   "angle": "S",
+   "crop": [
+    673,
+    50,
+    486,
+    864
+   ]
+  },
+  {
+   "f": [
+    1926,
+    2018
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0,
+   "face_x": 0.5,
+   "angle": "L",
+   "crop": [
+    621,
+    0,
+    608,
+    1080
+   ]
+  },
+  {
+   "f": [
+    2018,
+    2066
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.12,
+   "face_x": 0.5,
+   "face_y": 0.42,
+   "angle": "M",
+   "crop": [
+    636,
+    13,
+    542,
+    964
+   ]
+  },
+  {
+   "f": [
+    2066,
+    2118
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.25,
+   "face_x": 0.5,
+   "face_y": 0.44,
+   "angle": "S",
+   "crop": [
+    677,
+    59,
+    486,
+    864
+   ]
+  },
+  {
+   "f": [
+    2118,
+    2233
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0,
+   "face_x": 0.5,
+   "angle": "L",
+   "crop": [
+    617,
+    0,
+    608,
+    1080
+   ]
+  },
+  {
+   "f": [
+    2233,
+    2284
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0,
+   "face_x": 0.42,
+   "angle": "C",
+   "crop": [
+    681,
+    0,
+    608,
+    1080
+   ]
+  },
+  {
+   "f": [
+    2284,
+    2401
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.25,
+   "face_x": 0.44,
+   "face_y": 0.44,
+   "angle": "CS",
+   "regard": 1,
+   "crop": [
+    753,
+    65,
+    486,
+    864
+   ]
+  },
+  {
+   "f": [
+    2401,
+    2487
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.25,
+   "face_x": 0.5,
+   "face_y": 0.44,
+   "angle": "S",
+   "crop": [
+    681,
+    50,
+    486,
+    864
+   ]
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   1.9,
+   0.0
+  ],
+  [
+   2.08,
+   4.5133,
+   1.9
+  ],
+  [
+   5.17,
+   13.97,
+   4.4666
+  ],
+  [
+   14.15,
+   14.9167,
+   13.4333
+  ],
+  [
+   14.9333,
+   17.4,
+   14.2
+  ],
+  [
+   17.4933,
+   22.1267,
+   16.7
+  ],
+  [
+   22.4533,
+   25.82,
+   21.3333
+  ],
+  [
+   25.9233,
+   29.2567,
+   24.7333
+  ],
+  [
+   29.4467,
+   31.8467,
+   28.1333
+  ],
+  [
+   31.9133,
+   37.98,
+   30.5333
+  ],
+  [
+   37.9667,
+   43.7,
+   36.6
+  ],
+  [
+   43.7,
+   49.6333,
+   42.3333
+  ],
+  [
+   49.6333,
+   52.5667,
+   48.2666
+  ],
+  [
+   52.5667,
+   56.0333,
+   51.2
+  ],
+  [
+   56.0333,
+   57.5,
+   54.6666
+  ],
+  [
+   57.76,
+   61.7933,
+   56.1333
+  ],
+  [
+   62.17,
+   69.2367,
+   60.1999
+  ],
+  [
+   69.46,
+   70.7933,
+   67.4999
+  ],
+  [
+   70.93,
+   76.4967,
+   68.8665
+  ],
+  [
+   76.7,
+   78.4,
+   74.4332
+  ],
+  [
+   78.4,
+   81.2667,
+   76.1332
+  ],
+  [
+   81.43,
+   82.2967,
+   79.1666
+  ],
+  [
+   82.3,
+   85.1667,
+   80.0332
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert",
+ "style": "ref",
+ "queue": 13
+}

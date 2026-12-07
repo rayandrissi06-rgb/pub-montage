@@ -1,0 +1,192 @@
+[
+ {
+  "t0": 2.5,
+  "t1": 2.6,
+  "morceau": "S1",
+  "sens": "droite",
+  "silence": true,
+  "mots": "",
+  "i0": null,
+  "i1": null
+ },
+ {
+  "t0": 5.1,
+  "t1": 5.3,
+  "morceau": "S3",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Ce que je",
+  "i0": 12,
+  "i1": 14
+ },
+ {
+  "t0": 12.7,
+  "t1": 13.0,
+  "morceau": "S4",
+  "sens": "droite",
+  "silence": true,
+  "mots": "",
+  "i0": null,
+  "i1": null
+ },
+ {
+  "t0": 16.9,
+  "t1": 17.3,
+  "morceau": "S6",
+  "sens": "bas",
+  "silence": false,
+  "mots": "Pas un extrait,",
+  "i0": 57,
+  "i1": 59
+ },
+ {
+  "t0": 27.8,
+  "t1": 28.0,
+  "morceau": "S8",
+  "sens": "bas",
+  "silence": false,
+  "mots": "peut signer",
+  "i0": 93,
+  "i1": 94
+ },
+ {
+  "t0": 28.4,
+  "t1": 28.7,
+  "morceau": "S8",
+  "sens": "droite",
+  "silence": false,
+  "mots": "signer trois chantiers",
+  "i0": 94,
+  "i1": 96
+ },
+ {
+  "t0": 28.9,
+  "t1": 30.6,
+  "morceau": "S8",
+  "sens": "droite",
+  "silence": false,
+  "mots": "chantiers par mois. Et je n'ai jamais vu",
+  "i0": 96,
+  "i1": 103
+ },
+ {
+  "t0": 33.3,
+  "t1": 33.8,
+  "morceau": "S9",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Et je sais pourquoi,",
+  "i0": 111,
+  "i1": 114
+ },
+ {
+  "t0": 36.3,
+  "t1": 36.5,
+  "morceau": "S10",
+  "sens": "bas",
+  "silence": false,
+  "mots": "face à",
+  "i0": 122,
+  "i1": 123
+ },
+ {
+  "t0": 38.0,
+  "t1": 38.2,
+  "morceau": "S11",
+  "sens": "bas",
+  "silence": false,
+  "mots": "montres comment",
+  "i0": 128,
+  "i1": 129
+ },
+ {
+  "t0": 39.5,
+  "t1": 41.4,
+  "morceau": "S11",
+  "sens": "droite",
+  "silence": false,
+  "mots": "peux plus vendre du rêve. Donc oui,",
+  "i0": 135,
+  "i1": 141
+ },
+ {
+  "t0": 46.1,
+  "t1": 46.4,
+  "morceau": "S13",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Mes clients",
+  "i0": 160,
+  "i1": 161
+ },
+ {
+  "t0": 49.0,
+  "t1": 49.2,
+  "morceau": "S13",
+  "sens": "droite",
+  "silence": false,
+  "mots": "construction",
+  "i0": 170,
+  "i1": 170
+ },
+ {
+  "t0": 49.7,
+  "t1": 50.3,
+  "morceau": "S13",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Ils diront",
+  "i0": 172,
+  "i1": 173
+ },
+ {
+  "t0": 62.2,
+  "t1": 63.1,
+  "morceau": "S16",
+  "sens": "droite",
+  "silence": false,
+  "mots": "une. C'est gratuit",
+  "i0": 209,
+  "i1": 211
+ },
+ {
+  "t0": 65.2,
+  "t1": 66.2,
+  "morceau": "S17",
+  "sens": "droite",
+  "silence": false,
+  "mots": "c'est la dernière. Pas",
+  "i0": 218,
+  "i1": 221
+ },
+ {
+  "t0": 73.7,
+  "t1": 74.6,
+  "morceau": "S20",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Dès que j'ai mes 10 profils,",
+  "i0": 246,
+  "i1": 251
+ },
+ {
+  "t0": 76.2,
+  "t1": 76.5,
+  "morceau": "S20",
+  "sens": "droite",
+  "silence": false,
+  "mots": "fermé.",
+  "i0": 253,
+  "i1": 253
+ },
+ {
+  "t0": 76.7,
+  "t1": 77.2,
+  "morceau": "S20",
+  "sens": "gauche",
+  "silence": true,
+  "mots": "",
+  "i0": null,
+  "i1": null
+ }
+]

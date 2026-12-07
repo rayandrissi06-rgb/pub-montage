@@ -1,0 +1,5 @@
+/* Alpes TCR (06/11) — aucun logo fourni ni trouvé en ligne : nom en typographie (outils/nom_typo.py), bleu glacier #2e8bc0 + ardoise.
+   Texte BLANC sur les boîtes bleues (sous-titres, titres, puces) ; zone sûre Meta : sous-titres ancrés par le bas (comme BT Services). */
+.cap { top: auto !important; bottom: 670px; }
+.cap .bx, .ttl .bx { color: #fff; }
+.puce.or { color: #fff; }

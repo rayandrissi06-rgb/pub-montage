@@ -1,0 +1,66 @@
+{
+ "jf_voix_AB.wav|FIN|29.940": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -24.8,
+  "ecart": 0.23,
+  "elan": [
+   30.14,
+   30.3
+  ],
+  "verdict": "ok"
+ },
+ "jf_voix_AB.wav|FIN|45.160": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -22.7,
+  "ecart": 0.28,
+  "elan": [
+   45.41,
+   45.49
+  ],
+  "verdict": "ok"
+ },
+ "jf_voix_AB.wav|FIN|76.600": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.4,
+  "ecart": 0.21,
+  "elan": [
+   76.78,
+   77.59
+  ],
+  "pause": 0.29,
+  "garde": "Ce qu'il aime en faire est ce qu'il peut attendre.",
+  "retire_seul": "Et vous recevez un...",
+  "contexte": "Et ce qui peut attendre.",
+  "verdict": "ok"
+ },
+ "jf_voix_AB.wav|DÉBUT|78.000": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -23.2,
+  "ecart": 0.18,
+  "elan": [
+   77.76,
+   77.85
+  ],
+  "verdict": "ok"
+ },
+ "jf_voix_AB.wav|FIN|99.650": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -21.4,
+  "ecart": 0.21,
+  "elan": [
+   99.83,
+   99.9
+  ],
+  "verdict": "ok"
+ }
+}

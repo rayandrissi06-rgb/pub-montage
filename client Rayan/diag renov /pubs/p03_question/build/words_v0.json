@@ -1,0 +1,2225 @@
+[
+{
+"i": 0,
+"w": "Avant",
+"s": 0.24,
+"e": 0.36,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 1,
+"w": "de",
+"s": 0.36,
+"e": 0.48,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 2,
+"w": "signer",
+"s": 0.48,
+"e": 0.8,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 3,
+"w": "pour",
+"s": 0.8,
+"e": 0.88,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 4,
+"w": "votre",
+"s": 0.88,
+"e": 1.06,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 5,
+"w": "projet",
+"s": 1.06,
+"e": 1.46,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 6,
+"w": "à",
+"s": 1.46,
+"e": 1.58,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 7,
+"w": "Paris",
+"s": 1.58,
+"e": 1.82,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 8,
+"w": "ou",
+"s": 1.82,
+"e": 1.9,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 9,
+"w": "en",
+"s": 1.9,
+"e": 2.0,
+"seg": 0,
+"end": false,
+"comma": false
+},
+{
+"i": 10,
+"w": "Île-de-France,",
+"s": 2.0,
+"e": 2.65,
+"seg": 0,
+"end": false,
+"comma": true
+},
+{
+"i": 11,
+"w": "posez",
+"s": 2.851,
+"e": 3.001,
+"seg": 1,
+"end": false,
+"comma": false
+},
+{
+"i": 12,
+"w": "cette",
+"s": 3.001,
+"e": 3.121,
+"seg": 1,
+"end": false,
+"comma": false
+},
+{
+"i": 13,
+"w": "question :",
+"s": 3.121,
+"e": 3.521,
+"seg": 1,
+"end": true,
+"comma": false
+},
+{
+"i": 14,
+"w": "qui",
+"s": 3.823,
+"e": 3.863,
+"seg": 2,
+"end": false,
+"comma": false
+},
+{
+"i": 15,
+"w": "va",
+"s": 3.863,
+"e": 3.993,
+"seg": 2,
+"end": false,
+"comma": false
+},
+{
+"i": 16,
+"w": "le",
+"s": 3.993,
+"e": 4.073,
+"seg": 2,
+"end": false,
+"comma": false
+},
+{
+"i": 17,
+"w": "concevoir",
+"s": 4.073,
+"e": 4.573,
+"seg": 2,
+"end": false,
+"comma": false
+},
+{
+"i": 18,
+"w": "et",
+"s": 4.573,
+"e": 4.753,
+"seg": 2,
+"end": false,
+"comma": false
+},
+{
+"i": 19,
+"w": "le",
+"s": 4.753,
+"e": 4.873,
+"seg": 2,
+"end": false,
+"comma": false
+},
+{
+"i": 20,
+"w": "piloter",
+"s": 4.873,
+"e": 5.413,
+"seg": 2,
+"end": false,
+"comma": false
+},
+{
+"i": 21,
+"w": "jusqu'à",
+"s": 5.413,
+"e": 5.773,
+"seg": 2,
+"end": false,
+"comma": false
+},
+{
+"i": 22,
+"w": "la",
+"s": 5.773,
+"e": 5.813,
+"seg": 2,
+"end": false,
+"comma": false
+},
+{
+"i": 23,
+"w": "livraison ?",
+"s": 5.813,
+"e": 6.213,
+"seg": 2,
+"end": true,
+"comma": false
+},
+{
+"i": 24,
+"w": "La",
+"s": 6.603,
+"e": 6.653,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 25,
+"w": "réponse",
+"s": 6.653,
+"e": 6.873,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 26,
+"w": "est",
+"s": 6.873,
+"e": 7.033,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 27,
+"w": "souvent",
+"s": 7.033,
+"e": 7.173,
+"seg": 3,
+"end": false,
+"comma": false
+},
+{
+"i": 28,
+"w": "vague.",
+"s": 7.173,
+"e": 7.603,
+"seg": 3,
+"end": true,
+"comma": false
+},
+{
+"i": 29,
+"w": "Un",
+"s": 7.944,
+"e": 8.374,
+"seg": 4,
+"end": false,
+"comma": false
+},
+{
+"i": 30,
+"w": "interlocuteur",
+"s": 8.374,
+"e": 8.574,
+"seg": 4,
+"end": false,
+"comma": false
+},
+{
+"i": 31,
+"w": "qui",
+"s": 8.574,
+"e": 8.674,
+"seg": 4,
+"end": false,
+"comma": false
+},
+{
+"i": 32,
+"w": "change",
+"s": 8.674,
+"e": 8.814,
+"seg": 4,
+"end": false,
+"comma": false
+},
+{
+"i": 33,
+"w": "en",
+"s": 8.814,
+"e": 8.894,
+"seg": 4,
+"end": false,
+"comma": false
+},
+{
+"i": 34,
+"w": "cours",
+"s": 8.894,
+"e": 8.994,
+"seg": 4,
+"end": false,
+"comma": false
+},
+{
+"i": 35,
+"w": "de",
+"s": 8.994,
+"e": 9.074,
+"seg": 4,
+"end": false,
+"comma": false
+},
+{
+"i": 36,
+"w": "route,",
+"s": 9.074,
+"e": 9.394,
+"seg": 4,
+"end": false,
+"comma": true
+},
+{
+"i": 37,
+"w": "des",
+"s": 9.607,
+"e": 9.667,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 38,
+"w": "artisans",
+"s": 9.667,
+"e": 10.107,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 39,
+"w": "à",
+"s": 10.107,
+"e": 10.167,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 40,
+"w": "coordonner",
+"s": 10.167,
+"e": 10.467,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 41,
+"w": "vous-même",
+"s": 10.467,
+"e": 10.727,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 42,
+"w": "et",
+"s": 10.727,
+"e": 11.047,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 43,
+"w": "aucune",
+"s": 11.047,
+"e": 11.367,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 44,
+"w": "véritable",
+"s": 11.367,
+"e": 11.847,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 45,
+"w": "phase",
+"s": 11.847,
+"e": 12.347,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 46,
+"w": "de",
+"s": 12.347,
+"e": 12.487,
+"seg": 5,
+"end": false,
+"comma": false
+},
+{
+"i": 47,
+"w": "conception.",
+"s": 12.487,
+"e": 13.047,
+"seg": 5,
+"end": true,
+"comma": false
+},
+{
+"i": 48,
+"w": "Si",
+"s": 13.428,
+"e": 13.578,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 49,
+"w": "vous",
+"s": 13.578,
+"e": 13.718,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 50,
+"w": "avez",
+"s": 13.718,
+"e": 13.898,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 51,
+"w": "un",
+"s": 13.898,
+"e": 13.998,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 52,
+"w": "projet",
+"s": 13.998,
+"e": 14.238,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 53,
+"w": "à",
+"s": 14.238,
+"e": 14.358,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 54,
+"w": "venir",
+"s": 14.358,
+"e": 14.538,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 55,
+"w": "et",
+"s": 14.538,
+"e": 14.758,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 56,
+"w": "que",
+"s": 14.758,
+"e": 14.838,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 57,
+"w": "vous",
+"s": 14.838,
+"e": 14.958,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 58,
+"w": "voulez",
+"s": 14.958,
+"e": 15.158,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 59,
+"w": "une",
+"s": 15.158,
+"e": 15.298,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 60,
+"w": "vraie",
+"s": 15.298,
+"e": 15.658,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 61,
+"w": "réponse",
+"s": 15.658,
+"e": 15.858,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 62,
+"w": "à",
+"s": 15.858,
+"e": 15.958,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 63,
+"w": "cette",
+"s": 15.958,
+"e": 16.058,
+"seg": 6,
+"end": false,
+"comma": false
+},
+{
+"i": 64,
+"w": "question,",
+"s": 16.058,
+"e": 16.548,
+"seg": 6,
+"end": false,
+"comma": true
+},
+{
+"i": 65,
+"w": "cliquez",
+"s": 16.726,
+"e": 16.936,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 66,
+"w": "sur",
+"s": 16.936,
+"e": 17.136,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 67,
+"w": "« En",
+"s": 17.216,
+"e": 17.356,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 68,
+"w": "savoir",
+"s": 17.356,
+"e": 17.516,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 69,
+"w": "plus »",
+"s": 17.516,
+"e": 17.776,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 70,
+"w": "et",
+"s": 17.876,
+"e": 17.996,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 71,
+"w": "demandez",
+"s": 17.996,
+"e": 18.416,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 72,
+"w": "votre",
+"s": 18.416,
+"e": 18.516,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 73,
+"w": "devis",
+"s": 18.516,
+"e": 18.896,
+"seg": 7,
+"end": false,
+"comma": false
+},
+{
+"i": 74,
+"w": "gratuit.",
+"s": 18.896,
+"e": 19.296,
+"seg": 7,
+"end": true,
+"comma": false
+},
+{
+"i": 75,
+"w": "C'est",
+"s": 19.686,
+"e": 19.746,
+"seg": 8,
+"end": false,
+"comma": false
+},
+{
+"i": 76,
+"w": "souvent",
+"s": 19.746,
+"e": 19.886,
+"seg": 8,
+"end": false,
+"comma": false
+},
+{
+"i": 77,
+"w": "là",
+"s": 19.886,
+"e": 20.026,
+"seg": 8,
+"end": false,
+"comma": false
+},
+{
+"i": 78,
+"w": "que",
+"s": 20.026,
+"e": 20.146,
+"seg": 8,
+"end": false,
+"comma": false
+},
+{
+"i": 79,
+"w": "les",
+"s": 20.146,
+"e": 20.266,
+"seg": 8,
+"end": false,
+"comma": false
+},
+{
+"i": 80,
+"w": "délais",
+"s": 20.266,
+"e": 20.446,
+"seg": 8,
+"end": false,
+"comma": false
+},
+{
+"i": 81,
+"w": "dérapent,",
+"s": 20.446,
+"e": 20.726,
+"seg": 8,
+"end": false,
+"comma": true
+},
+{
+"i": 82,
+"w": "que",
+"s": 20.965,
+"e": 21.005,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 83,
+"w": "les",
+"s": 21.005,
+"e": 21.085,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 84,
+"w": "corps",
+"s": 21.085,
+"e": 21.265,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 85,
+"w": "de",
+"s": 21.265,
+"e": 21.345,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 86,
+"w": "métier",
+"s": 21.345,
+"e": 21.585,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 87,
+"w": "se",
+"s": 21.585,
+"e": 21.665,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 88,
+"w": "marchent",
+"s": 21.665,
+"e": 21.945,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 89,
+"w": "dessus",
+"s": 21.945,
+"e": 22.045,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 90,
+"w": "et",
+"s": 22.045,
+"e": 22.385,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 91,
+"w": "que",
+"s": 22.385,
+"e": 22.485,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 92,
+"w": "vous",
+"s": 22.485,
+"e": 22.625,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 93,
+"w": "devez",
+"s": 22.625,
+"e": 22.865,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 94,
+"w": "tout",
+"s": 22.865,
+"e": 22.965,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 95,
+"w": "gérer",
+"s": 22.965,
+"e": 23.225,
+"seg": 9,
+"end": false,
+"comma": false
+},
+{
+"i": 96,
+"w": "vous-même.",
+"s": 23.225,
+"e": 23.635,
+"seg": 9,
+"end": true,
+"comma": false
+},
+{
+"i": 97,
+"w": "Chez",
+"s": 24.126,
+"e": 24.216,
+"seg": 10,
+"end": false,
+"comma": false
+},
+{
+"i": 98,
+"w": "Diagonales",
+"s": 24.216,
+"e": 24.516,
+"seg": 10,
+"end": false,
+"comma": false
+},
+{
+"i": 99,
+"w": "Rénovation,",
+"s": 24.516,
+"e": 24.896,
+"seg": 10,
+"end": false,
+"comma": true
+},
+{
+"i": 100,
+"w": "la",
+"s": 25.036,
+"e": 25.236,
+"seg": 10,
+"end": false,
+"comma": false
+},
+{
+"i": 101,
+"w": "réponse",
+"s": 25.236,
+"e": 25.436,
+"seg": 10,
+"end": false,
+"comma": false
+},
+{
+"i": 102,
+"w": "est",
+"s": 25.436,
+"e": 25.616,
+"seg": 10,
+"end": false,
+"comma": false
+},
+{
+"i": 103,
+"w": "simple :",
+"s": 25.616,
+"e": 26.026,
+"seg": 10,
+"end": true,
+"comma": false
+},
+{
+"i": 104,
+"w": "nous",
+"s": 26.211,
+"e": 26.251,
+"seg": 11,
+"end": false,
+"comma": false
+},
+{
+"i": 105,
+"w": "concevons",
+"s": 26.251,
+"e": 26.751,
+"seg": 11,
+"end": false,
+"comma": false
+},
+{
+"i": 106,
+"w": "votre",
+"s": 26.751,
+"e": 26.931,
+"seg": 11,
+"end": false,
+"comma": false
+},
+{
+"i": 107,
+"w": "projet :",
+"s": 26.931,
+"e": 27.511,
+"seg": 11,
+"end": true,
+"comma": false
+},
+{
+"i": 108,
+"w": "plans,",
+"s": 27.766,
+"e": 28.056,
+"seg": 12,
+"end": false,
+"comma": true
+},
+{
+"i": 109,
+"w": "exécution",
+"s": 28.177,
+"e": 28.687,
+"seg": 13,
+"end": false,
+"comma": false
+},
+{
+"i": 110,
+"w": "et",
+"s": 28.687,
+"e": 28.827,
+"seg": 13,
+"end": false,
+"comma": false
+},
+{
+"i": 111,
+"w": "contraintes",
+"s": 28.827,
+"e": 29.267,
+"seg": 13,
+"end": false,
+"comma": false
+},
+{
+"i": 112,
+"w": "techniques,",
+"s": 29.267,
+"e": 29.647,
+"seg": 13,
+"end": false,
+"comma": true
+},
+{
+"i": 113,
+"w": "puis",
+"s": 29.846,
+"e": 29.906,
+"seg": 14,
+"end": false,
+"comma": false
+},
+{
+"i": 114,
+"w": "nous",
+"s": 29.906,
+"e": 30.226,
+"seg": 14,
+"end": false,
+"comma": false
+},
+{
+"i": 115,
+"w": "le",
+"s": 30.226,
+"e": 30.306,
+"seg": 14,
+"end": false,
+"comma": false
+},
+{
+"i": 116,
+"w": "pilotons,",
+"s": 30.306,
+"e": 30.866,
+"seg": 14,
+"end": false,
+"comma": true
+},
+{
+"i": 117,
+"w": "du",
+"s": 31.109,
+"e": 31.149,
+"seg": 15,
+"end": false,
+"comma": false
+},
+{
+"i": 118,
+"w": "premier",
+"s": 31.149,
+"e": 31.479,
+"seg": 15,
+"end": false,
+"comma": false
+},
+{
+"i": 119,
+"w": "plan",
+"s": 31.479,
+"e": 31.659,
+"seg": 15,
+"end": false,
+"comma": false
+},
+{
+"i": 120,
+"w": "à",
+"s": 31.659,
+"e": 31.999,
+"seg": 15,
+"end": false,
+"comma": false
+},
+{
+"i": 121,
+"w": "la",
+"s": 31.999,
+"e": 32.079,
+"seg": 15,
+"end": false,
+"comma": false
+},
+{
+"i": 122,
+"w": "livraison.",
+"s": 32.079,
+"e": 32.559,
+"seg": 15,
+"end": true,
+"comma": false
+},
+{
+"i": 123,
+"w": "Un",
+"s": 32.914,
+"e": 32.954,
+"seg": 16,
+"end": false,
+"comma": false
+},
+{
+"i": 124,
+"w": "interlocuteur",
+"s": 32.954,
+"e": 33.464,
+"seg": 16,
+"end": false,
+"comma": false
+},
+{
+"i": 125,
+"w": "unique,",
+"s": 33.464,
+"e": 33.784,
+"seg": 16,
+"end": false,
+"comma": true
+},
+{
+"i": 126,
+"w": "plutôt",
+"s": 33.784,
+"e": 34.244,
+"seg": 16,
+"end": false,
+"comma": false
+},
+{
+"i": 127,
+"w": "qu'une",
+"s": 34.244,
+"e": 34.504,
+"seg": 16,
+"end": false,
+"comma": false
+},
+{
+"i": 128,
+"w": "succession",
+"s": 34.504,
+"e": 34.944,
+"seg": 16,
+"end": false,
+"comma": false
+},
+{
+"i": 129,
+"w": "d'artisans.",
+"s": 34.944,
+"e": 35.514,
+"seg": 16,
+"end": true,
+"comma": false
+},
+{
+"i": 130,
+"w": "Devis",
+"s": 35.841,
+"e": 36.106,
+"seg": 17,
+"end": false,
+"comma": false
+},
+{
+"i": 131,
+"w": "clair",
+"s": 36.106,
+"e": 36.371,
+"seg": 17,
+"end": false,
+"comma": false
+},
+{
+"i": 132,
+"w": "sous",
+"s": 36.371,
+"e": 36.451,
+"seg": 17,
+"end": false,
+"comma": false
+},
+{
+"i": 133,
+"w": "48",
+"s": 36.451,
+"e": 36.771,
+"seg": 17,
+"end": false,
+"comma": false
+},
+{
+"i": 134,
+"w": "heures.",
+"s": 36.771,
+"e": 37.131,
+"seg": 17,
+"end": true,
+"comma": false
+},
+{
+"i": 135,
+"w": "Garantie",
+"s": 37.454,
+"e": 37.874,
+"seg": 18,
+"end": false,
+"comma": false
+},
+{
+"i": 136,
+"w": "décennale.",
+"s": 37.874,
+"e": 38.364,
+"seg": 18,
+"end": true,
+"comma": false
+},
+{
+"i": 137,
+"w": "Adhésion",
+"s": 38.658,
+"e": 39.088,
+"seg": 19,
+"end": false,
+"comma": false
+},
+{
+"i": 138,
+"w": "à",
+"s": 39.088,
+"e": 39.228,
+"seg": 19,
+"end": false,
+"comma": false
+},
+{
+"i": 139,
+"w": "la",
+"s": 39.228,
+"e": 39.268,
+"seg": 19,
+"end": false,
+"comma": false
+},
+{
+"i": 140,
+"w": "Fédération",
+"s": 39.268,
+"e": 39.768,
+"seg": 19,
+"end": false,
+"comma": false
+},
+{
+"i": 141,
+"w": "Française",
+"s": 39.768,
+"e": 40.288,
+"seg": 19,
+"end": false,
+"comma": false
+},
+{
+"i": 142,
+"w": "du",
+"s": 40.288,
+"e": 40.368,
+"seg": 19,
+"end": false,
+"comma": false
+},
+{
+"i": 143,
+"w": "Bâtiment.",
+"s": 40.368,
+"e": 40.858,
+"seg": 19,
+"end": true,
+"comma": false
+},
+{
+"i": 144,
+"w": "Et",
+"s": 41.202,
+"e": 41.242,
+"seg": 20,
+"end": false,
+"comma": false
+},
+{
+"i": 145,
+"w": "si",
+"s": 41.242,
+"e": 41.312,
+"seg": 20,
+"end": false,
+"comma": false
+},
+{
+"i": 146,
+"w": "vous",
+"s": 41.312,
+"e": 41.432,
+"seg": 20,
+"end": false,
+"comma": false
+},
+{
+"i": 147,
+"w": "vous",
+"s": 41.432,
+"e": 41.552,
+"seg": 20,
+"end": false,
+"comma": false
+},
+{
+"i": 148,
+"w": "demandez",
+"s": 41.552,
+"e": 41.952,
+"seg": 20,
+"end": false,
+"comma": false
+},
+{
+"i": 149,
+"w": "pourquoi",
+"s": 41.952,
+"e": 42.232,
+"seg": 20,
+"end": false,
+"comma": false
+},
+{
+"i": 150,
+"w": "nous",
+"s": 42.232,
+"e": 42.412,
+"seg": 20,
+"end": false,
+"comma": false
+},
+{
+"i": 151,
+"w": "pouvons",
+"s": 42.412,
+"e": 42.592,
+"seg": 20,
+"end": false,
+"comma": false
+},
+{
+"i": 152,
+"w": "tenir",
+"s": 42.592,
+"e": 42.732,
+"seg": 20,
+"end": false,
+"comma": false
+},
+{
+"i": 153,
+"w": "cet",
+"s": 42.732,
+"e": 42.872,
+"seg": 20,
+"end": false,
+"comma": false
+},
+{
+"i": 154,
+"w": "engagement :",
+"s": 42.872,
+"e": 43.372,
+"seg": 20,
+"end": true,
+"comma": false
+},
+{
+"i": 155,
+"w": "avec",
+"s": 43.67,
+"e": 43.87,
+"seg": 21,
+"end": false,
+"comma": false
+},
+{
+"i": 156,
+"w": "20",
+"s": 43.87,
+"e": 44.19,
+"seg": 21,
+"end": false,
+"comma": false
+},
+{
+"i": 157,
+"w": "ans",
+"s": 44.19,
+"e": 44.33,
+"seg": 21,
+"end": false,
+"comma": false
+},
+{
+"i": 158,
+"w": "d'expérience,",
+"s": 44.33,
+"e": 44.95,
+"seg": 21,
+"end": false,
+"comma": true
+},
+{
+"i": 159,
+"w": "nous",
+"s": 45.093,
+"e": 45.133,
+"seg": 22,
+"end": false,
+"comma": false
+},
+{
+"i": 160,
+"w": "avons",
+"s": 45.133,
+"e": 45.293,
+"seg": 22,
+"end": false,
+"comma": false
+},
+{
+"i": 161,
+"w": "notamment",
+"s": 45.293,
+"e": 45.533,
+"seg": 22,
+"end": false,
+"comma": false
+},
+{
+"i": 162,
+"w": "réalisé",
+"s": 45.533,
+"e": 46.203,
+"seg": 22,
+"end": false,
+"comma": false
+},
+{
+"i": 163,
+"w": "un",
+"s": 46.394,
+"e": 46.434,
+"seg": 23,
+"end": false,
+"comma": false
+},
+{
+"i": 164,
+"w": "duplex",
+"s": 46.434,
+"e": 46.824,
+"seg": 23,
+"end": false,
+"comma": false
+},
+{
+"i": 165,
+"w": "dans",
+"s": 46.824,
+"e": 47.004,
+"seg": 23,
+"end": false,
+"comma": false
+},
+{
+"i": 166,
+"w": "le",
+"s": 47.004,
+"e": 47.044,
+"seg": 23,
+"end": false,
+"comma": false
+},
+{
+"i": 167,
+"w": "3ᵉ",
+"s": 47.044,
+"e": 47.304,
+"seg": 23,
+"end": false,
+"comma": false
+},
+{
+"i": 168,
+"w": "arrondissement",
+"s": 47.304,
+"e": 47.744,
+"seg": 23,
+"end": false,
+"comma": false
+},
+{
+"i": 169,
+"w": "de",
+"s": 47.744,
+"e": 47.844,
+"seg": 23,
+"end": false,
+"comma": false
+},
+{
+"i": 170,
+"w": "Paris,",
+"s": 47.844,
+"e": 48.274,
+"seg": 23,
+"end": false,
+"comma": true
+},
+{
+"i": 171,
+"w": "issu",
+"s": 48.465,
+"e": 48.695,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 172,
+"w": "de",
+"s": 48.695,
+"e": 48.755,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 173,
+"w": "la",
+"s": 48.755,
+"e": 48.795,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 174,
+"w": "réunion",
+"s": 48.795,
+"e": 49.175,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 175,
+"w": "de",
+"s": 49.175,
+"e": 49.295,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 176,
+"w": "deux",
+"s": 49.295,
+"e": 49.435,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 177,
+"w": "appartements,",
+"s": 49.435,
+"e": 49.915,
+"seg": 24,
+"end": false,
+"comma": true
+},
+{
+"i": 178,
+"w": "avec",
+"s": 49.915,
+"e": 50.295,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 179,
+"w": "murs",
+"s": 50.295,
+"e": 50.522,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 180,
+"w": "porteurs",
+"s": 50.522,
+"e": 50.977,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 181,
+"w": "validés",
+"s": 50.977,
+"e": 51.375,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 182,
+"w": "par",
+"s": 51.375,
+"e": 51.475,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 183,
+"w": "un",
+"s": 51.475,
+"e": 51.595,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 184,
+"w": "bureau",
+"s": 51.595,
+"e": 51.775,
+"seg": 24,
+"end": false,
+"comma": false
+},
+{
+"i": 185,
+"w": "d'études,",
+"s": 51.775,
+"e": 52.355,
+"seg": 24,
+"end": false,
+"comma": true
+},
+{
+"i": 186,
+"w": "la",
+"s": 52.626,
+"e": 52.846,
+"seg": 25,
+"end": false,
+"comma": false
+},
+{
+"i": 187,
+"w": "restauration",
+"s": 52.846,
+"e": 53.346,
+"seg": 25,
+"end": false,
+"comma": false
+},
+{
+"i": 188,
+"w": "d'un",
+"s": 53.346,
+"e": 53.446,
+"seg": 25,
+"end": false,
+"comma": false
+},
+{
+"i": 189,
+"w": "appartement",
+"s": 53.446,
+"e": 53.746,
+"seg": 25,
+"end": false,
+"comma": false
+},
+{
+"i": 190,
+"w": "haussmannien",
+"s": 53.746,
+"e": 54.206,
+"seg": 25,
+"end": false,
+"comma": false
+},
+{
+"i": 191,
+"w": "dans",
+"s": 54.206,
+"e": 54.326,
+"seg": 25,
+"end": false,
+"comma": false
+},
+{
+"i": 192,
+"w": "le",
+"s": 54.326,
+"e": 54.366,
+"seg": 25,
+"end": false,
+"comma": false
+},
+{
+"i": 193,
+"w": "6ᵉ",
+"s": 54.366,
+"e": 54.646,
+"seg": 25,
+"end": false,
+"comma": false
+},
+{
+"i": 194,
+"w": "arrondissement,",
+"s": 54.646,
+"e": 55.196,
+"seg": 25,
+"end": false,
+"comma": true
+},
+{
+"i": 195,
+"w": "l'aménagement",
+"s": 55.409,
+"e": 55.839,
+"seg": 26,
+"end": false,
+"comma": false
+},
+{
+"i": 196,
+"w": "de",
+"s": 55.839,
+"e": 55.959,
+"seg": 26,
+"end": false,
+"comma": false
+},
+{
+"i": 197,
+"w": "combles",
+"s": 55.959,
+"e": 56.259,
+"seg": 26,
+"end": false,
+"comma": false
+},
+{
+"i": 198,
+"w": "dans",
+"s": 56.259,
+"e": 56.359,
+"seg": 26,
+"end": false,
+"comma": false
+},
+{
+"i": 199,
+"w": "un",
+"s": 56.359,
+"e": 56.459,
+"seg": 26,
+"end": false,
+"comma": false
+},
+{
+"i": 200,
+"w": "immeuble",
+"s": 56.459,
+"e": 56.799,
+"seg": 26,
+"end": false,
+"comma": false
+},
+{
+"i": 201,
+"w": "classé",
+"s": 56.799,
+"e": 57.199,
+"seg": 26,
+"end": false,
+"comma": false
+},
+{
+"i": 202,
+"w": "de",
+"s": 57.199,
+"e": 57.299,
+"seg": 26,
+"end": false,
+"comma": false
+},
+{
+"i": 203,
+"w": "l'Île",
+"s": 57.299,
+"e": 57.479,
+"seg": 26,
+"end": false,
+"comma": false
+},
+{
+"i": 204,
+"w": "Saint-Louis,",
+"s": 57.479,
+"e": 57.949,
+"seg": 26,
+"end": false,
+"comma": true
+},
+{
+"i": 205,
+"w": "avec",
+"s": 58.146,
+"e": 58.326,
+"seg": 27,
+"end": false,
+"comma": false
+},
+{
+"i": 206,
+"w": "les",
+"s": 58.326,
+"e": 58.506,
+"seg": 27,
+"end": false,
+"comma": false
+},
+{
+"i": 207,
+"w": "Architectes",
+"s": 58.506,
+"e": 59.086,
+"seg": 27,
+"end": false,
+"comma": false
+},
+{
+"i": 208,
+"w": "des",
+"s": 59.086,
+"e": 59.146,
+"seg": 27,
+"end": false,
+"comma": false
+},
+{
+"i": 209,
+"w": "Bâtiments",
+"s": 59.146,
+"e": 59.546,
+"seg": 27,
+"end": false,
+"comma": false
+},
+{
+"i": 210,
+"w": "de",
+"s": 59.546,
+"e": 59.646,
+"seg": 27,
+"end": false,
+"comma": false
+},
+{
+"i": 211,
+"w": "France.",
+"s": 59.646,
+"e": 60.006,
+"seg": 27,
+"end": true,
+"comma": false
+},
+{
+"i": 212,
+"w": "Des",
+"s": 60.328,
+"e": 60.368,
+"seg": 28,
+"end": false,
+"comma": false
+},
+{
+"i": 213,
+"w": "projets",
+"s": 60.368,
+"e": 60.658,
+"seg": 28,
+"end": false,
+"comma": false
+},
+{
+"i": 214,
+"w": "exigeants",
+"s": 60.658,
+"e": 61.318,
+"seg": 28,
+"end": false,
+"comma": false
+},
+{
+"i": 215,
+"w": "qui",
+"s": 61.318,
+"e": 61.558,
+"seg": 28,
+"end": false,
+"comma": false
+},
+{
+"i": 216,
+"w": "illustrent",
+"s": 61.558,
+"e": 61.998,
+"seg": 28,
+"end": false,
+"comma": false
+},
+{
+"i": 217,
+"w": "notre",
+"s": 61.998,
+"e": 62.098,
+"seg": 28,
+"end": false,
+"comma": false
+},
+{
+"i": 218,
+"w": "approche",
+"s": 62.098,
+"e": 62.538,
+"seg": 28,
+"end": false,
+"comma": false
+},
+{
+"i": 219,
+"w": "de",
+"s": 62.538,
+"e": 62.618,
+"seg": 28,
+"end": false,
+"comma": false
+},
+{
+"i": 220,
+"w": "la",
+"s": 62.618,
+"e": 62.658,
+"seg": 28,
+"end": false,
+"comma": false
+},
+{
+"i": 221,
+"w": "conception",
+"s": 62.658,
+"e": 63.018,
+"seg": 28,
+"end": false,
+"comma": false
+},
+{
+"i": 222,
+"w": "et",
+"s": 63.018,
+"e": 63.258,
+"seg": 28,
+"end": false,
+"comma": false
+},
+{
+"i": 223,
+"w": "du",
+"s": 63.258,
+"e": 63.358,
+"seg": 28,
+"end": false,
+"comma": false
+},
+{
+"i": 224,
+"w": "pilotage",
+"s": 63.358,
+"e": 63.878,
+"seg": 28,
+"end": false,
+"comma": false
+},
+{
+"i": 225,
+"w": "de",
+"s": 63.878,
+"e": 63.918,
+"seg": 28,
+"end": false,
+"comma": false
+},
+{
+"i": 226,
+"w": "chantier.",
+"s": 63.918,
+"e": 64.288,
+"seg": 28,
+"end": true,
+"comma": false
+},
+{
+"i": 227,
+"w": "Nous",
+"s": 64.671,
+"e": 64.721,
+"seg": 29,
+"end": false,
+"comma": false
+},
+{
+"i": 228,
+"w": "n'étudions",
+"s": 64.721,
+"e": 65.081,
+"seg": 29,
+"end": false,
+"comma": false
+},
+{
+"i": 229,
+"w": "qu'un",
+"s": 65.081,
+"e": 65.281,
+"seg": 29,
+"end": false,
+"comma": false
+},
+{
+"i": 230,
+"w": "nombre",
+"s": 65.281,
+"e": 65.401,
+"seg": 29,
+"end": false,
+"comma": false
+},
+{
+"i": 231,
+"w": "limité",
+"s": 65.401,
+"e": 65.841,
+"seg": 29,
+"end": false,
+"comma": false
+},
+{
+"i": 232,
+"w": "de",
+"s": 65.841,
+"e": 65.881,
+"seg": 29,
+"end": false,
+"comma": false
+},
+{
+"i": 233,
+"w": "nouveaux",
+"s": 65.881,
+"e": 66.021,
+"seg": 29,
+"end": false,
+"comma": false
+},
+{
+"i": 234,
+"w": "projets",
+"s": 66.021,
+"e": 66.261,
+"seg": 29,
+"end": false,
+"comma": false
+},
+{
+"i": 235,
+"w": "chaque",
+"s": 66.261,
+"e": 66.481,
+"seg": 29,
+"end": false,
+"comma": false
+},
+{
+"i": 236,
+"w": "mois,",
+"s": 66.481,
+"e": 66.831,
+"seg": 29,
+"end": false,
+"comma": true
+},
+{
+"i": 237,
+"w": "cliquez",
+"s": 67.048,
+"e": 67.258,
+"seg": 30,
+"end": false,
+"comma": false
+},
+{
+"i": 238,
+"w": "sur",
+"s": 67.258,
+"e": 67.458,
+"seg": 30,
+"end": false,
+"comma": false
+},
+{
+"i": 239,
+"w": "« En",
+"s": 67.458,
+"e": 67.678,
+"seg": 30,
+"end": false,
+"comma": false
+},
+{
+"i": 240,
+"w": "savoir",
+"s": 67.678,
+"e": 67.858,
+"seg": 30,
+"end": false,
+"comma": false
+},
+{
+"i": 241,
+"w": "plus »",
+"s": 67.858,
+"e": 68.138,
+"seg": 30,
+"end": false,
+"comma": false
+},
+{
+"i": 242,
+"w": "et",
+"s": 68.138,
+"e": 68.358,
+"seg": 30,
+"end": false,
+"comma": false
+},
+{
+"i": 243,
+"w": "demandez",
+"s": 68.358,
+"e": 68.758,
+"seg": 30,
+"end": false,
+"comma": false
+},
+{
+"i": 244,
+"w": "votre",
+"s": 68.758,
+"e": 68.858,
+"seg": 30,
+"end": false,
+"comma": false
+},
+{
+"i": 245,
+"w": "devis",
+"s": 68.858,
+"e": 69.138,
+"seg": 30,
+"end": false,
+"comma": false
+},
+{
+"i": 246,
+"w": "gratuit.",
+"s": 69.138,
+"e": 69.498,
+"seg": 30,
+"end": true,
+"comma": false
+}
+]

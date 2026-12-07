@@ -1,0 +1,37 @@
+[
+ {
+  "t_rush": 10.2,
+  "cas": "m6 DÉBUT au ras",
+  "verdict": "OK",
+  "note": "coupe commune entre deux morceaux CONSÉCUTIFS de la même prise, au point le plus bas du silence qui les sépare (-67 à -75 dB) : l'attaque suit à 10-40 ms, hors du fondu de 8 ms -> OK",
+  "methode": "outils/fins_morceaux.py (rush débruité DeepFilterNet, silence < -57 dB, voix -17 dB), 06/11 ; bornes posées par outils/bornes_fines.py"
+ },
+ {
+  "t_rush": 19.59,
+  "cas": "m12 DÉBUT au ras (« Chez »)",
+  "verdict": "OK",
+  "note": "petit son à -56 dB 10 ms après la borne, l'attaque de « Chez » 40 ms plus loin -> OK",
+  "methode": "outils/fins_morceaux.py (rush débruité DeepFilterNet, silence < -57 dB, voix -17 dB), 06/11 ; bornes posées par outils/bornes_fines.py"
+ },
+ {
+  "t_rush": 78.0,
+  "cas": "m46 DÉBUT au ras",
+  "verdict": "OK",
+  "note": "coupe commune entre deux morceaux CONSÉCUTIFS de la même prise, au point le plus bas du silence qui les sépare (-67 à -75 dB) : l'attaque suit à 10-40 ms, hors du fondu de 8 ms -> OK",
+  "methode": "outils/fins_morceaux.py (rush débruité DeepFilterNet, silence < -57 dB, voix -17 dB), 06/11 ; bornes posées par outils/bornes_fines.py"
+ },
+ {
+  "t_rush": 89.54,
+  "cas": "m52 DÉBUT entamé",
+  "verdict": "OK",
+  "note": "son de -59 dB avant l'attaque : plus de 35 dB sous la voix (-17 dB), inaudible -> OK",
+  "methode": "outils/fins_morceaux.py (rush débruité DeepFilterNet, silence < -57 dB, voix -17 dB), 06/11 ; bornes posées par outils/bornes_fines.py"
+ },
+ {
+  "t_rush": 92.58,
+  "cas": "m54 DÉBUT au ras",
+  "verdict": "OK",
+  "note": "coupe commune entre deux morceaux CONSÉCUTIFS de la même prise, au point le plus bas du silence qui les sépare (-67 à -75 dB) : l'attaque suit à 10-40 ms, hors du fondu de 8 ms -> OK",
+  "methode": "outils/fins_morceaux.py (rush débruité DeepFilterNet, silence < -57 dB, voix -17 dB), 06/11 ; bornes posées par outils/bornes_fines.py"
+ }
+]

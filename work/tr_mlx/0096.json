@@ -1,0 +1,2210 @@
+{
+ "text": " entreprise du BTP combien de chantiers pourriez-vous signer chaque mois si vous ne dépendiez pas du bouche à oreille ? vas-y, je refais, je refais, je refais vous aviez un flou de mangueu la plupart des entreprises du bâtiment subissent le bouche à oreille. Non, accélère 1%. Aujourd'hui, la plupart des entreprises dépendent du bouche à oreille et subissent le poids. Ok, aujourd'hui, la plupart des entreprises dépendent du bouche à oreille et subissent les creux. On installe un système directement chez vous. Et vous n'avez pas à nous croire sur parole. On installe le même système qui a permis de générer ce chantier dans votre entreprise. Et vous n'avez pas besoin de nous croire sur parole. Et puis pas besoin de croire sur parole. On arrête pas parce que le reste on va déjà dire avant Ok ok cliquez cliquez Jusque juste que tu refasses tu as déjà fait Le script 1, le script 1 c'était bien Non non cliquez sur en savoir plus avant que les places soient prises et on regarde ensemble votre cas Le là, le là, le là Cliquez sur en savoir plus Cliquez sur en savoir plus avant que les places soient prises Et on regarde ensemble votre cas Remonte vers les script 1 on les fait vite fait C'est pas grave c'est pas grave on va y aller jusqu'au bout Attends coupe la coupe la",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.7599999999999996,
+   "end": 4.72,
+   "text": " entreprise du BTP combien de chantiers pourriez-vous signer chaque mois si vous",
+   "tokens": [
+    50364,
+    3962,
+    8900,
+    1581,
+    363,
+    16804,
+    48975,
+    368,
+    28280,
+    4890,
+    2016,
+    5469,
+    89,
+    12,
+    16514,
+    1465,
+    260,
+    18920,
+    19230,
+    1511,
+    2630,
+    50595
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.21833175659179688,
+   "compression_ratio": 3.946308724832215,
+   "no_speech_prob": 0.6340213418006897,
+   "words": [
+    {
+     "word": " entreprise",
+     "start": 0.7599999999999996,
+     "end": 1.2,
+     "probability": 0.5908203125
+    },
+    {
+     "word": " du",
+     "start": 1.2,
+     "end": 1.38,
+     "probability": 0.97509765625
+    },
+    {
+     "word": " BTP",
+     "start": 1.38,
+     "end": 2.0,
+     "probability": 0.8515625
+    },
+    {
+     "word": " combien",
+     "start": 2.0,
+     "end": 2.62,
+     "probability": 0.22509765625
+    },
+    {
+     "word": " de",
+     "start": 2.62,
+     "end": 2.82,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " chantiers",
+     "start": 2.82,
+     "end": 3.06,
+     "probability": 0.83642578125
+    },
+    {
+     "word": " pourriez",
+     "start": 3.06,
+     "end": 3.36,
+     "probability": 0.96435546875
+    },
+    {
+     "word": "-vous",
+     "start": 3.36,
+     "end": 3.56,
+     "probability": 0.70947265625
+    },
+    {
+     "word": " signer",
+     "start": 3.56,
+     "end": 3.98,
+     "probability": 0.9482421875
+    },
+    {
+     "word": " chaque",
+     "start": 3.98,
+     "end": 4.2,
+     "probability": 0.97607421875
+    },
+    {
+     "word": " mois",
+     "start": 4.2,
+     "end": 4.44,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " si",
+     "start": 4.44,
+     "end": 4.58,
+     "probability": 0.9150390625
+    },
+    {
+     "word": " vous",
+     "start": 4.58,
+     "end": 4.72,
+     "probability": 0.98828125
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 4.72,
+   "end": 7.86,
+   "text": " ne dépendiez pas du bouche à oreille ?",
+   "tokens": [
+    50595,
+    408,
+    45768,
+    18812,
+    1736,
+    1581,
+    15345,
+    1876,
+    1531,
+    20865,
+    3409,
+    2506,
+    50732
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.21833175659179688,
+   "compression_ratio": 3.946308724832215,
+   "no_speech_prob": 0.6340213418006897,
+   "words": [
+    {
+     "word": " ne",
+     "start": 4.72,
+     "end": 4.86,
+     "probability": 0.94775390625
+    },
+    {
+     "word": " dépendiez",
+     "start": 4.86,
+     "end": 5.14,
+     "probability": 0.865234375
+    },
+    {
+     "word": " pas",
+     "start": 5.14,
+     "end": 5.32,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " du",
+     "start": 5.32,
+     "end": 5.5,
+     "probability": 0.9697265625
+    },
+    {
+     "word": " bouche",
+     "start": 5.5,
+     "end": 5.68,
+     "probability": 0.9296875
+    },
+    {
+     "word": " à",
+     "start": 5.68,
+     "end": 5.78,
+     "probability": 0.88525390625
+    },
+    {
+     "word": " oreille",
+     "start": 5.78,
+     "end": 7.62,
+     "probability": 0.904296875
+    },
+    {
+     "word": " ?",
+     "start": 7.62,
+     "end": 7.86,
+     "probability": 0.234130859375
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 7.86,
+   "end": 9.94,
+   "text": " vas-y, je refais, je refais, je refais",
+   "tokens": [
+    50732,
+    11481,
+    12,
+    88,
+    11,
+    1506,
+    1895,
+    1527,
+    11,
+    1506,
+    1895,
+    1527,
+    11,
+    1506,
+    1895,
+    1527,
+    50832
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.21833175659179688,
+   "compression_ratio": 3.946308724832215,
+   "no_speech_prob": 0.6340213418006897,
+   "words": [
+    {
+     "word": " vas",
+     "start": 7.86,
+     "end": 7.86,
+     "probability": 0.2017822265625
+    },
+    {
+     "word": "-y,",
+     "start": 7.86,
+     "end": 7.94,
+     "probability": 0.923828125
+    },
+    {
+     "word": " je",
+     "start": 8.04,
+     "end": 8.66,
+     "probability": 0.2734375
+    },
+    {
+     "word": " refais,",
+     "start": 8.66,
+     "end": 8.8,
+     "probability": 0.8515625
+    },
+    {
+     "word": " je",
+     "start": 8.86,
+     "end": 8.94,
+     "probability": 0.60498046875
+    },
+    {
+     "word": " refais,",
+     "start": 8.94,
+     "end": 9.48,
+     "probability": 0.9833984375
+    },
+    {
+     "word": " je",
+     "start": 9.94,
+     "end": 9.94,
+     "probability": 0.78955078125
+    },
+    {
+     "word": " refais",
+     "start": 9.94,
+     "end": 9.94,
+     "probability": 0.99462890625
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 22.919999999999998,
+   "end": 29.96,
+   "text": " vous aviez un flou de mangueu",
+   "tokens": [
+    50832,
+    2630,
+    1305,
+    18812,
+    517,
+    932,
+    263,
+    368,
+    587,
+    11929,
+    84,
+    50932
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.21833175659179688,
+   "compression_ratio": 3.946308724832215,
+   "no_speech_prob": 0.6340213418006897,
+   "words": [
+    {
+     "word": " vous",
+     "start": 22.919999999999998,
+     "end": 23.36,
+     "probability": 0.014190673828125
+    },
+    {
+     "word": " aviez",
+     "start": 23.36,
+     "end": 23.8,
+     "probability": 0.6416015625
+    },
+    {
+     "word": " un",
+     "start": 23.8,
+     "end": 23.98,
+     "probability": 0.95556640625
+    },
+    {
+     "word": " flou",
+     "start": 23.98,
+     "end": 24.24,
+     "probability": 0.64892578125
+    },
+    {
+     "word": " de",
+     "start": 24.24,
+     "end": 24.3,
+     "probability": 0.8544921875
+    },
+    {
+     "word": " mangueu",
+     "start": 24.3,
+     "end": 29.96,
+     "probability": 0.51318359375
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 2996,
+   "start": 29.96,
+   "end": 32.56,
+   "text": " la plupart des entreprises du bâtiment subissent le bouche à oreille.",
+   "tokens": [
+    50364,
+    635,
+    45403,
+    730,
+    41657,
+    1581,
+    272,
+    29190,
+    2328,
+    1422,
+    25450,
+    476,
+    15345,
+    1876,
+    1531,
+    20865,
+    3409,
+    13,
+    50494
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2909305427647844,
+   "compression_ratio": 2.220472440944882,
+   "no_speech_prob": 0.6275150179862976,
+   "words": [
+    {
+     "word": " la",
+     "start": 29.96,
+     "end": 30.26,
+     "probability": 0.431396484375
+    },
+    {
+     "word": " plupart",
+     "start": 30.26,
+     "end": 30.42,
+     "probability": 0.96337890625
+    },
+    {
+     "word": " des",
+     "start": 30.42,
+     "end": 30.62,
+     "probability": 0.9814453125
+    },
+    {
+     "word": " entreprises",
+     "start": 30.62,
+     "end": 30.86,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " du",
+     "start": 30.86,
+     "end": 31.02,
+     "probability": 0.90771484375
+    },
+    {
+     "word": " bâtiment",
+     "start": 31.02,
+     "end": 31.46,
+     "probability": 0.994140625
+    },
+    {
+     "word": " subissent",
+     "start": 31.46,
+     "end": 31.86,
+     "probability": 0.958984375
+    },
+    {
+     "word": " le",
+     "start": 31.86,
+     "end": 32.02,
+     "probability": 0.8935546875
+    },
+    {
+     "word": " bouche",
+     "start": 32.02,
+     "end": 32.2,
+     "probability": 0.953125
+    },
+    {
+     "word": " à",
+     "start": 32.2,
+     "end": 32.32,
+     "probability": 0.826171875
+    },
+    {
+     "word": " oreille.",
+     "start": 32.32,
+     "end": 32.56,
+     "probability": 0.912109375
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 2996,
+   "start": 33.56,
+   "end": 34.44,
+   "text": " Non, accélère 1%.",
+   "tokens": [
+    50538,
+    8774,
+    11,
+    1317,
+    8025,
+    4212,
+    502,
+    6856,
+    50588
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2909305427647844,
+   "compression_ratio": 2.220472440944882,
+   "no_speech_prob": 0.6275150179862976,
+   "words": [
+    {
+     "word": " Non,",
+     "start": 33.56,
+     "end": 33.64,
+     "probability": 0.62255859375
+    },
+    {
+     "word": " accélère",
+     "start": 33.84,
+     "end": 34.08,
+     "probability": 0.5751953125
+    },
+    {
+     "word": " 1%.",
+     "start": 34.08,
+     "end": 34.44,
+     "probability": 0.5595703125
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 2996,
+   "start": 35.08,
+   "end": 37.48,
+   "text": " Aujourd'hui, la plupart des entreprises dépendent du bouche à oreille et subissent le poids.",
+   "tokens": [
+    50622,
+    32650,
+    6,
+    10556,
+    11,
+    635,
+    45403,
+    730,
+    41657,
+    45768,
+    317,
+    1581,
+    15345,
+    1876,
+    1531,
+    20865,
+    3409,
+    1030,
+    1422,
+    25450,
+    476,
+    714,
+    3742,
+    13,
+    50742
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2909305427647844,
+   "compression_ratio": 2.220472440944882,
+   "no_speech_prob": 0.6275150179862976,
+   "words": [
+    {
+     "word": " Aujourd",
+     "start": 35.08,
+     "end": 35.42,
+     "probability": 0.9228515625
+    },
+    {
+     "word": "'hui,",
+     "start": 35.42,
+     "end": 35.5,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " la",
+     "start": 35.62,
+     "end": 35.64,
+     "probability": 0.9873046875
+    },
+    {
+     "word": " plupart",
+     "start": 35.64,
+     "end": 35.88,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " des",
+     "start": 35.88,
+     "end": 36.06,
+     "probability": 0.728515625
+    },
+    {
+     "word": " entreprises",
+     "start": 36.06,
+     "end": 36.22,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " dépendent",
+     "start": 36.22,
+     "end": 36.54,
+     "probability": 0.904296875
+    },
+    {
+     "word": " du",
+     "start": 36.54,
+     "end": 36.6,
+     "probability": 0.951171875
+    },
+    {
+     "word": " bouche",
+     "start": 36.6,
+     "end": 36.74,
+     "probability": 0.984375
+    },
+    {
+     "word": " à",
+     "start": 36.74,
+     "end": 36.84,
+     "probability": 0.97021484375
+    },
+    {
+     "word": " oreille",
+     "start": 36.84,
+     "end": 36.98,
+     "probability": 0.9794921875
+    },
+    {
+     "word": " et",
+     "start": 36.98,
+     "end": 37.1,
+     "probability": 0.7490234375
+    },
+    {
+     "word": " subissent",
+     "start": 37.1,
+     "end": 37.24,
+     "probability": 0.9853515625
+    },
+    {
+     "word": " le",
+     "start": 37.24,
+     "end": 37.48,
+     "probability": 0.84716796875
+    },
+    {
+     "word": " poids.",
+     "start": 37.48,
+     "end": 37.48,
+     "probability": 0.43017578125
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 2996,
+   "start": 37.84,
+   "end": 41.52,
+   "text": " Ok, aujourd'hui, la plupart des entreprises dépendent du bouche à oreille et subissent les creux.",
+   "tokens": [
+    50742,
+    3477,
+    11,
+    14023,
+    6,
+    10556,
+    11,
+    635,
+    45403,
+    730,
+    41657,
+    45768,
+    317,
+    1581,
+    15345,
+    1876,
+    1531,
+    20865,
+    3409,
+    1030,
+    1422,
+    25450,
+    1512,
+    1197,
+    2449,
+    13,
+    50928
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2909305427647844,
+   "compression_ratio": 2.220472440944882,
+   "no_speech_prob": 0.6275150179862976,
+   "words": [
+    {
+     "word": " Ok,",
+     "start": 37.84,
+     "end": 37.84,
+     "probability": 0.10791015625
+    },
+    {
+     "word": " aujourd",
+     "start": 38.1,
+     "end": 38.28,
+     "probability": 0.97314453125
+    },
+    {
+     "word": "'hui,",
+     "start": 38.28,
+     "end": 38.38,
+     "probability": 1.0
+    },
+    {
+     "word": " la",
+     "start": 38.42,
+     "end": 38.56,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " plupart",
+     "start": 38.56,
+     "end": 38.76,
+     "probability": 1.0
+    },
+    {
+     "word": " des",
+     "start": 38.76,
+     "end": 38.96,
+     "probability": 0.9775390625
+    },
+    {
+     "word": " entreprises",
+     "start": 38.96,
+     "end": 39.24,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " dépendent",
+     "start": 39.24,
+     "end": 39.7,
+     "probability": 0.9794921875
+    },
+    {
+     "word": " du",
+     "start": 39.7,
+     "end": 39.84,
+     "probability": 0.9755859375
+    },
+    {
+     "word": " bouche",
+     "start": 39.84,
+     "end": 40.04,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " à",
+     "start": 40.04,
+     "end": 40.16,
+     "probability": 0.994140625
+    },
+    {
+     "word": " oreille",
+     "start": 40.16,
+     "end": 40.36,
+     "probability": 0.98681640625
+    },
+    {
+     "word": " et",
+     "start": 40.36,
+     "end": 40.64,
+     "probability": 0.98486328125
+    },
+    {
+     "word": " subissent",
+     "start": 40.64,
+     "end": 40.88,
+     "probability": 0.990234375
+    },
+    {
+     "word": " les",
+     "start": 40.88,
+     "end": 41.06,
+     "probability": 0.98291015625
+    },
+    {
+     "word": " creux.",
+     "start": 41.06,
+     "end": 41.52,
+     "probability": 0.97412109375
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "seek": 2996,
+   "start": 41.86,
+   "end": 43.24,
+   "text": " On installe un système directement chez vous.",
+   "tokens": [
+    50946,
+    1282,
+    3625,
+    68,
+    517,
+    25142,
+    37297,
+    17855,
+    2630,
+    13,
+    51028
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2909305427647844,
+   "compression_ratio": 2.220472440944882,
+   "no_speech_prob": 0.6275150179862976,
+   "words": [
+    {
+     "word": " On",
+     "start": 41.86,
+     "end": 41.86,
+     "probability": 0.8798828125
+    },
+    {
+     "word": " installe",
+     "start": 41.86,
+     "end": 42.04,
+     "probability": 0.9501953125
+    },
+    {
+     "word": " un",
+     "start": 42.04,
+     "end": 42.18,
+     "probability": 0.9404296875
+    },
+    {
+     "word": " système",
+     "start": 42.18,
+     "end": 42.4,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " directement",
+     "start": 42.4,
+     "end": 42.82,
+     "probability": 0.97265625
+    },
+    {
+     "word": " chez",
+     "start": 42.82,
+     "end": 43.06,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " vous.",
+     "start": 43.06,
+     "end": 43.260000000000005,
+     "probability": 0.986328125
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "seek": 2996,
+   "start": 45.6,
+   "end": 47.22,
+   "text": " Et vous n'avez pas à nous croire sur parole.",
+   "tokens": [
+    51162,
+    3790,
+    2630,
+    297,
+    6,
+    25975,
+    1736,
+    1531,
+    4666,
+    4848,
+    621,
+    1022,
+    26783,
+    13,
+    51230
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2909305427647844,
+   "compression_ratio": 2.220472440944882,
+   "no_speech_prob": 0.6275150179862976,
+   "words": [
+    {
+     "word": " Et",
+     "start": 45.6,
+     "end": 46.0,
+     "probability": 0.55419921875
+    },
+    {
+     "word": " vous",
+     "start": 46.0,
+     "end": 46.12,
+     "probability": 0.98388671875
+    },
+    {
+     "word": " n",
+     "start": 46.12,
+     "end": 46.24,
+     "probability": 0.9931640625
+    },
+    {
+     "word": "'avez",
+     "start": 46.24,
+     "end": 46.3,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " pas",
+     "start": 46.3,
+     "end": 46.5,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " à",
+     "start": 46.5,
+     "end": 46.54,
+     "probability": 0.927734375
+    },
+    {
+     "word": " nous",
+     "start": 46.54,
+     "end": 46.68,
+     "probability": 0.79736328125
+    },
+    {
+     "word": " croire",
+     "start": 46.68,
+     "end": 46.8,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " sur",
+     "start": 46.8,
+     "end": 46.98,
+     "probability": 0.97314453125
+    },
+    {
+     "word": " parole.",
+     "start": 46.98,
+     "end": 47.22,
+     "probability": 0.9716796875
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "seek": 2996,
+   "start": 49.42,
+   "end": 53.6,
+   "text": " On installe le même système qui a permis de générer ce chantier dans votre entreprise.",
+   "tokens": [
+    51346,
+    1282,
+    3625,
+    68,
+    476,
+    5698,
+    25142,
+    1956,
+    257,
+    44744,
+    368,
+    14575,
+    21824,
+    1769,
+    28280,
+    811,
+    2680,
+    10087,
+    3962,
+    8900,
+    13,
+    51546
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2909305427647844,
+   "compression_ratio": 2.220472440944882,
+   "no_speech_prob": 0.6275150179862976,
+   "words": [
+    {
+     "word": " On",
+     "start": 49.42,
+     "end": 49.82,
+     "probability": 0.8134765625
+    },
+    {
+     "word": " installe",
+     "start": 49.82,
+     "end": 50.22,
+     "probability": 0.828125
+    },
+    {
+     "word": " le",
+     "start": 50.22,
+     "end": 50.72,
+     "probability": 0.78564453125
+    },
+    {
+     "word": " même",
+     "start": 50.72,
+     "end": 50.88,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " système",
+     "start": 50.88,
+     "end": 51.16,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " qui",
+     "start": 51.16,
+     "end": 51.32,
+     "probability": 0.9833984375
+    },
+    {
+     "word": " a",
+     "start": 51.32,
+     "end": 51.38,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " permis",
+     "start": 51.38,
+     "end": 51.58,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " de",
+     "start": 51.58,
+     "end": 51.76,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " générer",
+     "start": 51.76,
+     "end": 52.08,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " ce",
+     "start": 52.08,
+     "end": 52.3,
+     "probability": 0.99609375
+    },
+    {
+     "word": " chantier",
+     "start": 52.3,
+     "end": 52.62,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " dans",
+     "start": 52.62,
+     "end": 52.86,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " votre",
+     "start": 52.86,
+     "end": 53.08,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " entreprise.",
+     "start": 53.08,
+     "end": 53.6,
+     "probability": 0.998046875
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "seek": 2996,
+   "start": 54.96,
+   "end": 56.54,
+   "text": " Et vous n'avez pas besoin de nous croire sur parole.",
+   "tokens": [
+    51612,
+    3790,
+    2630,
+    297,
+    6,
+    25975,
+    1736,
+    19207,
+    368,
+    4666,
+    4848,
+    621,
+    1022,
+    26783,
+    13,
+    51692
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2909305427647844,
+   "compression_ratio": 2.220472440944882,
+   "no_speech_prob": 0.6275150179862976,
+   "words": [
+    {
+     "word": " Et",
+     "start": 54.96,
+     "end": 55.08,
+     "probability": 0.8359375
+    },
+    {
+     "word": " vous",
+     "start": 55.08,
+     "end": 55.1,
+     "probability": 0.45458984375
+    },
+    {
+     "word": " n",
+     "start": 55.1,
+     "end": 55.3,
+     "probability": 0.98779296875
+    },
+    {
+     "word": "'avez",
+     "start": 55.3,
+     "end": 55.32,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " pas",
+     "start": 55.32,
+     "end": 55.44,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " besoin",
+     "start": 55.44,
+     "end": 55.6,
+     "probability": 0.98486328125
+    },
+    {
+     "word": " de",
+     "start": 55.6,
+     "end": 55.72,
+     "probability": 0.98095703125
+    },
+    {
+     "word": " nous",
+     "start": 55.72,
+     "end": 55.82,
+     "probability": 0.71484375
+    },
+    {
+     "word": " croire",
+     "start": 55.82,
+     "end": 56.02,
+     "probability": 0.9921875
+    },
+    {
+     "word": " sur",
+     "start": 56.02,
+     "end": 56.24,
+     "probability": 0.97412109375
+    },
+    {
+     "word": " parole.",
+     "start": 56.24,
+     "end": 56.54,
+     "probability": 0.98583984375
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "seek": 2996,
+   "start": 57.28,
+   "end": 58.54,
+   "text": " Et puis pas besoin de croire sur parole.",
+   "tokens": [
+    51728,
+    3790,
+    9093,
+    1736,
+    19207,
+    368,
+    4848,
+    621,
+    1022,
+    26783,
+    13,
+    51796
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2909305427647844,
+   "compression_ratio": 2.220472440944882,
+   "no_speech_prob": 0.6275150179862976,
+   "words": [
+    {
+     "word": " Et",
+     "start": 57.28,
+     "end": 57.44,
+     "probability": 0.984375
+    },
+    {
+     "word": " puis",
+     "start": 57.44,
+     "end": 57.64,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " pas",
+     "start": 57.64,
+     "end": 57.78,
+     "probability": 0.77197265625
+    },
+    {
+     "word": " besoin",
+     "start": 57.78,
+     "end": 57.9,
+     "probability": 0.9775390625
+    },
+    {
+     "word": " de",
+     "start": 57.9,
+     "end": 57.98,
+     "probability": 0.95703125
+    },
+    {
+     "word": " croire",
+     "start": 57.98,
+     "end": 58.12,
+     "probability": 0.80224609375
+    },
+    {
+     "word": " sur",
+     "start": 58.12,
+     "end": 58.28,
+     "probability": 0.9736328125
+    },
+    {
+     "word": " parole.",
+     "start": 58.28,
+     "end": 58.54,
+     "probability": 0.99169921875
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "seek": 5854,
+   "start": 58.54,
+   "end": 60.2,
+   "text": " On arrête pas parce que le reste on va déjà dire avant",
+   "tokens": [
+    50364,
+    1282,
+    5539,
+    12943,
+    1736,
+    6992,
+    631,
+    476,
+    20694,
+    322,
+    2773,
+    12027,
+    1264,
+    13439,
+    50464
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2739491040193582,
+   "compression_ratio": 2.025925925925926,
+   "no_speech_prob": 0.6627304553985596,
+   "words": [
+    {
+     "word": " On",
+     "start": 58.54,
+     "end": 58.76,
+     "probability": 0.16259765625
+    },
+    {
+     "word": " arrête",
+     "start": 58.76,
+     "end": 59.0,
+     "probability": 0.76416015625
+    },
+    {
+     "word": " pas",
+     "start": 59.0,
+     "end": 59.08,
+     "probability": 0.7744140625
+    },
+    {
+     "word": " parce",
+     "start": 59.08,
+     "end": 59.16,
+     "probability": 0.8203125
+    },
+    {
+     "word": " que",
+     "start": 59.16,
+     "end": 59.26,
+     "probability": 0.93359375
+    },
+    {
+     "word": " le",
+     "start": 59.26,
+     "end": 59.36,
+     "probability": 0.982421875
+    },
+    {
+     "word": " reste",
+     "start": 59.36,
+     "end": 59.64,
+     "probability": 0.98681640625
+    },
+    {
+     "word": " on",
+     "start": 59.64,
+     "end": 59.82,
+     "probability": 0.55615234375
+    },
+    {
+     "word": " va",
+     "start": 59.82,
+     "end": 59.92,
+     "probability": 0.46630859375
+    },
+    {
+     "word": " déjà",
+     "start": 59.92,
+     "end": 60.06,
+     "probability": 0.71044921875
+    },
+    {
+     "word": " dire",
+     "start": 60.06,
+     "end": 60.14,
+     "probability": 0.955078125
+    },
+    {
+     "word": " avant",
+     "start": 60.14,
+     "end": 60.2,
+     "probability": 0.58837890625
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "seek": 5854,
+   "start": 60.2,
+   "end": 60.92,
+   "text": " Ok ok cliquez cliquez",
+   "tokens": [
+    50464,
+    3477,
+    3133,
+    44467,
+    89,
+    44467,
+    89,
+    50464
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2739491040193582,
+   "compression_ratio": 2.025925925925926,
+   "no_speech_prob": 0.6627304553985596,
+   "words": [
+    {
+     "word": " Ok",
+     "start": 60.2,
+     "end": 60.2,
+     "probability": 0.0357666015625
+    },
+    {
+     "word": " ok",
+     "start": 60.2,
+     "end": 60.44,
+     "probability": 0.603515625
+    },
+    {
+     "word": " cliquez",
+     "start": 60.44,
+     "end": 60.68,
+     "probability": 0.87890625
+    },
+    {
+     "word": " cliquez",
+     "start": 60.68,
+     "end": 60.92,
+     "probability": 0.923828125
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "seek": 5854,
+   "start": 60.92,
+   "end": 62.48,
+   "text": " Jusque juste que tu refasses tu as déjà fait",
+   "tokens": [
+    50464,
+    508,
+    301,
+    1077,
+    13016,
+    631,
+    2604,
+    1895,
+    26615,
+    2604,
+    382,
+    12027,
+    3887,
+    50564
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2739491040193582,
+   "compression_ratio": 2.025925925925926,
+   "no_speech_prob": 0.6627304553985596,
+   "words": [
+    {
+     "word": " Jusque",
+     "start": 60.92,
+     "end": 61.28,
+     "probability": 0.599609375
+    },
+    {
+     "word": " juste",
+     "start": 61.28,
+     "end": 61.4,
+     "probability": 0.387939453125
+    },
+    {
+     "word": " que",
+     "start": 61.4,
+     "end": 61.48,
+     "probability": 0.95654296875
+    },
+    {
+     "word": " tu",
+     "start": 61.48,
+     "end": 61.64,
+     "probability": 0.9677734375
+    },
+    {
+     "word": " refasses",
+     "start": 61.64,
+     "end": 61.96,
+     "probability": 0.64599609375
+    },
+    {
+     "word": " tu",
+     "start": 61.96,
+     "end": 62.02,
+     "probability": 0.32470703125
+    },
+    {
+     "word": " as",
+     "start": 62.02,
+     "end": 62.16,
+     "probability": 0.6328125
+    },
+    {
+     "word": " déjà",
+     "start": 62.16,
+     "end": 62.34,
+     "probability": 0.97314453125
+    },
+    {
+     "word": " fait",
+     "start": 62.34,
+     "end": 62.48,
+     "probability": 0.8046875
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "seek": 5854,
+   "start": 62.48,
+   "end": 63.76,
+   "text": " Le script 1, le script 1 c'était bien",
+   "tokens": [
+    50564,
+    1456,
+    5755,
+    502,
+    11,
+    476,
+    5755,
+    502,
+    269,
+    6,
+    9743,
+    3610,
+    50664
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2739491040193582,
+   "compression_ratio": 2.025925925925926,
+   "no_speech_prob": 0.6627304553985596,
+   "words": [
+    {
+     "word": " Le",
+     "start": 62.48,
+     "end": 62.66,
+     "probability": 0.255126953125
+    },
+    {
+     "word": " script",
+     "start": 62.66,
+     "end": 62.78,
+     "probability": 0.9580078125
+    },
+    {
+     "word": " 1,",
+     "start": 62.78,
+     "end": 63.02,
+     "probability": 0.88671875
+    },
+    {
+     "word": " le",
+     "start": 63.1,
+     "end": 63.26,
+     "probability": 0.83935546875
+    },
+    {
+     "word": " script",
+     "start": 63.26,
+     "end": 63.42,
+     "probability": 0.98291015625
+    },
+    {
+     "word": " 1",
+     "start": 63.42,
+     "end": 63.54,
+     "probability": 0.8779296875
+    },
+    {
+     "word": " c",
+     "start": 63.54,
+     "end": 63.58,
+     "probability": 0.64501953125
+    },
+    {
+     "word": "'était",
+     "start": 63.58,
+     "end": 63.68,
+     "probability": 0.9296875
+    },
+    {
+     "word": " bien",
+     "start": 63.68,
+     "end": 63.76,
+     "probability": 0.998046875
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "seek": 5854,
+   "start": 63.76,
+   "end": 66.7,
+   "text": " Non non cliquez sur en savoir plus avant que les places soient prises et on regarde ensemble votre cas",
+   "tokens": [
+    50664,
+    8774,
+    2107,
+    44467,
+    89,
+    1022,
+    465,
+    19345,
+    1804,
+    13439,
+    631,
+    1512,
+    3190,
+    42711,
+    582,
+    3598,
+    1030,
+    322,
+    33357,
+    19492,
+    10087,
+    3058,
+    50764
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2739491040193582,
+   "compression_ratio": 2.025925925925926,
+   "no_speech_prob": 0.6627304553985596,
+   "words": [
+    {
+     "word": " Non",
+     "start": 63.76,
+     "end": 63.78,
+     "probability": 0.5927734375
+    },
+    {
+     "word": " non",
+     "start": 63.78,
+     "end": 64.1,
+     "probability": 0.91455078125
+    },
+    {
+     "word": " cliquez",
+     "start": 64.1,
+     "end": 64.46,
+     "probability": 0.78125
+    },
+    {
+     "word": " sur",
+     "start": 64.46,
+     "end": 64.6,
+     "probability": 0.98681640625
+    },
+    {
+     "word": " en",
+     "start": 64.6,
+     "end": 64.68,
+     "probability": 0.232666015625
+    },
+    {
+     "word": " savoir",
+     "start": 64.68,
+     "end": 64.82,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " plus",
+     "start": 64.82,
+     "end": 65.08,
+     "probability": 0.97216796875
+    },
+    {
+     "word": " avant",
+     "start": 65.08,
+     "end": 65.26,
+     "probability": 0.78515625
+    },
+    {
+     "word": " que",
+     "start": 65.26,
+     "end": 65.36,
+     "probability": 0.94775390625
+    },
+    {
+     "word": " les",
+     "start": 65.36,
+     "end": 65.48,
+     "probability": 0.716796875
+    },
+    {
+     "word": " places",
+     "start": 65.48,
+     "end": 65.54,
+     "probability": 0.42236328125
+    },
+    {
+     "word": " soient",
+     "start": 65.54,
+     "end": 65.72,
+     "probability": 0.94384765625
+    },
+    {
+     "word": " prises",
+     "start": 65.72,
+     "end": 65.9,
+     "probability": 0.986328125
+    },
+    {
+     "word": " et",
+     "start": 65.9,
+     "end": 66.12,
+     "probability": 0.5546875
+    },
+    {
+     "word": " on",
+     "start": 66.12,
+     "end": 66.12,
+     "probability": 0.39306640625
+    },
+    {
+     "word": " regarde",
+     "start": 66.12,
+     "end": 66.22,
+     "probability": 0.97021484375
+    },
+    {
+     "word": " ensemble",
+     "start": 66.22,
+     "end": 66.44,
+     "probability": 0.99072265625
+    },
+    {
+     "word": " votre",
+     "start": 66.44,
+     "end": 66.52,
+     "probability": 0.93896484375
+    },
+    {
+     "word": " cas",
+     "start": 66.52,
+     "end": 66.7,
+     "probability": 0.98779296875
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "seek": 5854,
+   "start": 66.7,
+   "end": 67.66,
+   "text": " Le là, le là, le là",
+   "tokens": [
+    50764,
+    1456,
+    3684,
+    11,
+    476,
+    3684,
+    11,
+    476,
+    3684,
+    50864
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2739491040193582,
+   "compression_ratio": 2.025925925925926,
+   "no_speech_prob": 0.6627304553985596,
+   "words": [
+    {
+     "word": " Le",
+     "start": 66.7,
+     "end": 67.18,
+     "probability": 0.2333984375
+    },
+    {
+     "word": " là,",
+     "start": 67.18,
+     "end": 67.18,
+     "probability": 0.2042236328125
+    },
+    {
+     "word": " le",
+     "start": 67.18,
+     "end": 67.18,
+     "probability": 0.5185546875
+    },
+    {
+     "word": " là,",
+     "start": 67.18,
+     "end": 67.18,
+     "probability": 0.8671875
+    },
+    {
+     "word": " le",
+     "start": 67.4,
+     "end": 67.4,
+     "probability": 0.6083984375
+    },
+    {
+     "word": " là",
+     "start": 67.4,
+     "end": 67.66,
+     "probability": 0.57275390625
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "seek": 5854,
+   "start": 68.24000000000001,
+   "end": 69.52,
+   "text": " Cliquez sur en savoir plus",
+   "tokens": [
+    50864,
+    2033,
+    1925,
+    89,
+    1022,
+    465,
+    19345,
+    1804,
+    50964
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2739491040193582,
+   "compression_ratio": 2.025925925925926,
+   "no_speech_prob": 0.6627304553985596,
+   "words": [
+    {
+     "word": " Cliquez",
+     "start": 68.24000000000001,
+     "end": 68.56,
+     "probability": 0.65869140625
+    },
+    {
+     "word": " sur",
+     "start": 68.56,
+     "end": 68.7,
+     "probability": 0.97216796875
+    },
+    {
+     "word": " en",
+     "start": 68.7,
+     "end": 68.9,
+     "probability": 0.84716796875
+    },
+    {
+     "word": " savoir",
+     "start": 68.9,
+     "end": 69.12,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " plus",
+     "start": 69.12,
+     "end": 69.52,
+     "probability": 0.99072265625
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "seek": 5854,
+   "start": 70.28,
+   "end": 72.58,
+   "text": " Cliquez sur en savoir plus avant que les places soient prises",
+   "tokens": [
+    50964,
+    2033,
+    1925,
+    89,
+    1022,
+    465,
+    19345,
+    1804,
+    13439,
+    631,
+    1512,
+    3190,
+    42711,
+    582,
+    3598,
+    51064
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2739491040193582,
+   "compression_ratio": 2.025925925925926,
+   "no_speech_prob": 0.6627304553985596,
+   "words": [
+    {
+     "word": " Cliquez",
+     "start": 70.28,
+     "end": 70.6,
+     "probability": 0.7080078125
+    },
+    {
+     "word": " sur",
+     "start": 70.6,
+     "end": 70.76,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " en",
+     "start": 70.76,
+     "end": 70.96,
+     "probability": 0.97509765625
+    },
+    {
+     "word": " savoir",
+     "start": 70.96,
+     "end": 71.14,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " plus",
+     "start": 71.14,
+     "end": 71.48,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " avant",
+     "start": 71.48,
+     "end": 71.72,
+     "probability": 0.970703125
+    },
+    {
+     "word": " que",
+     "start": 71.72,
+     "end": 71.88,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " les",
+     "start": 71.88,
+     "end": 71.98,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " places",
+     "start": 71.98,
+     "end": 72.08,
+     "probability": 0.91357421875
+    },
+    {
+     "word": " soient",
+     "start": 72.08,
+     "end": 72.26,
+     "probability": 0.98193359375
+    },
+    {
+     "word": " prises",
+     "start": 72.26,
+     "end": 72.58,
+     "probability": 0.9970703125
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "seek": 5854,
+   "start": 72.58,
+   "end": 74.56,
+   "text": " Et on regarde ensemble votre cas",
+   "tokens": [
+    51064,
+    3790,
+    322,
+    33357,
+    19492,
+    10087,
+    3058,
+    51164
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2739491040193582,
+   "compression_ratio": 2.025925925925926,
+   "no_speech_prob": 0.6627304553985596,
+   "words": [
+    {
+     "word": " Et",
+     "start": 72.58,
+     "end": 72.74,
+     "probability": 0.275146484375
+    },
+    {
+     "word": " on",
+     "start": 72.74,
+     "end": 72.84,
+     "probability": 0.97802734375
+    },
+    {
+     "word": " regarde",
+     "start": 72.84,
+     "end": 72.92,
+     "probability": 0.98828125
+    },
+    {
+     "word": " ensemble",
+     "start": 72.92,
+     "end": 73.28,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " votre",
+     "start": 73.28,
+     "end": 73.54,
+     "probability": 0.994140625
+    },
+    {
+     "word": " cas",
+     "start": 73.54,
+     "end": 74.56,
+     "probability": 0.99755859375
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "seek": 5854,
+   "start": 75.12,
+   "end": 76.64,
+   "text": " Remonte vers les script 1 on les fait vite fait",
+   "tokens": [
+    51164,
+    4080,
+    10219,
+    1774,
+    1512,
+    5755,
+    502,
+    322,
+    1512,
+    3887,
+    24462,
+    3887,
+    51264
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2739491040193582,
+   "compression_ratio": 2.025925925925926,
+   "no_speech_prob": 0.6627304553985596,
+   "words": [
+    {
+     "word": " Remonte",
+     "start": 75.12,
+     "end": 75.44,
+     "probability": 0.845703125
+    },
+    {
+     "word": " vers",
+     "start": 75.44,
+     "end": 75.58,
+     "probability": 0.9873046875
+    },
+    {
+     "word": " les",
+     "start": 75.58,
+     "end": 75.82,
+     "probability": 0.5927734375
+    },
+    {
+     "word": " script",
+     "start": 75.82,
+     "end": 76.0,
+     "probability": 0.407958984375
+    },
+    {
+     "word": " 1",
+     "start": 76.0,
+     "end": 76.14,
+     "probability": 0.93212890625
+    },
+    {
+     "word": " on",
+     "start": 76.14,
+     "end": 76.24,
+     "probability": 0.59326171875
+    },
+    {
+     "word": " les",
+     "start": 76.24,
+     "end": 76.32,
+     "probability": 0.7646484375
+    },
+    {
+     "word": " fait",
+     "start": 76.32,
+     "end": 76.42,
+     "probability": 0.466064453125
+    },
+    {
+     "word": " vite",
+     "start": 76.42,
+     "end": 76.56,
+     "probability": 0.9736328125
+    },
+    {
+     "word": " fait",
+     "start": 76.56,
+     "end": 76.64,
+     "probability": 0.806640625
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "seek": 5854,
+   "start": 76.64,
+   "end": 78.24,
+   "text": " C'est pas grave c'est pas grave on va y aller jusqu'au bout",
+   "tokens": [
+    51264,
+    383,
+    6,
+    377,
+    1736,
+    12525,
+    269,
+    6,
+    377,
+    1736,
+    12525,
+    322,
+    2773,
+    288,
+    8722,
+    20340,
+    6,
+    1459,
+    15738,
+    51364
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2739491040193582,
+   "compression_ratio": 2.025925925925926,
+   "no_speech_prob": 0.6627304553985596,
+   "words": [
+    {
+     "word": " C",
+     "start": 76.64,
+     "end": 76.84,
+     "probability": 0.53076171875
+    },
+    {
+     "word": "'est",
+     "start": 76.84,
+     "end": 77.24,
+     "probability": 0.99609375
+    },
+    {
+     "word": " pas",
+     "start": 77.24,
+     "end": 77.28,
+     "probability": 0.95654296875
+    },
+    {
+     "word": " grave",
+     "start": 77.28,
+     "end": 77.36,
+     "probability": 0.931640625
+    },
+    {
+     "word": " c",
+     "start": 77.36,
+     "end": 77.52,
+     "probability": 0.36328125
+    },
+    {
+     "word": "'est",
+     "start": 77.52,
+     "end": 77.52,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " pas",
+     "start": 77.52,
+     "end": 77.52,
+     "probability": 0.95849609375
+    },
+    {
+     "word": " grave",
+     "start": 77.52,
+     "end": 77.52,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " on",
+     "start": 77.52,
+     "end": 77.74,
+     "probability": 0.7939453125
+    },
+    {
+     "word": " va",
+     "start": 77.74,
+     "end": 77.86,
+     "probability": 0.87841796875
+    },
+    {
+     "word": " y",
+     "start": 77.86,
+     "end": 77.9,
+     "probability": 0.72412109375
+    },
+    {
+     "word": " aller",
+     "start": 77.9,
+     "end": 77.9,
+     "probability": 0.9013671875
+    },
+    {
+     "word": " jusqu",
+     "start": 77.9,
+     "end": 78.0,
+     "probability": 0.96484375
+    },
+    {
+     "word": "'au",
+     "start": 78.0,
+     "end": 78.06,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " bout",
+     "start": 78.06,
+     "end": 78.24,
+     "probability": 0.99658203125
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "seek": 5854,
+   "start": 78.24,
+   "end": 79.22,
+   "text": " Attends coupe la coupe la",
+   "tokens": [
+    51364,
+    7298,
+    2581,
+    45136,
+    635,
+    45136,
+    635,
+    51464
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2739491040193582,
+   "compression_ratio": 2.025925925925926,
+   "no_speech_prob": 0.6627304553985596,
+   "words": [
+    {
+     "word": " Attends",
+     "start": 78.24,
+     "end": 78.5,
+     "probability": 0.748046875
+    },
+    {
+     "word": " coupe",
+     "start": 78.5,
+     "end": 78.66,
+     "probability": 0.84814453125
+    },
+    {
+     "word": " la",
+     "start": 78.66,
+     "end": 78.96,
+     "probability": 0.351318359375
+    },
+    {
+     "word": " coupe",
+     "start": 78.96,
+     "end": 79.04,
+     "probability": 0.8955078125
+    },
+    {
+     "word": " la",
+     "start": 79.04,
+     "end": 79.22,
+     "probability": 0.9541015625
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

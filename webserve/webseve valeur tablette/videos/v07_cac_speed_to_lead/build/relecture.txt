@@ -1,0 +1,12 @@
+Relecture de la voix (kit/reprises_fines.py, 2026-10-20) — 4 alertes, toutes fausses :
+  7,52 « bon | bon »       « encore une fois » coupé en bouts ; écoute isolée de la voix montée 5,0-10,5 : pas de répétition
+ 35,21 « merci | merci »   « d'avoir un client ? » (mot étiré avant la coupe)
+ 78,65 « merci | merci »   « d'augmenter la LTV »
+134,08 « merci | merci »   « et va passer par exemple » (juste après une coupe)
+Vérifié aussi : « 500 € » et « 150 euros » dits bas mais entiers ; pas de « ok ? » après « connaître ».
+Sous-titres corrigés à la main : setter (Whisper : « 7h »), speed to lead, CAC, LTV, d'acquisition, commente FAST, tu payes, euros.
+Relecture v2 (2026-10-20, contrôle de texte complet texte_attendu.py) :
+- « des entreprises, ok, physiques » : le « ok » est AVANT « physiques » (spectre) et collé à « entreprises » : gardé ; prise d'un seul tenant.
+- « déjà », « absolument » en plus : dits par Reis (texte attendu incomplet) ; « ok » à 25,96 s : hallucination (« moyenne » suivi d'un vrai
+  silence de 40 ms, aucun mot) ; « Eh bien » manquant : jamais dit (rush : « …le mois. Tu vas faire juste 2000 »).
+- « 150 euros. Donc en fait, pour le même investissement » : testé monté (raccord.py) — naturel, pas de « pour » redit.

@@ -1,0 +1,37 @@
+[
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "reprises_fines : 17 morceaux (m84, m92, m93, m94, m99, m101, m109, m110, m117, m124, m128, m130, m132, m133, m134, m136, m142)",
+  "note": "OK : inventions de Whisper (« sous-titrage Radio-Canada », « visitez www… ») ; écoute isolée sans reprise (build/ecoute_alertes.txt).",
+  "methode": "écoute isolée (05/11-06/11) : chaque morceau transcrit seul sur le brut (travail/voix/bt_voix.txt, travail/ecoute_doutes.txt), vote large-v3 + medium (travail/vote_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé par reprises_fines (build/ecoute_alertes.txt, outils/ecoute_alertes.py) ; doublons.py : 0 ; texte_attendu : homophones seuls"
+ },
+ {
+  "t": 5.3,
+  "verdict": "OK",
+  "cas": "m85 « perdue » entendu « peinture »",
+  "note": "OK : fin seule (brut 159,70-160,15) « perdu » aux deux modèles ; voix entière : aucun écart à cet endroit.",
+  "methode": "idem"
+ },
+ {
+  "t": 17.6,
+  "verdict": "OK",
+  "cas": "m101 « et respect des délais » entendu « RSPDB » (relecture seule)",
+  "note": "OK : brut « Et respect des délais. » (morceau seul) ; voix montée, mots 50-58 : « …professionnalisme et respect des délais. » ; texte_attendu sans écart.",
+  "methode": "idem"
+ },
+ {
+  "t": 19.5,
+  "verdict": "OK",
+  "cas": "m109 / m112 / m128 « cahier des charges » entendu « cahier d'échange »",
+  "note": "OK : fin seule (brut 207,80-208,79) « Votre cahier des charges ? » (large-v3) ; voix entière : aucun écart.",
+  "methode": "idem"
+ },
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "texte_attendu : services, établi(s), situation(s), entreprise(s), site(s) industriel(s)",
+  "note": "homophones (211 entendus pour 211 attendus).",
+  "methode": "idem"
+ }
+]

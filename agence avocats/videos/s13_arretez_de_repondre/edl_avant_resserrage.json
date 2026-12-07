@@ -1,0 +1,31 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2741.25,
+   "frames": 425,
+   "text": "Avocat, arrêtez de répondre à tout le monde. Le jour où Maître Daniel a arrêté de répondre à tout le monde a été le début d'un vrai changement. Avant, il décrochait à chaque demande, il perdait des heures en premiers rendez-vous sans suite,"
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 2809.41,
+   "frames": 879,
+   "text": "et il rentrait épuisé sans avoir facturé grand-chose. Aujourd'hui, notre équipe filtre tout : elle génère les prospects, les contacte, qualifie les demandes, vérifie le besoin et le budget. Il ne rencontre que les clients qui ont un vrai projet et les moyens de payer. Son temps est enfin consacré à ce qui rapporte et ce qui compte. Un nombre défini de dossiers, chaque mois, garanti. Cliquez ci-dessous pour voir si vous êtes éligible. Nous prenons que 5 avocats par trimestre."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    1304
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  }
+ ]
+}

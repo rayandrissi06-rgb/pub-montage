@@ -1,0 +1,42 @@
+  0.25-  1.60 [m0] Rénovation complète en Île-de-France ?
+               entendu : Rénovation complète en Ile-de-France ?
+  1.86-  4.37 [m1] Un seul interlocuteur du premier rendez-vous à la remise des clés.
+               entendu : Un seul interlocuteur du premier rendez-vous à la remise des clés.
+  4.65-  7.16 [m2] Fini les artisans qui se renvoient la balle et le chantier qui s'éternise.
+               entendu : Fini les artisans qui se renvoient la balle et le chantier qui s'éternise.
+  7.56-  8.45 [m3] Un projet de rénovation ?
+               entendu : Un projet de rénovation ?
+  8.63- 11.64 [m4] Cliquez sur « En savoir plus » pour votre estimation gratuite sous 48 heures.
+               entendu : Cliquez sur En savoir plus pour votre estimation gratuite sous 48 heures.
+ 12.06- 12.88 [m39] Depuis plus de 20 ans,
+               entendu : Depuis plus de 20 ans,
+ 13.01- 14.84 [m5] GhattRenov gère votre chantier de A
+               entendu : Gert Reynaud gère votre chantier de A à Z.
+               >>> texte différent (0.79)
+               >>> début ? « ghattrenov » / entendu « gert »
+               >>> fin ? « a » / entendu « z »
+ 14.94- 15.33 [m6] à Z.
+               entendu : AZ
+               >>> texte différent (0.40)
+               >>> début ? « à » / entendu « az »
+ 15.61- 17.10 [m7] Estimation gratuite sous 48 heures.
+               entendu : Estimation gratuite sous 48 heures.
+ 17.38- 18.05 [m8] Devis clair :
+               entendu : De vie claire ?
+               >>> début ? « devis » / entendu « de »
+ 18.17- 19.34 [m9] vous savez où va chaque euro.
+               entendu : Vous savez où va chaque euro.
+ 19.62- 20.49 [m10] Garantie décennale.
+               entendu : Garantie décennale.
+ 20.77- 22.86 [m11] Joignables 7 jours sur 7, même après livraison.
+               entendu : Joignable 7 jours sur 7, même après livraison.
+ 23.22- 25.14 [m26] Propriétaires en Île-de-France avec un projet de rénovation ?
+               entendu : Propriétaire en Ile-de-France avec un projet de rénovation ?
+ 25.42- 27.52 [m30] Cliquez sur « En savoir plus » et répondez à quelques questions :
+               entendu : Cliquez sur En savoir plus et répondez à quelques questions.
+ 27.66- 29.05 [m31] estimation gratuite sous 48 heures,
+               entendu : Estimation gratuite sous 48 heures.
+ 29.19- 29.82 [m32] sans engagement.
+               entendu : Sans engagement.
+
+3 morceau(x) signalé(s) — chacun vérifié à part (outils/ecouter.py) avant le rendu.

@@ -1,0 +1,78 @@
+{
+ "DJI_20261102172100_0075_D-012.MP4|DÉBUT|25.083": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 8.2,
+  "ecart": 0.15,
+  "elan": [
+   23.72,
+   24.96
+  ],
+  "pause": 0.227,
+  "garde": "C'est ça, c'est ça. Il n'y a rien que je ne veux plus.",
+  "retire_seul": "C'est ça que je veux.",
+  "contexte": "C'est ça, c'est ça, c'est ça, il n'y a rien que je ne veux plus.",
+  "verdict": "ok"
+ },
+ "DJI_20261102172100_0075_D-012.MP4|DÉBUT|47.160": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.7,
+  "ecart": 0.23,
+  "elan": [
+   46.48,
+   46.96
+  ],
+  "pause": 0.3,
+  "garde": "Mais déjà, qu'est-ce qu'il y a d'autre ?",
+  "retire_seul": "Déjà...",
+  "contexte": "Déjà, qu'est-ce qu'il y a d'autre | 2e : Bah déjà, qu'est-ce qu'il y a d'autre ?",
+  "verdict": "ok"
+ },
+ "DJI_20261102172100_0075_D-012.MP4|DÉBUT|92.130": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.8,
+  "ecart": 0.11,
+  "elan": [
+   91.72,
+   92.05
+  ],
+  "pause": 0.17,
+  "garde": "Une fois que j'ai été exposé à ce monde...",
+  "retire_seul": "Bonsoir !",
+  "contexte": "Une fois que j'ai été exposé à ce monde... | 2e : Une fois que j'ai été exposé à ce monde",
+  "verdict": "ok"
+ },
+ "DJI_20261102172100_0075_D-012.MP4|DÉBUT|181.990": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.9,
+  "ecart": 0.09,
+  "elan": [
+   180.9,
+   181.93
+  ],
+  "pause": 0.2,
+  "garde": "Donc au fond, tout ça, c'est comprendre qui...",
+  "retire_seul": "Donc, vente, vente.",
+  "contexte": "donc au fond tout ça c'est comprendre qui est le plus important | 2e : Donc au fond tout ça c'est comprendre qui est le plus important.",
+  "verdict": "ok"
+ },
+ "DJI_20261102172100_0075_D-012.MP4|FIN|225.053": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -22.3,
+  "ecart": 0.04,
+  "elan": [
+   225.06,
+   225.18
+  ],
+  "verdict": "ok"
+ }
+}

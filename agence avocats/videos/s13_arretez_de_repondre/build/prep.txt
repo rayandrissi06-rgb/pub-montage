@@ -1,0 +1,28 @@
+s13_arretez_de_repondre (script agence, accroche s13)
+agence avocats/videos/s13_arretez_de_repondre : 43.47 s -> 34.57 s (8.90 s de blanc en moins, 11 morceaux)
+  pause de 0.57 s dans la prise S1 (micro_cale 2743.30) ramenée à 0.24 s
+  pause de 2.60 s dans la prise S1 (micro_cale 2747.87) ramenée à 0.24 s
+  S1 (micro_cale) : 0.06 s de blanc retirées aux bords
+  pause de 0.60 s dans la prise S2 (micro_cale 2811.93) ramenée à 0.24 s
+  pause de 3.21 s dans la prise S2 (micro_cale 2814.25) ramenée à 0.24 s
+  pause de 0.42 s dans la prise S2 (micro_cale 2820.87) ramenée à 0.24 s
+  pause de 0.83 s dans la prise S2 (micro_cale 2822.74) ramenée à 0.24 s
+  pause de 0.93 s dans la prise S2 (micro_cale 2826.75) ramenée à 0.24 s
+  pause de 0.83 s dans la prise S2 (micro_cale 2830.19) ramenée à 0.24 s
+  pause de 0.90 s dans la prise S2 (micro_cale 2833.51) ramenée à 0.24 s
+  S2 (micro_cale) : 0.17 s de blanc retirées aux bords
+
+COUPES (voix juste à côté ; > voix-20 dB = à corriger) :
+s13_arretez_de_repondre            11 morceaux, 0 coupe(s) hors silence
+TOTAL 0
+
+MOTS ÉTIRÉS (reprise cachée ? écouter le profil + bouts isolés) : aucun
+
+MOTS :
+0:Avocat,@0.07 1:arrêtez@0.73 2:de@1.03 3:répondre@1.13 4:à@1.40 5:tout@1.57 6:le@1.70 7:monde.@1.77 8:Le@2.17 9:jour@2.30 10:où@2.53 11:Maître@2.63 12:Daniel@2.87 13:a@3.13 14:arrêté@3.27 15:de@3.60 16:répondre@3.70 17:à@3.97 18:tout@4.13 19:le@4.33 20:monde@4.43 21:a@4.67 22:été@4.90 23:le@5.13 24:début@5.23 25:d'un@5.57 26:vrai@5.77 27:changement.@5.87 28:Avant,@6.53 29:il@6.90 30:décrochait@7.07 31:à@7.57 32:chaque@7.70 33:demande,@7.97 34:il@8.53 35:perdait@8.73 36:des@9.10 37:heures@9.23 38:en@9.60 39:premier@9.90 40:rendez-vous@10.20 41:sans@10.67 42:suite.@11.00 43:Et@11.43 44:les@11.47 45:rentrées@11.57 46:épuisées@12.00 47:sans@12.40 48:avoir@12.57 49:facturé@12.77 50:grand-chose.@13.37 51:Aujourd'hui,@14.07 52:notre@14.90 53:équipe@14.97 54:filtre@15.47 55:tout.@15.63 56:Elle@16.03 57:génère@16.17 58:les@16.63 59:prospects,@16.83 60:les@17.47 61:contacts,@17.70 62:qualifie@18.40 63:les@18.97 64:demandes,@19.10 65:vérifie@19.57 66:le@20.13 67:besoin@20.30 68:et@20.57 69:le@20.80 70:budget.@20.90 71:Il@21.40 72:ne@21.50 73:rencontre@21.63 74:que@22.00 75:les@22.13 76:clients@22.27 77:qui@22.60 78:ont@22.80 79:un@22.97 80:vrai@23.10 81:projet@23.27 82:et@23.67 83:les@23.90 84:moyens@24.00 85:de@24.33 86:payer.@24.47 87:Son@24.83 88:temps@25.03 89:est@25.20 90:enfin@25.40 91:consacré@25.63 92:à@26.10 93:ce@26.20 94:qui@26.33 95:rapporte@26.40 96:et@26.87 97:ce@26.97 98:qui@27.07 99:compte.@27.17 100:Un@27.60 101:nombre@27.70 102:défini@27.97 103:de@28.43 104:dossiers,@28.47 105:chaque@29.03 106:mois,@29.13 107:garanti.@29.73 108:Cliquez@30.43 109:ci-dessous@30.70 110:pour@31.10 111:voir@31.23 112:si@31.50 113:vous@31.67 114:êtes@31.77 115:éligible.@31.90 116:Nous@32.53 117:prenons@32.70 118:que@33.00 119:5@33.13 120:avocats@33.37 121:par@33.73 122:trimestre.@33.90
+
+ATTENTION mots faibles (voix de l'équipe ?) : [('suite.', 13.72), ('grand-chose.', 16.127), ('compte.', 34.67), ('Nous', 41.247)]
+contrôle rushes : chaque morceau est au niveau de Rayan 
+
+REPRISES :
+-> agence avocats/videos/s13_arretez_de_repondre/assets/voice.reprises.txt (0 signalés)

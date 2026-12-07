@@ -1,0 +1,24 @@
+--- mot 38 « logement » (9.72 s) attendu : Pendant ce temps, votre logement reste en travaux et
+    entier : Pendant ce temps, votre logement reste en travaux et votre logement est en train de se faire.
+    avant  : Pendant ce temps, votre logement est en train de se débrouiller.
+    après  : votre logement reste en travaux et votre
+--- mot 73 « pour » (19.21 s) attendu : sera fait, quand et pour combien, grâce à un
+    entier : Ce qui sera fait quand et pour combien ? Grâce à un...
+    avant  : Ce qui sera fait quand et pourquoi.
+    après  : Et pour combien ? Grâce à un...
+--- mot 93 « et » (24.94 s) attendu : sur «En savoir plus» et demandez votre devis, sans
+    entier : Cliquez sur en savoir plus et demandez votre devis sans oublier.
+    avant  : Sous-titrage Société Radio-Canada
+    après  : Plus et demandez votre devis sans souci.
+--- mot 154 « suivant » (45.50 s) attendu : acompte, puis des situations suivant l'avancement des travaux. Particuliers
+    entier : Un à compte, puis des situations suivant l'avancement des travaux.
+    avant  : Un à compte, puis des situations suivant la suite.
+    après  : ...situation suivant l'avancement des travaux.
+--- mot 169 « très » (50.23 s) attendu : rénovation. Pas adapté aux très petites interventions. Cliquez sur
+    entier : Un projet de rénovation pas adapté aux très petites interventions. Cliquez sur.
+    avant  : des rénovations pas adapté aux 13
+    après  : aux très petites interventions. Cliquez sur.
+--- mot 176 « plus» : » (52.52 s) attendu : Cliquez sur «En savoir plus» : devis sans engagement. Les
+    entier : Cliquez sur en savoir plus de vie sans engagement.
+    avant  : Cliquez sur en savoir plus.
+    après  : Savoir plus de Vies sans Engagement

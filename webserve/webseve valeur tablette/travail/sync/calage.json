@@ -1,0 +1,38 @@
+{
+ "_note": "temps caméra (DJI) = temps tablette (enregistrement d'écran) + L. Mesuré le 2026-10-19 : écriture sur la tablette <-> main éclairée par l'écran et mouvement de la main (kit_tab/caler_lueur.py, caler_main.py), puis contrôle visuel aux débuts de mots (kit_tab/verifier.py --debuts : le stylo doit être posé quand l'encre apparaît). Précision ±0,25 s. La méthode « écran qui s'éteint en fin d'enregistrement » (caler.py) s'est révélée FAUSSE (2-3 s d'erreur).",
+ "0005": {
+  "tab": "rush/rush déjà utilisé/V01 - Ads funnel profil/ScreenRecording_09-26-2026 20-21-03_1.MP4",
+  "L": 2.33,
+  "verifie": "7 moments : 2,10-2,57 bons, 4,4 faux"
+ },
+ "0006": {
+  "tab": "rush/rush déjà utilisé/V02 - Pied dans la porte/ScreenRecording_09-26-2026 20-28-35_1.MP4",
+  "L": 3.05,
+  "verifie": "2,83 (mouvement) / 3,27 (lueur) ; écriture continue, toutes les colonnes 2,4-5,4 passent"
+ },
+ "0007": {
+  "tab": "rush/rush déjà utilisé/V03 - Upsell onboarding/ScreenRecording_09-26-2026 20-35-59_1.MP4",
+  "L": 3.02,
+  "verifie": "débuts de mots : 3,0 bon partout, 1,0-1,5 main en l'air"
+ },
+ "0008": {
+  "tab": "rush/rush déjà utilisé/V04 - Offre irrésistible/ScreenRecording_09-26-2026 20-39-32_1.MP4",
+  "L": 4.5,
+  "verifie": "4,6 (mouvement) / 4,4 (lueur), tranches régulières"
+ },
+ "0009": {
+  "tab": "rush/rush déjà utilisé/V05 - H2H human to human/ScreenRecording_09-26-2026 20-51-01_1.MP4",
+  "L": 4.4,
+  "verifie": "12 débuts de mots : 4,4 bon à 11 sur 12 (4,0 faux à 148,8 et 319,9 s ; 4,4 faux seulement à 234,7 s) : pas de dérive, L = 4,4"
+ },
+ "0010": {
+  "tab": "rush/rush déjà utilisé/V06 - Coût inaction/ScreenRecording_09-26-2026 20-59-24_1.MP4",
+  "L": 0.65,
+  "verifie": "débuts de mots : 0,4 et 0,9 bons, 1,4 faux deux fois"
+ },
+ "0011": {
+  "tab": "rush/rush déjà utilisé/V07 - CAC speed to lead/ScreenRecording_09-26-2026 21-14-07_1.MP4",
+  "L": 2.0,
+  "verifie": "2,07 (mouvement) / 1,90 (lueur), tranches régulières"
+ }
+}

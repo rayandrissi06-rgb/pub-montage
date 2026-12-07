@@ -1,0 +1,59 @@
+{
+ "fins": [
+  {
+   "morceau": "S1",
+   "rush_in": 4.05,
+   "src": "DJI_20261118002544_0034_D.MP4",
+   "gel": 3,
+   "t": 2.533,
+   "coupe": 2.633,
+   "dernier_mot": "écoutez-moi.",
+   "pendant_mot": false
+  },
+  {
+   "morceau": "S14",
+   "rush_in": 182.73,
+   "src": "DJI_20261118002544_0034_D.MP4",
+   "gel": 1,
+   "t": 53.067,
+   "coupe": 53.1,
+   "dernier_mot": "apporté.",
+   "pendant_mot": false
+  },
+  {
+   "morceau": "S16",
+   "rush_in": 242.58,
+   "src": "DJI_20261118002544_0034_D.MP4",
+   "gel": 16,
+   "t": 62.233,
+   "coupe": 62.767,
+   "dernier_mot": "une.",
+   "pendant_mot": true
+  }
+ ],
+ "debuts": [
+  {
+   "morceau": "S7",
+   "rush_in": 114.79,
+   "src": "DJI_20261118002544_0034_D.MP4",
+   "gel_debut": 5,
+   "t": 21.233,
+   "premier_mot": "Le",
+   "pendant_mot": true
+  }
+ ],
+ "milieux": [
+  {
+   "t0": 30.533,
+   "t1": 30.833,
+   "dx_moy": 0.15,
+   "mots": "vu quelqu'un"
+  },
+  {
+   "t0": 31.533,
+   "t1": 31.733,
+   "dx_moy": 0.17,
+   "mots": "ça dans"
+  }
+ ]
+}

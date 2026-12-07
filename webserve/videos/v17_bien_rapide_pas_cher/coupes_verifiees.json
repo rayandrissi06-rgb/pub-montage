@@ -1,0 +1,40 @@
+[
+ {
+  "rush": "0060",
+  "cote": "DÉBUT",
+  "t": 42.08,
+  "note": "écoute auto : « Tu peux avoir quelque chose de bien et de rassurant. » / avec le bout voisin « Tu peux avoir quelque chose de bien et de rapide. »"
+ },
+ {
+  "rush": "0060",
+  "cote": "FIN",
+  "t": 54.087,
+  "note": "écoute auto : « et tu peux l'utiliser en vente. » / avec le bout voisin « et tu peux l'utiliser en vente quand on procède. »"
+ },
+ {
+  "rush": "0060",
+  "cote": "DÉBUT",
+  "t": 98.17,
+  "note": "écoute auto : « Parce que si vous voulez être pas cher, y'a... » / avec le bout voisin « Pas cher, pas cher, parce que si vous voulez un truc pas cher, pas cher, y'a. »"
+ },
+ {
+  "rush": "0060",
+  "cote": "FIN",
+  "t": 41.787,
+  "note": "écoute isolée de la voix montée, 2 fenêtres (travail/derush/ecoutes_tab2_1105.txt) : « …ce sera pas rapide. Tu peux avoir quelque chose de bien » : rien de coupé (05/11)"
+ },
+ {
+  "rush": "0060",
+  "cote": "DÉBUT",
+  "t": 75.5,
+  "note": "écoute isolée de la voix montée, 2 fenêtres (travail/derush/ecoutes_tab2_1105.txt) : « …un service qui n'est pas cher, tu peux tout simplement lui demander » : rien de laissé avant (05/11)"
+ },
+ {
+  "rush": "0060",
+  "cote": "FIN",
+  "t": 54.087,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "profil : fin de « vente » à 53,98, creux 54,00-54,18, coupe dedans ; voix en 2 fenêtres : « …psychologie que tu peux utiliser en vente, quand ton prospect est hyper focus » (un seul « quand ») ; texte logique"
+ }
+]

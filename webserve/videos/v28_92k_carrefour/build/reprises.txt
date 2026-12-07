@@ -1,0 +1,105 @@
+   0.10-  2.22 (0:00.10)  J'ai fait 92 000 euros le mois dernier, il y a genre...
+                 attendu : J'ai fait 92 000 euros le mois dernier, il y a genre
+                 >>> en suspens
+   2.36-  2.66 (0:02.36)  4 ans.
+                 attendu : 4 ans je travaillais
+                 >>> texte différent des mots attendus (0.40)
+   2.80-  3.06 (0:02.80)  Alors, il y a quand même...
+                 attendu : à Carrefour.
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.18)
+   3.56-  4.84 (0:03.56)  Et au cours de mon évolution, j'ai remarqué...
+                 attendu : Et au cours de mon évolution, j'ai
+                 >>> en suspens
+   5.16-  5.52 (0:05.16)  Prossing
+   5.66-  5.96 (0:05.66)  ...
+                 attendu : qui montrent
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+   6.34-  6.80 (0:06.34)  ... pour entreprendre...
+                 attendu : fait pour
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.31)
+   6.94-  7.14 (0:06.94)  Chernobyl
+   7.44-  7.80 (0:07.44)  Et rien d'autre.
+   8.10- 11.28 (0:08.10)  Le premier signe, c'est que tu détestes l'idée que ton temps a une valeur fondamentale.
+  11.84- 12.40 (0:11.84)  Par exemple, quand tu es
+  12.52- 13.00 (0:12.52)  C'est la rire.
+                 attendu : salarié,
+                 >>> texte différent des mots attendus (0.50)
+  13.32- 14.50 (0:13.32)  Une heure de ton temps vaut par exemple
+  14.70- 15.22 (0:14.70)  11 euros.
+  15.46- 15.60 (0:15.46)  ...
+                 attendu : dans
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  15.72- 17.08 (0:15.72)  Si moi, tu sais que ce sera la même chose,
+  17.20- 17.28 (0:17.20)  ...
+                 attendu : 
+                 >>> en suspens
+  17.86- 18.64 (0:17.86)  Toi ça, ça te dérange ?
+  18.84- 19.04 (0:18.84)  Tu vois ?
+                 attendu : mal.
+                 >>> texte différent des mots attendus (0.00)
+  19.32- 21.14 (0:19.32)  2. Ça te tue de recevoir des ordres.
+  21.68- 22.46 (0:21.68)  Ça te dérange pas, ça te dérange pas.
+  22.58- 22.92 (0:22.58)  C'est cul.
+                 attendu : tue.
+                 >>> texte différent des mots attendus (0.17)
+  23.22- 23.30 (0:23.22)  ...
+                 attendu : plus
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  23.40- 25.20 (0:23.40)  Plus profond de toi, tu sens que...
+                 attendu : profond de toi, tu sens que
+                 >>> en suspens
+  25.54- 26.68 (0:25.54)  Des pas à ta place et que.
+  26.84- 27.82 (0:26.84)  Recevoir des ordres.
+  28.22- 28.70 (0:28.22)  C'est parfait pour moi.
+  28.82- 30.22 (0:28.82)  Toi, c'est pas normal, c'est pas...
+                 attendu : c'est pas normal, c'est pas quelque
+                 >>> en suspens
+  30.32- 30.42 (0:30.32)  ...
+                 attendu : chose
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  31.02- 31.14 (0:31.02)  ...
+                 attendu : sur
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  31.24- 31.54 (0:31.24)  sur l'intermètre.
+                 attendu : le long terme.
+                 >>> texte différent des mots attendus (0.55)
+  31.88- 33.12 (0:31.88)  Et le dernier signe, c'est que tu es...
+                 attendu : Et le dernier signe, c'est que tu es prêt
+                 >>> en suspens
+  33.24- 33.62 (0:33.24)  Prêt
+                 attendu : à
+                 >>> texte différent des mots attendus (0.00)
+  33.86- 35.20 (0:33.86)  A gagner moins d'argent.
+  35.62- 35.86 (0:35.62)  ...
+                 attendu : être plus
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  36.02- 36.44 (0:36.02)  Chernobyl
+                 attendu : libre. Mais tu
+                 >>> texte différent des mots attendus (0.09)
+  36.58- 38.12 (0:36.58)  Je suis vraiment prêt à gagner moins d'argent pour être...
+                 attendu : es vraiment prêt à gagner moins d'argent pour être plus
+                 >>> en suspens
+  38.24- 38.38 (0:38.24)  ...
+                 attendu : libre.
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+== raccords
+raccord    3.23 (0:03.23)  … à Carrefour. | Et au …  entendu : l'année dernière il y a genre 4 ans je travaillais à carsten et au cours de mon dévouement
+                 >>> MOT ROGNÉ ? pas entendu : Carrefour.
+raccord    8.03 (0:08.03)  … rien d'autre. | Le premier …  entendu : pour entreprendre et rien d'autre le premier signe c'est que tu
+raccord   11.73 (0:11.73)  … valeur fixe. | Par exemple, …  entendu : que ton temps a une valeur fixe par exemple quand t'es salarié
+raccord   19.23 (0:19.23)  … fait mal. | 2. Ça …  entendu : 3 ça te dérange ça te fait mal 2 ça te tue
+raccord   21.57 (0:21.57)  … des ordres. | Pas ça …  entendu : de recevoir des ordres pas ça te dérampe ça te
+raccord   25.43 (0:25.43)  … que t'es | pas à …  entendu : au fond de toi tu sens que ta place est
+                 >>> MOT ROGNÉ ? pas entendu : t'es, pas
+raccord   28.10 (0:28.10)  … ordres, c'est | pas fait …  entendu : c'est que recevoir des ordres c'est pas fait pour toi c'est pas
+raccord   31.80 (0:31.80)  … long terme. | Et le …  entendu : chose que tu ne supporteras sur l'interne et le dernier signe c'est que tu
+                 >>> MOT ROGNÉ ? pas entendu : long, terme.

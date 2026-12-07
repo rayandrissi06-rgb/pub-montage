@@ -1,0 +1,26 @@
+s08_appels_manques (script agence, accroche s08)
+agence avocats/videos/s08_appels_manques : 36.83 s -> 34.57 s (2.27 s de blanc en moins, 13 morceaux)
+  pause de 0.52 s dans la prise S2 (micro_cale 1645.58) ramenée à 0.24 s
+  pause de 0.65 s dans la prise S2 (micro_cale 1647.98) ramenée à 0.24 s
+  pause de 0.72 s dans la prise S2 (micro_cale 1651.31) ramenée à 0.24 s
+  pause de 0.52 s dans la prise S2 (micro_cale 1655.03) ramenée à 0.24 s
+  pause de 0.44 s dans la prise S4 (micro_cale 1671.62) ramenée à 0.24 s
+  pause de 0.68 s dans la prise S6 (micro_cale 1741.17) ramenée à 0.24 s
+  S7 (micro_cale) : 0.15 s de blanc retirées aux bords
+
+COUPES (voix juste à côté ; > voix-20 dB = à corriger) :
+s08_appels_manques                 13 morceaux, 0 coupe(s) hors silence
+TOTAL 0
+
+MOTS ÉTIRÉS (reprise cachée ? écouter le profil + bouts isolés) : aucun
+
+MOTS :
+0:Avocat,@0.07 1:combien@0.73 2:d'appels@0.87 3:manquez-vous@1.33 4:pendant@1.77 5:vos@1.97 6:rendez-vous?@2.17 7:18h47,@2.73 8:votre@3.73 9:téléphone@3.90 10:sonne@4.30 11:pendant@4.63 12:que@4.83 13:vous@4.97 14:êtes@5.10 15:en@5.23 16:rendez-vous.@5.37 17:Vous@5.90 18:ne@6.03 19:décrochez@6.10 20:pas,@6.50 21:vous@6.87 22:vous@7.17 23:dites@7.27 24:que@7.53 25:vous@7.63 26:rappelerez@7.73 27:demain@8.10 28:matin.@8.30 29:Mais@8.83 30:à@8.93 31:18h52,@9.07 32:cette@10.00 33:personne@10.37 34:a@10.70 35:déjà@10.83 36:appelé@11.07 37:un@11.37 38:autre@11.40 39:cabinet,@11.53 40:qui@11.97 41:a@12.13 42:répondu.@12.20 43:Voilà@12.97 44:comment@13.03 45:un@13.30 46:dossier@13.47 47:disparaît.@13.67 48:Dans@14.23 49:notre@14.27 50:système,@14.43 51:ça@14.97 52:n'arrive@15.07 53:pas.@15.33 54:Chaque@15.87 55:prospect@16.03 56:est@16.33 57:contacté@16.53 58:rapidement,@17.07 59:chaque@17.73 60:demande@18.17 61:est@18.57 62:qualifiée,@18.73 63:le@19.30 64:besoin@19.67 65:et@20.17 66:le@20.47 67:budget@20.57 68:sont@20.83 69:vérifiés,@21.00 70:et@21.57 71:vous@21.80 72:ne@21.83 73:recevez@22.00 74:que@22.37 75:les@22.53 76:dossiers@22.77 77:qui@23.10 78:valent@23.23 79:votre@23.57 80:temps.@23.63 81:Maître@24.27 82:Daniel@24.57 83:ne@24.83 84:rate@25.13 85:plus@25.33 86:ses@25.47 87:appels@25.60 88:parce@26.07 89:qu'il@26.23 90:n'a@26.40 91:plus@26.53 92:à@26.70 93:les@26.87 94:gérer@26.97 95:lui-même.@27.27 96:Le@27.77 97:volume@27.77 98:de@28.17 99:dossiers@28.30 100:est@28.80 101:garanti@29.00 102:chaque@29.37 103:mois.@29.60 104:Cliquez@30.13 105:ci-dessous@30.33 106:pour@30.83 107:voir@30.97 108:si@31.10 109:vous@31.27 110:êtes@31.33 111:éligible.@31.47 112:Nous@32.13 113:n'accompagnons@32.13 114:que@32.87 115:5@33.00 116:avocats@33.27 117:par@33.67 118:trimestre.@34.00
+
+ATTENTION mots faibles (voix de l'équipe ?) : [('trimestre.', 36.1)]
+contrôle rushes : chaque morceau est au niveau de Rayan 
+
+REPRISES :
+  6.06-  6.87 [m3] « vous ne décrochez pas » | « pas »  >>> DOUBLON « pas »
+ 14.82- 15.63 [m7] « le thème ça n'arrive pas » | « pas »  >>> DOUBLON « pas »
+-> agence avocats/videos/s08_appels_manques/assets/voice.reprises.txt (2 signalés)

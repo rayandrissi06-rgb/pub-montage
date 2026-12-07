@@ -1,0 +1,9 @@
+{
+ "nom": "GhattRenov",
+ "_note": "logo et couleurs PROVISOIRES (aucun logo fourni le 2026-10-30) : palette de la vidéo de référence ; à remplacer par la charte GhattRenov",
+ "couleurs": {"nuit": "#15283d", "accent": "#d4ec4c", "pale": "#adc2e2", "bleu": "#1f5bd7", "vert": "#1f9d63", "orange": "#e98a2a", "rouge": "#d8463f",
+              "encre": "#16202c", "gris": "#7b8593", "fond_app": "#f3f5f8"},
+ "logo": {"l1": "GHATT", "l2": "RENOV"},
+ "signature": "RÉNOVATION · ÎLE-DE-FRANCE",
+ "bouton": "En savoir plus"
+}

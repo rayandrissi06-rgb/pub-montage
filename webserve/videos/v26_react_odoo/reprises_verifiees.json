@@ -1,0 +1,22 @@
+[
+ {
+  "t": 63.77,
+  "verdict": "faux",
+  "note": "reel d'Odoo : « rien de plus impactant » (dans le reel, pas une redite) (05/11)"
+ },
+ {
+  "t": 70.56,
+  "verdict": "faux",
+  "note": "« …un entrepreneur qui a une boîte qui vaut plus d'un milliard » dit une fois ; « merci | merci » = Whisper sur des bouts de 0,5 s (05/11)"
+ },
+ {
+  "t": 77.55,
+  "verdict": "faux",
+  "note": "« Mais ça révèle quelque chose » dit une fois ; « taiwanese » = Whisper sur des bouts de 0,5 s (05/11)"
+ },
+ {
+  "t": 80.66,
+  "verdict": "faux",
+  "note": "« 95 % » dit une fois (étiré : il le dit lentement) ; « merci » = Whisper sur un bout de 0,4 s (05/11)"
+ }
+]

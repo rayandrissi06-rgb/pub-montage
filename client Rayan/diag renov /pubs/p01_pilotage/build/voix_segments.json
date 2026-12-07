@@ -1,0 +1,389 @@
+{
+ "dur": 87.169,
+ "segments": [
+  {
+   "k": 0,
+   "text": "Si vous avez un projet de rénovation ou de restructuration à Paris ou en Île-de-France, il y a un critère que la plupart des gens négligent avant de signer.",
+   "t0": 0.2,
+   "t1": 7.94,
+   "raw": [
+    2.12,
+    10.42
+   ],
+   "gain": -0.1,
+   "gap": 0.2
+  },
+  {
+   "k": 1,
+   "text": "Et c'est souvent celui qui coûte le plus cher :",
+   "t0": 8.18,
+   "t1": 9.961,
+   "raw": [
+    10.76,
+    12.69
+   ],
+   "gain": 0.3,
+   "gap": 0.24
+  },
+  {
+   "k": 2,
+   "text": "le pilotage.",
+   "t0": 10.361,
+   "t1": 11.106,
+   "raw": [
+    12.9,
+    13.71
+   ],
+   "gain": -1.3,
+   "gap": 0.4
+  },
+  {
+   "k": 3,
+   "text": "Un chantier mal suivi, c'est des retards,",
+   "t0": 11.406,
+   "t1": 13.264,
+   "raw": [
+    15.42,
+    17.42
+   ],
+   "gain": -0.4,
+   "gap": 0.3
+  },
+  {
+   "k": 4,
+   "text": "un budget qui dérape et des corps de métier qui ne se coordonnent jamais entre eux.",
+   "t0": 13.404,
+   "t1": 16.454,
+   "raw": [
+    17.68,
+    20.96
+   ],
+   "gain": -1.2,
+   "gap": 0.14
+  },
+  {
+   "k": 5,
+   "text": "Si vous avez un projet et que vous voulez éviter ça,",
+   "t0": 16.754,
+   "t1": 19.161,
+   "raw": [
+    21.82,
+    24.41
+   ],
+   "gain": -0.9,
+   "gap": 0.3
+  },
+  {
+   "k": 6,
+   "text": "cliquez sur « En savoir plus » et demandez votre devis gratuit.",
+   "t0": 19.236,
+   "t1": 22.174,
+   "raw": [
+    24.49,
+    27.66
+   ],
+   "gain": -0.8,
+   "gap": 0.075
+  },
+  {
+   "k": 8,
+   "text": "Sur un projet de cette envergure,",
+   "t0": 22.474,
+   "t1": 24.068,
+   "raw": [
+    30.16,
+    31.88
+   ],
+   "gain": -0.5,
+   "gap": 0.3
+  },
+  {
+   "k": 9,
+   "text": "un retard ou une mauvaise coordination entre corps de métier peut vite alourdir la facture,",
+   "t0": 24.208,
+   "t1": 28.247,
+   "raw": [
+    32.34,
+    36.69
+   ],
+   "gain": -1.3,
+   "gap": 0.14
+  },
+  {
+   "k": 10,
+   "text": "sans que personne ne vous prévienne avant",
+   "t0": 28.387,
+   "t1": 30.412,
+   "raw": [
+    36.92,
+    39.1
+   ],
+   "gain": 0.2,
+   "gap": 0.14
+  },
+  {
+   "k": 11,
+   "text": "qu'il soit trop tard.",
+   "t0": 30.492,
+   "t1": 31.105,
+   "raw": [
+    39.19,
+    39.87
+   ],
+   "gain": 4.7,
+   "gap": 0.08
+  },
+  {
+   "k": 12,
+   "text": "Chez Diagonales Rénovation,",
+   "t0": 31.525,
+   "t1": 32.71,
+   "raw": [
+    41.44,
+    42.73
+   ],
+   "gain": -1.2,
+   "gap": 0.42
+  },
+  {
+   "k": 13,
+   "text": "nous ne sommes pas une entreprise généraliste qui empile les corps de métier.",
+   "t0": 32.785,
+   "t1": 35.79,
+   "raw": [
+    42.81,
+    46.04
+   ],
+   "gain": 0.4,
+   "gap": 0.075
+  },
+  {
+   "k": 15,
+   "text": "Chaque projet démarre par une phase de conception :",
+   "t0": 36.07,
+   "t1": 38.147,
+   "raw": [
+    48.77,
+    51.02
+   ],
+   "gain": 0.8,
+   "gap": 0.28
+  },
+  {
+   "k": 16,
+   "text": "plans,",
+   "t0": 38.277,
+   "t1": 38.633,
+   "raw": [
+    51.16,
+    51.57
+   ],
+   "gain": -3.2,
+   "gap": 0.131
+  },
+  {
+   "k": 17,
+   "text": "exécution et contraintes techniques avant le premier coup de marteau.",
+   "t0": 38.693,
+   "t1": 41.494,
+   "raw": [
+    51.62,
+    54.63
+   ],
+   "gain": 2.2,
+   "gap": 0.06
+  },
+  {
+   "k": 18,
+   "text": "Devis clair sous 48 heures.",
+   "t0": 41.774,
+   "t1": 43.185,
+   "raw": [
+    55.04,
+    56.58
+   ],
+   "gain": -0.3,
+   "gap": 0.28
+  },
+  {
+   "k": 19,
+   "text": "Un interlocuteur unique du début à la fin.",
+   "t0": 43.409,
+   "t1": 45.693,
+   "raw": [
+    56.82,
+    59.29
+   ],
+   "gain": -0.7,
+   "gap": 0.224
+  },
+  {
+   "k": 20,
+   "text": "Garantie décennale.",
+   "t0": 45.898,
+   "t1": 46.921,
+   "raw": [
+    59.51,
+    60.63
+   ],
+   "gain": 0.9,
+   "gap": 0.206
+  },
+  {
+   "k": 21,
+   "text": "Suivi structuré et comptes rendus réguliers.",
+   "t0": 47.183,
+   "t1": 49.553,
+   "raw": [
+    60.91,
+    63.48
+   ],
+   "gain": 1.8,
+   "gap": 0.262
+  },
+  {
+   "k": 23,
+   "text": "Et si vous vous demandez pourquoi nous pouvons tenir ce niveau d'exigence :",
+   "t0": 49.853,
+   "t1": 52.631,
+   "raw": [
+    66.67,
+    69.69
+   ],
+   "gain": -1.2,
+   "gap": 0.3
+  },
+  {
+   "k": 24,
+   "text": "avec 20 ans d'expérience",
+   "t0": 52.808,
+   "t1": 54.222,
+   "raw": [
+    69.88,
+    71.41
+   ],
+   "gain": -0.2,
+   "gap": 0.178
+  },
+  {
+   "k": 25,
+   "text": "et notre adhésion à la Fédération Française du Bâtiment,",
+   "t0": 54.322,
+   "t1": 56.976,
+   "raw": [
+    71.58,
+    74.44
+   ],
+   "gain": 0.5,
+   "gap": 0.1
+  },
+  {
+   "k": 27,
+   "text": "nous avons réalisé de nombreux projets à Paris et en Île-de-France.",
+   "t0": 57.116,
+   "t1": 59.932,
+   "raw": [
+    76.09,
+    79.12
+   ],
+   "gain": -1.1,
+   "gap": 0.14
+  },
+  {
+   "k": 28,
+   "text": "Duplex créé dans le 3ᵉ arrondissement de Paris par la réunion de deux appartements,",
+   "t0": 60.212,
+   "t1": 63.885,
+   "raw": [
+    79.49,
+    83.45
+   ],
+   "gain": 0.4,
+   "gap": 0.28
+  },
+  {
+   "k": 29,
+   "text": "avec murs porteurs validés par un bureau d'études.",
+   "t0": 64.025,
+   "t1": 66.384,
+   "raw": [
+    83.7,
+    86.25
+   ],
+   "gain": 0.5,
+   "gap": 0.14
+  },
+  {
+   "k": 30,
+   "text": "Restauration d'un appartement haussmannien dans le 6ᵉ arrondissement.",
+   "t0": 66.664,
+   "t1": 69.369,
+   "raw": [
+    86.88,
+    89.8
+   ],
+   "gain": -0.2,
+   "gap": 0.28
+  },
+  {
+   "k": 31,
+   "text": "Aménagement de combles dans un immeuble classé de l'Île Saint-Louis,",
+   "t0": 69.649,
+   "t1": 72.516,
+   "raw": [
+    90.17,
+    93.26
+   ],
+   "gain": 0.1,
+   "gap": 0.28
+  },
+  {
+   "k": 32,
+   "text": "avec les Architectes des Bâtiments de France.",
+   "t0": 72.656,
+   "t1": 74.613,
+   "raw": [
+    93.48,
+    95.58
+   ],
+   "gain": 2.1,
+   "gap": 0.14
+  },
+  {
+   "k": 39,
+   "text": "Quelques exemples de nos réalisations, avec une attention particulière portée au budget, aux délais et à la qualité.",
+   "t0": 74.893,
+   "t1": 80.051,
+   "raw": [
+    112.06,
+    117.6
+   ],
+   "gain": 1.4,
+   "gap": 0.28
+  },
+  {
+   "k": 43,
+   "text": "Nous n'étudions qu'un nombre limité de nouveaux projets chaque mois.",
+   "t0": 80.351,
+   "t1": 83.068,
+   "raw": [
+    123.35,
+    126.29
+   ],
+   "gain": 2.0,
+   "gap": 0.3
+  },
+  {
+   "k": 44,
+   "text": "Cliquez sur « En savoir plus » et demandez votre devis gratuit dès maintenant.",
+   "t0": 83.248,
+   "t1": 86.819,
+   "raw": [
+    126.31,
+    130.15
+   ],
+   "gain": 0.9,
+   "gap": 0.18
+  }
+ ]
+}

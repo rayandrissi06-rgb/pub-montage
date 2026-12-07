@@ -1,0 +1,153 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=1080, height=1920"/>
+<link rel="preload" href="assets/mona-sans.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="preload" href="assets/martian-mono-cote.woff2" as="font" type="font/woff2" crossorigin/>
+<script src="assets/gsap.min.js"></script>
+<script>window.THEME = {"nom": "TGC JF Toiture", "zone": "toiture · bouches-du-rhône", "transition": "toit", "bouton": "En savoir plus", "grand_w": 640, "fin_w": 470, "fin_zdy": 395, "grand_h": 506, "nuit": "#111213", "nuit2": "#222426", "or": "#d0201a", "orf": "#a3150f", "orpale": "#f7dcd9", "toile": "#f4f3f1", "alerte": "#e8641c"};</script>
+<script src="assets/motion.js"></script>
+<style>
+/* Diagonales Rénovation — pubs Meta 9:16 en motion design (voix off + b-rolls + cartes).
+   Couleurs du logo (bleu nuit, or) et du site (toile, encre, vermillon pour l'alerte seulement) ; polices du site
+   (Mona Sans lourde élargie pour les titres et sous-titres, Martian Mono pour les cotes). Le pan coupé (un angle coupé à 45°)
+   et le chevron du « D » sont les signatures. */
+@font-face { font-family: "Mona"; src: url("assets/mona-sans.woff2") format("woff2"); font-weight: 400 800; font-stretch: 100% 112.5%; font-display: block; }
+@font-face { font-family: "Martian"; src: url("assets/martian-mono-cote.woff2") format("woff2"); font-weight: 500; font-display: block; }
+:root {
+  --nuit: #1a2340; --nuit-2: #26305a; --or: #c6a860; --or-fonce: #8a6f2f; --or-pale: #efe6cf;
+  --toile: #f1f2f2; --papier: #ffffff; --encre: #0f1114; --encre-2: #464b53; --encre-3: #61666f; --filet: #dcdfe3;
+  --alerte: #d23c1c; --alerte-pale: #fbe3dc; --ok: #2f7d55;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0e1013; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #0e1013; font-family: "Mona", "Helvetica Neue", Arial, sans-serif; }
+#camwrap { position: absolute; inset: 0; transform-origin: 50% 46%; }
+#cam { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+#scrim { position: absolute; left: 0; right: 0; top: 900px; height: 1020px; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(14, 18, 36, 0) 0%, rgba(14, 18, 36, 0.38) 42%, rgba(14, 18, 36, 0.58) 100%); }
+#fontwarm { position: absolute; left: -9999px; top: 0; opacity: 0.01; }
+/* voile du haut sur les vidéos et les photos (sous les cartes) : le logo d'angle reste lisible sur un mur blanc */
+#topscrim { position: absolute; left: 0; right: 0; top: 0; height: 560px; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(14, 18, 36, 0.46) 0%, rgba(14, 18, 36, 0.24) 40%, rgba(14, 18, 36, 0) 100%); }
+
+/* ---------- logo d'angle (v3 : « faire apparaître le logo de l'entreprise dans un angle ») ----------
+   le vrai logo mis à l'horizontale (le « D » à gauche du nom, kit_diag/img/logo_h_*.png) : clair sur les images, bleu nuit sur les
+   cartes, masqué sur le grand logo et le carton de fin */
+#brand { position: absolute; left: 66px; top: 244px; width: 290px; height: 90px; pointer-events: none; }
+#brand img { position: absolute; left: 0; top: 0; width: 290px; height: auto; }
+#brand .lt { filter: drop-shadow(0 2px 10px rgba(8, 12, 28, 0.55)); }
+
+/* ---------- sous-titres sur les b-rolls ---------- */
+.cap { position: absolute; left: 70px; right: 70px; top: 1150px; display: flex; flex-direction: column; align-items: center; opacity: 0; }
+.cap .l1, .cap .l2 { display: flex; flex-wrap: wrap; justify-content: center; text-align: center; color: #fff; text-transform: uppercase;
+  font-weight: 800; font-stretch: 110%; letter-spacing: -0.005em; text-shadow: 0 3px 16px rgba(8, 12, 28, 0.55), 0 1px 3px rgba(8, 12, 28, 0.5); }
+.cap .l1 { font-size: 52px; line-height: 1.08; gap: 0 0.26em; }
+.cap .l2 { font-size: 92px; line-height: 1.02; gap: 0 0.22em; margin-top: 4px; }
+.cap .w { display: inline-block; opacity: 0; will-change: transform, opacity; }
+.cap .bx { position: relative; isolation: isolate; z-index: 0; display: inline-block; padding: 2px 26px 0 18px; color: var(--nuit); text-shadow: none; opacity: 0; }
+.cap .bx .fond { position: absolute; inset: -2px 0 -4px 0; background: var(--or); transform-origin: 0 50%;
+  clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%); z-index: -1; }
+.cap .bx .tx { position: relative; }
+
+/* ---------- monde des cartes : la toile et la grille de plan ---------- */
+#cardbg { position: absolute; inset: 0; background-color: var(--toile); opacity: 0;
+  background-image:
+    linear-gradient(to right, rgba(26, 35, 64, 0.075) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 35, 64, 0.075) 1px, transparent 1px),
+    linear-gradient(to right, rgba(26, 35, 64, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 35, 64, 0.035) 1px, transparent 1px);
+  background-size: 240px 240px, 240px 240px, 60px 60px, 60px 60px; background-position: 60px 0, 0 40px, 60px 0, 0 40px; }
+/* v3 (« un peu plus haut de gamme ») : halo or en haut à droite, ombre bleu nuit en bas à gauche — de la profondeur sur la toile */
+#cardbg::before { content: ""; position: absolute; inset: 0;
+  background: radial-gradient(1000px 820px at 100% 0%, rgba(198, 168, 96, 0.17), rgba(198, 168, 96, 0) 70%),
+              radial-gradient(1100px 1000px at 0% 100%, rgba(26, 35, 64, 0.075), rgba(26, 35, 64, 0) 70%); }
+.card { position: absolute; inset: 0; opacity: 0; visibility: hidden; }
+.card .cam { position: absolute; inset: 0; transform-origin: 50% 52%; }
+.dark { background: var(--nuit); }
+.lab { position: absolute; left: 90px; font-family: "Martian", ui-monospace, monospace; font-size: 30px; color: var(--or-fonce); letter-spacing: 0; white-space: nowrap; }
+.dark .lab, .lab.clair { color: var(--or); }
+.ttl { position: absolute; left: 90px; right: 90px; color: var(--nuit); text-transform: uppercase; font-weight: 800; font-stretch: 110%;
+  font-size: 96px; line-height: 0.98; letter-spacing: -0.012em; }
+.ttl.pb { color: #2a2e35; }
+.ttl.centre { text-align: center; }
+.ttl .row { display: flex; flex-wrap: wrap; gap: 0 0.22em; }
+.ttl.centre .row { justify-content: center; }
+.ttl .w { display: inline-block; opacity: 0; }
+.ttl .bx { position: relative; isolation: isolate; z-index: 0; display: inline-block; padding: 4px 16px 0; color: var(--nuit); }
+.ttl .bx .fond { position: absolute; inset: -2px 0 -6px 0; background: var(--or); transform-origin: 0 50%; z-index: -1;
+  clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%); }
+.ttl .bx .tx { position: relative; }
+.ttl .alerte { color: var(--alerte); }
+.dark .ttl { color: #fff; }
+.sub { position: absolute; left: 90px; right: 90px; font-weight: 600; font-stretch: 104%; font-size: 42px; line-height: 1.18; color: var(--encre-2); }
+.mono { font-family: "Martian", ui-monospace, monospace; }
+
+/* pièces communes */
+.panneau { position: absolute; background: var(--papier); border-radius: 22px; box-shadow: 0 2px 6px rgba(15, 17, 20, 0.07), 0 30px 60px -24px rgba(15, 17, 20, 0.32);
+  clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 0 100%); }
+.photo { position: absolute; overflow: hidden; border-radius: 22px; background: #ccc;
+  clip-path: polygon(0 0, calc(100% - 40px) 0, 100% 40px, 100% 100%, 0 100%); box-shadow: 0 30px 70px -26px rgba(15, 17, 20, 0.45); }
+.photo img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 50%; }
+.puce { position: absolute; display: flex; align-items: center; gap: 14px; height: 74px; padding: 0 28px 0 18px; border-radius: 14px; background: var(--papier);
+  font-weight: 700; font-stretch: 106%; font-size: 34px; color: var(--nuit); box-shadow: 0 16px 36px -18px rgba(15, 17, 20, 0.35);
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%); white-space: nowrap; }
+.puce .ic { width: 46px; height: 46px; flex: none; }
+.puce.nuit { background: var(--nuit); color: #fff; }
+.puce.grand { height: 100px; padding: 0 36px 0 24px; font-size: 46px; gap: 18px; }
+.puce.grand .ic { width: 62px; height: 62px; }
+.puce.or { background: var(--or); color: var(--nuit); }
+.pin { position: absolute; display: flex; align-items: center; gap: 12px; height: 70px; padding: 0 26px 0 16px; border-radius: 12px; background: var(--nuit);
+  color: #fff; font-family: "Martian", ui-monospace, monospace; font-size: 30px; white-space: nowrap; opacity: 0;
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%); box-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.5); }
+.pin .dot { width: 18px; height: 18px; border-radius: 50%; background: var(--or); flex: none; }
+svg.trait { position: absolute; overflow: visible; }
+svg.trait * { vector-effect: non-scaling-stroke; }
+.chk { stroke: var(--or); }
+.bouton { position: absolute; display: flex; align-items: center; justify-content: center; gap: 18px; height: 128px; padding: 0 56px; border-radius: 22px;
+  background: var(--nuit); color: #fff; font-weight: 800; font-stretch: 108%; font-size: 52px; white-space: nowrap;
+  clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 0 100%); box-shadow: 0 26px 50px -20px rgba(26, 35, 64, 0.65); }
+.bouton .fl { width: 58px; height: 58px; border-radius: 12px; background: var(--or); display: flex; align-items: center; justify-content: center; }
+.curseur { position: absolute; width: 92px; height: 92px; opacity: 0; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35)); }
+.onde { position: absolute; width: 60px; height: 60px; border-radius: 50%; border: 5px solid var(--or); opacity: 0; }
+
+/* transition chevron (le « D ») */
+#wipes { position: absolute; inset: 0; pointer-events: none; }
+.wipe { position: absolute; top: 0; left: 0; height: 1920px; opacity: 0; }
+.flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+
+/* ---------- thème du client : TGC JF Toiture (theme.json) ---------- */
+:root { --nuit: #111213; --nuit-2: #222426; --or: #d0201a; --or-fonce: #a3150f; --or-pale: #f7dcd9; --toile: #f4f3f1; --alerte: #e8641c; }
+#cardbg { background-image:
+    linear-gradient(to right, rgba(17, 18, 19, 0.07) 1px, transparent 1px), linear-gradient(to bottom, rgba(17, 18, 19, 0.07) 1px, transparent 1px),
+    linear-gradient(to right, rgba(17, 18, 19, 0.032) 1px, transparent 1px), linear-gradient(to bottom, rgba(17, 18, 19, 0.032) 1px, transparent 1px); }
+#cardbg::before { background: radial-gradient(1000px 820px at 100% 0%, rgba(208, 32, 26, 0.16), rgba(208, 32, 26, 0) 70%),
+              radial-gradient(1100px 1000px at 0% 100%, rgba(17, 18, 19, 0.07), rgba(17, 18, 19, 0) 70%); }
+#scrim { background: linear-gradient(to bottom, rgba(12, 12, 14, 0) 0%, rgba(12, 12, 14, 0.36) 42%, rgba(12, 12, 14, 0.58) 100%); }
+#topscrim { background: linear-gradient(to bottom, rgba(12, 12, 14, 0.46) 0%, rgba(12, 12, 14, 0.22) 40%, rgba(12, 12, 14, 0) 100%); }
+#brand { left: 70px; top: 306px; width: 300px; }
+#brand img { width: 300px; }
+
+/* ---------- style propre au client (style.css) ---------- */
+/* TGC JF Toiture (même écusson et mêmes couleurs que TGC Rénovation, 06/11) — couleur de marque = le rouge du toit du logo (#c80401 mesuré, #d0201a à l'image) : un texte sombre sur ce rouge
+   se lit mal (contraste 3,5) -> texte BLANC sur les boîtes rouges (sous-titres, titres, puces).
+   Zone sûre Meta (guide du 2026-11-04) : sous-titres ancrés par le bas, la ligne du grand mot finit à y 1250 (comme BT Services). */
+.cap { top: auto !important; bottom: 670px; }
+.cap .bx, .ttl .bx { color: #fff; }
+.puce.or { color: #fff; }
+
+</style></head>
+<body>
+<div id="root" data-composition-id="root" data-start="0" data-duration="40.5810" data-width="1080" data-height="1920" data-fps="30">
+  <div id="camwrap"><video id="cam" class="clip" src="assets/cam.mp4" muted playsinline preload="auto" data-start="0" data-duration="40.5810" data-track-index="0" data-has-audio="false"></video></div>
+  <audio id="mix" class="clip" src="assets/mix.wav" data-start="0" data-duration="40.5810" data-track-index="1" data-volume="1"></audio>
+  <div id="scrim"></div>
+  <div id="topscrim"></div>
+  <div id="fontwarm"><span style="font-weight:800;font-stretch:110%">A</span><span style="font-weight:600">a</span><span style="font-family:Martian">a</span></div>
+</div>
+<script>
+  if (typeof gsap === "undefined" || typeof DIAG === "undefined") { document.body.innerHTML = '<div style="position:absolute;inset:0;background:#f00;color:#fff;font-size:90px;padding:80px">GSAP / DIAG ABSENT : RENDU INVALIDE</div>'; }
+  window.__timelines = window.__timelines || {};
+  window.THEME = {"nom": "TGC JF Toiture", "zone": "toiture · bouches-du-rhône", "transition": "toit", "bouton": "En savoir plus", "grand_w": 640, "fin_w": 470, "fin_zdy": 395, "grand_h": 506, "nuit": "#111213", "nuit2": "#222426", "or": "#d0201a", "orf": "#a3150f", "orpale": "#f7dcd9", "toile": "#f4f3f1", "alerte": "#e8641c"};
+  window.SPEC = {"dur": 40.581, "caps": [{"t0": 0.22, "t1": 2.133, "hard": true, "box": true, "bigSize": 73, "smallSize": 52, "top": 1150, "small": [{"w": "Votre", "t": 0.22, "k": 0}, {"w": "toit", "t": 0.49, "k": 1}, {"w": "est", "t": 0.71, "k": 2}], "big": [{"w": "vert", "t": 0.79, "k": 3, "b": 1}, {"w": "ou", "t": 0.97, "k": 4, "b": 0}, {"w": "noirci ?", "t": 1.17, "k": 5, "b": 1}]}, {"t0": 2.173, "t1": 3.7, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Il", "t": 2.173, "k": 6}, {"w": "se", "t": 2.213, "k": 7}, {"w": "dégrade", "t": 2.263, "k": 8}, {"w": "en", "t": 2.583, "k": 9}], "big": [{"w": "silence.", "t": 2.643, "k": 10, "b": 1}]}, {"t0": 3.731, "t1": 4.351, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Regardez", "t": 3.731, "k": 11}, {"w": "votre", "t": 3.971, "k": 12}], "big": [{"w": "tuile", "t": 4.071, "k": 13, "b": 1}]}, {"t0": 4.351, "t1": 5.285, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "de", "t": 4.351, "k": 14}, {"w": "plus", "t": 4.411, "k": 15}], "big": [{"w": "près.", "t": 4.531, "k": 16, "b": 1}]}, {"t0": 5.285, "t1": 6.867, "hard": true, "box": true, "bigSize": 39, "smallSize": 52, "top": 1150, "small": [{"w": "Cette", "t": 5.285, "k": 17}], "big": [{"w": "mousse", "t": 5.425, "k": 18, "b": 1}, {"w": "n'est", "t": 5.665, "k": 19, "b": 0}, {"w": "pas", "t": 5.845, "k": 20, "b": 0}, {"w": "juste", "t": 5.905, "k": 21, "b": 1}, {"w": "moche :", "t": 6.085, "k": 22, "b": 1}]}, {"t0": 6.913, "t1": 7.833, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "elle", "t": 6.913, "k": 23}, {"w": "retient", "t": 6.953, "k": 24}], "big": [{"w": "l'humidité", "t": 7.333, "k": 25, "b": 1}]}, {"t0": 7.833, "t1": 9.0, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "toute", "t": 7.833, "k": 26}], "big": [{"w": "l'année.", "t": 8.093, "k": 27, "b": 1}]}, {"t0": 9.051, "t1": 9.801, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [], "big": [{"w": "Résultat,", "t": 9.051, "k": 28, "b": 1}]}, {"t0": 9.801, "t1": 10.9, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "votre", "t": 9.801, "k": 29}, {"w": "tuile", "t": 9.901, "k": 30}], "big": [{"w": "s'abîme,", "t": 10.201, "k": 31, "b": 1}]}, {"t0": 10.942, "t1": 11.502, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "l'eau", "t": 10.942, "k": 32}], "big": [{"w": "s'infiltre", "t": 11.102, "k": 33, "b": 1}]}, {"t0": 11.502, "t1": 12.6, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "plus", "t": 11.502, "k": 34}], "big": [{"w": "facilement,", "t": 11.622, "k": 35, "b": 1}]}, {"t0": 12.644, "t1": 13.321, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "et", "t": 12.644, "k": 36}, {"w": "un", "t": 12.684, "k": 37}], "big": [{"w": "jour,", "t": 12.724, "k": 38, "b": 1}]}, {"t0": 13.321, "t1": 13.851, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "vous", "t": 13.321, "k": 39}, {"w": "vous", "t": 13.361, "k": 40}], "big": [{"w": "retrouvez", "t": 13.411, "k": 41, "b": 1}]}, {"t0": 13.851, "t1": 14.591, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "avec", "t": 13.851, "k": 42}, {"w": "une", "t": 13.971, "k": 43}], "big": [{"w": "réfection", "t": 14.111, "k": 44, "b": 1}]}, {"t0": 14.591, "t1": 15.933, "hard": true, "box": true, "bigSize": 58, "smallSize": 52, "top": 1150, "small": [], "big": [{"w": "complète", "t": 14.591, "k": 45, "b": 1}, {"w": "à", "t": 15.111, "k": 46, "b": 0}, {"w": "financer,", "t": 15.231, "k": 47, "b": 1}]}, {"t0": 15.987, "t1": 16.517, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "alors", "t": 15.987, "k": 48}, {"w": "qu'un", "t": 16.057, "k": 49}], "big": [{"w": "simple", "t": 16.237, "k": 50, "b": 1}]}, {"t0": 16.517, "t1": 18.133, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "traitement", "t": 16.517, "k": 51}, {"w": "aurait", "t": 16.977, "k": 52}], "big": [{"w": "suffi.", "t": 17.237, "k": 53, "b": 1}]}, {"t0": 20.434, "t1": 21.644, "hard": false, "box": true, "bigSize": 51, "smallSize": 52, "top": 1150, "small": [{"w": "on", "t": 20.434, "k": 60}], "big": [{"w": "démousse", "t": 20.474, "k": 61, "b": 1}, {"w": "et", "t": 20.864, "k": 62, "b": 0}, {"w": "on", "t": 21.064, "k": 63, "b": 0}, {"w": "applique", "t": 21.284, "k": 64, "b": 1}]}, {"t0": 21.644, "t1": 23.233, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "un", "t": 21.644, "k": 65}, {"w": "traitement", "t": 21.704, "k": 66}], "big": [{"w": "hydrofuge.", "t": 22.064, "k": 67, "b": 1}]}, {"t0": 23.276, "t1": 24.486, "hard": false, "box": true, "bigSize": 92, "smallSize": 50, "top": 1150, "small": [{"w": "On", "t": 23.276, "k": 68}, {"w": "vérifie", "t": 23.316, "k": 69}, {"w": "aussi", "t": 23.606, "k": 70}, {"w": "l'état", "t": 23.766, "k": 71}, {"w": "des", "t": 23.986, "k": 72}], "big": [{"w": "tuiles,", "t": 24.126, "k": 73, "b": 1}]}, {"t0": 24.486, "t1": 25.246, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "des", "t": 24.486, "k": 74}], "big": [{"w": "solins", "t": 24.706, "k": 75, "b": 1}]}, {"t0": 25.246, "t1": 26.433, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "et", "t": 25.246, "k": 76}, {"w": "de", "t": 25.406, "k": 77}, {"w": "la", "t": 25.546, "k": 78}], "big": [{"w": "zinguerie,", "t": 25.586, "k": 79, "b": 1}]}, {"t0": 26.461, "t1": 27.561, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "pour", "t": 26.461, "k": 80}, {"w": "repérer", "t": 26.501, "k": 81}, {"w": "les", "t": 26.781, "k": 82}, {"w": "petits", "t": 26.901, "k": 83}], "big": [{"w": "défauts", "t": 27.121, "k": 84, "b": 1}]}, {"t0": 27.561, "t1": 28.041, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "avant", "t": 27.561, "k": 85}], "big": [{"w": "qu'ils", "t": 27.761, "k": 86, "b": 1}]}, {"t0": 28.041, "t1": 29.167, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "ne", "t": 28.041, "k": 87}, {"w": "coûtent", "t": 28.101, "k": 88}], "big": [{"w": "cher.", "t": 28.301, "k": 89, "b": 1}]}, {"t0": 29.202, "t1": 29.962, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Un", "t": 29.202, "k": 90}, {"w": "entretien", "t": 29.242, "k": 91}], "big": [{"w": "régulier", "t": 29.602, "k": 92, "b": 1}]}, {"t0": 29.962, "t1": 30.822, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "coûte", "t": 29.962, "k": 93}, {"w": "bien", "t": 30.162, "k": 94}], "big": [{"w": "moins", "t": 30.562, "k": 95, "b": 1}]}, {"t0": 30.822, "t1": 32.3, "hard": true, "box": true, "bigSize": 51, "smallSize": 52, "top": 1150, "small": [], "big": [{"w": "cher", "t": 30.822, "k": 96, "b": 1}, {"w": "qu'une", "t": 31.082, "k": 97, "b": 0}, {"w": "rénovation,", "t": 31.262, "k": 98, "b": 1}]}, {"t0": 32.344, "t1": 32.904, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "et", "t": 32.344, "k": 99}, {"w": "il", "t": 32.384, "k": 100}], "big": [{"w": "prolonge", "t": 32.44, "k": 101, "b": 1}]}, {"t0": 32.904, "t1": 34.533, "hard": true, "box": true, "bigSize": 56, "smallSize": 52, "top": 1150, "small": [{"w": "la", "t": 32.904, "k": 102}, {"w": "durée", "t": 32.984, "k": 103}, {"w": "de", "t": 33.204, "k": 104}], "big": [{"w": "vie", "t": 33.244, "k": 105, "b": 0}, {"w": "de", "t": 33.344, "k": 106, "b": 0}, {"w": "votre", "t": 33.404, "k": 107, "b": 0}, {"w": "toiture.", "t": 33.584, "k": 108, "b": 1}]}, {"t0": 34.569, "t1": 35.369, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Demandez", "t": 34.569, "k": 109}, {"w": "votre", "t": 34.869, "k": 110}], "big": [{"w": "diagnostic", "t": 34.989, "k": 111, "b": 1}]}, {"t0": 35.369, "t1": 36.529, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "gratuit", "t": 35.369, "k": 112}, {"w": "dans", "t": 35.869, "k": 113}, {"w": "le", "t": 36.109, "k": 114}], "big": [{"w": "formulaire", "t": 36.149, "k": 115, "b": 1}]}, {"t0": 36.529, "t1": 37.3, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [], "big": [{"w": "ci-dessous,", "t": 36.529, "k": 116, "b": 1}]}], "cards": [{"kind": "logo", "id": "cd8", "t0": 18.1333, "t1": 20.4, "exit": false, "dark": true, "tlogo": 18.366999999999997, "ly": 400, "title": {"top": 1000, "size": 96, "rows": [{"words": [{"w": "on", "t": 19.507, "b": 0, "a": 0}, {"w": "nettoie,", "t": 19.747, "b": 0, "a": 0}], "size": 84}]}}, {"kind": "fin", "id": "cd15", "t0": 37.3, "t1": 40.581, "exit": false, "title": {"top": 790, "size": 96, "rows": [{"words": [{"w": "et", "t": 37.351, "b": 0, "a": 0}, {"w": "on", "t": 37.391, "b": 0, "a": 0}, {"w": "vous", "t": 37.431, "b": 0, "a": 0}, {"w": "dit", "t": 37.511, "b": 0, "a": 0}, {"w": "exactement", "t": 37.691, "b": 0, "a": 0}], "size": 64}, {"words": [{"w": "ce", "t": 38.091, "b": 0, "a": 0}, {"w": "dont", "t": 38.371, "b": 0, "a": 0}], "size": 64}, {"words": [{"w": "votre", "t": 38.491, "b": 0, "a": 0}, {"w": "toit", "t": 38.671, "b": 1, "a": 0}, {"w": "a", "t": 38.991, "b": 0, "a": 0}, {"w": "besoin.", "t": 39.031, "b": 1, "a": 0}], "size": 64}]}, "tlogo": 37.251, "tbtn": 38.091, "tclick": 39.080999999999996, "by": 1095, "ly": 310, "btn": "Mon diagnostic gratuit"}], "runs": [{"t0": 18.1333, "t1": 20.4}, {"t0": 37.3, "t1": 40.581}], "wipes": [{"t": 3.7, "d": 0.5}, {"t": 9.0, "d": 0.5}, {"t": 18.1333, "d": 0.5}, {"t": 29.1667, "d": 0.5}, {"t": 34.5333, "d": 0.5}], "punches": [{"t": 2.1333, "s": 1.05, "d": 0.3}, {"t": 6.8667, "s": 1.05, "d": 0.3}, {"t": 10.9, "s": 1.05, "d": 0.3}, {"t": 12.6, "s": 1.05, "d": 0.3}, {"t": 15.9333, "s": 1.05, "d": 0.3}, {"t": 23.2333, "s": 1.05, "d": 0.3}, {"t": 26.4333, "s": 1.05, "d": 0.3}, {"t": 32.3, "s": 1.05, "d": 0.3}], "overlays": [{"kind": "pin", "text": "bouches-du-rhône", "t0": 0.0, "t1": 2.133, "x": 72, "y": 466, "xo": 0.0}, {"kind": "chip", "text": "Formulaire ci-dessous", "t0": 36.149, "t1": 37.3, "x": 110, "y": 820, "cls": "or grand", "ic": "bas", "xo": 0.0}], "flashes": []};
+  window.__timelines["root"] = DIAG.build(window.SPEC);
+</script>
+</body></html>

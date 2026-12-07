@@ -1,0 +1,27 @@
+[
+ {
+  "t": 14.94,
+  "verdict": "faux",
+  "note": "14.94-15.54 DOUBLON « faire » : faux — « c'est de faire » | « le tri avant tout », un seul « faire »"
+ },
+ {
+  "t": 12.88,
+  "verdict": "faux",
+  "note": "2026-11-05 (nouvelle chaîne de voix) REPRISE « sous c'est l'y'c'e'e… » : faux — charabia de Whisper sur un bout court ; écoute 11,8-14,2 : « la plupart des avocats passent leur temps à répondre à tout », dit une fois"
+ },
+ {
+  "t": 15.53,
+  "verdict": "faux",
+  "note": "2026-11-05 (nouvelle chaîne de voix) DOUBLON « faire » : faux — mot à cheval sur deux bouts ; écoute 15,0-17,0 : « c'est de faire le tri avant tout », un seul « faire »"
+ },
+ {
+  "t": 27.97,
+  "verdict": "faux",
+  "note": "2026-11-05 (nouvelle chaîne de voix) REPRISE / DOUBLON « sous c'est » : faux — hallucination de Whisper ; écoute 27,0-29,6 : « depuis qu'il ne répond plus aux curieux », dit une fois"
+ },
+ {
+  "t": 28.8,
+  "verdict": "faux",
+  "note": "2026-11-05 (nouvelle chaîne de voix) REPRISE / DOUBLON « sous » : faux — même passage, hallucination de Whisper"
+ }
+]

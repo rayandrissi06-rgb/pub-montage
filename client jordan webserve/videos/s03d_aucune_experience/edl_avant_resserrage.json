@@ -1,0 +1,59 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 1091.69,
+   "frames": 132,
+   "text": "Mais ceux qui réussissent en e-commerce, ils connaissent déjà tout ça. Moi, je n'ai aucune expérience."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 1117.76,
+   "frames": 60,
+   "text": "Est-ce que tu crois que c'était plus évident pour lui ?"
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 1149.38,
+   "frames": 277,
+   "text": "Il était commercial avec ses clients et ses déplacements à gérer. Il n'avait jamais créé de site. Son doute, comment se lancer sans rien y connaître, ni savoir par où commencer ?"
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 1300.95,
+   "frames": 344,
+   "text": "Ensemble, on a commencé par faire une recherche produit qui répond à de nombreux critères, puis on a monté sa boutique. En 5 mois, il est passé de commercial à avoir une boutique rentable à plus de 5000 euros par mois net."
+  },
+  {
+   "id": "S5",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 1379.1,
+   "frames": 282,
+   "text": "Ce qui l'a débloqué, c'est d'avoir un plan précis et d'être accompagné à chaque étape. Il a appris à tester et corriger en s'appuyant sur mon plan construit en plus de 8 ans d'expérience en e-commerce."
+  },
+  {
+   "id": "S6",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client jordan webserve/travail/voix/micro_cale.wav",
+   "in": 1404.18,
+   "frames": 259,
+   "text": "Si tu te reconnais dans son point de départ, réserve un appel, on regarde ta situation, ce qui te bloque et la première étape pour avancer et on voit si je peux t'accompagner."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    1354
+   ],
+   "type": "cam",
+   "cam": 1,
+   "zoom": 1.0
+  }
+ ]
+}

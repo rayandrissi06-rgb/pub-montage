@@ -1,0 +1,23 @@
+[
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "reprises_fines : 10 morceaux",
+  "note": "inventions de fin de fenêtre (« en pomme », « Empysée », « se dérouler ») ; m92 / m93 = DERNIÈRES prises de « L'équipe sait étudier… »",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/alpes_voix.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt)"
+ },
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "texte_attendu : « Alpes » / « alpe, alps, alptesser », « devis » / « devise », « pisé » / « pisée », « assuré » / « assurée »",
+  "note": "homophones (écriture de Whisper) : texte du script gardé à l'écran",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/alpes_voix.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt)"
+ },
+ {
+  "t": 32.1,
+  "verdict": "OK",
+  "cas": "« et vous êtes suivi » (m104)",
+  "note": "« et » entendu sur la voix montée (texte complet) : gardé ; « vous recevez » (pas « recevrez »), 3 sur 3",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/alpes_voix.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt)"
+ }
+]

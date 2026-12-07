@@ -1,0 +1,10 @@
+26.94-27.39 REPRISE/DOUBLON « merci » : faux — 26.4-27.8 isolé = « arrière-pensée, c'est aussi ça. »
+mot étiré « vendredi -> 17h » : faux — profil : « votre » fini 0.94, silence -60/-72 dB, UN seul « vendredi » 1.26-2.14, silence, « 17h » 2.38 ; fenêtres 0.9-1.55 / 1.45-2.05 / 1.95-2.8 = votre | vendredi | 17h
+« lui, a un autre vendredi » : le « a » est dit ; « il sait que les dossiers » : « les » bien dit (écoute isolée)
+sous-titres : « les contacts, » -> « les contacte, », « transmets » -> « transmet » (homophones, CORRECTIONS)
+reprises : « merci » faux
+passe coupes : ressaut 10,40 recollé ; propre, 0 doublement ; « a » de « lui, a » entendu ; « Donc » (devant « cliquez », bout isolé 3408.87 « Donc cliquez ci-dessous… ») effacé par Whisper -> ajouté à la main dans words.json (32,18-32,28 au profil) ; contacte/contacts = homophone
+
+2026-11-05 : nouvelle chaîne de voix (agence avocats/voix_chaine.txt), montage inchangé ; reprises_fines relancé : 0 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json).
+
+2026-11-14 : voix v3 (videos/s18_vendredi_17h/voix_chaine.txt : compresseur doux et continu calé sur la voix isolée de la réf), montage inchangé ; reprises_fines relancé : 2 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json) ; masquage par la musique : aucun.

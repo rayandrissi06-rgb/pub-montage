@@ -1,0 +1,427 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "pub Rayan/Rush/DJI_20261021173437_0236_D-001.MP4",
+   "in": 276.97,
+   "frames": 102,
+   "text": "Plus d'un million d'euros de projets de rénovation haut de gamme en quelques semaines."
+  },
+  {
+   "id": "S2",
+   "src": "pub Rayan/Rush/DJI_20261021173437_0236_D-001.MP4",
+   "in": 282.37,
+   "frames": 142,
+   "text": "C'est ce qu'on a apporté à New Home, une entreprise de rénovation et construction haut de gamme sur la Côte d'Azur."
+  },
+  {
+   "id": "S3",
+   "src": "pub Rayan/Rush/DJI_20261021173437_0236_D-001.MP4",
+   "in": 302.27,
+   "frames": 119,
+   "text": "Si vous dirigez une entreprise du BTP à minimum 500 000 euros de chiffre d'affaires par an,"
+  },
+  {
+   "id": "S4",
+   "src": "pub Rayan/Rush/DJI_20261021173437_0236_D-001.MP4",
+   "in": 310.12,
+   "frames": 73,
+   "text": "et que vos chantiers dépendent encore du bouche-à-oreille, on installe un système directement dans votre entreprise pour que cela change radicalement."
+  },
+  {
+   "id": "S5",
+   "src": "pub Rayan/Rush/DJI_20261021173437_0236_D-001.MP4",
+   "in": 312.79,
+   "frames": 110,
+   "text": "et que vos chantiers dépendent encore du bouche-à-oreille, on installe un système directement dans votre entreprise pour que cela change radicalement."
+  },
+  {
+   "id": "S6",
+   "src": "pub Rayan/Rush/ancien rush/DJI_20261008160729_0093_D.MP4",
+   "in": 38.6,
+   "frames": 304,
+   "text": "Le résultat, chez T&T Construction, on a pu générer 8 demandes de rénovation complète et 5 demandes de construction de maison neuve en moins d'un mois de campagne pour seulement 400 euros de budget publicitaire investi."
+  },
+  {
+   "id": "S7",
+   "src": "pub Rayan/Rush/ancien rush/DJI_20261008151157_0082_D.MP4",
+   "in": 311.17,
+   "frames": 211,
+   "text": "Ah oui, et aussi, Infiniment Bleu, qui a reçu 30 demandes de devis en seulement un mois de campagne et a signé son premier chantier en moins de deux semaines."
+  },
+  {
+   "id": "S8",
+   "src": "pub Rayan/Rush/DJI_20261021173437_0236_D-001.MP4",
+   "in": 325.85,
+   "frames": 153,
+   "text": "Ce n'est pas de la chance ni du hasard, c'est une méthode qu'on applique à chaque entreprise du bâtiment qu'on accompagne."
+  },
+  {
+   "id": "S9",
+   "src": "pub Rayan/Rush/DJI_20261021173437_0236_D-001.MP4",
+   "in": 332.61,
+   "frames": 126,
+   "text": "Cliquez sur En savoir plus et on regarde ensemble ce que cela donnerait pour votre entreprise."
+  }
+ ],
+ "grade": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+ "grades": {
+  "0078": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0079": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0080": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0087": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0088": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0090": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0091": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0082": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+  "0081": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+  "0084": "curves=all='0/0 0.15/0.03 0.33/0.27 0.50/0.56 0.74/0.84 0.93/0.98 1/1',eq=saturation=1.18,colorbalance=rs=0.02:gs=-0.01:bs=-0.02:rm=0.01:gm=-0.03:bm=0.02:rh=-0.01:gh=-0.02:bh=0.01,vignette=PI/5.4",
+  "0085": "curves=all='0/0 0.15/0.03 0.33/0.27 0.50/0.56 0.74/0.84 0.93/0.98 1/1',eq=saturation=1.18,colorbalance=rs=0.02:gs=-0.01:bs=-0.02:rm=0.01:gm=-0.03:bm=0.02:rh=-0.01:gh=-0.02:bh=0.01,vignette=PI/5.4",
+  "0093": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0095": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0096": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0097": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0236": "curves=all='0/0 0.17/0.03 0.33/0.24 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.38,colorbalance=rs=0.04:bs=-0.03:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.6",
+  "0237": "curves=all='0/0 0.17/0.03 0.33/0.24 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.38,colorbalance=rs=0.04:bs=-0.03:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.6",
+  "0239": "curves=all='0/0 0.17/0.03 0.33/0.24 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.38,colorbalance=rs=0.04:bs=-0.03:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.6"
+ },
+ "shots": [
+  {
+   "f": [
+    0,
+    41
+   ],
+   "type": "cam",
+   "zoom": 1.25,
+   "crop": [
+    458,
+    813,
+    842,
+    1496
+   ]
+  },
+  {
+   "f": [
+    41,
+    102
+   ],
+   "type": "cam",
+   "zoom": 1.05,
+   "crop": [
+    392,
+    731,
+    1002,
+    1780
+   ]
+  },
+  {
+   "f": [
+    102,
+    128
+   ],
+   "type": "cam",
+   "zoom": 1.12,
+   "crop": [
+    393,
+    738,
+    938,
+    1668
+   ]
+  },
+  {
+   "f": [
+    128,
+    244
+   ],
+   "type": "cam",
+   "zoom": 1.15,
+   "crop": [
+    388,
+    775,
+    914,
+    1626
+   ]
+  },
+  {
+   "f": [
+    244,
+    302
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "crop": [
+    375,
+    673,
+    1052,
+    1870
+   ]
+  },
+  {
+   "f": [
+    302,
+    363
+   ],
+   "type": "cam",
+   "zoom": 1.12,
+   "crop": [
+    406,
+    744,
+    938,
+    1668
+   ]
+  },
+  {
+   "f": [
+    363,
+    436
+   ],
+   "type": "cam",
+   "zoom": 1.2,
+   "crop": [
+    475,
+    793,
+    876,
+    1558
+   ]
+  },
+  {
+   "f": [
+    436,
+    497
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "crop": [
+    352,
+    687,
+    1052,
+    1870
+   ]
+  },
+  {
+   "f": [
+    497,
+    546
+   ],
+   "type": "cam",
+   "zoom": 1.25,
+   "crop": [
+    482,
+    801,
+    842,
+    1496
+   ]
+  },
+  {
+   "f": [
+    546,
+    591
+   ],
+   "type": "cam",
+   "zoom": 1.25,
+   "crop": [
+    458,
+    1467,
+    842,
+    1496
+   ]
+  },
+  {
+   "f": [
+    591,
+    759
+   ],
+   "type": "cam",
+   "zoom": 1.15,
+   "crop": [
+    433,
+    1425,
+    914,
+    1626
+   ]
+  },
+  {
+   "f": [
+    759,
+    850
+   ],
+   "type": "cam",
+   "zoom": 1.4,
+   "crop": [
+    530,
+    1513,
+    750,
+    1334
+   ]
+  },
+  {
+   "f": [
+    850,
+    912
+   ],
+   "type": "cam",
+   "zoom": 1.05,
+   "crop": [
+    363,
+    1292,
+    1002,
+    1780
+   ]
+  },
+  {
+   "f": [
+    912,
+    984
+   ],
+   "type": "cam",
+   "zoom": 1.15,
+   "crop": [
+    434,
+    1365,
+    914,
+    1626
+   ]
+  },
+  {
+   "f": [
+    984,
+    1027
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "crop": [
+    397,
+    1202,
+    1052,
+    1870
+   ]
+  },
+  {
+   "f": [
+    1027,
+    1061
+   ],
+   "type": "cam",
+   "zoom": 1.25,
+   "crop": [
+    486,
+    1399,
+    842,
+    1496
+   ]
+  },
+  {
+   "f": [
+    1061,
+    1107
+   ],
+   "type": "cam",
+   "zoom": 1.1,
+   "crop": [
+    420,
+    751,
+    956,
+    1700
+   ]
+  },
+  {
+   "f": [
+    1107,
+    1214
+   ],
+   "type": "cam",
+   "zoom": 1.15,
+   "crop": [
+    429,
+    775,
+    914,
+    1626
+   ]
+  },
+  {
+   "f": [
+    1214,
+    1252
+   ],
+   "type": "cam",
+   "zoom": 1.0,
+   "crop": [
+    357,
+    702,
+    1052,
+    1870
+   ]
+  },
+  {
+   "f": [
+    1252,
+    1340
+   ],
+   "type": "cam",
+   "zoom": 1.2,
+   "crop": [
+    473,
+    791,
+    876,
+    1558
+   ]
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   44.666666666666664,
+   0.0
+  ]
+ ],
+ "timemap_note": "identité : plan.py est écrit après kit/tighten.py et les retouches (ancienne table dans timemap_resserrage)",
+ "timemap_resserrage": [
+  [
+   0.05,
+   3.45,
+   0.0
+  ],
+  [
+   3.4767,
+   8.21,
+   3.4
+  ],
+  [
+   8.22,
+   12.1867,
+   8.1333
+  ],
+  [
+   12.2,
+   14.6333,
+   12.1
+  ],
+  [
+   14.87,
+   18.5367,
+   14.5333
+  ],
+  [
+   18.5767,
+   28.71,
+   18.2
+  ],
+  [
+   28.7,
+   35.7333,
+   28.3333
+  ],
+  [
+   35.7533,
+   40.8533,
+   35.3667
+  ],
+  [
+   40.8767,
+   45.0767,
+   40.4667
+  ]
+ ],
+ "cut_eps": 0.004
+}

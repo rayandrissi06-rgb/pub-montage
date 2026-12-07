@@ -1,0 +1,39 @@
+[
+ {
+  "rush": "micro_cale.wav",
+  "cote": "FIN",
+  "t": 3151.9,
+  "note": "écoute auto : « un projet concret et un budget vérifié. » / avec le bout voisin « un projet concret et un budget vérifié. »"
+ },
+ {
+  "rush": "micro_cale.wav",
+  "cote": "DÉBUT",
+  "t": 3175.36,
+  "note": "écoute auto : « Vous vous concentrez sur votre métier. » / avec le bout voisin « Vous vous concentrez sur votre métier. »"
+ },
+ {
+  "rush": "micro_cale.wav",
+  "cote": "FIN",
+  "t": 3177.127,
+  "note": "écoute auto : « Vous vous concentrez sur votre métier. » / avec le bout voisin « Vous vous concentrez sur votre métier. »"
+ },
+ {
+  "rush": "micro_cale.wav",
+  "cote": "DÉBUT",
+  "t": 3167.173,
+  "note": "écoute auto : « Notre équipe s'occupe de tout. » / avec le bout voisin « Notre équipe s'occupe de tout. »"
+ },
+ {
+  "rush": "micro_cale.wav",
+  "cote": "DÉBUT",
+  "t": 3180.29,
+  "note": "!! tranché au profil : faux départ « Nous en… » fini à 3180.18, creux -56/-60 dB 3180.22-3180.32, « Et » à 3180.34 ; isolé « et comme nous nous » propre"
+ },
+ {
+  "rush": "micro_cale.wav",
+  "cote": "DÉBUT",
+  "t": 3180.29,
+  "valide_par": "utilisateur",
+  "note": "2026-11-15 : l'utilisateur a écouté la phrase « Et comme nous nous engageons » (~24,4 s de la pub 16) : « pour la vidéo 16 c good ». Mesures : retiré = faux départ « Et comme nous en… » (3179.20-3180.18), coupe dans le creux -55/-60 dB (3180.22-3180.32), « Et » gardé attaque à 3180.34 ; gardé seul = « Et comme nous nous engageons… »."
+ }
+]

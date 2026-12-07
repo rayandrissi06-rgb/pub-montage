@@ -1,0 +1,8 @@
+Relecture de la voix (kit/reprises_fines.py, 2026-10-20) — 3 alertes du corps (commun aux 4 accroches du script 3), toutes fausses,
+vérifiées à l'écoute isolée sur s03a :
+ « plus évident pour | pour lui »          extrait 4,0-6,3 : « Est-ce que tu crois que c'était plus évident pour lui ? »
+ « par faire | faire une recherche »       extrait 15,2-18,0 : « Ensemble, on a commencé par faire une recherche produit qui répond »
+ « c'est | c'est d'avoir un plan »         extrait 26,4-28,6 : « Ce qui l'a débloqué, c'est d'avoir un plan précis. »
+Accroche : passage entier, aucune alerte. Affichage corrigé : « Sans doute » -> « Son doute » (sens de la phrase ; Whisper entend « sans »).
+Accroche : alerte « une expérience | expérience » fausse (extrait isolé 2,4-4,6 : « Moi, je n'ai aucune expérience. ») ; il dit « ceux qui réussissent à un e-commerce » (vérifié, gardé).
+Fin prolongée (outils/fin_respire.py, 2026-10-20) : silence ajouté après la dernière syllabe, aucune coupe dans la parole -> relecture inchangée.

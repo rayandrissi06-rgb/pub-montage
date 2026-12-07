@@ -1,0 +1,3919 @@
+{
+ "text": " Mon objectif dans ma vingtaine, c'est d'en faire le maximum pour que ma trentaine, ma quarantaine, ma cinquantaine valent le coup d'être vécu, d'avoir des enfants qui me respectent, d'avoir une femme qui respecte ce que j'ai accompli. C'est ça que je veux, il n'y a rien que je veux plus que ça. et ce que je fais maintenant ça me prépare pour le futur donc quand des gens viennent me demander pourquoi je fais ce que je fais bah déjà bah déjà bah déjà déjà qu'est ce qu'il ya d'autres à faire j'ai déjà fait trop de choses j'ai déjà vu trop de choses je peux plus revenir en arrière même si je le voulais je pourrais plus revenir en arrière une fois une fois que j'ai été exposé à ce moment une fois que j'ai une fois qu'une fois que j'ai été exposé à ce monde que j'ai vu qu'il y avait des gens qui réussissent et mieux que moi que j'ai vu qu'il y avait des gens qui vous qui avait pardon la vie que je voulais Une fois que j'ai été exposé à ce monde, que j'ai vu qu'il y avait des gens qui réussissaient beaucoup mieux que moi, qu'il y avait des gens qui avaient la vie que je rêvais, que je voulais avoir. Une fois que j'ai été exposé à ce monde, que j'ai vu qu'il y avait des gens qui réussissaient beaucoup mieux que moi, que j'ai vu qu'il y avait des gens qui avaient la vie que je rêvais d'avoir. Je savais Je savais C'est à ce moment là que j'ai su Que je devais y arriver C'est à ce moment là que j'ai su Que je voulais y arriver Que je devais y arriver Et j'étais persuadé que j'allais trouver comment faire. Puis je m'en suis rapproché, grandement rapproché. Ma vie a commencé à devenir brillante et j'ai su et je sais que ce qui va venir par la suite va être encore plus brillant, encore plus incroyable et que ça vaut le coup fois mille. Donc au fond tout ça c'est comprendre qui tu es Comprendre de quoi tu as besoin Pour déclencher ce truc en toi Qui te pousse Qui te pousse à viser plus A vouloir plus et à tout déchirer qui te pousse à viser plus, à vouloir plus et putain à tout déchirer. Bon je vais dormir là. Bon je vais dormir là les gars, dans une villa incroyable, bonne nuit à vous.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 12.66,
+   "text": " Mon objectif dans ma vingtaine, c'est d'en faire le maximum pour que ma trentaine, ma quarantaine, ma cinquantaine valent le coup d'être vécu,",
+   "tokens": [
+    50365,
+    4713,
+    2657,
+    351,
+    2680,
+    463,
+    371,
+    23190,
+    7119,
+    11,
+    269,
+    6,
+    377,
+    274,
+    6,
+    268,
+    4865,
+    476,
+    6674,
+    2016,
+    631,
+    463,
+    256,
+    1753,
+    7119,
+    11,
+    463,
+    41240,
+    7119,
+    11,
+    463,
+    6539,
+    358,
+    394,
+    7119,
+    1323,
+    317,
+    476,
+    8682,
+    274,
+    6,
+    9498,
+    371,
+    9062,
+    84,
+    11,
+    51003
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.14261916160583496,
+   "compression_ratio": 1.60752688172043,
+   "no_speech_prob": 0.01260240189731121,
+   "words": [
+    {
+     "word": " Mon",
+     "start": 0.0,
+     "end": 0.62,
+     "probability": 0.95654296875
+    },
+    {
+     "word": " objectif",
+     "start": 0.62,
+     "end": 1.14,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " dans",
+     "start": 1.14,
+     "end": 3.46,
+     "probability": 0.84814453125
+    },
+    {
+     "word": " ma",
+     "start": 3.46,
+     "end": 3.58,
+     "probability": 0.8701171875
+    },
+    {
+     "word": " vingtaine,",
+     "start": 3.58,
+     "end": 3.96,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " c",
+     "start": 4.0,
+     "end": 4.06,
+     "probability": 0.99951171875
+    },
+    {
+     "word": "'est",
+     "start": 4.06,
+     "end": 4.14,
+     "probability": 1.0
+    },
+    {
+     "word": " d",
+     "start": 4.14,
+     "end": 4.14,
+     "probability": 0.9990234375
+    },
+    {
+     "word": "'en",
+     "start": 4.14,
+     "end": 4.2,
+     "probability": 1.0
+    },
+    {
+     "word": " faire",
+     "start": 4.2,
+     "end": 4.28,
+     "probability": 1.0
+    },
+    {
+     "word": " le",
+     "start": 4.28,
+     "end": 4.42,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " maximum",
+     "start": 4.42,
+     "end": 4.66,
+     "probability": 0.95703125
+    },
+    {
+     "word": " pour",
+     "start": 4.66,
+     "end": 8.82,
+     "probability": 0.986328125
+    },
+    {
+     "word": " que",
+     "start": 8.82,
+     "end": 9.02,
+     "probability": 1.0
+    },
+    {
+     "word": " ma",
+     "start": 9.02,
+     "end": 9.4,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " trentaine,",
+     "start": 9.4,
+     "end": 9.86,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " ma",
+     "start": 9.94,
+     "end": 10.06,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " quarantaine,",
+     "start": 10.06,
+     "end": 10.46,
+     "probability": 0.97900390625
+    },
+    {
+     "word": " ma",
+     "start": 10.48,
+     "end": 10.62,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " cinquantaine",
+     "start": 10.62,
+     "end": 11.12,
+     "probability": 1.0
+    },
+    {
+     "word": " valent",
+     "start": 11.12,
+     "end": 11.8,
+     "probability": 0.9716796875
+    },
+    {
+     "word": " le",
+     "start": 11.8,
+     "end": 11.9,
+     "probability": 1.0
+    },
+    {
+     "word": " coup",
+     "start": 11.9,
+     "end": 12.06,
+     "probability": 0.978515625
+    },
+    {
+     "word": " d",
+     "start": 12.06,
+     "end": 12.16,
+     "probability": 0.99951171875
+    },
+    {
+     "word": "'être",
+     "start": 12.16,
+     "end": 12.24,
+     "probability": 1.0
+    },
+    {
+     "word": " vécu,",
+     "start": 12.24,
+     "end": 12.66,
+     "probability": 0.87451171875
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 12.74,
+   "end": 17.22,
+   "text": " d'avoir des enfants qui me respectent, d'avoir une femme qui respecte ce que j'ai accompli.",
+   "tokens": [
+    51025,
+    274,
+    6,
+    17239,
+    730,
+    22649,
+    1956,
+    385,
+    3104,
+    317,
+    11,
+    274,
+    6,
+    17239,
+    2251,
+    27427,
+    1956,
+    3104,
+    68,
+    1769,
+    631,
+    361,
+    6,
+    1301,
+    6548,
+    72,
+    13,
+    51231
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.14261916160583496,
+   "compression_ratio": 1.60752688172043,
+   "no_speech_prob": 0.01260240189731121,
+   "words": [
+    {
+     "word": " d",
+     "start": 12.74,
+     "end": 13.26,
+     "probability": 1.0
+    },
+    {
+     "word": "'avoir",
+     "start": 13.26,
+     "end": 13.32,
+     "probability": 1.0
+    },
+    {
+     "word": " des",
+     "start": 13.32,
+     "end": 13.52,
+     "probability": 1.0
+    },
+    {
+     "word": " enfants",
+     "start": 13.52,
+     "end": 13.76,
+     "probability": 1.0
+    },
+    {
+     "word": " qui",
+     "start": 13.76,
+     "end": 13.96,
+     "probability": 1.0
+    },
+    {
+     "word": " me",
+     "start": 13.96,
+     "end": 14.04,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " respectent,",
+     "start": 14.04,
+     "end": 14.62,
+     "probability": 1.0
+    },
+    {
+     "word": " d",
+     "start": 14.64,
+     "end": 14.78,
+     "probability": 1.0
+    },
+    {
+     "word": "'avoir",
+     "start": 14.78,
+     "end": 14.82,
+     "probability": 1.0
+    },
+    {
+     "word": " une",
+     "start": 14.82,
+     "end": 15.0,
+     "probability": 1.0
+    },
+    {
+     "word": " femme",
+     "start": 15.0,
+     "end": 15.28,
+     "probability": 1.0
+    },
+    {
+     "word": " qui",
+     "start": 15.28,
+     "end": 15.74,
+     "probability": 1.0
+    },
+    {
+     "word": " respecte",
+     "start": 15.74,
+     "end": 16.38,
+     "probability": 1.0
+    },
+    {
+     "word": " ce",
+     "start": 16.38,
+     "end": 16.5,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " que",
+     "start": 16.5,
+     "end": 16.62,
+     "probability": 1.0
+    },
+    {
+     "word": " j",
+     "start": 16.62,
+     "end": 16.72,
+     "probability": 1.0
+    },
+    {
+     "word": "'ai",
+     "start": 16.72,
+     "end": 16.8,
+     "probability": 1.0
+    },
+    {
+     "word": " accompli.",
+     "start": 16.8,
+     "end": 17.22,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 23.42,
+   "end": 27.0,
+   "text": " C'est ça que je veux, il n'y a rien que je veux plus que ça.",
+   "tokens": [
+    51538,
+    383,
+    6,
+    377,
+    2788,
+    631,
+    1506,
+    16389,
+    11,
+    1930,
+    297,
+    6,
+    88,
+    257,
+    13355,
+    631,
+    1506,
+    16389,
+    1804,
+    631,
+    2788,
+    13,
+    51718
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.14261916160583496,
+   "compression_ratio": 1.60752688172043,
+   "no_speech_prob": 0.01260240189731121,
+   "words": [
+    {
+     "word": " C",
+     "start": 23.42,
+     "end": 23.74,
+     "probability": 0.99169921875
+    },
+    {
+     "word": "'est",
+     "start": 23.74,
+     "end": 23.88,
+     "probability": 1.0
+    },
+    {
+     "word": " ça",
+     "start": 23.88,
+     "end": 24.0,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " que",
+     "start": 24.0,
+     "end": 24.62,
+     "probability": 0.984375
+    },
+    {
+     "word": " je",
+     "start": 24.62,
+     "end": 24.78,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " veux,",
+     "start": 24.78,
+     "end": 24.94,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " il",
+     "start": 24.94,
+     "end": 25.78,
+     "probability": 0.9375
+    },
+    {
+     "word": " n",
+     "start": 25.78,
+     "end": 25.84,
+     "probability": 0.99560546875
+    },
+    {
+     "word": "'y",
+     "start": 25.84,
+     "end": 25.84,
+     "probability": 1.0
+    },
+    {
+     "word": " a",
+     "start": 25.84,
+     "end": 25.88,
+     "probability": 1.0
+    },
+    {
+     "word": " rien",
+     "start": 25.88,
+     "end": 26.02,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 26.02,
+     "end": 26.1,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " je",
+     "start": 26.1,
+     "end": 26.2,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " veux",
+     "start": 26.2,
+     "end": 26.38,
+     "probability": 0.98876953125
+    },
+    {
+     "word": " plus",
+     "start": 26.38,
+     "end": 26.6,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " que",
+     "start": 26.6,
+     "end": 26.76,
+     "probability": 1.0
+    },
+    {
+     "word": " ça.",
+     "start": 26.76,
+     "end": 27.0,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 2700,
+   "start": 27.0,
+   "end": 30.42,
+   "text": " et ce que je fais maintenant ça me prépare pour le futur donc quand des",
+   "tokens": [
+    50365,
+    1030,
+    1769,
+    631,
+    1506,
+    12153,
+    14817,
+    2788,
+    385,
+    11127,
+    79,
+    543,
+    2016,
+    476,
+    25840,
+    5926,
+    6932,
+    730,
+    50538
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2120018738966722,
+   "compression_ratio": 1.7636363636363637,
+   "no_speech_prob": 0.004536248743534088,
+   "words": [
+    {
+     "word": " et",
+     "start": 27.0,
+     "end": 27.48,
+     "probability": 0.591796875
+    },
+    {
+     "word": " ce",
+     "start": 27.48,
+     "end": 27.62,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " que",
+     "start": 27.62,
+     "end": 27.72,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " je",
+     "start": 27.72,
+     "end": 27.78,
+     "probability": 0.982421875
+    },
+    {
+     "word": " fais",
+     "start": 27.78,
+     "end": 27.9,
+     "probability": 0.9765625
+    },
+    {
+     "word": " maintenant",
+     "start": 27.9,
+     "end": 28.18,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " ça",
+     "start": 28.18,
+     "end": 28.7,
+     "probability": 0.52880859375
+    },
+    {
+     "word": " me",
+     "start": 28.7,
+     "end": 28.82,
+     "probability": 0.8740234375
+    },
+    {
+     "word": " prépare",
+     "start": 28.82,
+     "end": 29.14,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " pour",
+     "start": 29.14,
+     "end": 29.46,
+     "probability": 0.98583984375
+    },
+    {
+     "word": " le",
+     "start": 29.46,
+     "end": 29.58,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " futur",
+     "start": 29.58,
+     "end": 29.8,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " donc",
+     "start": 29.8,
+     "end": 30.02,
+     "probability": 0.701171875
+    },
+    {
+     "word": " quand",
+     "start": 30.02,
+     "end": 30.24,
+     "probability": 0.98583984375
+    },
+    {
+     "word": " des",
+     "start": 30.24,
+     "end": 30.42,
+     "probability": 0.9951171875
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 2700,
+   "start": 30.42,
+   "end": 33.42,
+   "text": " gens viennent me demander pourquoi je fais ce que je fais",
+   "tokens": [
+    50538,
+    10668,
+    44458,
+    385,
+    39169,
+    19934,
+    1506,
+    12153,
+    1769,
+    631,
+    1506,
+    12153,
+    50784
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2120018738966722,
+   "compression_ratio": 1.7636363636363637,
+   "no_speech_prob": 0.004536248743534088,
+   "words": [
+    {
+     "word": " gens",
+     "start": 30.42,
+     "end": 30.66,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " viennent",
+     "start": 30.66,
+     "end": 31.2,
+     "probability": 0.96435546875
+    },
+    {
+     "word": " me",
+     "start": 31.2,
+     "end": 31.38,
+     "probability": 0.97119140625
+    },
+    {
+     "word": " demander",
+     "start": 31.38,
+     "end": 31.82,
+     "probability": 0.98388671875
+    },
+    {
+     "word": " pourquoi",
+     "start": 31.82,
+     "end": 32.26,
+     "probability": 0.98828125
+    },
+    {
+     "word": " je",
+     "start": 32.26,
+     "end": 32.66,
+     "probability": 0.99609375
+    },
+    {
+     "word": " fais",
+     "start": 32.66,
+     "end": 32.92,
+     "probability": 0.98095703125
+    },
+    {
+     "word": " ce",
+     "start": 32.92,
+     "end": 33.04,
+     "probability": 0.97900390625
+    },
+    {
+     "word": " que",
+     "start": 33.04,
+     "end": 33.14,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " je",
+     "start": 33.14,
+     "end": 33.26,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " fais",
+     "start": 33.26,
+     "end": 33.42,
+     "probability": 0.99365234375
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 2700,
+   "start": 43.86,
+   "end": 49.2,
+   "text": " bah déjà bah déjà bah déjà déjà qu'est ce qu'il ya d'autres à faire",
+   "tokens": [
+    51197,
+    12913,
+    12027,
+    12913,
+    12027,
+    12913,
+    12027,
+    12027,
+    421,
+    6,
+    377,
+    1769,
+    421,
+    6,
+    388,
+    2478,
+    274,
+    6,
+    16752,
+    1531,
+    4865,
+    51477
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2120018738966722,
+   "compression_ratio": 1.7636363636363637,
+   "no_speech_prob": 0.004536248743534088,
+   "words": [
+    {
+     "word": " bah",
+     "start": 43.86,
+     "end": 44.22,
+     "probability": 0.1275634765625
+    },
+    {
+     "word": " déjà",
+     "start": 44.22,
+     "end": 44.58,
+     "probability": 0.7958984375
+    },
+    {
+     "word": " bah",
+     "start": 44.58,
+     "end": 45.34,
+     "probability": 0.356689453125
+    },
+    {
+     "word": " déjà",
+     "start": 45.34,
+     "end": 45.62,
+     "probability": 0.98583984375
+    },
+    {
+     "word": " bah",
+     "start": 45.62,
+     "end": 46.5,
+     "probability": 0.334228515625
+    },
+    {
+     "word": " déjà",
+     "start": 46.5,
+     "end": 46.72,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " déjà",
+     "start": 46.72,
+     "end": 47.24,
+     "probability": 0.272216796875
+    },
+    {
+     "word": " qu",
+     "start": 47.24,
+     "end": 47.72,
+     "probability": 0.98046875
+    },
+    {
+     "word": "'est",
+     "start": 47.72,
+     "end": 47.96,
+     "probability": 0.982421875
+    },
+    {
+     "word": " ce",
+     "start": 47.96,
+     "end": 48.04,
+     "probability": 0.78466796875
+    },
+    {
+     "word": " qu",
+     "start": 48.04,
+     "end": 48.2,
+     "probability": 0.82861328125
+    },
+    {
+     "word": "'il",
+     "start": 48.2,
+     "end": 48.26,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " ya",
+     "start": 48.26,
+     "end": 48.38,
+     "probability": 0.82080078125
+    },
+    {
+     "word": " d",
+     "start": 48.38,
+     "end": 48.48,
+     "probability": 0.9990234375
+    },
+    {
+     "word": "'autres",
+     "start": 48.48,
+     "end": 48.7,
+     "probability": 0.78271484375
+    },
+    {
+     "word": " à",
+     "start": 48.7,
+     "end": 48.92,
+     "probability": 0.759765625
+    },
+    {
+     "word": " faire",
+     "start": 48.92,
+     "end": 49.2,
+     "probability": 0.998046875
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 2700,
+   "start": 49.2,
+   "end": 52.8,
+   "text": " j'ai déjà fait trop de choses j'ai déjà vu trop de choses je peux plus revenir",
+   "tokens": [
+    51477,
+    361,
+    6,
+    1301,
+    12027,
+    3887,
+    9006,
+    368,
+    14488,
+    361,
+    6,
+    1301,
+    12027,
+    9732,
+    9006,
+    368,
+    14488,
+    1506,
+    14844,
+    1804,
+    44899,
+    51657
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2120018738966722,
+   "compression_ratio": 1.7636363636363637,
+   "no_speech_prob": 0.004536248743534088,
+   "words": [
+    {
+     "word": " j",
+     "start": 49.2,
+     "end": 49.92,
+     "probability": 0.9765625
+    },
+    {
+     "word": "'ai",
+     "start": 49.92,
+     "end": 50.06,
+     "probability": 1.0
+    },
+    {
+     "word": " déjà",
+     "start": 50.06,
+     "end": 50.22,
+     "probability": 1.0
+    },
+    {
+     "word": " fait",
+     "start": 50.22,
+     "end": 50.38,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " trop",
+     "start": 50.38,
+     "end": 50.56,
+     "probability": 0.96728515625
+    },
+    {
+     "word": " de",
+     "start": 50.56,
+     "end": 50.64,
+     "probability": 0.9638671875
+    },
+    {
+     "word": " choses",
+     "start": 50.64,
+     "end": 50.76,
+     "probability": 0.98046875
+    },
+    {
+     "word": " j",
+     "start": 50.76,
+     "end": 50.9,
+     "probability": 0.483154296875
+    },
+    {
+     "word": "'ai",
+     "start": 50.9,
+     "end": 50.94,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " déjà",
+     "start": 50.94,
+     "end": 51.06,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " vu",
+     "start": 51.06,
+     "end": 51.24,
+     "probability": 0.994140625
+    },
+    {
+     "word": " trop",
+     "start": 51.24,
+     "end": 51.4,
+     "probability": 0.94970703125
+    },
+    {
+     "word": " de",
+     "start": 51.4,
+     "end": 51.54,
+     "probability": 0.9423828125
+    },
+    {
+     "word": " choses",
+     "start": 51.54,
+     "end": 51.72,
+     "probability": 0.98828125
+    },
+    {
+     "word": " je",
+     "start": 51.72,
+     "end": 51.84,
+     "probability": 0.92919921875
+    },
+    {
+     "word": " peux",
+     "start": 51.84,
+     "end": 51.96,
+     "probability": 0.978515625
+    },
+    {
+     "word": " plus",
+     "start": 51.96,
+     "end": 52.26,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " revenir",
+     "start": 52.26,
+     "end": 52.8,
+     "probability": 0.67578125
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 5280,
+   "start": 52.8,
+   "end": 55.64,
+   "text": " en arrière même si je le voulais je pourrais plus revenir en arrière",
+   "tokens": [
+    50365,
+    465,
+    3399,
+    4212,
+    5698,
+    1511,
+    1506,
+    476,
+    37242,
+    1506,
+    2016,
+    20769,
+    1804,
+    44899,
+    465,
+    3399,
+    4212,
+    50599
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18512773513793945,
+   "compression_ratio": 2.1402439024390243,
+   "no_speech_prob": 0.025517458096146584,
+   "words": [
+    {
+     "word": " en",
+     "start": 52.8,
+     "end": 52.92,
+     "probability": 0.63037109375
+    },
+    {
+     "word": " arrière",
+     "start": 52.92,
+     "end": 53.16,
+     "probability": 0.994140625
+    },
+    {
+     "word": " même",
+     "start": 53.16,
+     "end": 53.3,
+     "probability": 0.78173828125
+    },
+    {
+     "word": " si",
+     "start": 53.3,
+     "end": 53.52,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " je",
+     "start": 53.52,
+     "end": 53.62,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " le",
+     "start": 53.62,
+     "end": 53.74,
+     "probability": 0.73681640625
+    },
+    {
+     "word": " voulais",
+     "start": 53.74,
+     "end": 54.02,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " je",
+     "start": 54.02,
+     "end": 54.5,
+     "probability": 0.9599609375
+    },
+    {
+     "word": " pourrais",
+     "start": 54.5,
+     "end": 54.8,
+     "probability": 0.826171875
+    },
+    {
+     "word": " plus",
+     "start": 54.8,
+     "end": 54.96,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " revenir",
+     "start": 54.96,
+     "end": 55.22,
+     "probability": 0.9482421875
+    },
+    {
+     "word": " en",
+     "start": 55.22,
+     "end": 55.36,
+     "probability": 0.9326171875
+    },
+    {
+     "word": " arrière",
+     "start": 55.36,
+     "end": 55.64,
+     "probability": 0.9921875
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "seek": 5280,
+   "start": 65.12,
+   "end": 71.58,
+   "text": " une fois une fois que j'ai été exposé à ce moment une fois que j'ai une fois",
+   "tokens": [
+    50983,
+    2251,
+    9576,
+    2251,
+    9576,
+    631,
+    361,
+    6,
+    1301,
+    8862,
+    30076,
+    526,
+    1531,
+    1769,
+    1623,
+    2251,
+    9576,
+    631,
+    361,
+    6,
+    1301,
+    2251,
+    9576,
+    51306
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18512773513793945,
+   "compression_ratio": 2.1402439024390243,
+   "no_speech_prob": 0.025517458096146584,
+   "words": [
+    {
+     "word": " une",
+     "start": 65.12,
+     "end": 65.4,
+     "probability": 0.95556640625
+    },
+    {
+     "word": " fois",
+     "start": 65.4,
+     "end": 65.52,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " une",
+     "start": 65.52,
+     "end": 66.02,
+     "probability": 0.95703125
+    },
+    {
+     "word": " fois",
+     "start": 66.02,
+     "end": 66.16,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " que",
+     "start": 66.16,
+     "end": 66.3,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " j",
+     "start": 66.3,
+     "end": 66.38,
+     "probability": 1.0
+    },
+    {
+     "word": "'ai",
+     "start": 66.38,
+     "end": 66.4,
+     "probability": 0.9794921875
+    },
+    {
+     "word": " été",
+     "start": 66.4,
+     "end": 66.52,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " exposé",
+     "start": 66.52,
+     "end": 67.0,
+     "probability": 0.8427734375
+    },
+    {
+     "word": " à",
+     "start": 67.0,
+     "end": 67.12,
+     "probability": 0.9677734375
+    },
+    {
+     "word": " ce",
+     "start": 67.12,
+     "end": 67.2,
+     "probability": 0.483154296875
+    },
+    {
+     "word": " moment",
+     "start": 67.2,
+     "end": 67.42,
+     "probability": 0.257568359375
+    },
+    {
+     "word": " une",
+     "start": 67.42,
+     "end": 68.6,
+     "probability": 0.9326171875
+    },
+    {
+     "word": " fois",
+     "start": 68.6,
+     "end": 70.9,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " que",
+     "start": 70.9,
+     "end": 71.04,
+     "probability": 0.8056640625
+    },
+    {
+     "word": " j",
+     "start": 71.04,
+     "end": 71.16,
+     "probability": 0.99072265625
+    },
+    {
+     "word": "'ai",
+     "start": 71.16,
+     "end": 71.16,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " une",
+     "start": 71.16,
+     "end": 71.4,
+     "probability": 0.9482421875
+    },
+    {
+     "word": " fois",
+     "start": 71.4,
+     "end": 71.58,
+     "probability": 0.9033203125
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "seek": 5280,
+   "start": 71.58,
+   "end": 74.2,
+   "text": " qu'une fois que j'ai été exposé à ce monde que j'ai vu qu'il y avait des gens",
+   "tokens": [
+    51306,
+    421,
+    6,
+    2613,
+    9576,
+    631,
+    361,
+    6,
+    1301,
+    8862,
+    30076,
+    526,
+    1531,
+    1769,
+    10431,
+    631,
+    361,
+    6,
+    1301,
+    9732,
+    421,
+    6,
+    388,
+    288,
+    11853,
+    730,
+    10668,
+    51436
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18512773513793945,
+   "compression_ratio": 2.1402439024390243,
+   "no_speech_prob": 0.025517458096146584,
+   "words": [
+    {
+     "word": " qu",
+     "start": 71.58,
+     "end": 71.7,
+     "probability": 0.72265625
+    },
+    {
+     "word": "'une",
+     "start": 71.7,
+     "end": 71.82,
+     "probability": 0.919921875
+    },
+    {
+     "word": " fois",
+     "start": 71.82,
+     "end": 72.06,
+     "probability": 0.998046875
+    },
+    {
+     "word": " que",
+     "start": 72.06,
+     "end": 72.18,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " j",
+     "start": 72.18,
+     "end": 72.26,
+     "probability": 1.0
+    },
+    {
+     "word": "'ai",
+     "start": 72.26,
+     "end": 72.3,
+     "probability": 0.998046875
+    },
+    {
+     "word": " été",
+     "start": 72.3,
+     "end": 72.44,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " exposé",
+     "start": 72.44,
+     "end": 72.9,
+     "probability": 0.8857421875
+    },
+    {
+     "word": " à",
+     "start": 72.9,
+     "end": 72.96,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " ce",
+     "start": 72.96,
+     "end": 73.04,
+     "probability": 0.97705078125
+    },
+    {
+     "word": " monde",
+     "start": 73.04,
+     "end": 73.28,
+     "probability": 0.83056640625
+    },
+    {
+     "word": " que",
+     "start": 73.28,
+     "end": 73.42,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " j",
+     "start": 73.42,
+     "end": 73.56,
+     "probability": 1.0
+    },
+    {
+     "word": "'ai",
+     "start": 73.56,
+     "end": 73.6,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " vu",
+     "start": 73.6,
+     "end": 73.72,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " qu",
+     "start": 73.72,
+     "end": 73.84,
+     "probability": 0.97021484375
+    },
+    {
+     "word": "'il",
+     "start": 73.84,
+     "end": 73.88,
+     "probability": 0.869140625
+    },
+    {
+     "word": " y",
+     "start": 73.88,
+     "end": 73.94,
+     "probability": 0.8544921875
+    },
+    {
+     "word": " avait",
+     "start": 73.94,
+     "end": 73.98,
+     "probability": 0.99609375
+    },
+    {
+     "word": " des",
+     "start": 73.98,
+     "end": 74.1,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " gens",
+     "start": 74.1,
+     "end": 74.2,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "seek": 5280,
+   "start": 74.2,
+   "end": 76.6,
+   "text": " qui réussissent et mieux que moi que j'ai vu qu'il y avait des gens qui vous",
+   "tokens": [
+    51436,
+    1956,
+    28099,
+    25450,
+    1030,
+    20401,
+    631,
+    7748,
+    631,
+    361,
+    6,
+    1301,
+    9732,
+    421,
+    6,
+    388,
+    288,
+    11853,
+    730,
+    10668,
+    1956,
+    2630,
+    51559
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18512773513793945,
+   "compression_ratio": 2.1402439024390243,
+   "no_speech_prob": 0.025517458096146584,
+   "words": [
+    {
+     "word": " qui",
+     "start": 74.2,
+     "end": 74.32,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " réussissent",
+     "start": 74.32,
+     "end": 74.72,
+     "probability": 0.8251953125
+    },
+    {
+     "word": " et",
+     "start": 74.72,
+     "end": 74.84,
+     "probability": 0.501953125
+    },
+    {
+     "word": " mieux",
+     "start": 74.84,
+     "end": 75.0,
+     "probability": 0.354736328125
+    },
+    {
+     "word": " que",
+     "start": 75.0,
+     "end": 75.14,
+     "probability": 0.7529296875
+    },
+    {
+     "word": " moi",
+     "start": 75.14,
+     "end": 75.28,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " que",
+     "start": 75.28,
+     "end": 75.6,
+     "probability": 0.7314453125
+    },
+    {
+     "word": " j",
+     "start": 75.6,
+     "end": 75.72,
+     "probability": 0.97412109375
+    },
+    {
+     "word": "'ai",
+     "start": 75.72,
+     "end": 75.76,
+     "probability": 0.990234375
+    },
+    {
+     "word": " vu",
+     "start": 75.76,
+     "end": 75.78,
+     "probability": 0.9765625
+    },
+    {
+     "word": " qu",
+     "start": 75.78,
+     "end": 75.92,
+     "probability": 0.98583984375
+    },
+    {
+     "word": "'il",
+     "start": 75.92,
+     "end": 75.92,
+     "probability": 0.873046875
+    },
+    {
+     "word": " y",
+     "start": 75.92,
+     "end": 75.98,
+     "probability": 0.89501953125
+    },
+    {
+     "word": " avait",
+     "start": 75.98,
+     "end": 76.0,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " des",
+     "start": 76.0,
+     "end": 76.12,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " gens",
+     "start": 76.12,
+     "end": 76.24,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " qui",
+     "start": 76.24,
+     "end": 76.4,
+     "probability": 0.994140625
+    },
+    {
+     "word": " vous",
+     "start": 76.4,
+     "end": 76.6,
+     "probability": 0.970703125
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "seek": 5280,
+   "start": 76.6,
+   "end": 78.72,
+   "text": " qui avait pardon la vie que je voulais",
+   "tokens": [
+    51559,
+    1956,
+    11853,
+    22440,
+    635,
+    4941,
+    631,
+    1506,
+    37242,
+    51763
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18512773513793945,
+   "compression_ratio": 2.1402439024390243,
+   "no_speech_prob": 0.025517458096146584,
+   "words": [
+    {
+     "word": " qui",
+     "start": 76.6,
+     "end": 76.84,
+     "probability": 0.94482421875
+    },
+    {
+     "word": " avait",
+     "start": 76.84,
+     "end": 77.1,
+     "probability": 0.54541015625
+    },
+    {
+     "word": " pardon",
+     "start": 77.1,
+     "end": 77.44,
+     "probability": 0.431640625
+    },
+    {
+     "word": " la",
+     "start": 77.44,
+     "end": 77.98,
+     "probability": 0.97802734375
+    },
+    {
+     "word": " vie",
+     "start": 77.98,
+     "end": 78.24,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " que",
+     "start": 78.24,
+     "end": 78.38,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " je",
+     "start": 78.38,
+     "end": 78.5,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " voulais",
+     "start": 78.5,
+     "end": 78.72,
+     "probability": 0.99853515625
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "seek": 8280,
+   "start": 83.04,
+   "end": 86.8,
+   "text": " Une fois que j'ai été exposé à ce monde, que j'ai vu qu'il y avait des gens qui réussissaient beaucoup mieux que moi,",
+   "tokens": [
+    50365,
+    16701,
+    9576,
+    631,
+    361,
+    6,
+    1301,
+    8862,
+    30076,
+    526,
+    1531,
+    1769,
+    10431,
+    11,
+    631,
+    361,
+    6,
+    1301,
+    9732,
+    421,
+    6,
+    388,
+    288,
+    11853,
+    730,
+    10668,
+    1956,
+    28099,
+    10138,
+    1196,
+    8796,
+    20401,
+    631,
+    7748,
+    11,
+    50567
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08313962279773149,
+   "compression_ratio": 2.6688741721854305,
+   "no_speech_prob": 0.03397306054830551,
+   "words": [
+    {
+     "word": " Une",
+     "start": 83.04,
+     "end": 83.28,
+     "probability": 0.79296875
+    },
+    {
+     "word": " fois",
+     "start": 83.28,
+     "end": 83.42,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " que",
+     "start": 83.42,
+     "end": 83.58,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " j",
+     "start": 83.58,
+     "end": 83.72,
+     "probability": 1.0
+    },
+    {
+     "word": "'ai",
+     "start": 83.72,
+     "end": 83.74,
+     "probability": 0.998046875
+    },
+    {
+     "word": " été",
+     "start": 83.74,
+     "end": 83.88,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " exposé",
+     "start": 83.88,
+     "end": 84.44,
+     "probability": 0.998046875
+    },
+    {
+     "word": " à",
+     "start": 84.44,
+     "end": 84.52,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " ce",
+     "start": 84.52,
+     "end": 84.56,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " monde,",
+     "start": 84.56,
+     "end": 84.8,
+     "probability": 0.998046875
+    },
+    {
+     "word": " que",
+     "start": 84.82,
+     "end": 84.9,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " j",
+     "start": 84.9,
+     "end": 85.02,
+     "probability": 1.0
+    },
+    {
+     "word": "'ai",
+     "start": 85.02,
+     "end": 85.08,
+     "probability": 1.0
+    },
+    {
+     "word": " vu",
+     "start": 85.08,
+     "end": 85.18,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " qu",
+     "start": 85.18,
+     "end": 85.28,
+     "probability": 0.99853515625
+    },
+    {
+     "word": "'il",
+     "start": 85.28,
+     "end": 85.32,
+     "probability": 1.0
+    },
+    {
+     "word": " y",
+     "start": 85.32,
+     "end": 85.34,
+     "probability": 1.0
+    },
+    {
+     "word": " avait",
+     "start": 85.34,
+     "end": 85.4,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " des",
+     "start": 85.4,
+     "end": 85.5,
+     "probability": 1.0
+    },
+    {
+     "word": " gens",
+     "start": 85.5,
+     "end": 85.6,
+     "probability": 1.0
+    },
+    {
+     "word": " qui",
+     "start": 85.6,
+     "end": 85.72,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " réussissaient",
+     "start": 85.72,
+     "end": 86.1,
+     "probability": 0.99609375
+    },
+    {
+     "word": " beaucoup",
+     "start": 86.1,
+     "end": 86.34,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " mieux",
+     "start": 86.34,
+     "end": 86.6,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 86.6,
+     "end": 86.66,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " moi,",
+     "start": 86.66,
+     "end": 86.8,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "seek": 8280,
+   "start": 86.86,
+   "end": 89.96,
+   "text": " qu'il y avait des gens qui avaient la vie que je rêvais, que je voulais avoir.",
+   "tokens": [
+    50588,
+    421,
+    6,
+    388,
+    288,
+    11853,
+    730,
+    10668,
+    1956,
+    38703,
+    635,
+    4941,
+    631,
+    1506,
+    38240,
+    42984,
+    11,
+    631,
+    1506,
+    37242,
+    10853,
+    13,
+    50730
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08313962279773149,
+   "compression_ratio": 2.6688741721854305,
+   "no_speech_prob": 0.03397306054830551,
+   "words": [
+    {
+     "word": " qu",
+     "start": 86.86,
+     "end": 87.24,
+     "probability": 0.99658203125
+    },
+    {
+     "word": "'il",
+     "start": 87.24,
+     "end": 87.3,
+     "probability": 1.0
+    },
+    {
+     "word": " y",
+     "start": 87.3,
+     "end": 87.34,
+     "probability": 1.0
+    },
+    {
+     "word": " avait",
+     "start": 87.34,
+     "end": 87.4,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " des",
+     "start": 87.4,
+     "end": 87.5,
+     "probability": 1.0
+    },
+    {
+     "word": " gens",
+     "start": 87.5,
+     "end": 87.68,
+     "probability": 1.0
+    },
+    {
+     "word": " qui",
+     "start": 87.68,
+     "end": 87.86,
+     "probability": 1.0
+    },
+    {
+     "word": " avaient",
+     "start": 87.86,
+     "end": 88.16,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " la",
+     "start": 88.16,
+     "end": 88.38,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " vie",
+     "start": 88.38,
+     "end": 88.54,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 88.54,
+     "end": 88.68,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " je",
+     "start": 88.68,
+     "end": 88.86,
+     "probability": 1.0
+    },
+    {
+     "word": " rêvais,",
+     "start": 88.86,
+     "end": 89.36,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " que",
+     "start": 89.4,
+     "end": 89.5,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " je",
+     "start": 89.5,
+     "end": 89.6,
+     "probability": 1.0
+    },
+    {
+     "word": " voulais",
+     "start": 89.6,
+     "end": 89.82,
+     "probability": 1.0
+    },
+    {
+     "word": " avoir.",
+     "start": 89.82,
+     "end": 89.96,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "seek": 8280,
+   "start": 91.44000000000001,
+   "end": 95.54,
+   "text": " Une fois que j'ai été exposé à ce monde, que j'ai vu qu'il y avait des gens qui réussissaient beaucoup mieux que moi,",
+   "tokens": [
+    50801,
+    16701,
+    9576,
+    631,
+    361,
+    6,
+    1301,
+    8862,
+    30076,
+    526,
+    1531,
+    1769,
+    10431,
+    11,
+    631,
+    361,
+    6,
+    1301,
+    9732,
+    421,
+    6,
+    388,
+    288,
+    11853,
+    730,
+    10668,
+    1956,
+    28099,
+    10138,
+    1196,
+    8796,
+    20401,
+    631,
+    7748,
+    11,
+    51004
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08313962279773149,
+   "compression_ratio": 2.6688741721854305,
+   "no_speech_prob": 0.03397306054830551,
+   "words": [
+    {
+     "word": " Une",
+     "start": 91.44000000000001,
+     "end": 91.68,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " fois",
+     "start": 91.68,
+     "end": 91.84,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 91.84,
+     "end": 92.44,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " j",
+     "start": 92.44,
+     "end": 92.6,
+     "probability": 1.0
+    },
+    {
+     "word": "'ai",
+     "start": 92.6,
+     "end": 92.62,
+     "probability": 1.0
+    },
+    {
+     "word": " été",
+     "start": 92.62,
+     "end": 92.74,
+     "probability": 1.0
+    },
+    {
+     "word": " exposé",
+     "start": 92.74,
+     "end": 93.16,
+     "probability": 1.0
+    },
+    {
+     "word": " à",
+     "start": 93.16,
+     "end": 93.22,
+     "probability": 1.0
+    },
+    {
+     "word": " ce",
+     "start": 93.22,
+     "end": 93.3,
+     "probability": 1.0
+    },
+    {
+     "word": " monde,",
+     "start": 93.3,
+     "end": 93.52,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 93.56,
+     "end": 93.64,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " j",
+     "start": 93.64,
+     "end": 93.76,
+     "probability": 1.0
+    },
+    {
+     "word": "'ai",
+     "start": 93.76,
+     "end": 93.82,
+     "probability": 1.0
+    },
+    {
+     "word": " vu",
+     "start": 93.82,
+     "end": 93.88,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " qu",
+     "start": 93.88,
+     "end": 93.98,
+     "probability": 1.0
+    },
+    {
+     "word": "'il",
+     "start": 93.98,
+     "end": 94.0,
+     "probability": 1.0
+    },
+    {
+     "word": " y",
+     "start": 94.0,
+     "end": 94.04,
+     "probability": 1.0
+    },
+    {
+     "word": " avait",
+     "start": 94.04,
+     "end": 94.12,
+     "probability": 1.0
+    },
+    {
+     "word": " des",
+     "start": 94.12,
+     "end": 94.2,
+     "probability": 1.0
+    },
+    {
+     "word": " gens",
+     "start": 94.2,
+     "end": 94.34,
+     "probability": 1.0
+    },
+    {
+     "word": " qui",
+     "start": 94.34,
+     "end": 94.46,
+     "probability": 1.0
+    },
+    {
+     "word": " réussissaient",
+     "start": 94.46,
+     "end": 94.84,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " beaucoup",
+     "start": 94.84,
+     "end": 95.08,
+     "probability": 1.0
+    },
+    {
+     "word": " mieux",
+     "start": 95.08,
+     "end": 95.3,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 95.3,
+     "end": 95.38,
+     "probability": 1.0
+    },
+    {
+     "word": " moi,",
+     "start": 95.38,
+     "end": 95.54,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "seek": 8280,
+   "start": 95.56,
+   "end": 98.44,
+   "text": " que j'ai vu qu'il y avait des gens qui avaient la vie que je rêvais d'avoir.",
+   "tokens": [
+    51016,
+    631,
+    361,
+    6,
+    1301,
+    9732,
+    421,
+    6,
+    388,
+    288,
+    11853,
+    730,
+    10668,
+    1956,
+    38703,
+    635,
+    4941,
+    631,
+    1506,
+    38240,
+    42984,
+    274,
+    6,
+    17239,
+    13,
+    51154
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08313962279773149,
+   "compression_ratio": 2.6688741721854305,
+   "no_speech_prob": 0.03397306054830551,
+   "words": [
+    {
+     "word": " que",
+     "start": 95.56,
+     "end": 95.82,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " j",
+     "start": 95.82,
+     "end": 95.96,
+     "probability": 1.0
+    },
+    {
+     "word": "'ai",
+     "start": 95.96,
+     "end": 96.02,
+     "probability": 1.0
+    },
+    {
+     "word": " vu",
+     "start": 96.02,
+     "end": 96.02,
+     "probability": 1.0
+    },
+    {
+     "word": " qu",
+     "start": 96.02,
+     "end": 96.16,
+     "probability": 1.0
+    },
+    {
+     "word": "'il",
+     "start": 96.16,
+     "end": 96.18,
+     "probability": 1.0
+    },
+    {
+     "word": " y",
+     "start": 96.18,
+     "end": 96.22,
+     "probability": 1.0
+    },
+    {
+     "word": " avait",
+     "start": 96.22,
+     "end": 96.26,
+     "probability": 1.0
+    },
+    {
+     "word": " des",
+     "start": 96.26,
+     "end": 96.38,
+     "probability": 1.0
+    },
+    {
+     "word": " gens",
+     "start": 96.38,
+     "end": 96.58,
+     "probability": 1.0
+    },
+    {
+     "word": " qui",
+     "start": 96.58,
+     "end": 97.0,
+     "probability": 1.0
+    },
+    {
+     "word": " avaient",
+     "start": 97.0,
+     "end": 97.3,
+     "probability": 1.0
+    },
+    {
+     "word": " la",
+     "start": 97.3,
+     "end": 97.54,
+     "probability": 1.0
+    },
+    {
+     "word": " vie",
+     "start": 97.54,
+     "end": 97.8,
+     "probability": 1.0
+    },
+    {
+     "word": " que",
+     "start": 97.8,
+     "end": 97.94,
+     "probability": 1.0
+    },
+    {
+     "word": " je",
+     "start": 97.94,
+     "end": 98.04,
+     "probability": 1.0
+    },
+    {
+     "word": " rêvais",
+     "start": 98.04,
+     "end": 98.28,
+     "probability": 1.0
+    },
+    {
+     "word": " d",
+     "start": 98.28,
+     "end": 98.36,
+     "probability": 0.9990234375
+    },
+    {
+     "word": "'avoir.",
+     "start": 98.36,
+     "end": 98.44,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "seek": 11280,
+   "start": 121.98,
+   "end": 122.7,
+   "text": " Je savais",
+   "tokens": [
+    50365,
+    2588,
+    11163,
+    1527,
+    50863
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.17580293839977634,
+   "compression_ratio": 1.9518072289156627,
+   "no_speech_prob": 0.20739880204200745,
+   "words": [
+    {
+     "word": " Je",
+     "start": 121.98,
+     "end": 122.34,
+     "probability": 0.63720703125
+    },
+    {
+     "word": " savais",
+     "start": 122.34,
+     "end": 122.7,
+     "probability": 0.9267578125
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "seek": 11280,
+   "start": 122.7,
+   "end": 124.96,
+   "text": " Je savais",
+   "tokens": [
+    50863,
+    2588,
+    11163,
+    1527,
+    50977
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.17580293839977634,
+   "compression_ratio": 1.9518072289156627,
+   "no_speech_prob": 0.20739880204200745,
+   "words": [
+    {
+     "word": " Je",
+     "start": 122.7,
+     "end": 123.38,
+     "probability": 0.039794921875
+    },
+    {
+     "word": " savais",
+     "start": 123.38,
+     "end": 124.96,
+     "probability": 0.99658203125
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "seek": 11280,
+   "start": 127.58000000000001,
+   "end": 129.34,
+   "text": " C'est à ce moment là que j'ai su",
+   "tokens": [
+    50977,
+    383,
+    6,
+    377,
+    1531,
+    1769,
+    1623,
+    3684,
+    631,
+    361,
+    6,
+    1301,
+    459,
+    51199
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.17580293839977634,
+   "compression_ratio": 1.9518072289156627,
+   "no_speech_prob": 0.20739880204200745,
+   "words": [
+    {
+     "word": " C",
+     "start": 127.58000000000001,
+     "end": 127.94000000000001,
+     "probability": 0.71240234375
+    },
+    {
+     "word": "'est",
+     "start": 127.94000000000001,
+     "end": 128.3,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " à",
+     "start": 128.3,
+     "end": 128.32,
+     "probability": 0.99609375
+    },
+    {
+     "word": " ce",
+     "start": 128.32,
+     "end": 128.42,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " moment",
+     "start": 128.42,
+     "end": 128.6,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " là",
+     "start": 128.6,
+     "end": 128.78,
+     "probability": 0.66943359375
+    },
+    {
+     "word": " que",
+     "start": 128.78,
+     "end": 128.92,
+     "probability": 0.88037109375
+    },
+    {
+     "word": " j",
+     "start": 128.92,
+     "end": 129.08,
+     "probability": 0.990234375
+    },
+    {
+     "word": "'ai",
+     "start": 129.08,
+     "end": 129.12,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " su",
+     "start": 129.12,
+     "end": 129.34,
+     "probability": 0.99462890625
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "seek": 11280,
+   "start": 129.34,
+   "end": 130.68,
+   "text": " Que je devais y arriver",
+   "tokens": [
+    51199,
+    4493,
+    1506,
+    1905,
+    1527,
+    288,
+    34142,
+    51264
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.17580293839977634,
+   "compression_ratio": 1.9518072289156627,
+   "no_speech_prob": 0.20739880204200745,
+   "words": [
+    {
+     "word": " Que",
+     "start": 129.34,
+     "end": 129.64,
+     "probability": 0.56494140625
+    },
+    {
+     "word": " je",
+     "start": 129.64,
+     "end": 129.92,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " devais",
+     "start": 129.92,
+     "end": 130.36,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " y",
+     "start": 130.36,
+     "end": 130.44,
+     "probability": 0.99609375
+    },
+    {
+     "word": " arriver",
+     "start": 130.44,
+     "end": 130.68,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "seek": 11280,
+   "start": 130.68,
+   "end": 132.64,
+   "text": " C'est à ce moment là que j'ai su",
+   "tokens": [
+    51264,
+    383,
+    6,
+    377,
+    1531,
+    1769,
+    1623,
+    3684,
+    631,
+    361,
+    6,
+    1301,
+    459,
+    51360
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.17580293839977634,
+   "compression_ratio": 1.9518072289156627,
+   "no_speech_prob": 0.20739880204200745,
+   "words": [
+    {
+     "word": " C",
+     "start": 130.68,
+     "end": 130.94,
+     "probability": 0.89599609375
+    },
+    {
+     "word": "'est",
+     "start": 130.94,
+     "end": 131.82,
+     "probability": 1.0
+    },
+    {
+     "word": " à",
+     "start": 131.82,
+     "end": 131.86,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " ce",
+     "start": 131.86,
+     "end": 131.88,
+     "probability": 1.0
+    },
+    {
+     "word": " moment",
+     "start": 131.88,
+     "end": 132.0,
+     "probability": 1.0
+    },
+    {
+     "word": " là",
+     "start": 132.0,
+     "end": 132.22,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " que",
+     "start": 132.22,
+     "end": 132.36,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " j",
+     "start": 132.36,
+     "end": 132.46,
+     "probability": 0.99609375
+    },
+    {
+     "word": "'ai",
+     "start": 132.46,
+     "end": 132.54,
+     "probability": 1.0
+    },
+    {
+     "word": " su",
+     "start": 132.54,
+     "end": 132.64,
+     "probability": 0.99658203125
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "seek": 11280,
+   "start": 132.64,
+   "end": 133.42,
+   "text": " Que je voulais y arriver",
+   "tokens": [
+    51360,
+    4493,
+    1506,
+    37242,
+    288,
+    34142,
+    51401
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.17580293839977634,
+   "compression_ratio": 1.9518072289156627,
+   "no_speech_prob": 0.20739880204200745,
+   "words": [
+    {
+     "word": " Que",
+     "start": 132.64,
+     "end": 132.74,
+     "probability": 0.67431640625
+    },
+    {
+     "word": " je",
+     "start": 132.74,
+     "end": 132.92,
+     "probability": 1.0
+    },
+    {
+     "word": " voulais",
+     "start": 132.92,
+     "end": 133.12,
+     "probability": 0.994140625
+    },
+    {
+     "word": " y",
+     "start": 133.12,
+     "end": 133.26,
+     "probability": 1.0
+    },
+    {
+     "word": " arriver",
+     "start": 133.26,
+     "end": 133.42,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "seek": 11280,
+   "start": 133.42,
+   "end": 134.76,
+   "text": " Que je devais y arriver",
+   "tokens": [
+    51401,
+    4493,
+    1506,
+    1905,
+    1527,
+    288,
+    34142,
+    51466
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.17580293839977634,
+   "compression_ratio": 1.9518072289156627,
+   "no_speech_prob": 0.20739880204200745,
+   "words": [
+    {
+     "word": " Que",
+     "start": 133.42,
+     "end": 133.58,
+     "probability": 0.59765625
+    },
+    {
+     "word": " je",
+     "start": 133.58,
+     "end": 133.64,
+     "probability": 1.0
+    },
+    {
+     "word": " devais",
+     "start": 133.64,
+     "end": 134.06,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " y",
+     "start": 134.06,
+     "end": 134.46,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " arriver",
+     "start": 134.46,
+     "end": 134.76,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "seek": 14280,
+   "start": 145.24,
+   "end": 148.36,
+   "text": " Et j'étais persuadé que j'allais trouver comment faire.",
+   "tokens": [
+    50365,
+    3790,
+    361,
+    6,
+    22824,
+    16336,
+    345,
+    526,
+    631,
+    361,
+    6,
+    336,
+    1527,
+    23546,
+    2871,
+    4865,
+    13,
+    50648
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.15091945423799402,
+   "compression_ratio": 1.5364583333333333,
+   "no_speech_prob": 0.034018825739622116,
+   "words": [
+    {
+     "word": " Et",
+     "start": 145.24,
+     "end": 145.6,
+     "probability": 0.72216796875
+    },
+    {
+     "word": " j",
+     "start": 145.6,
+     "end": 145.7,
+     "probability": 0.85595703125
+    },
+    {
+     "word": "'étais",
+     "start": 145.7,
+     "end": 145.94,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " persuadé",
+     "start": 145.94,
+     "end": 147.42,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " que",
+     "start": 147.42,
+     "end": 147.5,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " j",
+     "start": 147.5,
+     "end": 147.6,
+     "probability": 0.998046875
+    },
+    {
+     "word": "'allais",
+     "start": 147.6,
+     "end": 147.66,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " trouver",
+     "start": 147.66,
+     "end": 147.86,
+     "probability": 0.998046875
+    },
+    {
+     "word": " comment",
+     "start": 147.86,
+     "end": 148.16,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " faire.",
+     "start": 148.16,
+     "end": 148.36,
+     "probability": 0.99755859375
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "seek": 14280,
+   "start": 148.56,
+   "end": 151.14,
+   "text": " Puis je m'en suis rapproché, grandement rapproché.",
+   "tokens": [
+    50670,
+    30033,
+    1506,
+    275,
+    6,
+    268,
+    7624,
+    8125,
+    340,
+    11131,
+    11,
+    2697,
+    1712,
+    8125,
+    340,
+    11131,
+    13,
+    50787
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.15091945423799402,
+   "compression_ratio": 1.5364583333333333,
+   "no_speech_prob": 0.034018825739622116,
+   "words": [
+    {
+     "word": " Puis",
+     "start": 148.56,
+     "end": 148.92,
+     "probability": 0.978515625
+    },
+    {
+     "word": " je",
+     "start": 148.92,
+     "end": 149.04,
+     "probability": 0.87353515625
+    },
+    {
+     "word": " m",
+     "start": 149.04,
+     "end": 149.16,
+     "probability": 0.9990234375
+    },
+    {
+     "word": "'en",
+     "start": 149.16,
+     "end": 149.2,
+     "probability": 1.0
+    },
+    {
+     "word": " suis",
+     "start": 149.2,
+     "end": 149.36,
+     "probability": 1.0
+    },
+    {
+     "word": " rapproché,",
+     "start": 149.36,
+     "end": 150.08,
+     "probability": 0.984375
+    },
+    {
+     "word": " grandement",
+     "start": 150.14,
+     "end": 150.62,
+     "probability": 1.0
+    },
+    {
+     "word": " rapproché.",
+     "start": 150.62,
+     "end": 151.14,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "seek": 14280,
+   "start": 158.02,
+   "end": 169.0,
+   "text": " Ma vie a commencé à devenir brillante et j'ai su et je sais que ce qui va venir par la suite va être encore plus brillant, encore plus incroyable et que ça vaut le coup fois mille.",
+   "tokens": [
+    51129,
+    4042,
+    4941,
+    257,
+    37561,
+    1531,
+    41271,
+    8695,
+    2879,
+    1030,
+    361,
+    6,
+    1301,
+    459,
+    1030,
+    1506,
+    11757,
+    631,
+    1769,
+    1956,
+    2773,
+    20817,
+    971,
+    635,
+    14205,
+    2773,
+    7418,
+    10122,
+    1804,
+    8695,
+    394,
+    11,
+    10122,
+    1804,
+    834,
+    45976,
+    1030,
+    631,
+    2788,
+    371,
+    1375,
+    476,
+    8682,
+    9576,
+    1728,
+    68,
+    13,
+    51687
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.15091945423799402,
+   "compression_ratio": 1.5364583333333333,
+   "no_speech_prob": 0.034018825739622116,
+   "words": [
+    {
+     "word": " Ma",
+     "start": 158.02,
+     "end": 158.38,
+     "probability": 0.9619140625
+    },
+    {
+     "word": " vie",
+     "start": 158.38,
+     "end": 158.58,
+     "probability": 1.0
+    },
+    {
+     "word": " a",
+     "start": 158.58,
+     "end": 158.68,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " commencé",
+     "start": 158.68,
+     "end": 158.88,
+     "probability": 1.0
+    },
+    {
+     "word": " à",
+     "start": 158.88,
+     "end": 159.02,
+     "probability": 1.0
+    },
+    {
+     "word": " devenir",
+     "start": 159.02,
+     "end": 159.18,
+     "probability": 1.0
+    },
+    {
+     "word": " brillante",
+     "start": 159.18,
+     "end": 159.72,
+     "probability": 1.0
+    },
+    {
+     "word": " et",
+     "start": 159.72,
+     "end": 159.88,
+     "probability": 0.72607421875
+    },
+    {
+     "word": " j",
+     "start": 159.88,
+     "end": 159.98,
+     "probability": 0.99462890625
+    },
+    {
+     "word": "'ai",
+     "start": 159.98,
+     "end": 160.06,
+     "probability": 1.0
+    },
+    {
+     "word": " su",
+     "start": 160.06,
+     "end": 160.22,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " et",
+     "start": 160.22,
+     "end": 162.94,
+     "probability": 0.65185546875
+    },
+    {
+     "word": " je",
+     "start": 162.94,
+     "end": 163.1,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " sais",
+     "start": 163.1,
+     "end": 163.5,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " que",
+     "start": 163.5,
+     "end": 164.06,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " ce",
+     "start": 164.06,
+     "end": 164.2,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " qui",
+     "start": 164.2,
+     "end": 164.28,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " va",
+     "start": 164.28,
+     "end": 164.42,
+     "probability": 1.0
+    },
+    {
+     "word": " venir",
+     "start": 164.42,
+     "end": 164.66,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " par",
+     "start": 164.66,
+     "end": 164.88,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " la",
+     "start": 164.88,
+     "end": 164.98,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " suite",
+     "start": 164.98,
+     "end": 165.16,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " va",
+     "start": 165.16,
+     "end": 165.26,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " être",
+     "start": 165.26,
+     "end": 165.38,
+     "probability": 1.0
+    },
+    {
+     "word": " encore",
+     "start": 165.38,
+     "end": 165.56,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " plus",
+     "start": 165.56,
+     "end": 165.8,
+     "probability": 1.0
+    },
+    {
+     "word": " brillant,",
+     "start": 165.8,
+     "end": 166.2,
+     "probability": 1.0
+    },
+    {
+     "word": " encore",
+     "start": 166.22,
+     "end": 166.58,
+     "probability": 0.998046875
+    },
+    {
+     "word": " plus",
+     "start": 166.58,
+     "end": 166.8,
+     "probability": 1.0
+    },
+    {
+     "word": " incroyable",
+     "start": 166.8,
+     "end": 167.28,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " et",
+     "start": 167.28,
+     "end": 167.64,
+     "probability": 0.98046875
+    },
+    {
+     "word": " que",
+     "start": 167.64,
+     "end": 167.8,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " ça",
+     "start": 167.8,
+     "end": 167.88,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " vaut",
+     "start": 167.88,
+     "end": 168.18,
+     "probability": 1.0
+    },
+    {
+     "word": " le",
+     "start": 168.18,
+     "end": 168.28,
+     "probability": 1.0
+    },
+    {
+     "word": " coup",
+     "start": 168.28,
+     "end": 168.48,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " fois",
+     "start": 168.48,
+     "end": 168.68,
+     "probability": 0.409912109375
+    },
+    {
+     "word": " mille.",
+     "start": 168.68,
+     "end": 169.0,
+     "probability": 0.9443359375
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "seek": 17280,
+   "start": 180.58,
+   "end": 183.8,
+   "text": " Donc au fond tout ça c'est comprendre qui tu es",
+   "tokens": [
+    50365,
+    7477,
+    1609,
+    9557,
+    3486,
+    2788,
+    269,
+    6,
+    377,
+    26856,
+    1956,
+    2604,
+    785,
+    50920
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.17251875863146426,
+   "compression_ratio": 1.4179104477611941,
+   "no_speech_prob": 0.03297828510403633,
+   "words": [
+    {
+     "word": " Donc",
+     "start": 180.58,
+     "end": 181.02,
+     "probability": 0.8330078125
+    },
+    {
+     "word": " au",
+     "start": 181.02,
+     "end": 181.46,
+     "probability": 0.72265625
+    },
+    {
+     "word": " fond",
+     "start": 181.46,
+     "end": 181.66,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " tout",
+     "start": 181.66,
+     "end": 181.78,
+     "probability": 0.379638671875
+    },
+    {
+     "word": " ça",
+     "start": 181.78,
+     "end": 182.74,
+     "probability": 0.95458984375
+    },
+    {
+     "word": " c",
+     "start": 182.74,
+     "end": 182.92,
+     "probability": 0.8076171875
+    },
+    {
+     "word": "'est",
+     "start": 182.92,
+     "end": 183.04,
+     "probability": 1.0
+    },
+    {
+     "word": " comprendre",
+     "start": 183.04,
+     "end": 183.3,
+     "probability": 0.94384765625
+    },
+    {
+     "word": " qui",
+     "start": 183.3,
+     "end": 183.5,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " tu",
+     "start": 183.5,
+     "end": 183.66,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " es",
+     "start": 183.66,
+     "end": 183.8,
+     "probability": 0.998046875
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "seek": 17280,
+   "start": 184.3,
+   "end": 185.86,
+   "text": " Comprendre de quoi tu as besoin",
+   "tokens": [
+    50920,
+    2432,
+    32725,
+    265,
+    368,
+    11714,
+    2604,
+    382,
+    19207,
+    51025
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.17251875863146426,
+   "compression_ratio": 1.4179104477611941,
+   "no_speech_prob": 0.03297828510403633,
+   "words": [
+    {
+     "word": " Comprendre",
+     "start": 184.3,
+     "end": 184.74,
+     "probability": 0.70068359375
+    },
+    {
+     "word": " de",
+     "start": 184.74,
+     "end": 185.08,
+     "probability": 0.994140625
+    },
+    {
+     "word": " quoi",
+     "start": 185.08,
+     "end": 185.28,
+     "probability": 1.0
+    },
+    {
+     "word": " tu",
+     "start": 185.28,
+     "end": 185.46,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " as",
+     "start": 185.46,
+     "end": 185.58,
+     "probability": 0.998046875
+    },
+    {
+     "word": " besoin",
+     "start": 185.58,
+     "end": 185.86,
+     "probability": 0.9990234375
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "seek": 17280,
+   "start": 185.86,
+   "end": 187.62,
+   "text": " Pour déclencher ce truc en toi",
+   "tokens": [
+    51025,
+    8732,
+    2795,
+    3474,
+    268,
+    6759,
+    1769,
+    14805,
+    465,
+    15648,
+    51110
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.17251875863146426,
+   "compression_ratio": 1.4179104477611941,
+   "no_speech_prob": 0.03297828510403633,
+   "words": [
+    {
+     "word": " Pour",
+     "start": 185.86,
+     "end": 186.26,
+     "probability": 0.259033203125
+    },
+    {
+     "word": " déclencher",
+     "start": 186.26,
+     "end": 186.96,
+     "probability": 1.0
+    },
+    {
+     "word": " ce",
+     "start": 186.96,
+     "end": 187.12,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " truc",
+     "start": 187.12,
+     "end": 187.34,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " en",
+     "start": 187.34,
+     "end": 187.48,
+     "probability": 0.99609375
+    },
+    {
+     "word": " toi",
+     "start": 187.48,
+     "end": 187.62,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "seek": 17280,
+   "start": 193.9,
+   "end": 195.08,
+   "text": " Qui te pousse",
+   "tokens": [
+    51421,
+    27361,
+    535,
+    280,
+    28521,
+    51483
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.17251875863146426,
+   "compression_ratio": 1.4179104477611941,
+   "no_speech_prob": 0.03297828510403633,
+   "words": [
+    {
+     "word": " Qui",
+     "start": 193.9,
+     "end": 194.34,
+     "probability": 0.9765625
+    },
+    {
+     "word": " te",
+     "start": 194.34,
+     "end": 194.78,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " pousse",
+     "start": 194.78,
+     "end": 195.08,
+     "probability": 0.9990234375
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "seek": 17280,
+   "start": 195.08,
+   "end": 198.58,
+   "text": " Qui te pousse à viser plus",
+   "tokens": [
+    51483,
+    27361,
+    535,
+    280,
+    28521,
+    1531,
+    1452,
+    260,
+    1804,
+    51659
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.17251875863146426,
+   "compression_ratio": 1.4179104477611941,
+   "no_speech_prob": 0.03297828510403633,
+   "words": [
+    {
+     "word": " Qui",
+     "start": 195.08,
+     "end": 195.78,
+     "probability": 0.884765625
+    },
+    {
+     "word": " te",
+     "start": 195.78,
+     "end": 197.84,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " pousse",
+     "start": 197.84,
+     "end": 198.02,
+     "probability": 1.0
+    },
+    {
+     "word": " à",
+     "start": 198.02,
+     "end": 198.12,
+     "probability": 0.93408203125
+    },
+    {
+     "word": " viser",
+     "start": 198.12,
+     "end": 198.42,
+     "probability": 0.99609375
+    },
+    {
+     "word": " plus",
+     "start": 198.42,
+     "end": 198.58,
+     "probability": 0.998046875
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "seek": 17280,
+   "start": 198.58,
+   "end": 200.34,
+   "text": " A vouloir plus et à tout déchirer",
+   "tokens": [
+    51659,
+    316,
+    6008,
+    752,
+    347,
+    1804,
+    1030,
+    1531,
+    3486,
+    2795,
+    339,
+    347,
+    260,
+    51749
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.17251875863146426,
+   "compression_ratio": 1.4179104477611941,
+   "no_speech_prob": 0.03297828510403633,
+   "words": [
+    {
+     "word": " A",
+     "start": 198.58,
+     "end": 198.72,
+     "probability": 0.398193359375
+    },
+    {
+     "word": " vouloir",
+     "start": 198.72,
+     "end": 199.0,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " plus",
+     "start": 199.0,
+     "end": 199.2,
+     "probability": 1.0
+    },
+    {
+     "word": " et",
+     "start": 199.2,
+     "end": 199.4,
+     "probability": 0.425537109375
+    },
+    {
+     "word": " à",
+     "start": 199.4,
+     "end": 199.7,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " tout",
+     "start": 199.7,
+     "end": 199.94,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " déchirer",
+     "start": 199.94,
+     "end": 200.34,
+     "probability": 0.9892578125
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "seek": 20034,
+   "start": 201.28,
+   "end": 207.14,
+   "text": " qui te pousse à viser plus, à vouloir plus et putain à tout déchirer.",
+   "tokens": [
+    50365,
+    1956,
+    535,
+    280,
+    28521,
+    1531,
+    1452,
+    260,
+    1804,
+    11,
+    1531,
+    6008,
+    752,
+    347,
+    1804,
+    1030,
+    829,
+    491,
+    1531,
+    3486,
+    2795,
+    339,
+    347,
+    260,
+    13,
+    50706
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.30957963731553817,
+   "compression_ratio": 1.416,
+   "no_speech_prob": 0.05152484402060509,
+   "words": [
+    {
+     "word": " qui",
+     "start": 201.28,
+     "end": 201.72,
+     "probability": 0.5498046875
+    },
+    {
+     "word": " te",
+     "start": 201.72,
+     "end": 202.16,
+     "probability": 0.89501953125
+    },
+    {
+     "word": " pousse",
+     "start": 202.16,
+     "end": 202.38,
+     "probability": 0.8662109375
+    },
+    {
+     "word": " à",
+     "start": 202.38,
+     "end": 202.46,
+     "probability": 0.8994140625
+    },
+    {
+     "word": " viser",
+     "start": 202.46,
+     "end": 204.22,
+     "probability": 0.9736328125
+    },
+    {
+     "word": " plus,",
+     "start": 204.22,
+     "end": 204.44,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " à",
+     "start": 204.48,
+     "end": 204.58,
+     "probability": 0.990234375
+    },
+    {
+     "word": " vouloir",
+     "start": 204.58,
+     "end": 204.94,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " plus",
+     "start": 204.94,
+     "end": 205.12,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " et",
+     "start": 205.12,
+     "end": 205.78,
+     "probability": 0.7001953125
+    },
+    {
+     "word": " putain",
+     "start": 205.78,
+     "end": 206.14,
+     "probability": 0.8310546875
+    },
+    {
+     "word": " à",
+     "start": 206.14,
+     "end": 206.28,
+     "probability": 0.7060546875
+    },
+    {
+     "word": " tout",
+     "start": 206.28,
+     "end": 206.74,
+     "probability": 0.9951171875
+    },
+    {
+     "word": " déchirer.",
+     "start": 206.74,
+     "end": 207.14,
+     "probability": 0.99365234375
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "seek": 20034,
+   "start": 213.36,
+   "end": 224.24,
+   "text": " Bon je vais dormir là. Bon je vais dormir là les gars, dans une villa incroyable, bonne nuit à vous.",
+   "tokens": [
+    50706,
+    7368,
+    1506,
+    9369,
+    33098,
+    3684,
+    13,
+    7368,
+    1506,
+    9369,
+    33098,
+    3684,
+    1512,
+    35542,
+    11,
+    2680,
+    2251,
+    46473,
+    834,
+    45976,
+    11,
+    20577,
+    38467,
+    1531,
+    2630,
+    13,
+    51559
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.30957963731553817,
+   "compression_ratio": 1.416,
+   "no_speech_prob": 0.05152484402060509,
+   "words": [
+    {
+     "word": " Bon",
+     "start": 213.36,
+     "end": 213.8,
+     "probability": 0.9599609375
+    },
+    {
+     "word": " je",
+     "start": 213.8,
+     "end": 214.1,
+     "probability": 0.1717529296875
+    },
+    {
+     "word": " vais",
+     "start": 214.1,
+     "end": 214.26,
+     "probability": 0.998046875
+    },
+    {
+     "word": " dormir",
+     "start": 214.26,
+     "end": 214.46,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " là.",
+     "start": 214.46,
+     "end": 214.72,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " Bon",
+     "start": 218.0,
+     "end": 218.44,
+     "probability": 0.9423828125
+    },
+    {
+     "word": " je",
+     "start": 218.44,
+     "end": 218.72,
+     "probability": 0.93408203125
+    },
+    {
+     "word": " vais",
+     "start": 218.72,
+     "end": 218.88,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " dormir",
+     "start": 218.88,
+     "end": 219.08,
+     "probability": 0.998046875
+    },
+    {
+     "word": " là",
+     "start": 219.08,
+     "end": 219.36,
+     "probability": 0.98876953125
+    },
+    {
+     "word": " les",
+     "start": 219.36,
+     "end": 219.54,
+     "probability": 0.73828125
+    },
+    {
+     "word": " gars,",
+     "start": 219.54,
+     "end": 222.12,
+     "probability": 0.9521484375
+    },
+    {
+     "word": " dans",
+     "start": 222.24,
+     "end": 222.4,
+     "probability": 0.58154296875
+    },
+    {
+     "word": " une",
+     "start": 222.4,
+     "end": 222.62,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " villa",
+     "start": 222.62,
+     "end": 222.82,
+     "probability": 0.76220703125
+    },
+    {
+     "word": " incroyable,",
+     "start": 222.82,
+     "end": 223.6,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " bonne",
+     "start": 223.72,
+     "end": 223.98,
+     "probability": 0.97802734375
+    },
+    {
+     "word": " nuit",
+     "start": 223.98,
+     "end": 224.12,
+     "probability": 0.955078125
+    },
+    {
+     "word": " à",
+     "start": 224.12,
+     "end": 224.18,
+     "probability": 0.99609375
+    },
+    {
+     "word": " vous.",
+     "start": 224.18,
+     "end": 224.24,
+     "probability": 0.994140625
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

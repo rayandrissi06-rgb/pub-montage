@@ -1,0 +1,474 @@
+{
+ "dur": 82.536,
+ "decoupe": "exacte",
+ "segments": [
+  {
+   "k": 0,
+   "text": "Une borne de recharge chez vous, dans le Genevois ?",
+   "t0": 0.25,
+   "t1": 2.323,
+   "raw": [
+    0.07,
+    2.15
+   ],
+   "gain": -0.9,
+   "gap": 0.25
+  },
+  {
+   "k": 1,
+   "text": "Le plus souvent, le problème n'est pas la borne,",
+   "t0": 2.503,
+   "t1": 4.318,
+   "raw": [
+    2.15,
+    3.97
+   ],
+   "gain": -0.6,
+   "gap": 0.18
+  },
+  {
+   "k": 2,
+   "text": "c'est l'installation :",
+   "t0": 4.378,
+   "t1": 5.442,
+   "raw": [
+    4.02,
+    5.09
+   ],
+   "gain": 3.3,
+   "gap": 0.06
+  },
+  {
+   "k": 3,
+   "text": "mal posée,",
+   "t0": 5.562,
+   "t1": 6.452,
+   "raw": [
+    5.09,
+    5.99
+   ],
+   "gain": 0.8,
+   "gap": 0.12
+  },
+  {
+   "k": 4,
+   "text": "mal dimensionnée,",
+   "t0": 6.512,
+   "t1": 7.453,
+   "raw": [
+    5.99,
+    6.94
+   ],
+   "gain": -0.9,
+   "gap": 0.06
+  },
+  {
+   "k": 5,
+   "text": "ou avec des frais qui apparaissent après la signature.",
+   "t0": 7.513,
+   "t1": 10.001,
+   "raw": [
+    6.94,
+    9.43
+   ],
+   "gain": 0.0,
+   "gap": 0.06
+  },
+  {
+   "k": 10,
+   "text": "Vous voulez simplement recharger votre voiture chez vous,",
+   "t0": 10.421,
+   "t1": 12.516,
+   "raw": [
+    17.57,
+    19.67
+   ],
+   "gain": -0.8,
+   "gap": 0.42
+  },
+  {
+   "k": 11,
+   "text": "vite",
+   "t0": 12.576,
+   "t1": 13.101,
+   "raw": [
+    19.7,
+    20.23
+   ],
+   "gain": 3.2,
+   "gap": 0.06
+  },
+  {
+   "k": 12,
+   "text": "et sans souci.",
+   "t0": 13.201,
+   "t1": 13.904,
+   "raw": [
+    20.38,
+    21.09
+   ],
+   "gain": 2.6,
+   "gap": 0.1
+  },
+  {
+   "k": 14,
+   "text": "Pas découvrir un tableau électrique non conforme ou une ligne en plus sur la facture.",
+   "t0": 14.184,
+   "t1": 17.608,
+   "raw": [
+    26.92,
+    30.35
+   ],
+   "gain": 0.6,
+   "gap": 0.28
+  },
+  {
+   "k": 25,
+   "text": "Chez Voltancre, deux électrotechniciens avec 30 ans d'expérience, habilités IRVE P1,",
+   "t0": 18.028,
+   "t1": 22.762,
+   "raw": [
+    57.09,
+    61.83
+   ],
+   "gain": -1.5,
+   "gap": 0.42
+  },
+  {
+   "k": 26,
+   "text": "P2 et P3, installent votre borne.",
+   "t0": 22.842,
+   "t1": 24.93,
+   "raw": [
+    61.91,
+    64.0
+   ],
+   "gain": 0.9,
+   "gap": 0.08
+  },
+  {
+   "k": 27,
+   "text": "Vous avez un devis instantané,",
+   "t0": 25.21,
+   "t1": 26.899,
+   "raw": [
+    64.37,
+    66.06
+   ],
+   "gain": -0.7,
+   "gap": 0.28
+  },
+  {
+   "k": 28,
+   "text": "une installation en 2 jours,",
+   "t0": 26.989,
+   "t1": 28.295,
+   "raw": [
+    66.15,
+    67.46
+   ],
+   "gain": -1.1,
+   "gap": 0.09
+  },
+  {
+   "k": 29,
+   "text": "la garantie décennale",
+   "t0": 28.355,
+   "t1": 29.753,
+   "raw": [
+    67.46,
+    68.86
+   ],
+   "gain": -0.2,
+   "gap": 0.06
+  },
+  {
+   "k": 30,
+   "text": "et un service après-vente si besoin.",
+   "t0": 29.853,
+   "t1": 31.156,
+   "raw": [
+    69.13,
+    70.44
+   ],
+   "gain": 2.2,
+   "gap": 0.1
+  },
+  {
+   "k": 33,
+   "text": "Vous avez un véhicule électrique ?",
+   "t0": 31.576,
+   "t1": 33.13,
+   "raw": [
+    76.38,
+    77.94
+   ],
+   "gain": -1.1,
+   "gap": 0.42
+  },
+  {
+   "k": 36,
+   "text": "Cliquez sur « En savoir plus » et recevez votre devis.",
+   "t0": 33.41,
+   "t1": 35.575,
+   "raw": [
+    83.74,
+    85.91
+   ],
+   "gain": 1.2,
+   "gap": 0.28
+  },
+  {
+   "k": 37,
+   "text": "Une borne mal installée, c'est une recharge lente,",
+   "t0": 35.995,
+   "t1": 38.428,
+   "raw": [
+    86.68,
+    89.12
+   ],
+   "gain": 0.0,
+   "gap": 0.42
+  },
+  {
+   "k": 38,
+   "text": "un disjoncteur qui saute,",
+   "t0": 38.488,
+   "t1": 39.519,
+   "raw": [
+    89.14,
+    90.18
+   ],
+   "gain": 2.5,
+   "gap": 0.06
+  },
+  {
+   "k": 39,
+   "text": "parfois un risque de sécurité.",
+   "t0": 39.659,
+   "t1": 41.113,
+   "raw": [
+    90.45,
+    91.91
+   ],
+   "gain": 1.2,
+   "gap": 0.14
+  },
+  {
+   "k": 40,
+   "text": "Et quand le tableau n'est pas aux normes,",
+   "t0": 41.393,
+   "t1": 42.907,
+   "raw": [
+    92.46,
+    93.98
+   ],
+   "gain": -1.7,
+   "gap": 0.28
+  },
+  {
+   "k": 42,
+   "text": "c'est le surcoût qui arrive après coup.",
+   "t0": 43.047,
+   "t1": 44.585,
+   "raw": [
+    96.27,
+    97.81
+   ],
+   "gain": 1.6,
+   "gap": 0.14
+  },
+  {
+   "k": 45,
+   "text": "Voltancre installe votre borne de recharge et remet votre tableau électrique en conformité si nécessaire.",
+   "t0": 45.005,
+   "t1": 49.817,
+   "raw": [
+    102.9,
+    107.72
+   ],
+   "gain": -0.3,
+   "gap": 0.42
+  },
+  {
+   "k": 47,
+   "text": "Devis instantané et détaillé.",
+   "t0": 50.097,
+   "t1": 51.62,
+   "raw": [
+    112.6,
+    114.13
+   ],
+   "gain": 0.2,
+   "gap": 0.28
+  },
+  {
+   "k": 48,
+   "text": "Installation en 2 jours.",
+   "t0": 51.8,
+   "t1": 53.574,
+   "raw": [
+    114.13,
+    115.91
+   ],
+   "gain": -1.0,
+   "gap": 0.18
+  },
+  {
+   "k": 49,
+   "text": "Matériel conforme aux normes françaises et européennes.",
+   "t0": 53.824,
+   "t1": 56.452,
+   "raw": [
+    116.16,
+    118.79
+   ],
+   "gain": -1.2,
+   "gap": 0.25
+  },
+  {
+   "k": 52,
+   "text": "Garantie décennale et contrat de maintenance possible.",
+   "t0": 56.732,
+   "t1": 59.179,
+   "raw": [
+    124.93,
+    127.38
+   ],
+   "gain": 0.3,
+   "gap": 0.28
+  },
+  {
+   "k": 53,
+   "text": "Aide aux démarches administratives,",
+   "t0": 59.459,
+   "t1": 61.013,
+   "raw": [
+    127.89,
+    129.45
+   ],
+   "gain": -0.5,
+   "gap": 0.28
+  },
+  {
+   "k": 54,
+   "text": "programme ADVENIR.",
+   "t0": 61.073,
+   "t1": 62.118,
+   "raw": [
+    129.45,
+    130.5
+   ],
+   "gain": 1.7,
+   "gap": 0.06
+  },
+  {
+   "k": 62,
+   "text": "Particuliers en Haute-Savoie,",
+   "t0": 62.538,
+   "t1": 64.273,
+   "raw": [
+    148.1,
+    149.84
+   ],
+   "gain": -0.6,
+   "gap": 0.42
+  },
+  {
+   "k": 63,
+   "text": "Vulbens,",
+   "t0": 64.333,
+   "t1": 65.14,
+   "raw": [
+    149.84,
+    150.65
+   ],
+   "gain": 0.1,
+   "gap": 0.06
+  },
+  {
+   "k": 64,
+   "text": "Valleiry",
+   "t0": 65.28,
+   "t1": 66.075,
+   "raw": [
+    152.67,
+    153.47
+   ],
+   "gain": -0.4,
+   "gap": 0.14
+  },
+  {
+   "k": 65,
+   "text": "et tout le Genevois",
+   "t0": 66.175,
+   "t1": 67.52,
+   "raw": [
+    154.23,
+    155.58
+   ],
+   "gain": -1.4,
+   "gap": 0.1
+  },
+  {
+   "k": 68,
+   "text": "qui veulent installer une borne chez eux.",
+   "t0": 67.62,
+   "t1": 69.575,
+   "raw": [
+    160.17,
+    162.13
+   ],
+   "gain": -0.0,
+   "gap": 0.1
+  },
+  {
+   "k": 70,
+   "text": "Cliquez sur « En savoir plus », décrivez votre logement et recevez votre devis.",
+   "t0": 69.995,
+   "t1": 73.72,
+   "raw": [
+    162.7,
+    166.43
+   ],
+   "gain": 0.3,
+   "gap": 0.42
+  },
+  {
+   "k": 71,
+   "text": "Un devis aujourd'hui, c'est une borne installée en 2 jours,",
+   "t0": 73.91,
+   "t1": 76.403,
+   "raw": [
+    166.62,
+    169.12
+   ],
+   "gain": -0.2,
+   "gap": 0.19
+  },
+  {
+   "k": 72,
+   "text": "dès que vous êtes prêt,",
+   "t0": 76.463,
+   "t1": 77.626,
+   "raw": [
+    169.12,
+    170.29
+   ],
+   "gain": 3.6,
+   "gap": 0.06
+  },
+  {
+   "k": 73,
+   "text": "et fini les recharges sur prise standard pendant des heures.",
+   "t0": 77.686,
+   "t1": 81.441,
+   "raw": [
+    170.29,
+    174.05
+   ],
+   "gain": 3.0,
+   "gap": 0.06
+  }
+ ]
+}

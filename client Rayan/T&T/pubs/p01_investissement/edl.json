@@ -1,0 +1,259 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "frames": 1974
+  }
+ ],
+ "shots": [
+  {
+   "f": [
+    0,
+    43
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/T&T/T&T Assets/PHOTO T&T/PHOTO/IMG_2194.MOV",
+   "look": "chantier",
+   "in": 0.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    43,
+    95
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/T&T/T&T Assets/PHOTO T&T/PHOTO/RENOVATION FACADE SUR RUE AVANT.jpg",
+   "look": "photo",
+   "c0": [
+    0.42,
+    0.45,
+    1.0
+   ],
+   "c1": [
+    0.42,
+    0.44,
+    1.05
+   ]
+  },
+  {
+   "f": [
+    95,
+    140
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/T&T/T&T Assets/PHOTO T&T/PHOTO/RENOVATION FACADE 2.PNG.jpg",
+   "look": "photo",
+   "xf": 10,
+   "c0": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.45,
+    0.48,
+    1.08
+   ]
+  },
+  {
+   "f": [
+    140,
+    233
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    233,
+    289
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/T&T/T&T Assets/PHOTO T&T/PHOTO/création d_escalier en pierre après réalisation.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.55,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.08
+   ]
+  },
+  {
+   "f": [
+    289,
+    740
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    740,
+    785
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/stock/mixkit_28902.mp4",
+   "look": "stock",
+   "in": 1.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    785,
+    1126
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    1126,
+    1166
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/T&T/T&T Assets/PHOTO T&T/PHOTO/IMG_3732.MOV",
+   "look": "chantier",
+   "in": 0.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    1166,
+    1203
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/T&T/T&T Assets/PHOTO T&T/PHOTO/IMG_2197.MOV",
+   "look": "chantier",
+   "xf": 5,
+   "in": 0.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    1203,
+    1254
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    1254,
+    1294
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/T&T/T&T Assets/PHOTO T&T/PHOTO/0e4c8a10-3453-4608-8fe5-e069398b103e.jpg",
+   "look": "photo",
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.47,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    1294,
+    1348
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/T&T/T&T Assets/PHOTO T&T/PHOTO/CREATION DE MOUCHARABIEH 3.jpg",
+   "look": "photo",
+   "xf": 6,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.47,
+    1.07
+   ]
+  },
+  {
+   "f": [
+    1348,
+    1585
+   ],
+   "src": "blank"
+  },
+  {
+   "f": [
+    1585,
+    1707
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/stock/mixkit_4745.mp4",
+   "look": "stock",
+   "in": 2.0,
+   "c0": [
+    0.28,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.38,
+    0.5,
+    1.02
+   ]
+  },
+  {
+   "f": [
+    1707,
+    1759
+   ],
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/client Rayan/T&T/T&T Assets/PHOTO T&T/PHOTO/IMG_2746.MOV",
+   "look": "chantier",
+   "in": 0.0,
+   "c0": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "c1": [
+    0.5,
+    0.5,
+    1.04
+   ]
+  },
+  {
+   "f": [
+    1759,
+    1974
+   ],
+   "src": "blank"
+  }
+ ]
+}

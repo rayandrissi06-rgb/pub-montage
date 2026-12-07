@@ -1,0 +1,4 @@
+[
+ {"t": 38.0, "verdict": "faux", "note": "« exclusifs » étiré (1,13 s) : rush 0028 en fenêtres — 167,10-167,66 « Et des contes » / 167,10-167,93 « Et des contacts. » / 167,62-168,07 « contacte » / 168,05-169,95 « Exclusif, jamais partagé. » : fin de « contacts » puis pause 0,14 s puis UN seul « exclusifs » (168,08-168,82) ; choix forcé neutre (-0,1 / -2,0 au-delà de l'a priori)"},
+ {"t": 20.16, "verdict": "faux", "note": "texte_attendu « et » EN PLUS après « zone » : traîne de « zone » + souffle ; voix montée 19,45-20,10 et 19,45-20,95 « ... » (aucun mot), rush 104,70-105,45 « ... »"}
+]

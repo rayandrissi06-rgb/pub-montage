@@ -1,0 +1,18 @@
+{
+ "DJI_20261118003343_0035_D.MP4|FIN|287.037": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 4.6,
+  "ecart": 0.09,
+  "elan": [
+   287.1,
+   287.65
+  ],
+  "pause": 1.267,
+  "garde": "vendredi.",
+  "retire_seul": "C'est bien ou pas là ?",
+  "contexte": "Vendredi. C'est bien ou pas là ?",
+  "verdict": "ok"
+ }
+}

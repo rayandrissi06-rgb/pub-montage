@@ -1,0 +1,46 @@
+   0.08-  1.68 (0:00.08)  Te préparer à faire la tâche, c'est pas faire la tâche.
+   1.82-  2.56 (0:01.82)  Je vais bloquer du temps.
+   2.66-  2.84 (0:02.66)  Salut !
+                 attendu : faire le
+                 >>> texte différent des mots attendus (0.31)
+   2.96-  3.62 (0:02.96)  Le truc c'est pas faire le truc.
+   4.08-  5.42 (0:04.08)  Faire une to-do list pour faire le truc,
+   5.68-  6.22 (0:05.68)  On va faire le truc.
+   6.52-  7.72 (0:06.52)  Tu diras à tout le monde que tu vas faire la tâche.
+   7.82-  7.94 (0:07.82)  ...
+                 attendu : n'est pas
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+   8.04-  8.58 (0:08.04)  Tu vas en relâcher.
+                 attendu : faire la tâche.
+                 >>> texte différent des mots attendus (0.50)
+   8.94- 10.40 (0:08.94)  ...
+                 attendu : détester parce que t'as pas fait le truc, c'est
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  10.54- 11.06 (0:10.54)  ...
+                 attendu : pas faire le truc?
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+  11.40- 13.38 (0:11.40)  Détester ceux qui ont fait le truc, c'est pas faire le truc.
+  13.68- 16.10 (0:13.68)  Lire comment faire la tâche, c'est pas faire la tâche, lire comment les autres...
+                 attendu : Lire comment faire la tâche, c'est pas faire la tâche. Lire comment les autres ont
+                 >>> en suspens
+  16.30- 16.90 (0:16.30)  On fait la tâche citée.
+  17.04- 17.82 (0:17.04)  Toujours pas sur la tâche.
+  18.14- 19.42 (0:18.14)  La seule façon de faire cette tâche,
+  19.68- 19.82 (0:19.68)  C'est définière.
+                 attendu : de faire
+                 >>> texte différent des mots attendus (0.52)
+  19.98- 20.26 (0:19.98)  Faire cette phrase.
+                 attendu : cette
+                 >>> texte différent des mots attendus (0.43)
+  20.38- 20.44 (0:20.38)  ...
+                 attendu : tâche.
+                 >>> en suspens
+                 >>> texte différent des mots attendus (0.00)
+== raccords
+raccord    8.83 (0:08.83)  … la tâche. | Te détester …  entendu : monde que tu vas faire la tâche ce n'est pas faire la tâche te détester parce que tu n'as pas fait
+raccord   11.33 (0:11.33)  … le truc? | Détester ceux …  entendu : pas fait le truc c'est pas faire le truc détestez ceux qui ont fait le truc
+raccord   13.60 (0:13.60)  … le truc. | Lire comment …  entendu : faire le truc c'est pas faire le truc lire comment faire la tasse
+raccord   18.07 (0:18.07)  … la tâche. | La seule …  entendu : la tâche c'est toujours pas faire la tâche la seule façon de faire c'est de faire la tâche

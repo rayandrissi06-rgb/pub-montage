@@ -1,0 +1,10 @@
+aucune alerte de reprise ; sous-titre « vous vous appelez » : Whisper — micro isolé « noms, | vous appelez », silence 2687,12-2687,34, un seul « vous » -> fix_mots
+sous-titres : « Avocats » -> « Avocat » (accroche), « simple contact » -> « simples contacts »
+passe coupes : ressauts 5,03 et 6,13 recollés (les autres ont disparu) ; le « blanc » retiré à 9,03 avait rogné « problème » (-me pris pour du silence sur le rush débruité) -> fin rendue +0,20 s, réécoute « leur problème. » ; voix finale : « problème » s'éteint à 9,04, « Vous » à 9,16 (pas de blanc réel)
+fins de mots : « FIN de la vidéo coupe dans la parole » faux — rush 2721,7-2723,2 entre -82 et -88 dB, réécoute « Sous-titrage » inventé ; reprises 0, doublons 0
+
+2026-11-05 : nouvelle chaîne de voix (agence avocats/voix_chaine.txt), montage inchangé ; reprises_fines relancé : 1 alerte(s) nouvelle(s), écoutées isolément (outils/reentendre.py) : toutes fausses (reprises_verifiees.json).
+
+2026-11-14 : voix v3 (videos/s12_agences_classiques/voix_chaine.txt : compresseur doux et continu calé sur la voix isolée de la réf), montage inchangé ; reprises_fines relancé : 1 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json) ; masquage par la musique : aucun.
+
+2026-11-14 : voix v3 (videos/s12_agences_classiques/voix_chaine.txt : compresseur doux et continu calé sur la voix isolée de la réf), montage inchangé ; reprises_fines relancé : 1 alerte(s), toutes déjà écoutées et écartées avant (reprises_verifiees.json) ; masquage par la musique : aucun.

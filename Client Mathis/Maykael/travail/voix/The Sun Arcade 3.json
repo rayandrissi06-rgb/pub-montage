@@ -1,0 +1,374 @@
+[
+{
+"a": 0.74,
+"b": 1.29,
+"t": "Propriétaire",
+"peak": -13.0
+},
+{
+"a": 1.6,
+"b": 4.2,
+"t": "Un devis de toiture à moitié prix, vous devriez vous méfier.",
+"peak": -14.1
+},
+{
+"a": 4.79,
+"b": 7.99,
+"t": "Quand on propose un prix très bas pour une toiture, il a presque toujours une raison.",
+"peak": -13.2
+},
+{
+"a": 8.62,
+"b": 9.78,
+"t": "Un produit inadapté.",
+"peak": -14.5
+},
+{
+"a": 10.54,
+"b": 11.51,
+"t": "Un produit inadopté ?",
+"peak": -14.9
+},
+{
+"a": 12.08,
+"b": 13.16,
+"t": "Un travail fait trop vite.",
+"peak": -14.1
+},
+{
+"a": 13.38,
+"b": 14.78,
+"t": "Ou des suppléments qui arrivent après.",
+"peak": -15.2
+},
+{
+"a": 15.45,
+"b": 18.69,
+"t": "C'est pour ça que Mickaël, de MxRénovation, fait les choses autrement.",
+"peak": -13.3
+},
+{
+"a": 19.16,
+"b": 20.14,
+"t": "Ils passent sur place.",
+"peak": -11.3
+},
+{
+"a": 20.52,
+"b": 21.61,
+"t": "Il examine votre toiture.",
+"peak": -12.8
+},
+{
+"a": 22.15,
+"b": 22.95,
+"t": "Il prend des photos.",
+"peak": -13.8
+},
+{
+"a": 23.34,
+"b": 24.44,
+"t": "Puis il vous donne un prix clair.",
+"peak": -14.3
+},
+{
+"a": 24.75,
+"b": 25.52,
+"t": "Le jour même,",
+"peak": -14.2
+},
+{
+"a": 25.73,
+"b": 27.07,
+"t": "Ou sous 24 à 48 heures.",
+"peak": -15.9
+},
+{
+"a": 27.59,
+"b": 28.78,
+"t": "Nettoyage avec brossage",
+"peak": -12.2
+},
+{
+"a": 29.15,
+"b": 30.54,
+"t": "Gouttière et traitement d'Alep.",
+"peak": -12.7
+},
+{
+"a": 30.82,
+"b": 32.35,
+"t": "A partir de 12€ du mètre carré.",
+"peak": -14.0
+},
+{
+"a": 33.05,
+"b": 33.49,
+"t": "Réactif.",
+"peak": -13.8
+},
+{
+"a": 33.89,
+"b": 34.43,
+"t": "Ponctuel",
+"peak": -13.2
+},
+{
+"a": 34.75,
+"b": 35.25,
+"t": "Sérieux ?",
+"peak": -13.9
+},
+{
+"a": 35.76,
+"b": 35.86,
+"t": "Donc,",
+"peak": -26.9
+},
+{
+"a": 36.2,
+"b": 36.72,
+"t": "Réactif",
+"peak": -12.0
+},
+{
+"a": 37.18,
+"b": 37.76,
+"t": "ponctuelle",
+"peak": -12.6
+},
+{
+"a": 38.03,
+"b": 38.51,
+"t": "Sérieux ?",
+"peak": -14.3
+},
+{
+"a": 38.74,
+"b": 39.77,
+"t": "Et assuré en décennal.",
+"peak": -16.2
+},
+{
+"a": 40.46,
+"b": 43.89,
+"t": "Mickaël travaille dans un rayon de 40 km autour de Verneuil-sur-Seine.",
+"peak": -14.1
+},
+{
+"a": 45.04,
+"b": 47.17,
+"t": "Michael travaille dans un rayon de 40 km.",
+"peak": -15.0
+},
+{
+"a": 48.04,
+"b": 51.17,
+"t": "Mickael travaille dans un rayon de 40 km autour de Verneuil-sur-Seine.",
+"peak": -16.1
+},
+{
+"a": 51.58,
+"b": 53.05,
+"t": "Remplissez le formulaire ci-dessous.",
+"peak": -16.4
+},
+{
+"a": 53.3,
+"b": 54.18,
+"t": "Et il vous dit ce que votre",
+"peak": -16.3
+},
+{
+"a": 55.34,
+"b": 56.6,
+"t": "Et il vous dit ce que votre toit...",
+"peak": -14.5
+},
+{
+"a": 57.76,
+"b": 59.57,
+"t": "Et il vous dit ce que votre toit demande vraiment.",
+"peak": -15.2
+},
+{
+"a": 61.06,
+"b": 63.0,
+"t": "Et ils vous disent ce que votre toit demande vraiment.",
+"peak": -12.5
+},
+{
+"a": 64.94,
+"b": 66.72,
+"t": "Et il vous dit ce que votre toit demande vraiment.",
+"peak": -13.5
+},
+{
+"a": 67.95,
+"b": 69.0,
+"t": "Ok, script 3 maintenant.",
+"peak": -17.0
+},
+{
+"a": 69.83,
+"b": 70.46,
+"t": "Propriétaire",
+"peak": -12.4
+},
+{
+"a": 71.37,
+"b": 71.96,
+"t": "Propriétaire",
+"peak": -8.4
+},
+{
+"a": 73.44,
+"b": 73.99,
+"t": "Propriétaire.",
+"peak": -9.8
+},
+{
+"a": 74.34,
+"b": 77.55,
+"t": "Si un artisan vous a déjà fait attendre un devis pendant des semaines et qu'il...",
+"peak": -12.4
+},
+{
+"a": 78.31,
+"b": 78.46,
+"t": "Donc,",
+"peak": -19.2
+},
+{
+"a": 79.64,
+"b": 81.63,
+"t": "Si un artisan vous a déjà fait attendre un devis",
+"peak": -13.7
+},
+{
+"a": 82.27,
+"b": 84.98,
+"t": "Si un artisan vous a déjà fait attendre un devis pendant des semaines,",
+"peak": -11.8
+},
+{
+"a": 85.17,
+"b": 86.22,
+"t": "Écoutez-moi 30 secondes.",
+"peak": -15.6
+},
+{
+"a": 86.72,
+"b": 87.96,
+"t": "Chez MYRénovation,",
+"peak": -14.3
+},
+{
+"a": 88.25,
+"b": 88.99,
+"t": "On ne vous fait pas de...",
+"peak": -13.2
+},
+{
+"a": 89.96,
+"b": 92.66,
+"t": "Chez MYC Renovation, on ne vous fait pas de grandes promesses.",
+"peak": -14.1
+},
+{
+"a": 92.97,
+"b": 94.14,
+"t": "On vous fait un engagement.",
+"peak": -18.0
+},
+{
+"a": 94.7,
+"b": 95.81,
+"t": "Quand vous remplissez le formulaire,",
+"peak": -15.2
+},
+{
+"a": 96.13,
+"b": 98.01,
+"t": "C'est Michael lui-même qui vous rappelle.",
+"peak": -16.8
+},
+{
+"a": 98.39,
+"b": 99.12,
+"t": "Ils se déplacent.",
+"peak": -14.1
+},
+{
+"a": 99.35,
+"b": 100.35,
+"t": "Il examine la toiture.",
+"peak": -12.4
+},
+{
+"a": 100.62,
+"b": 102.89,
+"t": "Et vous recevez un devis sous 24 à 48 heures.",
+"peak": -12.9
+},
+{
+"a": 103.45,
+"b": 103.96,
+"t": "Couverture",
+"peak": -14.0
+},
+{
+"a": 104.28,
+"b": 104.64,
+"t": "Peinture",
+"peak": -13.3
+},
+{
+"a": 104.97,
+"b": 108.43,
+"t": "Nettoyage et traitement de toiture avec des produits professionnels uniquement.",
+"peak": -15.7
+},
+{
+"a": 109.14,
+"b": 110.49,
+"t": "Mickael est assuré indestinable.",
+"peak": -15.1
+},
+{
+"a": 111.12,
+"b": 112.57,
+"t": "Mickaël est assuré en décennal.",
+"peak": -17.1
+},
+{
+"a": 112.98,
+"b": 116.85,
+"t": "Et il reste dans un rayon de 40 km autour de Verneuil-sur-Seine pour être ponctuel.",
+"peak": -15.1
+},
+{
+"a": 117.4,
+"b": 119.54,
+"t": "Remplissez le formulaire ci-dessous en 30 secondes.",
+"peak": -17.7
+},
+{
+"a": 120.79,
+"b": 122.99,
+"t": "Remplissez le formulaire ci-dessous en 30 secondes.",
+"peak": -18.0
+},
+{
+"a": 123.18,
+"b": 123.56,
+"t": "Sous-Bom-Cou-Ca-Ca-Ca",
+"peak": -17.0
+},
+{
+"a": 123.75,
+"b": 123.96,
+"t": "Merci d'",
+"peak": -30.8
+}
+]

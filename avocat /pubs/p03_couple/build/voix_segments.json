@@ -1,0 +1,318 @@
+{
+ "dur": 44.138,
+ "segments": [
+  {
+   "k": 0,
+   "text": "Quand une démarche administrative retarde une vie de famille.",
+   "t0": 0.15,
+   "t1": 2.485,
+   "raw": [
+    0.88,
+    3.39
+   ],
+   "gain": -0.7,
+   "gap": 0.15
+  },
+  {
+   "k": 1,
+   "text": "Imaginez un couple.",
+   "t0": 2.805,
+   "t1": 3.603,
+   "raw": [
+    3.91,
+    4.78
+   ],
+   "gain": -2.3,
+   "gap": 0.32
+  },
+  {
+   "k": 2,
+   "text": "Lui est français.",
+   "t0": 3.811,
+   "t1": 4.565,
+   "raw": [
+    5.0,
+    5.83
+   ],
+   "gain": -3.2,
+   "gap": 0.208
+  },
+  {
+   "k": 3,
+   "text": "Elle est arrivée en France il y a quelques mois.",
+   "t0": 4.829,
+   "t1": 6.176,
+   "raw": [
+    6.11,
+    7.56
+   ],
+   "gain": 1.5,
+   "gap": 0.264
+  },
+  {
+   "k": 4,
+   "text": "Ils se sont mariés,",
+   "t0": 6.412,
+   "t1": 7.069,
+   "raw": [
+    7.81,
+    8.54
+   ],
+   "gain": -1.2,
+   "gap": 0.236
+  },
+  {
+   "k": 5,
+   "text": "et ils ont des projets plein la tête : un appartement, un enfant, une vie tranquille.",
+   "t0": 7.209,
+   "t1": 10.395,
+   "raw": [
+    8.83,
+    12.22
+   ],
+   "gain": 1.4,
+   "gap": 0.14
+  },
+  {
+   "k": 6,
+   "text": "Mais il y a un dossier.",
+   "t0": 10.755,
+   "t1": 11.467,
+   "raw": [
+    12.67,
+    13.44
+   ],
+   "gain": -1.5,
+   "gap": 0.36
+  },
+  {
+   "k": 7,
+   "text": "Des justificatifs à fournir, des rendez-vous à obtenir, des courriers qui n'arrivent pas.",
+   "t0": 11.747,
+   "t1": 14.531,
+   "raw": [
+    13.88,
+    16.86
+   ],
+   "gain": 0.1,
+   "gap": 0.28
+  },
+  {
+   "k": 8,
+   "text": "Des réponses qui se contredisent.",
+   "t0": 14.811,
+   "t1": 16.111,
+   "raw": [
+    17.41,
+    18.81
+   ],
+   "gain": -0.6,
+   "gap": 0.28
+  },
+  {
+   "k": 9,
+   "text": "Et chaque semaine sans réponse, c'est un peu",
+   "t0": 16.291,
+   "t1": 17.973,
+   "raw": [
+    18.84,
+    20.67
+   ],
+   "gain": 0.2,
+   "gap": 0.18
+  },
+  {
+   "k": 10,
+   "text": "de leur vie qui reste en pause.",
+   "t0": 18.073,
+   "t1": 19.155,
+   "raw": [
+    20.88,
+    22.04
+   ],
+   "gain": 1.4,
+   "gap": 0.1
+  },
+  {
+   "k": 11,
+   "text": "Ce que ce couple ressent, ce n'est pas seulement de l'agacement, c'est de l'incertitude,",
+   "t0": 19.475,
+   "t1": 22.584,
+   "raw": [
+    22.55,
+    25.88
+   ],
+   "gain": 0.4,
+   "gap": 0.32
+  },
+  {
+   "k": 12,
+   "text": "de la fatigue",
+   "t0": 22.724,
+   "t1": 23.285,
+   "raw": [
+    26.07,
+    26.71
+   ],
+   "gain": -0.6,
+   "gap": 0.14
+  },
+  {
+   "k": 13,
+   "text": "et parfois,",
+   "t0": 23.385,
+   "t1": 23.967,
+   "raw": [
+    26.99,
+    27.65
+   ],
+   "gain": -1.0,
+   "gap": 0.1
+  },
+  {
+   "k": 14,
+   "text": "la peur de mal faire.",
+   "t0": 24.107,
+   "t1": 24.871,
+   "raw": [
+    27.97,
+    28.81
+   ],
+   "gain": 1.5,
+   "gap": 0.14
+  },
+  {
+   "k": 15,
+   "text": "Maître Sihem Chaib Hidouci",
+   "t0": 25.321,
+   "t1": 26.871,
+   "raw": [
+    29.32,
+    30.99
+   ],
+   "gain": -1.2,
+   "gap": 0.45
+  },
+  {
+   "k": 16,
+   "text": "accompagne les personnes dans ces situations en Île-de-France.",
+   "t0": 26.971,
+   "t1": 29.568,
+   "raw": [
+    31.2,
+    33.97
+   ],
+   "gain": 1.0,
+   "gap": 0.1
+  },
+  {
+   "k": 17,
+   "text": "En 30 minutes,",
+   "t0": 29.822,
+   "t1": 30.454,
+   "raw": [
+    34.24,
+    34.95
+   ],
+   "gain": -1.1,
+   "gap": 0.255
+  },
+  {
+   "k": 18,
+   "text": "elle examine votre dossier,",
+   "t0": 30.594,
+   "t1": 31.693,
+   "raw": [
+    35.13,
+    36.32
+   ],
+   "gain": 0.3,
+   "gap": 0.14
+  },
+  {
+   "k": 19,
+   "text": "vous explique votre situation et vous indique les prochaines étapes.",
+   "t0": 31.833,
+   "t1": 35.075,
+   "raw": [
+    36.61,
+    40.08
+   ],
+   "gain": 2.2,
+   "gap": 0.14
+  },
+  {
+   "k": 20,
+   "text": "Au cabinet,",
+   "t0": 35.355,
+   "t1": 35.989,
+   "raw": [
+    40.59,
+    41.28
+   ],
+   "gain": -2.2,
+   "gap": 0.28
+  },
+  {
+   "k": 21,
+   "text": "en visio",
+   "t0": 36.129,
+   "t1": 36.667,
+   "raw": [
+    41.45,
+    42.06
+   ],
+   "gain": -0.1,
+   "gap": 0.14
+  },
+  {
+   "k": 22,
+   "text": "ou par téléphone.",
+   "t0": 36.767,
+   "t1": 37.42,
+   "raw": [
+    42.17,
+    42.88
+   ],
+   "gain": -0.3,
+   "gap": 0.1
+  },
+  {
+   "k": 23,
+   "text": "La consultation est à 120 euros.",
+   "t0": 37.7,
+   "t1": 38.928,
+   "raw": [
+    43.34,
+    44.67
+   ],
+   "gain": 3.0,
+   "gap": 0.28
+  },
+  {
+   "k": 24,
+   "text": "Cliquez ci-dessous",
+   "t0": 39.208,
+   "t1": 39.921,
+   "raw": [
+    45.04,
+    45.83
+   ],
+   "gain": 1.1,
+   "gap": 0.28
+  },
+  {
+   "k": 25,
+   "text": "pour réserver votre créneau et reprendre le fil de votre vie.",
+   "t0": 40.021,
+   "t1": 42.488,
+   "raw": [
+    46.05,
+    48.69
+   ],
+   "gain": 1.0,
+   "gap": 0.1
+  }
+ ],
+ "dur_voix": 42.838
+}

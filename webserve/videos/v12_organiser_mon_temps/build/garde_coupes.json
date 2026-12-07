@@ -1,0 +1,383 @@
+{
+ "DJI_20261102150911_0018_D-013.MP4|DÉBUT|137.340": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.5,
+  "ecart": 0.17,
+  "elan": [
+   136.44,
+   137.2
+  ],
+  "pause": 0.28,
+  "garde": "Je n'avais pas avancé d'un millimètre.",
+  "retire_seul": "Je ne l'avais pas.",
+  "contexte": "Je n'avais pas avancé d'un millimètre.",
+  "verdict": "ok"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|DÉBUT|254.767": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.7,
+  "ecart": 0.14,
+  "elan": [
+   254.12,
+   254.66
+  ],
+  "pause": 0.223,
+  "garde": "Donc tu prends toutes les tâches que tu aimerais faire.",
+  "retire_seul": "Parfait, parfait.",
+  "contexte": "On la... On la... On te... On te... On te... On te...",
+  "verdict": "coupé"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|FIN|282.600": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.4,
+  "ecart": 0.04,
+  "elan": [
+   282.61,
+   283.01
+  ],
+  "pause": 0.16,
+  "garde": "le plus rapidement possible, ok ?",
+  "retire_seul": "Donc, donc...",
+  "contexte": "le plus rapidement possible.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|DÉBUT|276.200": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.9,
+  "ecart": 0.25,
+  "elan": [
+   275.08,
+   275.98
+  ],
+  "pause": 0.31,
+  "garde": "Et tu réfléchis à quelle tâche, par exemple ?",
+  "retire_seul": "Et tu réfléchis ?",
+  "contexte": "et tu réfléchis à quelle tâche c'est toute cette",
+  "verdict": "ok"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|FIN|298.207": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -30.3,
+  "ecart": 0.07,
+  "elan": [
+   298.25,
+   298.32
+  ],
+  "verdict": "ok"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|FIN|309.530": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 8.1,
+  "ecart": 0.11,
+  "elan": [
+   309.61,
+   310.22
+  ],
+  "pause": 0.42,
+  "garde": "donne celle de l'année des quatre heures",
+  "retire_seul": "Basque.",
+  "contexte": "donne c'est le dernier des quatre heures parce que tout simplement tu | 2e : donne c'est le 4 heures parce que parce que tout simplement je vais remettre le temps",
+  "verdict": "ok"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|DÉBUT|332.067": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 5.1,
+  "ecart": 0.11,
+  "elan": [
+   330.43,
+   331.99
+  ],
+  "pause": 0.183,
+  "garde": "Ensuite, tu vas revenir dans ta journée.",
+  "retire_seul": "Ensuite, tu vas réunir Basse-Moula.",
+  "contexte": "Ensuite tu vas réunir à ce moment-là dans ta journée tout de suite",
+  "verdict": "ok"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|FIN|363.467": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -26.1,
+  "ecart": 0.22,
+  "elan": [
+   363.66,
+   363.73
+  ],
+  "verdict": "ok"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|DÉBUT|360.400": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.3,
+  "ecart": 0.17,
+  "elan": [
+   359.11,
+   360.26
+  ],
+  "pause": 0.23,
+  "garde": "Tu reviens au travail, tu reviens au bloc.",
+  "retire_seul": "Quand tu reviens au travail...",
+  "contexte": "Quand tu reviens au travail, tu vas faire des blocs.",
+  "verdict": "ok"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|FIN|366.820": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -14.5,
+  "ecart": 0.27,
+  "elan": [
+   367.06,
+   367.17
+  ],
+  "verdict": "ok"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|DÉBUT|363.787": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -17.6,
+  "ecart": 0.09,
+  "elan": [
+   363.65,
+   363.73
+  ],
+  "verdict": "ok"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|FIN|389.003": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.9,
+  "ecart": 0.12,
+  "elan": [
+   389.09,
+   389.78
+  ],
+  "pause": 0.223,
+  "garde": "et ensuite je dors derrière.",
+  "retire_seul": "Ok ?",
+  "contexte": "heure et ensuite en dehors d'un ordre et donc le plus | 2e : heure et ensuite en dehors des réveils donc nous avons deux avances et que du",
+  "verdict": "ok"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|FIN|409.253": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -27.9,
+  "ecart": 0.21,
+  "elan": [
+   409.43,
+   409.57
+  ],
+  "verdict": "ok"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|FIN|163.687": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.0,
+  "ecart": 0.03,
+  "elan": [
+   163.69,
+   164.17
+  ],
+  "pause": 0.127,
+  "garde": "pour que je puisse rien voir avancer.",
+  "retire_seul": "Et donc, et donc...",
+  "contexte": "pour que je puisse avancer.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|FIN|163.653": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.0,
+  "ecart": 0.07,
+  "elan": [
+   163.69,
+   164.17
+  ],
+  "pause": 0.133,
+  "garde": "pour que je puisse réellement avancer.",
+  "retire_seul": "Et donc, et donc...",
+  "contexte": "pour que je puisse avancer.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|FIN|163.620": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.0,
+  "ecart": 0.1,
+  "elan": [
+   163.69,
+   164.17
+  ],
+  "pause": 0.13,
+  "garde": "pour que je puisse rien voir aussi.",
+  "retire_seul": "Et donc, et donc...",
+  "contexte": "pour que je puisse rien voir avancer. Et donc ?",
+  "verdict": "coupé",
+  "cheval": "?"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|DÉBUT|254.733": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.7,
+  "ecart": 0.12,
+  "elan": [
+   254.12,
+   254.64
+  ],
+  "pause": 0.237,
+  "garde": "Donc tu prends toutes les tâches que tu voudrais faire.",
+  "retire_seul": "Pogté, Pogté !",
+  "contexte": "On te compte les tâches que tu aimerais faire ?",
+  "verdict": "coupé"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|DÉBUT|254.800": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.7,
+  "ecart": 0.17,
+  "elan": [
+   254.12,
+   254.66
+  ],
+  "pause": 0.22,
+  "garde": "Donc tu prends toutes les tâches que tu aimerais faire ?",
+  "retire_seul": "Parfait, parfait.",
+  "contexte": "On te compte toutes les tâches que tu aimerais faire ?",
+  "verdict": "coupé"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|DÉBUT|254.700": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.4,
+  "ecart": 0.09,
+  "elan": [
+   254.12,
+   254.64
+  ],
+  "pause": 0.24,
+  "garde": "Donc tu prends toutes les tâches que tu voudrais faire.",
+  "retire_seul": "Pogté, Pogté !",
+  "contexte": "On te le réfère.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|DÉBUT|254.833": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.7,
+  "ecart": 0.2,
+  "elan": [
+   254.12,
+   254.66
+  ],
+  "pause": 0.217,
+  "garde": "Donc tu prends toutes les tâches que tu voudrais faire.",
+  "retire_seul": "Parfait, parfait.",
+  "contexte": "...",
+  "verdict": "coupé"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|DÉBUT|254.667": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.2,
+  "ecart": 0.06,
+  "elan": [
+   254.12,
+   254.64
+  ],
+  "pause": 0.243,
+  "garde": "Donc tu prends toutes les tâches que tu voudrais faire.",
+  "retire_seul": "Pogté, Pogté !",
+  "contexte": "On la... On la... On te... On te... On te... On te... On te...",
+  "verdict": "coupé"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|FIN|282.567": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.4,
+  "ecart": 0.07,
+  "elan": [
+   282.61,
+   283.02
+  ],
+  "pause": 0.157,
+  "garde": "le plus rapidement possible, ok ?",
+  "retire_seul": "Donc, donc...",
+  "contexte": "le plus rapidement possible.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|FIN|282.633": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.8,
+  "ecart": 0.01,
+  "elan": [
+   282.61,
+   283.01
+  ],
+  "pause": 0.163,
+  "garde": "le plus rapidement possible, ok ?",
+  "retire_seul": "Donc, donc...",
+  "contexte": "plus rapidement possible.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|FIN|282.533": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.2,
+  "ecart": 0.11,
+  "elan": [
+   282.61,
+   283.01
+  ],
+  "pause": 0.163,
+  "garde": "le plus rapidement possible, ok ?",
+  "retire_seul": "Donc, donc...",
+  "contexte": "le plus rapidement possible.",
+  "verdict": "coupé"
+ },
+ "DJI_20261102150911_0018_D-013.MP4|FIN|282.500": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.0,
+  "ecart": 0.14,
+  "elan": [
+   282.61,
+   283.01
+  ],
+  "pause": 0.17,
+  "garde": "le plus rapidement possible, ok ?",
+  "retire_seul": "Donc, donc...",
+  "contexte": "le plus rapidement possible.",
+  "verdict": "coupé"
+ }
+}

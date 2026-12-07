@@ -1,0 +1,78 @@
+[
+ {
+  "rush": "0072",
+  "cote": "FIN",
+  "t": 6.287,
+  "note": "écoute auto : « Faites plutôt ça. » / avec le bout voisin « Faites plutôt ça et investissez. »"
+ },
+ {
+  "rush": "0072",
+  "cote": "DÉBUT",
+  "t": 23.46,
+  "note": "écoute auto : « Dans l'appartement, tu vas mettre un temps à payer. » / avec le bout voisin « qui te... Dans l'appartement. Tu vas mettre un temps à payer. »"
+ },
+ {
+  "rush": "0072",
+  "cote": "FIN",
+  "t": 44.253,
+  "note": "écoute auto : « pour moi, pour moi, je lui donne ses connaissances. » / avec le bout voisin « pour moi, pour moi, je lui donne ses connaissances, en fait, je lui fais ce que je veux. »"
+ },
+ {
+  "rush": "0072",
+  "cote": "FIN",
+  "t": 17.49,
+  "note": "écoute auto : « Et oui, tu la sécurises. » / avec le bout voisin « Et oui, et oui, tu la sécurises, c'est pas comme ça que tu... »"
+ },
+ {
+  "rush": "0072",
+  "cote": "FIN",
+  "t": 58.703,
+  "note": "écoute auto : « plus que jamais à l'Amérique. » / avec le bout voisin « plus que jamais à l'Amérique. »"
+ },
+ {
+  "rush": "0072",
+  "cote": "DÉBUT",
+  "t": 5.153,
+  "note": "écoute auto : « Faites plutôt ça. » / avec le bout voisin « Faites plutôt ça Avis »"
+ },
+ {
+  "rush": "0072",
+  "cote": "DÉBUT",
+  "t": 10.1,
+  "note": "« investissez dans votre cerveau » : la prise abandonnée « Investissez, investissez dans votre… » finit avant (9,8-9,9), exclue (04/11)"
+ },
+ {
+  "rush": "0072",
+  "cote": "FIN",
+  "t": 64.763,
+  "note": "« …c'est ton cerveau, d'accord ? » : la parole qui reprend à 64,87 est le faux départ « Et tu ferais mieux d'investir tous les sous » (exclu) (04/11)"
+ },
+ {
+  "rush": "0072",
+  "cote": "FIN",
+  "t": 74.033,
+  "note": "fin de vidéo : « physiques » fini à 73,72 (claquement du « k »), silence -50/-55 dBFS ensuite (04/11)"
+ },
+ {
+  "rush": "0072",
+  "cote": "FIN",
+  "t": 29.46,
+  "note": "« En fait, aujourd'hui, » : le mot s'éteint à 29,40 (-44 dB à 29,44 sur le rush débruité) ; ce qui « reprend » à 29,60-29,76 est un bruit de bouche de 40 ms à -27/-35 dB sous la voix (pas une syllabe), puis silence jusqu'au « Bien » parasite (30,64, retiré) (04/11)"
+ },
+ {
+  "rush": "0072",
+  "cote": "FIN",
+  "t": 44.253,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "coupe dans le creux 44,23-44,36 (-29/-33 dB) entre « et » et le « en fait le psy » abandonné ; voix : « Il lui donne ses connaissances, et en fait le petit se retrouve… » (rien de redit)"
+ },
+ {
+  "rush": "0072",
+  "cote": "FIN",
+  "t": 64.763,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "coupe dans le silence 64,67-64,86 après « d'accord ? et » ; voix : « C'est ton cerveau, d'accord ? Et tu ferais mieux d'investir… » (un seul « et »)"
+ }
+]

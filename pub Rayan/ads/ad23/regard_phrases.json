@@ -1,0 +1,91 @@
+[
+ {
+  "morceau": "S1",
+  "t0": 0.0,
+  "t1": 3.8,
+  "rush": "0029",
+  "rush_in": 8.56,
+  "part": 0.13,
+  "plus_longue": 0.5,
+  "t_plus_longue": 2.7,
+  "instants": [
+   "2.7",
+   "2.8",
+   "2.9",
+   "3.0",
+   "3.1"
+  ],
+  "texte": "Agent immobilier, vous payez des contacts que vos concurrents reçoivent aussi."
+ },
+ {
+  "morceau": "S3",
+  "t0": 10.1,
+  "t1": 14.2,
+  "rush": "0029",
+  "rush_in": 38.31,
+  "part": 0.1,
+  "plus_longue": 0.3,
+  "t_plus_longue": 10.5,
+  "instants": [
+   "10.2",
+   "10.5",
+   "10.6",
+   "10.7"
+  ],
+  "texte": "Il faut arrêter ça. J'ai signé avec notre système, tout change."
+ },
+ {
+  "morceau": "S5",
+  "t0": 21.17,
+  "t1": 29.1,
+  "rush": "0029",
+  "rush_in": 87.26,
+  "part": 0.12,
+  "plus_longue": 0.6,
+  "t_plus_longue": 25.6,
+  "instants": [
+   "21.9",
+   "22.1",
+   "23.2",
+   "25.6",
+   "25.7",
+   "25.8",
+   "25.9",
+   "26.0",
+   "26.1"
+  ],
+  "texte": "Vous ne partagez plus rien avec personne. Vous construisez votre propre source de mandat qui vous appartient et qui travaille pour votre agence tous les mois."
+ },
+ {
+  "morceau": "S6",
+  "t0": 29.1,
+  "t1": 34.17,
+  "rush": "0029",
+  "rush_in": 129.26,
+  "part": 0.0,
+  "plus_longue": 0.0,
+  "t_plus_longue": null,
+  "instants": [],
+  "texte": "Cliquez sur en savoir plus si vous voulez rentrer des mandats sans courir après les mêmes contacts que tout le monde."
+ },
+ {
+  "morceau": "S8",
+  "t0": 34.17,
+  "t1": 40.8,
+  "rush": "0029",
+  "rush_in": 136.31,
+  "part": 0.11,
+  "plus_longue": 0.5,
+  "t_plus_longue": 34.7,
+  "instants": [
+   "34.7",
+   "34.8",
+   "34.9",
+   "35.0",
+   "35.1",
+   "37.0",
+   "37.1"
+  ],
+  "texte": "Je vous appelle personnellement pour voir comment implémenter ce système directement dans votre agence immobilière."
+ }
+]

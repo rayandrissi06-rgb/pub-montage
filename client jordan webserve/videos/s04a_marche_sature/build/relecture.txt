@@ -1,0 +1,5 @@
+Relecture de la voix (kit/reprises_fines.py, 2026-10-20) — 1 alerte du corps, fausse :
+ « en plus | plus de 8 ans »   extrait isolé (6,4-8,6) : « En plus de 8 ans d'e-commerce, j'ai généré » (un seul « plus »)
+Reprise cachée corrigée : « Et parmi… Et parmi les personnes » -> 2e départ seul (début exact 1688,98) ; aucun mot étiré restant.
+Affichage corrigé (Whisper) : « deux marques assurées » -> « à succès » ; « Matisse » -> « Mathis » ; « en regardant ton projet » -> « on regarde ton projet ».
+Fin prolongée (fin_respire).

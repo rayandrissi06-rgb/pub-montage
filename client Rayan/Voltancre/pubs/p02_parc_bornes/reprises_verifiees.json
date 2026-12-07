@@ -1,0 +1,26 @@
+[
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "reprises_fines / ecoute_alertes : 9 morceaux",
+  "note": "test des 2 fenêtres : aucune reprise (la 2e fenêtre continue la phrase) ; « Plus tôt on cadre le projet (m119) | plus vite on planifie… (m124) » : raccord de deux prises, entendu d'un trait"
+ },
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "texte_attendu : 13 écarts",
+  "note": "singulier / pluriel inaudibles, « à venir » (ADVENIR), « installé » (à installer : choix forcé A), « contraintes » (l'utilisateur (06/11 21:05) : « non c'est bon, fais avec ce que t'as déjà » -> prises gardées, sous-titres « contrat »)"
+ },
+ {
+  "t": 29.0,
+  "verdict": "OK",
+  "cas": "m90 « …du début au fin » coupé après « projet » (b_fixe 211,60)",
+  "note": "fins_morceaux « FIN coupée -22 dB » = début voisé du « d » de « du », sous le fondu ; transcrit 3/3 « Vous avez un interlocuteur qui suit le projet. » ; pas de réenregistrement (l'utilisateur (06/11 21:05) : « non c'est bon, fais avec ce que t'as déjà » -> prises gardées, sous-titres « contrat »)"
+ },
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "doublons : 23 pauses, 0 ; fins de mots : souffle à -44 / -56 dB",
+  "note": "inspirations ramenées à 0,15 s, queues coupées (a_fixe / b_fixe)"
+ }
+]

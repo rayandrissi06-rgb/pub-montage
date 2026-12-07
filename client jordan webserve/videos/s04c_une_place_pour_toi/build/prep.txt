@@ -1,0 +1,14 @@
+s04c_une_place_pour_toi (script s04, accroche C)
+client jordan webserve/videos/s04c_une_place_pour_toi : 39.87 s -> 39.57 s (0.30 s de blanc en moins, 8 morceaux)
+  pause de 0.41 s dans la prise S6 (micro_cale 1842.64) ramenée à 0.24 s
+  S7 (micro_cale) : 0.14 s de blanc retirées aux bords
+
+MOTS :
+0:Des@0.07 1:boutiques,@0.17 2:il@0.63 3:y@0.77 4:en@0.83 5:a@0.93 6:déjà@0.97 7:partout.@1.17 8:Tu@1.67 9:crois@1.97 10:vraiment@2.17 11:qu'il@2.60 12:reste@2.87 13:une@3.03 14:place@3.17 15:pour@3.37 16:toi?@3.57 17:De@4.00 18:la@4.10 19:concurrence,@4.20 20:oui.@4.83 21:Mais@5.30 22:est-ce@5.53 23:que@5.93 24:ça@6.00 25:veut@6.10 26:dire@6.20 27:qu'il@6.43 28:n'y@6.63 29:a@6.73 30:plus@6.77 31:de@6.90 32:place?@7.00 33:En@7.50 34:plus@7.60 35:de@7.73 36:8@7.90 37:ans@8.10 38:d'e-commerce,@8.30 39:j'ai@8.73 40:généré@8.97 41:plusieurs@9.27 42:millions@9.50 43:d'euros@10.03 44:de@10.37 45:chiffre@10.50 46:d'affaires@10.80 47:et@11.13 48:créé@11.33 49:deux@11.70 50:marques@11.90 51:à@12.23 52:succès.@12.30 53:Et@12.73 54:parmi@12.80 55:les@13.13 56:personnes@13.20 57:que@13.43 58:j'ai@13.60 59:accompagnées,@13.77 60:Théo@14.30 61:est@14.87 62:passé@15.17 63:d'une@15.43 64:boutique@15.60 65:pas@15.97 66:rentable@16.10 67:à@16.53 68:plus@16.83 69:de@17.00 70:10@17.13 71:000@17.33 72:euros@17.47 73:net@17.67 74:en@17.93 75:moins@18.40 76:de@18.63 77:4@18.80 78:mois.@19.03 79:Matisse@19.53 80:lui@20.13 81:a@20.33 82:surmonté@20.43 83:sa@21.07 84:peur@21.37 85:de@21.63 86:se@21.77 87:lancer@21.87 88:pour@22.17 89:atteindre@22.37 90:plus@22.67 91:de@22.83 92:300@22.97 93:000@23.27 94:euros@23.57 95:par@23.87 96:mois@24.10 97:en@24.33 98:moins@24.53 99:de@24.77 100:quatre@24.93 101:mois.@25.23 102:La@25.70 103:question,@25.83 104:c'est@26.20 105:comment@26.47 106:donner@26.67 107:au@26.93 108:client@27.10 109:une@27.43 110:raison@27.60 111:d'acheter@27.80 112:chez@28.20 113:toi.@28.30 114:C'est@28.60 115:ce@29.10 116:qu'on@29.13 117:travaille@29.23 118:avec@29.47 119:mon@29.70 120:plan,@29.83 121:ton@30.17 122:produit,@30.53 123:ton@31.03 124:offre@31.33 125:et@31.80 126:tes@32.07 127:tests@32.27 128:pour@32.57 129:avancer.@32.87 130:Si@33.40 131:tu@33.53 132:veux@33.67 133:faire@33.87 134:comme@34.03 135:eux,@34.23 136:réserve@34.43 137:un@34.93 138:appel@35.00 139:via@35.20 140:le@35.53 141:lien@35.67 142:en@35.90 143:regardant@36.13 144:ton@36.50 145:projet,@36.60 146:tes@36.93 147:blocages@37.17 148:et@37.63 149:si@38.00 150:je@38.10 151:peux@38.30 152:t'aider@38.40 153:à@38.63 154:démarrer.@38.70
+
+ATTENTION mots faibles (voix de l'équipe ?) : [('et', 31.987)]
+contrôle rushes : chaque morceau est au niveau de Rayan 
+
+REPRISES :
+  7.55-  8.45 [m2] « en plus » | « plus de 8 ans d'équipe »  >>> DOUBLON « plus »
+-> client jordan webserve/videos/s04c_une_place_pour_toi/assets/voice.reprises.txt (1 signalés)

@@ -1,0 +1,25 @@
+{
+ "fins": [
+  {
+   "morceau": "S3",
+   "rush_in": 90.46,
+   "src": "DJI_20261114164724_0028_D.MP4",
+   "gel": 2
+  }
+ ],
+ "debuts": [
+  {
+   "morceau": "S4",
+   "rush_in": 95.84,
+   "src": "DJI_20261114164724_0028_D.MP4",
+   "gel_debut": 3
+  },
+  {
+   "morceau": "S12",
+   "rush_in": 222.48,
+   "src": "DJI_20261114164724_0028_D.MP4",
+   "gel_debut": 2
+  }
+ ],
+ "milieux": []
+}

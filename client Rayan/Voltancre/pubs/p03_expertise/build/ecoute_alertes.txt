@@ -1,0 +1,48 @@
+--- mot 6 « mise » (2.09 s) attendu : borne de recharge ou mise en conformité de tableau
+    entier : ...
+    avant  : Bord de recharge ou mise en place
+    après  : J'ai mis en conformité deux tableaux en haut.
+--- mot 17 « électricien » (5.14 s) attendu : Voici comment choisir un électricien sans mauvaise surprise. Un
+    entier : Voici comment choisir un électricien sans mauvaise surprise.
+    avant  : Voici comment choisir un électricien.
+    après  : un électricien sans mauvaise surprise.
+--- mot 30 « après » (9.76 s) attendu : douteux, personne à appeler après le chantier : voilà ce
+    entier : Quel douteux ! Personne n'a appelé après le chantier. Voilà ce qu'il y a.
+    avant  : Elle doute. Personne n'a appelé après.
+    après  : après le chantier. Voilà ce qui
+--- mot 38 « à » (11.38 s) attendu : ce qui fait peur à la plupart des clients,
+    entier : Voilà ce qui fait peur à la plupart des clients.
+    avant  : Voilà ce qui fait peur à la...
+    après  : peur à la plupart des clients.
+--- mot 53 « qui » (16.54 s) attendu : l'association de deux électrotechniciens qui ont 30 ans de
+    entier : C'est l'association de deux électrotechniciens qui ont 30 ans de métier.
+    avant  : C'est l'association de deux électrotechniciens qui...
+    après  : Les chrétiens qui ont 30 ans de médecine.
+--- mot 70 « un » (21.65 s) attendu : la garantie décennale et un vrai service après-vente. Un
+    entier : La garantie décennale est un vrai service après-vente.
+    avant  : La garantie décennale est un bon point.
+    après  : et un vrai service après-vente.
+--- mot 93 « plus » » (28.84 s) attendu : Cliquez sur « En savoir plus » et recevez votre devis.
+    entier : Cliquez sur « En savoir plus » et recevez votre devis.
+    avant  : cliquez sur en savoir plus
+    après  : Savoir plus et recevez votre devis.
+--- mot 119 « le » (36.29 s) attendu : électricien chiffre tout dès le départ et reste joignable
+    entier : Bon électricien chiffre tout dès le départ et reste joignable en temps.
+    avant  : Bon électricien chiffre tout dès le début.
+    après  : Dès le départ, il reste joignable.
+--- mot 153 « de » (50.24 s) attendu : Service après-vente et contrat de maintenance. Garantie décennale. Particuliers,
+    entier : Services après-vente et contraintes de maintenance. Garantie décennale. Particuliers.
+    avant  : Service après-vente et contraintes matérielles.
+    après  : Fin de maintenance. Garantie décennale.
+--- mot 162 « le » (54.15 s) attendu : régies et PME dans le Genevois et en Haute-Savoie.
+    entier : Régis et PME dans le Genevois et en Haute-Savoie.
+    avant  : Régis et PME dans le jeu.
+    après  : dans le Gennevois et en Haute-Savoie.
+--- mot 173 « uniquement » (56.75 s) attendu : vous si vous cherchez uniquement le prix le plus
+    entier : Pour vous, si vous cherchez uniquement le prix le plus bas,
+    avant  : Pour vous, si vous cherchez uniquement le...
+    après  : J'ai uniquement le prix le plus bas.
+--- mot 181 « « En » (58.69 s) attendu : plus bas. Cliquez sur « En savoir plus » : devis instantané.
+    entier : le plus bas. Cliquez sur en savoir plus de vie instantanée.
+    avant  : le plus bas. Cliquez sur « Ensemble ».
+    après  : sur En Savoir Plus de vie instantanée.

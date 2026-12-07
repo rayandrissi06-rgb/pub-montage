@@ -1,0 +1,151 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=1080, height=1920"/>
+<link rel="preload" href="assets/mona-sans.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="preload" href="assets/martian-mono-cote.woff2" as="font" type="font/woff2" crossorigin/>
+<script src="assets/gsap.min.js"></script>
+<script>window.THEME = {"nom": "BT Services", "zone": "rénovation · aube", "transition": "volet", "bouton": "En savoir plus", "grand_w": 760, "fin_w": 640, "fin_zdy": 210, "grand_h": 142, "nuit": "#13202b", "nuit2": "#22313d", "or": "#2fc47f", "orf": "#178a55", "orpale": "#d5f3e4", "toile": "#f3f4f1", "alerte": "#d8372b"};</script>
+<script src="assets/motion.js"></script>
+<style>
+/* Diagonales Rénovation — pubs Meta 9:16 en motion design (voix off + b-rolls + cartes).
+   Couleurs du logo (bleu nuit, or) et du site (toile, encre, vermillon pour l'alerte seulement) ; polices du site
+   (Mona Sans lourde élargie pour les titres et sous-titres, Martian Mono pour les cotes). Le pan coupé (un angle coupé à 45°)
+   et le chevron du « D » sont les signatures. */
+@font-face { font-family: "Mona"; src: url("assets/mona-sans.woff2") format("woff2"); font-weight: 400 800; font-stretch: 100% 112.5%; font-display: block; }
+@font-face { font-family: "Martian"; src: url("assets/martian-mono-cote.woff2") format("woff2"); font-weight: 500; font-display: block; }
+:root {
+  --nuit: #1a2340; --nuit-2: #26305a; --or: #c6a860; --or-fonce: #8a6f2f; --or-pale: #efe6cf;
+  --toile: #f1f2f2; --papier: #ffffff; --encre: #0f1114; --encre-2: #464b53; --encre-3: #61666f; --filet: #dcdfe3;
+  --alerte: #d23c1c; --alerte-pale: #fbe3dc; --ok: #2f7d55;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0e1013; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #0e1013; font-family: "Mona", "Helvetica Neue", Arial, sans-serif; }
+#camwrap { position: absolute; inset: 0; transform-origin: 50% 46%; }
+#cam { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+#scrim { position: absolute; left: 0; right: 0; top: 900px; height: 1020px; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(14, 18, 36, 0) 0%, rgba(14, 18, 36, 0.38) 42%, rgba(14, 18, 36, 0.58) 100%); }
+#fontwarm { position: absolute; left: -9999px; top: 0; opacity: 0.01; }
+/* voile du haut sur les vidéos et les photos (sous les cartes) : le logo d'angle reste lisible sur un mur blanc */
+#topscrim { position: absolute; left: 0; right: 0; top: 0; height: 560px; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(14, 18, 36, 0.46) 0%, rgba(14, 18, 36, 0.24) 40%, rgba(14, 18, 36, 0) 100%); }
+
+/* ---------- logo d'angle (v3 : « faire apparaître le logo de l'entreprise dans un angle ») ----------
+   le vrai logo mis à l'horizontale (le « D » à gauche du nom, kit_diag/img/logo_h_*.png) : clair sur les images, bleu nuit sur les
+   cartes, masqué sur le grand logo et le carton de fin */
+#brand { position: absolute; left: 66px; top: 244px; width: 290px; height: 90px; pointer-events: none; }
+#brand img { position: absolute; left: 0; top: 0; width: 290px; height: auto; }
+#brand .lt { filter: drop-shadow(0 2px 10px rgba(8, 12, 28, 0.55)); }
+
+/* ---------- sous-titres sur les b-rolls ---------- */
+.cap { position: absolute; left: 70px; right: 70px; top: 1150px; display: flex; flex-direction: column; align-items: center; opacity: 0; }
+.cap .l1, .cap .l2 { display: flex; flex-wrap: wrap; justify-content: center; text-align: center; color: #fff; text-transform: uppercase;
+  font-weight: 800; font-stretch: 110%; letter-spacing: -0.005em; text-shadow: 0 3px 16px rgba(8, 12, 28, 0.55), 0 1px 3px rgba(8, 12, 28, 0.5); }
+.cap .l1 { font-size: 52px; line-height: 1.08; gap: 0 0.26em; }
+.cap .l2 { font-size: 92px; line-height: 1.02; gap: 0 0.22em; margin-top: 4px; }
+.cap .w { display: inline-block; opacity: 0; will-change: transform, opacity; }
+.cap .bx { position: relative; isolation: isolate; z-index: 0; display: inline-block; padding: 2px 26px 0 18px; color: var(--nuit); text-shadow: none; opacity: 0; }
+.cap .bx .fond { position: absolute; inset: -2px 0 -4px 0; background: var(--or); transform-origin: 0 50%;
+  clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%); z-index: -1; }
+.cap .bx .tx { position: relative; }
+
+/* ---------- monde des cartes : la toile et la grille de plan ---------- */
+#cardbg { position: absolute; inset: 0; background-color: var(--toile); opacity: 0;
+  background-image:
+    linear-gradient(to right, rgba(26, 35, 64, 0.075) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 35, 64, 0.075) 1px, transparent 1px),
+    linear-gradient(to right, rgba(26, 35, 64, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 35, 64, 0.035) 1px, transparent 1px);
+  background-size: 240px 240px, 240px 240px, 60px 60px, 60px 60px; background-position: 60px 0, 0 40px, 60px 0, 0 40px; }
+/* v3 (« un peu plus haut de gamme ») : halo or en haut à droite, ombre bleu nuit en bas à gauche — de la profondeur sur la toile */
+#cardbg::before { content: ""; position: absolute; inset: 0;
+  background: radial-gradient(1000px 820px at 100% 0%, rgba(198, 168, 96, 0.17), rgba(198, 168, 96, 0) 70%),
+              radial-gradient(1100px 1000px at 0% 100%, rgba(26, 35, 64, 0.075), rgba(26, 35, 64, 0) 70%); }
+.card { position: absolute; inset: 0; opacity: 0; visibility: hidden; }
+.card .cam { position: absolute; inset: 0; transform-origin: 50% 52%; }
+.dark { background: var(--nuit); }
+.lab { position: absolute; left: 90px; font-family: "Martian", ui-monospace, monospace; font-size: 30px; color: var(--or-fonce); letter-spacing: 0; white-space: nowrap; }
+.dark .lab, .lab.clair { color: var(--or); }
+.ttl { position: absolute; left: 90px; right: 90px; color: var(--nuit); text-transform: uppercase; font-weight: 800; font-stretch: 110%;
+  font-size: 96px; line-height: 0.98; letter-spacing: -0.012em; }
+.ttl.pb { color: #2a2e35; }
+.ttl.centre { text-align: center; }
+.ttl .row { display: flex; flex-wrap: wrap; gap: 0 0.22em; }
+.ttl.centre .row { justify-content: center; }
+.ttl .w { display: inline-block; opacity: 0; }
+.ttl .bx { position: relative; isolation: isolate; z-index: 0; display: inline-block; padding: 4px 16px 0; color: var(--nuit); }
+.ttl .bx .fond { position: absolute; inset: -2px 0 -6px 0; background: var(--or); transform-origin: 0 50%; z-index: -1;
+  clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%); }
+.ttl .bx .tx { position: relative; }
+.ttl .alerte { color: var(--alerte); }
+.dark .ttl { color: #fff; }
+.sub { position: absolute; left: 90px; right: 90px; font-weight: 600; font-stretch: 104%; font-size: 42px; line-height: 1.18; color: var(--encre-2); }
+.mono { font-family: "Martian", ui-monospace, monospace; }
+
+/* pièces communes */
+.panneau { position: absolute; background: var(--papier); border-radius: 22px; box-shadow: 0 2px 6px rgba(15, 17, 20, 0.07), 0 30px 60px -24px rgba(15, 17, 20, 0.32);
+  clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 0 100%); }
+.photo { position: absolute; overflow: hidden; border-radius: 22px; background: #ccc;
+  clip-path: polygon(0 0, calc(100% - 40px) 0, 100% 40px, 100% 100%, 0 100%); box-shadow: 0 30px 70px -26px rgba(15, 17, 20, 0.45); }
+.photo img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 50%; }
+.puce { position: absolute; display: flex; align-items: center; gap: 14px; height: 74px; padding: 0 28px 0 18px; border-radius: 14px; background: var(--papier);
+  font-weight: 700; font-stretch: 106%; font-size: 34px; color: var(--nuit); box-shadow: 0 16px 36px -18px rgba(15, 17, 20, 0.35);
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%); white-space: nowrap; }
+.puce .ic { width: 46px; height: 46px; flex: none; }
+.puce.nuit { background: var(--nuit); color: #fff; }
+.puce.grand { height: 100px; padding: 0 36px 0 24px; font-size: 46px; gap: 18px; }
+.puce.grand .ic { width: 62px; height: 62px; }
+.puce.or { background: var(--or); color: var(--nuit); }
+.pin { position: absolute; display: flex; align-items: center; gap: 12px; height: 70px; padding: 0 26px 0 16px; border-radius: 12px; background: var(--nuit);
+  color: #fff; font-family: "Martian", ui-monospace, monospace; font-size: 30px; white-space: nowrap; opacity: 0;
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%); box-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.5); }
+.pin .dot { width: 18px; height: 18px; border-radius: 50%; background: var(--or); flex: none; }
+svg.trait { position: absolute; overflow: visible; }
+svg.trait * { vector-effect: non-scaling-stroke; }
+.chk { stroke: var(--or); }
+.bouton { position: absolute; display: flex; align-items: center; justify-content: center; gap: 18px; height: 128px; padding: 0 56px; border-radius: 22px;
+  background: var(--nuit); color: #fff; font-weight: 800; font-stretch: 108%; font-size: 52px; white-space: nowrap;
+  clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 0 100%); box-shadow: 0 26px 50px -20px rgba(26, 35, 64, 0.65); }
+.bouton .fl { width: 58px; height: 58px; border-radius: 12px; background: var(--or); display: flex; align-items: center; justify-content: center; }
+.curseur { position: absolute; width: 92px; height: 92px; opacity: 0; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35)); }
+.onde { position: absolute; width: 60px; height: 60px; border-radius: 50%; border: 5px solid var(--or); opacity: 0; }
+
+/* transition chevron (le « D ») */
+#wipes { position: absolute; inset: 0; pointer-events: none; }
+.wipe { position: absolute; top: 0; left: 0; height: 1920px; opacity: 0; }
+.flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+
+/* ---------- thème du client : BT Services (theme.json) ---------- */
+:root { --nuit: #13202b; --nuit-2: #22313d; --or: #2fc47f; --or-fonce: #178a55; --or-pale: #d5f3e4; --toile: #f3f4f1; --alerte: #d8372b; }
+#cardbg { background-image:
+    linear-gradient(to right, rgba(19, 32, 43, 0.07) 1px, transparent 1px), linear-gradient(to bottom, rgba(19, 32, 43, 0.07) 1px, transparent 1px),
+    linear-gradient(to right, rgba(19, 32, 43, 0.032) 1px, transparent 1px), linear-gradient(to bottom, rgba(19, 32, 43, 0.032) 1px, transparent 1px); }
+#cardbg::before { background: radial-gradient(1000px 820px at 100% 0%, rgba(47, 196, 127, 0.16), rgba(47, 196, 127, 0) 70%),
+              radial-gradient(1100px 1000px at 0% 100%, rgba(19, 32, 43, 0.07), rgba(19, 32, 43, 0) 70%); }
+#scrim { background: linear-gradient(to bottom, rgba(12, 12, 14, 0) 0%, rgba(12, 12, 14, 0.36) 42%, rgba(12, 12, 14, 0.58) 100%); }
+#topscrim { background: linear-gradient(to bottom, rgba(12, 12, 14, 0.46) 0%, rgba(12, 12, 14, 0.22) 40%, rgba(12, 12, 14, 0) 100%); }
+#brand { left: 72px; top: 306px; width: 290px; }
+#brand img { width: 290px; }
+
+/* ---------- style propre au client (style.css) ---------- */
+/* BT Services — zone sûre Meta (guide de l'utilisateur, 2026-11-04) : rien à lire sous y 1250 ni au-dessus de y 300.
+   Les sous-titres du moteur partent de top 1150 et descendent (deux lignes -> ~1300) : ici ils sont ANCRÉS PAR LE BAS, la ligne
+   du grand mot finit à y 1250 et la petite ligne monte au-dessus. */
+.cap { top: auto !important; bottom: 670px; }
+
+</style></head>
+<body>
+<div id="root" data-composition-id="root" data-start="0" data-duration="56.8970" data-width="1080" data-height="1920" data-fps="30">
+  <div id="camwrap"><video id="cam" class="clip" src="assets/cam.mp4" muted playsinline preload="auto" data-start="0" data-duration="56.8970" data-track-index="0" data-has-audio="false"></video></div>
+  <audio id="mix" class="clip" src="assets/mix.wav" data-start="0" data-duration="56.8970" data-track-index="1" data-volume="1"></audio>
+  <div id="scrim"></div>
+  <div id="topscrim"></div>
+  <div id="fontwarm"><span style="font-weight:800;font-stretch:110%">A</span><span style="font-weight:600">a</span><span style="font-family:Martian">a</span></div>
+</div>
+<script>
+  if (typeof gsap === "undefined" || typeof DIAG === "undefined") { document.body.innerHTML = '<div style="position:absolute;inset:0;background:#f00;color:#fff;font-size:90px;padding:80px">GSAP / DIAG ABSENT : RENDU INVALIDE</div>'; }
+  window.__timelines = window.__timelines || {};
+  window.THEME = {"nom": "BT Services", "zone": "rénovation · aube", "transition": "volet", "bouton": "En savoir plus", "grand_w": 760, "fin_w": 640, "fin_zdy": 210, "grand_h": 142, "nuit": "#13202b", "nuit2": "#22313d", "or": "#2fc47f", "orf": "#178a55", "orpale": "#d5f3e4", "toile": "#f3f4f1", "alerte": "#d8372b"};
+  window.SPEC = {"dur": 56.897, "caps": [{"t0": 0.25, "t1": 1.067, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Rénovation", "t": 0.25, "k": 0}, {"w": "dans", "t": 0.69, "k": 1}], "big": [{"w": "l'Aube,", "t": 0.77, "k": 2, "b": 1}]}, {"t0": 1.067, "t1": 1.65, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "pour", "t": 1.0667, "k": 3}, {"w": "un", "t": 1.15, "k": 4}], "big": [{"w": "particulier", "t": 1.27, "k": 5, "b": 1}]}, {"t0": 1.65, "t1": 3.0, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "ou", "t": 1.65, "k": 6}, {"w": "une", "t": 1.99, "k": 7}], "big": [{"w": "entreprise ?", "t": 2.11, "k": 8, "b": 1}]}, {"t0": 3.042, "t1": 3.712, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Voici", "t": 3.042, "k": 9}, {"w": "comment", "t": 3.212, "k": 10}], "big": [{"w": "éviter", "t": 3.372, "k": 11, "b": 1}]}, {"t0": 3.712, "t1": 4.172, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "les", "t": 3.712, "k": 12}], "big": [{"w": "retards", "t": 3.792, "k": 13, "b": 1}]}, {"t0": 4.172, "t1": 4.732, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "et", "t": 4.172, "k": 14}, {"w": "les", "t": 4.332, "k": 15}], "big": [{"w": "mauvaises", "t": 4.432, "k": 16, "b": 1}]}, {"t0": 4.732, "t1": 5.633, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [], "big": [{"w": "surprises.", "t": 4.732, "k": 17, "b": 1}]}, {"t0": 5.673, "t1": 6.933, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Un", "t": 5.673, "k": 18}, {"w": "artisan", "t": 5.723, "k": 19}], "big": [{"w": "injoignable,", "t": 6.043, "k": 20, "b": 1}]}, {"t0": 6.959, "t1": 8.167, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "un", "t": 6.959, "k": 21}, {"w": "chantier", "t": 6.999, "k": 22}, {"w": "qui", "t": 7.259, "k": 23}], "big": [{"w": "traîne,", "t": 7.319, "k": 24, "b": 1}]}, {"t0": 8.18, "t1": 8.81, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "un", "t": 8.18, "k": 25}, {"w": "devis", "t": 8.22, "k": 26}, {"w": "qui", "t": 8.53, "k": 27}], "big": [{"w": "change", "t": 8.59, "k": 28, "b": 1}]}, {"t0": 8.81, "t1": 10.0, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "en", "t": 8.81, "k": 29}, {"w": "cours", "t": 8.95, "k": 30}, {"w": "de", "t": 9.09, "k": 31}], "big": [{"w": "route :", "t": 9.17, "k": 32, "b": 1}]}, {"t0": 10.051, "t1": 10.961, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "ce", "t": 10.051, "k": 33}, {"w": "sont", "t": 10.101, "k": 34}, {"w": "les", "t": 10.241, "k": 35}, {"w": "trois", "t": 10.361, "k": 36}], "big": [{"w": "raisons", "t": 10.601, "k": 37, "b": 1}]}, {"t0": 10.961, "t1": 11.401, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "pour", "t": 10.961, "k": 38}], "big": [{"w": "lesquelles", "t": 11.081, "k": 39, "b": 1}]}, {"t0": 11.401, "t1": 11.881, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "les", "t": 11.401, "k": 40}], "big": [{"w": "rénovations", "t": 11.461, "k": 41, "b": 1}]}, {"t0": 11.881, "t1": 12.933, "hard": true, "box": false, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "tournent", "t": 11.881, "k": 42}], "big": [{"w": "mal.", "t": 12.101, "k": 43, "b": 0}]}, {"t0": 14.697, "t1": 15.733, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "réponse", "t": 14.697, "k": 48}], "big": [{"w": "rapide,", "t": 14.947, "k": 49, "b": 1}]}, {"t0": 15.765, "t1": 16.7, "hard": true, "box": true, "bigSize": 84, "smallSize": 52, "top": 1150, "small": [{"w": "ton", "t": 15.765, "k": 50}], "big": [{"w": "professionnel,", "t": 15.805, "k": 51, "b": 1}]}, {"t0": 16.738, "t1": 17.767, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "délais", "t": 16.738, "k": 52}], "big": [{"w": "respectés.", "t": 17.046, "k": 53, "b": 1}]}, {"t0": 17.821, "t1": 19.159, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Que", "t": 17.821, "k": 54}, {"w": "vous", "t": 17.861, "k": 55}, {"w": "soyez", "t": 17.921, "k": 56}], "big": [{"w": "particulier", "t": 18.221, "k": 57, "b": 1}]}, {"t0": 19.159, "t1": 20.167, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "ou", "t": 19.159, "k": 58}], "big": [{"w": "industriel,", "t": 19.239, "k": 59, "b": 1}]}, {"t0": 20.205, "t1": 21.4, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "vous", "t": 20.205, "k": 60}, {"w": "avez", "t": 20.245, "k": 61}, {"w": "un", "t": 20.405, "k": 62}, {"w": "devis", "t": 20.525, "k": 63}], "big": [{"w": "clair,", "t": 20.745, "k": 64, "b": 1}]}, {"t0": 21.429, "t1": 22.76, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "adapté", "t": 21.429, "k": 65}, {"w": "à", "t": 21.769, "k": 66}, {"w": "votre", "t": 21.849, "k": 67}], "big": [{"w": "projet", "t": 21.949, "k": 68, "b": 1}]}, {"t0": 22.76, "t1": 23.36, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "ou", "t": 22.76, "k": 69}, {"w": "à", "t": 22.84, "k": 70}, {"w": "votre", "t": 22.94, "k": 71}], "big": [{"w": "cahier", "t": 23.08, "k": 72, "b": 1}]}, {"t0": 23.36, "t1": 24.267, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "des", "t": 23.36, "k": 73}], "big": [{"w": "charges.", "t": 23.44, "k": 74, "b": 1}]}, {"t0": 24.306, "t1": 25.7, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Votre", "t": 24.306, "k": 75}, {"w": "projet", "t": 24.476, "k": 76}, {"w": "est", "t": 24.736, "k": 77}], "big": [{"w": "défini ?", "t": 24.836, "k": 78, "b": 1}]}, {"t0": 28.388, "t1": 29.048, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "«On", "t": 28.388, "k": 88}, {"w": "verra", "t": 28.428, "k": 89}, {"w": "ça", "t": 28.668, "k": 90}, {"w": "en", "t": 28.788, "k": 91}], "big": [{"w": "cours", "t": 28.908, "k": 92, "b": 1}]}, {"t0": 29.048, "t1": 29.733, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "de", "t": 29.048, "k": 93}], "big": [{"w": "chantier» :", "t": 29.088, "k": 94, "b": 1}]}, {"t0": 29.757, "t1": 31.197, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "c'est", "t": 29.757, "k": 95}, {"w": "la", "t": 29.837, "k": 96}, {"w": "phrase", "t": 29.877, "k": 97}, {"w": "qui", "t": 30.077, "k": 98}, {"w": "fait", "t": 30.237, "k": 99}], "big": [{"w": "exploser", "t": 30.377, "k": 100, "b": 1}]}, {"t0": 31.197, "t1": 32.533, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "les", "t": 31.197, "k": 101}, {"w": "délais", "t": 31.277, "k": 102}, {"w": "et", "t": 31.597, "k": 103}, {"w": "les", "t": 31.717, "k": 104}], "big": [{"w": "budgets.", "t": 31.797, "k": 105, "b": 1}]}, {"t0": 32.58, "t1": 33.798, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Un", "t": 32.58, "k": 106}, {"w": "bon", "t": 32.63, "k": 107}, {"w": "devis", "t": 32.75, "k": 108}], "big": [{"w": "anticipe", "t": 33.07, "k": 109, "b": 1}]}, {"t0": 33.798, "t1": 35.167, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "tout", "t": 33.798, "k": 110}, {"w": "dès", "t": 34.117, "k": 111}, {"w": "le", "t": 34.217, "k": 112}], "big": [{"w": "départ.", "t": 34.297, "k": 113, "b": 1}]}, {"t0": 35.206, "t1": 36.174, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [], "big": [{"w": "Réactivité :", "t": 35.206, "k": 114, "b": 1}]}, {"t0": 36.174, "t1": 36.974, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "réponse", "t": 36.174, "k": 115}], "big": [{"w": "rapide", "t": 36.514, "k": 116, "b": 1}]}, {"t0": 36.974, "t1": 38.667, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "par", "t": 36.974, "k": 117}, {"w": "téléphone", "t": 37.134, "k": 118}, {"w": "ou", "t": 37.91, "k": 119}], "big": [{"w": "e-mail.", "t": 38.0, "k": 120, "b": 1}]}, {"t0": 38.697, "t1": 39.407, "hard": false, "box": true, "bigSize": 65, "smallSize": 52, "top": 1150, "small": [], "big": [{"w": "Professionnalisme,", "t": 38.697, "k": 121, "b": 1}]}, {"t0": 39.407, "t1": 40.067, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "du", "t": 39.407, "k": 122}], "big": [{"w": "devis", "t": 39.647, "k": 123, "b": 1}]}, {"t0": 40.067, "t1": 41.3, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "à", "t": 40.067, "k": 124}, {"w": "la", "t": 40.227, "k": 125}, {"w": "fin", "t": 40.307, "k": 126}, {"w": "des", "t": 40.507, "k": 127}], "big": [{"w": "travaux.", "t": 40.627, "k": 128, "b": 1}]}, {"t0": 41.328, "t1": 42.7, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Respect", "t": 41.328, "k": 129}, {"w": "des", "t": 41.618, "k": 130}, {"w": "délais", "t": 41.758, "k": 131}], "big": [{"w": "annoncés.", "t": 41.978, "k": 132, "b": 1}]}, {"t0": 42.748, "t1": 43.563, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [], "big": [{"w": "Particuliers", "t": 42.748, "k": 133, "b": 1}]}, {"t0": 43.563, "t1": 44.633, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "comme", "t": 43.563, "k": 134}], "big": [{"w": "industrie.", "t": 43.693, "k": 135, "b": 1}]}, {"t0": 44.683, "t1": 45.353, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Projets", "t": 44.683, "k": 136}], "big": [{"w": "définis", "t": 45.018, "k": 137, "b": 1}]}, {"t0": 45.353, "t1": 46.233, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "dans", "t": 45.353, "k": 138}], "big": [{"w": "l'Aube.", "t": 45.453, "k": 139, "b": 1}]}, {"t0": 46.279, "t1": 47.169, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Pas", "t": 46.279, "k": 140}, {"w": "pour", "t": 46.319, "k": 141}, {"w": "vous", "t": 46.449, "k": 142}, {"w": "si", "t": 46.609, "k": 143}, {"w": "vous", "t": 46.749, "k": 144}], "big": [{"w": "cherchez", "t": 46.829, "k": 145, "b": 1}]}, {"t0": 47.169, "t1": 47.629, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [], "big": [{"w": "uniquement", "t": 47.169, "k": 146, "b": 1}]}, {"t0": 47.629, "t1": 48.767, "hard": true, "box": true, "bigSize": 69, "smallSize": 52, "top": 1150, "small": [{"w": "le", "t": 47.629, "k": 147}], "big": [{"w": "prix", "t": 47.729, "k": 148, "b": 1}, {"w": "le", "t": 47.869, "k": 149, "b": 0}, {"w": "plus", "t": 47.989, "k": 150, "b": 0}, {"w": "bas.", "t": 48.109, "k": 151, "b": 0}]}, {"t0": 48.82, "t1": 49.8, "hard": false, "box": false, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Cliquez", "t": 48.82, "k": 152}, {"w": "sur", "t": 49.02, "k": 153}, {"w": "«En", "t": 49.16, "k": 154}, {"w": "savoir", "t": 49.34, "k": 155}], "big": [{"w": "plus» :", "t": 49.54, "k": 156, "b": 0}]}, {"t0": 49.8, "t1": 51.433, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "devis", "t": 49.8, "k": 157}, {"w": "sans", "t": 50.42, "k": 158}], "big": [{"w": "engagement.", "t": 50.58, "k": 159, "b": 1}]}, {"t0": 51.467, "t1": 52.097, "hard": false, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [{"w": "Les", "t": 51.467, "k": 160}, {"w": "prix", "t": 51.507, "k": 161}, {"w": "des", "t": 51.637, "k": 162}], "big": [{"w": "matériaux", "t": 51.677, "k": 163, "b": 1}]}, {"t0": 52.097, "t1": 52.633, "hard": true, "box": true, "bigSize": 92, "smallSize": 52, "top": 1150, "small": [], "big": [{"w": "évoluent,", "t": 52.097, "k": 164, "b": 1}]}], "cards": [{"kind": "logo", "id": "cd7", "t0": 12.9333, "t1": 14.6667, "exit": false, "dark": true, "tlogo": 13.011000000000001, "ly": 640, "title": {"top": 980, "size": 96, "rows": [{"words": [{"w": "travaille", "t": 13.351, "b": 0, "a": 0}, {"w": "autrement :", "t": 13.671, "b": 1, "a": 0}], "size": 84}]}}, {"kind": "cta", "id": "cd15", "t0": 25.7, "t1": 28.3333, "exit": false, "title": {"top": 400, "size": 96, "rows": [{"words": [{"w": "Cliquez", "t": 25.725, "b": 0, "a": 0}, {"w": "sur", "t": 25.915, "b": 0, "a": 0}], "size": 84}, {"words": [{"w": "et", "t": 26.655, "b": 0, "a": 0}, {"w": "demandez", "t": 26.855, "b": 0, "a": 0}, {"w": "votre", "t": 27.315, "b": 0, "a": 0}, {"w": "devis.", "t": 27.435, "b": 1, "a": 0}], "size": 64}]}, "tbtn": 26.035, "tclick": 26.485, "tdoc": 26.855, "by": 640}, {"kind": "fin", "id": "cd27", "t0": 52.6333, "t1": 56.897, "exit": false, "title": {"top": 800, "size": 96, "rows": [{"words": [{"w": "et", "t": 52.667, "b": 0, "a": 0}, {"w": "un", "t": 52.707, "b": 0, "a": 0}, {"w": "devis", "t": 52.747, "b": 0, "a": 0}, {"w": "chiffré", "t": 53.037, "b": 0, "a": 0}], "size": 58}, {"words": [{"w": "aujourd'hui", "t": 53.377, "b": 0, "a": 0}, {"w": "vous", "t": 53.877, "b": 0, "a": 0}, {"w": "donne", "t": 54.077, "b": 0, "a": 0}], "size": 58}, {"words": [{"w": "une", "t": 54.257, "b": 0, "a": 0}, {"w": "base", "t": 54.377, "b": 1, "a": 0}, {"w": "claire", "t": 54.597, "b": 1, "a": 0}], "size": 58}, {"words": [{"w": "pour", "t": 55.077, "b": 0, "a": 0}, {"w": "décider.", "t": 55.237, "b": 0, "a": 0}], "size": 58}]}, "tlogo": 52.567, "tbtn": 53.877, "tclick": 55.126999999999995, "by": 1090, "ly": 470}], "runs": [{"t0": 12.9333, "t1": 14.6667}, {"t0": 25.7, "t1": 28.3333}, {"t0": 52.6333, "t1": 56.897}], "wipes": [{"t": 12.9333, "d": 0.5}, {"t": 24.2667, "d": 0.5}, {"t": 28.3333, "d": 0.5}, {"t": 35.1667, "d": 0.5}, {"t": 44.6333, "d": 0.5}, {"t": 48.7667, "d": 0.5}], "punches": [{"t": 1.0667, "s": 1.05, "d": 0.3}, {"t": 3.0, "s": 1.05, "d": 0.3}, {"t": 5.6333, "s": 1.05, "d": 0.3}, {"t": 6.9333, "s": 1.05, "d": 0.3}, {"t": 8.1667, "s": 1.05, "d": 0.3}, {"t": 10.0, "s": 1.05, "d": 0.3}, {"t": 15.7333, "s": 1.05, "d": 0.3}, {"t": 16.7, "s": 1.05, "d": 0.3}, {"t": 17.7667, "s": 1.05, "d": 0.3}, {"t": 20.1667, "s": 1.05, "d": 0.3}, {"t": 21.4, "s": 1.05, "d": 0.3}, {"t": 29.7333, "s": 1.05, "d": 0.3}, {"t": 32.5333, "s": 1.05, "d": 0.3}, {"t": 38.6667, "s": 1.05, "d": 0.3}, {"t": 41.3, "s": 1.05, "d": 0.3}, {"t": 42.7, "s": 1.05, "d": 0.3}, {"t": 46.2333, "s": 1.05, "d": 0.3}, {"t": 51.4333, "s": 1.05, "d": 0.3}], "overlays": [{"kind": "pin", "text": "aube", "t0": 0.0, "t1": 1.067, "x": 72, "y": 378, "xo": 0.0}, {"kind": "chip", "text": "téléphone", "t0": 37.134, "t1": 38.667, "x": 110, "y": 640, "cls": "nuit", "ic": "tel", "xo": 0.0}, {"kind": "chip", "text": "e-mail", "t0": 38.0, "t1": 38.667, "x": 110, "y": 740, "cls": "nuit", "ic": "enveloppe", "xo": 0.0}, {"kind": "chip", "text": "avant", "t0": 38.667, "t1": 40.1, "x": 110, "y": 470, "cls": "nuit", "xo": 0.267}, {"kind": "chip", "text": "après", "t0": 40.1, "t1": 41.3, "x": 110, "y": 470, "cls": "or", "check": true, "xo": 0.0}, {"kind": "pin", "text": "aube", "t0": 44.633, "t1": 46.233, "x": 72, "y": 378, "xo": 0.0}, {"kind": "chip", "text": "En savoir plus", "t0": 48.767, "t1": 51.433, "x": 110, "y": 820, "cls": "or grand", "ic": "fleche", "xo": 0.0}], "flashes": []};
+  window.__timelines["root"] = DIAG.build(window.SPEC);
+</script>
+</body></html>

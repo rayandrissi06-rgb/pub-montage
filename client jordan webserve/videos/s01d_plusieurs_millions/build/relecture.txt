@@ -1,0 +1,5 @@
+Relecture de la voix (kit/reprises_fines.py, 2026-10-20) — 2 alertes, fausses :
+ 29.61 « merci | merci »             invention de Whisper sur un bout de 0,4 s ; extrait 28,6-31,2 : « c'est que tu puisses enfin construire ta boutique et comprendre tes… » (aucune répétition)
+ 38.36 « la situation | situation »  un seul « situation » (corps identique à la version A, vérifié)
+Accroche « J'ai généré plusieurs millions… voilà comment je m'y prendrais » : passage entier.
+Fin prolongée (outils/fin_respire.py, 2026-10-20) : silence ajouté après la dernière syllabe, aucune coupe dans la parole -> relecture inchangée.

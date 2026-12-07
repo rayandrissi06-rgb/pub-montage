@@ -1,0 +1,30 @@
+{
+ "text": " et",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 1.5,
+   "end": 2.0,
+   "text": " et",
+   "tokens": [
+    50364,
+    1030,
+    50464
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -1.5854928493499756,
+   "compression_ratio": 0.2,
+   "no_speech_prob": 0.20709742605686188,
+   "words": [
+    {
+     "word": " et",
+     "start": 1.5,
+     "end": 2.2,
+     "probability": 0.01009368896484375
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

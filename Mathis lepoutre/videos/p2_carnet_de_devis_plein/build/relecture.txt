@@ -1,0 +1,10 @@
+dérush : dernière reprise (35:24-37:50, après les réels, « bien faite » selon Mathis) ; accroche 2e prise ; « c'est un problème de système. Sans méthode pour capter… » 5e départ (2186) ; « Je ne vends pas du rêve » 3e prise
+preuve : comme la pub 1 (Lenny 72 650 €, Steve aux bornes vérifiées, vidéo retournée, Ménard)
+reprises (prep) : 4 alertes fausses (réécoutes isolées, 2 fenêtres) — voir reprises_verifiees.json
+sous-titres : « ramené 24 clients » entendu tel quel une fois la fin de « clients » rendue ; CORRECTIONS communes
+regard : il ne regarde jamais la caméra 1 dans cette prise (outils/regard.py)
+
+04/11 16:00 — passe des coupes : 0 doublement ; texte attendu = écarts d'orthographe seulement ; alertes et « !! » réécoutés isolés (2 fenêtres) : tous bons (verdicts dans reprises_verifiees.json / coupes_verifiees.json).
+04/11 16:40 — reprises_fines relancé sur la voix finale (fin reculée de 2 images) : les 2 mêmes alertes (24,41 « c'est exactement », 68,52 « pas »), déjà réécoutées isolées : fausses.
+
+04/11 18:35 — v2 (blancs resserrés, recollages des ressauts) : passes refaites ; 0 doublement ; texte complet = orthographe seulement ; alertes réécoutées isolées (2 fenêtres) : toutes fausses. 

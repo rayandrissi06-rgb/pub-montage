@@ -1,0 +1,32 @@
+[
+ {
+  "t": 51.53,
+  "verdict": "faux",
+  "note": "« Ta journée commence ici et finit… ici, ok ? » : un seul « ici » après « finit » (écoute isolée 0018 286,95-290,30 ; bouts : « Et c'est fini. » puis « Ici, ok ? ») — le bout d'avant la pause est transcrit avec un « ici » inventé (05/11)"
+ },
+ {
+  "t": 33.55,
+  "verdict": "faux",
+  "note": "« J'ai lu énormément de livres, j'ai regardé énormément de vidéos, j'ai essayé énormément… » : énumération voulue (« énormément » ×3), bouts de 1 s transcrits « et non mais mon livre » par Whisper (05/11)"
+ },
+ {
+  "t": 86.51,
+  "verdict": "faux",
+  "note": "« Tu vas tout faire tenir » dit une fois (bout du rush 340,53-341,74) : « je vois tout | tout faire tout » = Whisper sur des bouts de 0,6 s (05/11)"
+ },
+ {
+  "t": 66.11,
+  "verdict": "faux",
+  "note": "09/11 : voix en 2 fenêtres (64,6-68,4 / 66,0-68,4) : « Tout simplement parce que le temps que tu mets à faire une tâche, c'est le temps que tu te donnes pour la faire » dit une seule fois ; « merci » inventé par Whisper"
+ },
+ {
+  "t": 75.5,
+  "verdict": "faux",
+  "note": "09/11 : voix en 2 fenêtres (71,9-77,7 / 74,5-77,7) : « Tu ne restes pas sur ces tâches, tu reprendras le lendemain. Ça, c'est extrêmement important » une seule fois ; « merci » inventé"
+ },
+ {
+  "t": 110.16,
+  "verdict": "faux",
+  "note": "09/11 : 109,6-111,2 = bruit du stylet sur la tablette (-24/-36 dB, pas de parole) ; fenêtre 104-114 : « …toutes tes missions. Comme je t'ai dit, tu vas manger… » sans redite ; « merci » inventé"
+ }
+]

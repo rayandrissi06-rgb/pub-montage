@@ -1,0 +1,7018 @@
+{
+ "text": "J'ai développé un business à plus de 3500 euros par jour en étant dans les études les plus prestigieuses et redoutables qui existent, la médecine, en me levant à midi tous les jours. Et en partant de zéro pour en arriver là, j'ai découvert la manière ultime d'organiser mon temps, je vais te la donner dans cette vidéo. Et t'inquiète pas, moi aussi, jusqu'à mes 18 ans, j'ai eu la sensation d'avoir mes journées passées. Puis en faisant le bilan, je me rendais compte que mon temps s'était évaporé. Je n'avais pas avancé d'un millimètre. Pourtant j'avais tout essayé, deep water, douche froide, sport, bonne hygiène de vie, bon sommeil, tout ce que tu veux. J'avais toujours l'impression que mes journées étaient trop courtes pour que je puisse réellement avancer. Et donc j'ai commencé à aller chercher la manière dont travaillaient les plus grands de ce monde. J'ai lu énormément de livres, j'ai regardé énormément de vidéos, j'ai essayé énormément de choses jusqu'à aujourd'hui. Donc tu prends toutes les tâches que tu aimerais faire dans les 7 prochains jours, dans la semaine qui arrive. et tu réfléchis à quelles tâches, par exemple, toutes ces tâches sont les plus importantes, et comment est-ce que tu pourrais les faire le plus rapidement possible, ok ? Ta journée commence ici et finit ici. Ok ? Donc dans les quatre premières heures de ta journée, je veux que tu fasses les tâches les plus importantes. et tu les fais le plus vite possible. Mais c'est surtout important que tu te donnes cette deadline de 4 heures. Tout simplement parce que le temps que tu mets à faire une tâche, c'est le temps que tu te donnes pour la faire. Donc je veux que tu lises ces tâches précisément et que tu les fasses rentrer absolument dans ces 4 heures. Si tu n'as pas de bout de 4 heures, tu passes à autre chose, ok ? Tu ne restes pas sur ces tâches, tu reprendras le lendemain. Ça c'est extrêmement important. Ensuite, tu vas réunir à ce moment-là dans ta journée tout ce qui est annexe. Aller au sport, manger, faire tes courses, les petites missions que tu donnes à la pharmacie, etc. Tu vas tout faire tenir dans les 2h30 qui suivent. Quand tu reviens au travail, tu vas faire des blocs de 1h30, ok ? Donc 1h30 avec 15 minutes de pause entre chaque bloc. Et tu fais ça, jusqu'à ne plus en pouvoir. Le soir, tu te recales une heure où tu vas faire toutes tes missions. Comme je t'ai dit, tu vas manger, si tu dois aller récupérer quelqu'un, appeler quelqu'un, quoi que ce soit, tu le fais à ce moment-là, pendant une heure, et ensuite tu dors derrière. Et donc le plus important c'est que tu aies juste tes 4 heures de deep work au début de ta journée et qu'ensuite tu aies tes blocs de 1h30 que tu répètes jusqu'à notre plan pour. Si à ce moment-là, tu n'arrives pas à produire ce que tu as envie de produire dans la journée, c'est que le problème, il est autre part.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 7.82,
+   "text": " J'ai développé un business à plus de 3500 euros par jour en étant dans les études les plus prestigieuses et redoutables qui existent, la médecine, en me levant à midi tous les jours.",
+   "tokens": [
+    50365,
+    508,
+    6,
+    1301,
+    33379,
+    526,
+    517,
+    1606,
+    1531,
+    1804,
+    368,
+    6976,
+    628,
+    14160,
+    971,
+    2827,
+    465,
+    41144,
+    2680,
+    1512,
+    4823,
+    10131,
+    1512,
+    1804,
+    16305,
+    328,
+    414,
+    8355,
+    1030,
+    2182,
+    346,
+    2965,
+    1956,
+    2514,
+    317,
+    11,
+    635,
+    13191,
+    42821,
+    533,
+    11,
+    465,
+    385,
+    30612,
+    1531,
+    2062,
+    72,
+    8317,
+    1512,
+    20724,
+    13,
+    50758
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08420506063497292,
+   "compression_ratio": 1.303448275862069,
+   "no_speech_prob": 0.013831733725965023,
+   "words": [
+    {
+     "word": " J",
+     "start": 0.0,
+     "end": 0.14,
+     "probability": 0.83837890625,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": "'ai",
+     "start": 0.14,
+     "end": 0.18,
+     "probability": 0.9990234375,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " développé",
+     "start": 0.18,
+     "end": 0.54,
+     "probability": 0.99658203125,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " un",
+     "start": 0.54,
+     "end": 0.54,
+     "probability": 0.99658203125,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " business",
+     "start": 0.54,
+     "end": 0.76,
+     "probability": 0.9931640625,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " à",
+     "start": 0.76,
+     "end": 1.0,
+     "probability": 0.986328125,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " plus",
+     "start": 1.0,
+     "end": 1.08,
+     "probability": 0.97021484375,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " de",
+     "start": 1.08,
+     "end": 1.2,
+     "probability": 0.99755859375,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " 3500",
+     "start": 1.2,
+     "end": 1.74,
+     "probability": 0.9033203125,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " euros",
+     "start": 1.74,
+     "end": 1.88,
+     "probability": 0.466064453125,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " par",
+     "start": 1.88,
+     "end": 2.04,
+     "probability": 0.9921875,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " jour",
+     "start": 2.04,
+     "end": 2.2,
+     "probability": 0.994140625,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " en",
+     "start": 2.2,
+     "end": 2.32,
+     "probability": 0.92822265625,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " étant",
+     "start": 2.32,
+     "end": 2.48,
+     "probability": 0.8134765625,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " dans",
+     "start": 2.48,
+     "end": 2.64,
+     "probability": 0.9912109375,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " les",
+     "start": 2.64,
+     "end": 2.72,
+     "probability": 0.99072265625,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " études",
+     "start": 2.72,
+     "end": 3.04,
+     "probability": 0.9990234375,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " les",
+     "start": 3.04,
+     "end": 3.08,
+     "probability": 0.99658203125,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " plus",
+     "start": 3.08,
+     "end": 3.24,
+     "probability": 0.99951171875,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " prestigieuses",
+     "start": 3.24,
+     "end": 3.78,
+     "probability": 0.99609375,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " et",
+     "start": 3.78,
+     "end": 3.84,
+     "probability": 0.98779296875,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " redoutables",
+     "start": 3.84,
+     "end": 4.3,
+     "probability": 0.998046875,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " qui",
+     "start": 4.3,
+     "end": 4.4,
+     "probability": 0.98974609375,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " existent,",
+     "start": 4.4,
+     "end": 4.9,
+     "probability": 0.9931640625,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " la",
+     "start": 4.9,
+     "end": 5.0,
+     "probability": 0.990234375,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " médecine,",
+     "start": 5.0,
+     "end": 5.54,
+     "probability": 0.9990234375,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " en",
+     "start": 5.58,
+     "end": 5.96,
+     "probability": 0.99853515625,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " me",
+     "start": 5.96,
+     "end": 6.1,
+     "probability": 0.99951171875,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " levant",
+     "start": 6.1,
+     "end": 6.42,
+     "probability": 0.998046875,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " à",
+     "start": 6.42,
+     "end": 6.6,
+     "probability": 0.99755859375,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " midi",
+     "start": 6.6,
+     "end": 7.1,
+     "probability": 0.9970703125,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " tous",
+     "start": 7.1,
+     "end": 7.42,
+     "probability": 0.9853515625,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " les",
+     "start": 7.42,
+     "end": 7.6,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    },
+    {
+     "word": " jours.",
+     "start": 7.6,
+     "end": 7.82,
+     "probability": 1.0,
+     "sg": [
+      0.0,
+      8.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 3.4,
+   "text": " Et en partant de zéro pour en arriver là, j'ai découvert la manière ultime d'organiser mon temps,",
+   "tokens": [
+    50365,
+    3790,
+    465,
+    644,
+    394,
+    368,
+    710,
+    26913,
+    2016,
+    465,
+    34142,
+    3684,
+    11,
+    361,
+    6,
+    1301,
+    9198,
+    43315,
+    635,
+    22267,
+    3725,
+    1312,
+    274,
+    6,
+    12372,
+    6694,
+    1108,
+    8827,
+    11,
+    50538
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.0797673747653053,
+   "compression_ratio": 1.205128205128205,
+   "no_speech_prob": 0.008692418225109577,
+   "words": [
+    {
+     "word": " Et",
+     "start": 8.2,
+     "end": 8.28,
+     "probability": 0.78271484375,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " en",
+     "start": 8.28,
+     "end": 8.379999999999999,
+     "probability": 0.99853515625,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " partant",
+     "start": 8.379999999999999,
+     "end": 8.6,
+     "probability": 0.92578125,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " de",
+     "start": 8.6,
+     "end": 8.68,
+     "probability": 0.99853515625,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " zéro",
+     "start": 8.68,
+     "end": 9.0,
+     "probability": 0.97900390625,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " pour",
+     "start": 9.0,
+     "end": 9.12,
+     "probability": 0.970703125,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " en",
+     "start": 9.12,
+     "end": 9.2,
+     "probability": 0.994140625,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " arriver",
+     "start": 9.2,
+     "end": 9.399999999999999,
+     "probability": 0.99951171875,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " là,",
+     "start": 9.399999999999999,
+     "end": 9.579999999999998,
+     "probability": 0.99462890625,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " j",
+     "start": 9.639999999999999,
+     "end": 9.68,
+     "probability": 0.99853515625,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": "'ai",
+     "start": 9.68,
+     "end": 9.739999999999998,
+     "probability": 1.0,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " découvert",
+     "start": 9.739999999999998,
+     "end": 10.02,
+     "probability": 0.99951171875,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " la",
+     "start": 10.02,
+     "end": 10.12,
+     "probability": 0.99951171875,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " manière",
+     "start": 10.12,
+     "end": 10.32,
+     "probability": 0.99951171875,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " ultime",
+     "start": 10.32,
+     "end": 10.899999999999999,
+     "probability": 0.99658203125,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " d",
+     "start": 10.899999999999999,
+     "end": 11.0,
+     "probability": 0.9990234375,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": "'organiser",
+     "start": 11.0,
+     "end": 11.32,
+     "probability": 1.0,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " mon",
+     "start": 11.32,
+     "end": 11.44,
+     "probability": 0.99951171875,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " temps,",
+     "start": 11.44,
+     "end": 11.6,
+     "probability": 0.99951171875,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 3.44,
+   "end": 4.52,
+   "text": " je vais te la donner dans cette vidéo.",
+   "tokens": [
+    50541,
+    1506,
+    9369,
+    535,
+    635,
+    20882,
+    2680,
+    5550,
+    11660,
+    13,
+    50596
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.0797673747653053,
+   "compression_ratio": 1.205128205128205,
+   "no_speech_prob": 0.008692418225109577,
+   "words": [
+    {
+     "word": " je",
+     "start": 11.639999999999999,
+     "end": 11.719999999999999,
+     "probability": 0.86669921875,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " vais",
+     "start": 11.719999999999999,
+     "end": 11.82,
+     "probability": 0.99951171875,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " te",
+     "start": 11.82,
+     "end": 11.899999999999999,
+     "probability": 0.99853515625,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " la",
+     "start": 11.899999999999999,
+     "end": 11.959999999999999,
+     "probability": 0.99658203125,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " donner",
+     "start": 11.959999999999999,
+     "end": 12.219999999999999,
+     "probability": 1.0,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " dans",
+     "start": 12.219999999999999,
+     "end": 12.36,
+     "probability": 0.99951171875,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " cette",
+     "start": 12.36,
+     "end": 12.48,
+     "probability": 1.0,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    },
+    {
+     "word": " vidéo.",
+     "start": 12.48,
+     "end": 12.719999999999999,
+     "probability": 1.0,
+     "sg": [
+      8.2,
+      13.166666666666666
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 3.36,
+   "text": " Et t'inquiète pas, moi aussi, jusqu'à mes 18 ans, j'ai eu la sensation d'avoir mes journées passées.",
+   "tokens": [
+    50365,
+    3790,
+    256,
+    6,
+    259,
+    18170,
+    22279,
+    1736,
+    11,
+    7748,
+    6212,
+    11,
+    20340,
+    6,
+    1467,
+    3813,
+    2443,
+    1567,
+    11,
+    361,
+    6,
+    1301,
+    2228,
+    635,
+    20069,
+    274,
+    6,
+    17239,
+    3813,
+    17598,
+    6836,
+    1320,
+    6836,
+    13,
+    50536
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.12009493509928386,
+   "compression_ratio": 1.0721649484536082,
+   "no_speech_prob": 0.014233100228011608,
+   "words": [
+    {
+     "word": " Et",
+     "start": 13.166666666666666,
+     "end": 13.286666666666665,
+     "probability": 0.8447265625,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": " t",
+     "start": 13.286666666666665,
+     "end": 13.306666666666667,
+     "probability": 0.77685546875,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": "'inquiète",
+     "start": 13.306666666666667,
+     "end": 13.566666666666666,
+     "probability": 0.97314453125,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": " pas,",
+     "start": 13.566666666666666,
+     "end": 13.666666666666666,
+     "probability": 0.9814453125,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": " moi",
+     "start": 13.706666666666667,
+     "end": 13.806666666666667,
+     "probability": 0.99755859375,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": " aussi,",
+     "start": 13.806666666666667,
+     "end": 14.006666666666666,
+     "probability": 0.998046875,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": " jusqu",
+     "start": 14.026666666666666,
+     "end": 14.186666666666666,
+     "probability": 0.97900390625,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": "'à",
+     "start": 14.186666666666666,
+     "end": 14.326666666666666,
+     "probability": 0.99951171875,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": " mes",
+     "start": 14.326666666666666,
+     "end": 14.386666666666667,
+     "probability": 0.99853515625,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": " 18",
+     "start": 14.386666666666667,
+     "end": 14.646666666666667,
+     "probability": 0.99609375,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": " ans,",
+     "start": 14.646666666666667,
+     "end": 14.866666666666665,
+     "probability": 0.998046875,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": " j",
+     "start": 14.906666666666666,
+     "end": 14.966666666666667,
+     "probability": 0.99853515625,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": "'ai",
+     "start": 14.966666666666667,
+     "end": 15.026666666666666,
+     "probability": 0.998046875,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": " eu",
+     "start": 15.026666666666666,
+     "end": 15.046666666666667,
+     "probability": 0.9892578125,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": " la",
+     "start": 15.046666666666667,
+     "end": 15.126666666666665,
+     "probability": 0.99853515625,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": " sensation",
+     "start": 15.126666666666665,
+     "end": 15.446666666666665,
+     "probability": 0.99951171875,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": " d",
+     "start": 15.446666666666665,
+     "end": 15.566666666666666,
+     "probability": 0.568359375,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": "'avoir",
+     "start": 15.566666666666666,
+     "end": 15.686666666666666,
+     "probability": 0.998046875,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": " mes",
+     "start": 15.686666666666666,
+     "end": 15.806666666666667,
+     "probability": 0.9853515625,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": " journées",
+     "start": 15.806666666666667,
+     "end": 16.106666666666666,
+     "probability": 0.99658203125,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    },
+    {
+     "word": " passées.",
+     "start": 16.106666666666666,
+     "end": 16.526666666666667,
+     "probability": 0.99609375,
+     "sg": [
+      13.166666666666666,
+      16.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 2.46,
+   "text": " Puis en faisant le bilan, je me rendais compte que mon temps s'était évaporé.",
+   "tokens": [
+    50365,
+    30033,
+    465,
+    12153,
+    394,
+    476,
+    8588,
+    282,
+    11,
+    1506,
+    385,
+    6125,
+    1527,
+    19424,
+    631,
+    1108,
+    8827,
+    262,
+    6,
+    9743,
+    20090,
+    13345,
+    526,
+    13,
+    50491
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.03279447555541992,
+   "compression_ratio": 1.0,
+   "no_speech_prob": 0.002358244266360998,
+   "words": [
+    {
+     "word": " Puis",
+     "start": 16.9,
+     "end": 17.0,
+     "probability": 0.95654296875,
+     "sg": [
+      16.9,
+      19.566666666666666
+     ]
+    },
+    {
+     "word": " en",
+     "start": 17.0,
+     "end": 17.06,
+     "probability": 0.95556640625,
+     "sg": [
+      16.9,
+      19.566666666666666
+     ]
+    },
+    {
+     "word": " faisant",
+     "start": 17.06,
+     "end": 17.259999999999998,
+     "probability": 1.0,
+     "sg": [
+      16.9,
+      19.566666666666666
+     ]
+    },
+    {
+     "word": " le",
+     "start": 17.259999999999998,
+     "end": 17.299999999999997,
+     "probability": 0.99951171875,
+     "sg": [
+      16.9,
+      19.566666666666666
+     ]
+    },
+    {
+     "word": " bilan,",
+     "start": 17.299999999999997,
+     "end": 17.56,
+     "probability": 0.9990234375,
+     "sg": [
+      16.9,
+      19.566666666666666
+     ]
+    },
+    {
+     "word": " je",
+     "start": 17.56,
+     "end": 17.639999999999997,
+     "probability": 0.9990234375,
+     "sg": [
+      16.9,
+      19.566666666666666
+     ]
+    },
+    {
+     "word": " me",
+     "start": 17.639999999999997,
+     "end": 17.72,
+     "probability": 0.99951171875,
+     "sg": [
+      16.9,
+      19.566666666666666
+     ]
+    },
+    {
+     "word": " rendais",
+     "start": 17.72,
+     "end": 17.9,
+     "probability": 0.990234375,
+     "sg": [
+      16.9,
+      19.566666666666666
+     ]
+    },
+    {
+     "word": " compte",
+     "start": 17.9,
+     "end": 18.06,
+     "probability": 0.99951171875,
+     "sg": [
+      16.9,
+      19.566666666666666
+     ]
+    },
+    {
+     "word": " que",
+     "start": 18.06,
+     "end": 18.18,
+     "probability": 1.0,
+     "sg": [
+      16.9,
+      19.566666666666666
+     ]
+    },
+    {
+     "word": " mon",
+     "start": 18.18,
+     "end": 18.259999999999998,
+     "probability": 0.99951171875,
+     "sg": [
+      16.9,
+      19.566666666666666
+     ]
+    },
+    {
+     "word": " temps",
+     "start": 18.259999999999998,
+     "end": 18.4,
+     "probability": 0.998046875,
+     "sg": [
+      16.9,
+      19.566666666666666
+     ]
+    },
+    {
+     "word": " s",
+     "start": 18.4,
+     "end": 18.54,
+     "probability": 0.99853515625,
+     "sg": [
+      16.9,
+      19.566666666666666
+     ]
+    },
+    {
+     "word": "'était",
+     "start": 18.54,
+     "end": 18.619999999999997,
+     "probability": 1.0,
+     "sg": [
+      16.9,
+      19.566666666666666
+     ]
+    },
+    {
+     "word": " évaporé.",
+     "start": 18.619999999999997,
+     "end": 19.36,
+     "probability": 0.99853515625,
+     "sg": [
+      16.9,
+      19.566666666666666
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 2.36,
+   "text": " Je n'avais pas avancé d'un millimètre.",
+   "tokens": [
+    50365,
+    2588,
+    297,
+    6,
+    18866,
+    1736,
+    1305,
+    4463,
+    526,
+    274,
+    6,
+    409,
+    1728,
+    332,
+    1462,
+    3599,
+    13,
+    50484
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.07836949197869551,
+   "compression_ratio": 0.851063829787234,
+   "no_speech_prob": 0.010588484816253185,
+   "words": [
+    {
+     "word": " Je",
+     "start": 19.566666666666666,
+     "end": 19.666666666666668,
+     "probability": 0.420654296875,
+     "sg": [
+      19.566666666666666,
+      22.03333333333333
+     ]
+    },
+    {
+     "word": " n",
+     "start": 19.666666666666668,
+     "end": 19.726666666666667,
+     "probability": 0.998046875,
+     "sg": [
+      19.566666666666666,
+      22.03333333333333
+     ]
+    },
+    {
+     "word": "'avais",
+     "start": 19.726666666666667,
+     "end": 19.826666666666668,
+     "probability": 0.99951171875,
+     "sg": [
+      19.566666666666666,
+      22.03333333333333
+     ]
+    },
+    {
+     "word": " pas",
+     "start": 19.826666666666668,
+     "end": 20.026666666666667,
+     "probability": 0.99951171875,
+     "sg": [
+      19.566666666666666,
+      22.03333333333333
+     ]
+    },
+    {
+     "word": " avancé",
+     "start": 20.026666666666667,
+     "end": 21.246666666666666,
+     "probability": 0.998046875,
+     "sg": [
+      19.566666666666666,
+      22.03333333333333
+     ]
+    },
+    {
+     "word": " d",
+     "start": 21.246666666666666,
+     "end": 21.366666666666667,
+     "probability": 0.9970703125,
+     "sg": [
+      19.566666666666666,
+      22.03333333333333
+     ]
+    },
+    {
+     "word": "'un",
+     "start": 21.366666666666667,
+     "end": 21.546666666666667,
+     "probability": 0.9990234375,
+     "sg": [
+      19.566666666666666,
+      22.03333333333333
+     ]
+    },
+    {
+     "word": " millimètre.",
+     "start": 21.546666666666667,
+     "end": 21.926666666666666,
+     "probability": 0.99267578125,
+     "sg": [
+      19.566666666666666,
+      22.03333333333333
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 4.94,
+   "text": " Pourtant j'avais tout essayé, deep water, douche froide, sport, bonne hygiène de vie, bon sommeil, tout ce que tu veux.",
+   "tokens": [
+    50365,
+    8732,
+    35717,
+    361,
+    6,
+    18866,
+    3486,
+    16238,
+    526,
+    11,
+    2452,
+    1281,
+    11,
+    2482,
+    1876,
+    9795,
+    482,
+    11,
+    7282,
+    11,
+    20577,
+    2477,
+    7834,
+    18832,
+    368,
+    4941,
+    11,
+    4428,
+    262,
+    15117,
+    388,
+    11,
+    3486,
+    1769,
+    631,
+    2604,
+    16389,
+    13,
+    50616
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.06838836669921874,
+   "compression_ratio": 1.1203703703703705,
+   "no_speech_prob": 0.01982087828218937,
+   "words": [
+    {
+     "word": " Pourtant",
+     "start": 22.033333333333335,
+     "end": 22.233333333333334,
+     "probability": 0.97119140625,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " j",
+     "start": 22.233333333333334,
+     "end": 22.333333333333336,
+     "probability": 0.51318359375,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": "'avais",
+     "start": 22.333333333333336,
+     "end": 22.413333333333334,
+     "probability": 0.99658203125,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " tout",
+     "start": 22.413333333333334,
+     "end": 22.593333333333334,
+     "probability": 0.98193359375,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " essayé,",
+     "start": 22.593333333333334,
+     "end": 22.953333333333337,
+     "probability": 0.99609375,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " deep",
+     "start": 22.953333333333337,
+     "end": 23.153333333333336,
+     "probability": 0.892578125,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " water,",
+     "start": 23.153333333333336,
+     "end": 23.453333333333333,
+     "probability": 0.436767578125,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " douche",
+     "start": 23.573333333333334,
+     "end": 23.853333333333335,
+     "probability": 0.99609375,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " froide,",
+     "start": 23.853333333333335,
+     "end": 24.213333333333335,
+     "probability": 0.99951171875,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " sport,",
+     "start": 24.213333333333335,
+     "end": 24.533333333333335,
+     "probability": 0.984375,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " bonne",
+     "start": 24.793333333333337,
+     "end": 24.973333333333336,
+     "probability": 0.9990234375,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " hygiène",
+     "start": 24.973333333333336,
+     "end": 25.373333333333335,
+     "probability": 0.9990234375,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " de",
+     "start": 25.373333333333335,
+     "end": 25.453333333333333,
+     "probability": 0.99853515625,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " vie,",
+     "start": 25.453333333333333,
+     "end": 25.653333333333336,
+     "probability": 0.99951171875,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " bon",
+     "start": 25.753333333333334,
+     "end": 25.893333333333334,
+     "probability": 0.9990234375,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " sommeil,",
+     "start": 25.893333333333334,
+     "end": 26.373333333333335,
+     "probability": 1.0,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " tout",
+     "start": 26.373333333333335,
+     "end": 26.473333333333336,
+     "probability": 0.9990234375,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " ce",
+     "start": 26.473333333333336,
+     "end": 26.613333333333337,
+     "probability": 0.998046875,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " que",
+     "start": 26.613333333333337,
+     "end": 26.693333333333335,
+     "probability": 0.99951171875,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 26.693333333333335,
+     "end": 26.793333333333337,
+     "probability": 0.99951171875,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    },
+    {
+     "word": " veux.",
+     "start": 26.793333333333337,
+     "end": 26.973333333333336,
+     "probability": 0.99951171875,
+     "sg": [
+      22.033333333333335,
+      27.366666666666667
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 2.98,
+   "text": " J'avais toujours l'impression que mes journées étaient trop courtes pour que je puisse réellement avancer.",
+   "tokens": [
+    50365,
+    508,
+    6,
+    18866,
+    11936,
+    287,
+    6,
+    36107,
+    631,
+    3813,
+    17598,
+    6836,
+    25999,
+    9006,
+    4753,
+    279,
+    2016,
+    631,
+    1506,
+    42363,
+    3960,
+    898,
+    1712,
+    1305,
+    28347,
+    13,
+    50517
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.10886219569614955,
+   "compression_ratio": 1.1595744680851063,
+   "no_speech_prob": 0.005133779253810644,
+   "words": [
+    {
+     "word": " J",
+     "start": 27.366666666666667,
+     "end": 27.46666666666667,
+     "probability": 0.369140625,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    },
+    {
+     "word": "'avais",
+     "start": 27.46666666666667,
+     "end": 27.546666666666667,
+     "probability": 0.9990234375,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    },
+    {
+     "word": " toujours",
+     "start": 27.546666666666667,
+     "end": 27.78666666666667,
+     "probability": 0.982421875,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    },
+    {
+     "word": " l",
+     "start": 27.78666666666667,
+     "end": 27.906666666666666,
+     "probability": 0.99951171875,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    },
+    {
+     "word": "'impression",
+     "start": 27.906666666666666,
+     "end": 28.106666666666666,
+     "probability": 1.0,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    },
+    {
+     "word": " que",
+     "start": 28.106666666666666,
+     "end": 28.266666666666666,
+     "probability": 0.9951171875,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    },
+    {
+     "word": " mes",
+     "start": 28.266666666666666,
+     "end": 28.346666666666668,
+     "probability": 0.998046875,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    },
+    {
+     "word": " journées",
+     "start": 28.346666666666668,
+     "end": 28.606666666666666,
+     "probability": 0.99951171875,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    },
+    {
+     "word": " étaient",
+     "start": 28.606666666666666,
+     "end": 28.686666666666667,
+     "probability": 0.96826171875,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    },
+    {
+     "word": " trop",
+     "start": 28.686666666666667,
+     "end": 28.946666666666665,
+     "probability": 0.9990234375,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    },
+    {
+     "word": " courtes",
+     "start": 28.946666666666665,
+     "end": 29.246666666666666,
+     "probability": 0.9970703125,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    },
+    {
+     "word": " pour",
+     "start": 29.246666666666666,
+     "end": 29.30666666666667,
+     "probability": 0.9892578125,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    },
+    {
+     "word": " que",
+     "start": 29.30666666666667,
+     "end": 29.406666666666666,
+     "probability": 0.9912109375,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    },
+    {
+     "word": " je",
+     "start": 29.406666666666666,
+     "end": 29.526666666666667,
+     "probability": 0.9990234375,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    },
+    {
+     "word": " puisse",
+     "start": 29.526666666666667,
+     "end": 29.626666666666665,
+     "probability": 0.99853515625,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    },
+    {
+     "word": " réellement",
+     "start": 29.626666666666665,
+     "end": 30.046666666666667,
+     "probability": 0.99658203125,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    },
+    {
+     "word": " avancer.",
+     "start": 30.046666666666667,
+     "end": 30.346666666666668,
+     "probability": 0.9990234375,
+     "sg": [
+      27.366666666666667,
+      30.833333333333336
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 3.04,
+   "text": " Et donc j'ai commencé à aller chercher la manière dont travaillaient les plus grands de ce monde.",
+   "tokens": [
+    50365,
+    3790,
+    5926,
+    361,
+    6,
+    1301,
+    37561,
+    1531,
+    8722,
+    38747,
+    635,
+    22267,
+    9400,
+    16020,
+    5291,
+    1196,
+    1512,
+    1804,
+    33298,
+    368,
+    1769,
+    10431,
+    13,
+    50520
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08936044818065206,
+   "compression_ratio": 1.4679487179487178,
+   "no_speech_prob": 0.019934015348553658,
+   "words": [
+    {
+     "word": " Et",
+     "start": 30.833333333333332,
+     "end": 30.933333333333334,
+     "probability": 0.76806640625,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " donc",
+     "start": 30.933333333333334,
+     "end": 31.013333333333332,
+     "probability": 0.99658203125,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " j",
+     "start": 31.013333333333332,
+     "end": 31.113333333333333,
+     "probability": 0.654296875,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": "'ai",
+     "start": 31.113333333333333,
+     "end": 31.19333333333333,
+     "probability": 1.0,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " commencé",
+     "start": 31.19333333333333,
+     "end": 31.37333333333333,
+     "probability": 0.9990234375,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " à",
+     "start": 31.37333333333333,
+     "end": 31.593333333333334,
+     "probability": 0.9990234375,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " aller",
+     "start": 31.593333333333334,
+     "end": 31.753333333333334,
+     "probability": 0.9970703125,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " chercher",
+     "start": 31.753333333333334,
+     "end": 31.993333333333332,
+     "probability": 1.0,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " la",
+     "start": 31.993333333333332,
+     "end": 32.21333333333333,
+     "probability": 0.99755859375,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " manière",
+     "start": 32.21333333333333,
+     "end": 32.45333333333333,
+     "probability": 1.0,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " dont",
+     "start": 32.45333333333333,
+     "end": 32.57333333333333,
+     "probability": 0.96728515625,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " travaillaient",
+     "start": 32.57333333333333,
+     "end": 33.013333333333335,
+     "probability": 0.97119140625,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " les",
+     "start": 33.013333333333335,
+     "end": 33.07333333333333,
+     "probability": 0.9990234375,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " plus",
+     "start": 33.07333333333333,
+     "end": 33.233333333333334,
+     "probability": 0.99951171875,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " grands",
+     "start": 33.233333333333334,
+     "end": 33.45333333333333,
+     "probability": 0.93017578125,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " de",
+     "start": 33.45333333333333,
+     "end": 33.593333333333334,
+     "probability": 0.9912109375,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " ce",
+     "start": 33.593333333333334,
+     "end": 33.67333333333333,
+     "probability": 0.9990234375,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " monde.",
+     "start": 33.67333333333333,
+     "end": 33.873333333333335,
+     "probability": 0.99609375,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 3.1,
+   "end": 6.02,
+   "text": " J'ai lu énormément de livres, j'ai regardé énormément de vidéos,",
+   "tokens": [
+    50526,
+    508,
+    6,
+    1301,
+    10438,
+    41595,
+    368,
+    50020,
+    11,
+    361,
+    6,
+    1301,
+    3843,
+    526,
+    41595,
+    368,
+    25417,
+    11,
+    50672
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08936044818065206,
+   "compression_ratio": 1.4679487179487178,
+   "no_speech_prob": 0.019934015348553658,
+   "words": [
+    {
+     "word": " J",
+     "start": 33.93333333333333,
+     "end": 34.03333333333333,
+     "probability": 0.99853515625,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": "'ai",
+     "start": 34.03333333333333,
+     "end": 34.07333333333333,
+     "probability": 1.0,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " lu",
+     "start": 34.07333333333333,
+     "end": 34.15333333333333,
+     "probability": 0.994140625,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " énormément",
+     "start": 34.15333333333333,
+     "end": 34.67333333333333,
+     "probability": 0.9990234375,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " de",
+     "start": 34.67333333333333,
+     "end": 34.873333333333335,
+     "probability": 0.99951171875,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " livres,",
+     "start": 34.873333333333335,
+     "end": 35.07333333333333,
+     "probability": 1.0,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " j",
+     "start": 35.193333333333335,
+     "end": 35.21333333333333,
+     "probability": 0.99951171875,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": "'ai",
+     "start": 35.21333333333333,
+     "end": 35.25333333333333,
+     "probability": 1.0,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " regardé",
+     "start": 35.25333333333333,
+     "end": 35.553333333333335,
+     "probability": 0.99951171875,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " énormément",
+     "start": 35.553333333333335,
+     "end": 35.913333333333334,
+     "probability": 0.99951171875,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " de",
+     "start": 35.913333333333334,
+     "end": 36.35333333333333,
+     "probability": 0.99658203125,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " vidéos,",
+     "start": 36.35333333333333,
+     "end": 36.85333333333333,
+     "probability": 1.0,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 6.16,
+   "end": 8.22,
+   "text": " j'ai essayé énormément de choses jusqu'à aujourd'hui.",
+   "tokens": [
+    50691,
+    361,
+    6,
+    1301,
+    16238,
+    526,
+    41595,
+    368,
+    14488,
+    20340,
+    6,
+    1467,
+    14023,
+    6,
+    10556,
+    13,
+    50778
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.08936044818065206,
+   "compression_ratio": 1.4679487179487178,
+   "no_speech_prob": 0.019934015348553658,
+   "words": [
+    {
+     "word": " j",
+     "start": 36.99333333333333,
+     "end": 37.35333333333333,
+     "probability": 0.99853515625,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": "'ai",
+     "start": 37.35333333333333,
+     "end": 37.45333333333333,
+     "probability": 1.0,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " essayé",
+     "start": 37.45333333333333,
+     "end": 37.85333333333333,
+     "probability": 1.0,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " énormément",
+     "start": 37.85333333333333,
+     "end": 38.03333333333333,
+     "probability": 0.99853515625,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " de",
+     "start": 38.03333333333333,
+     "end": 38.25333333333333,
+     "probability": 1.0,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " choses",
+     "start": 38.25333333333333,
+     "end": 38.39333333333333,
+     "probability": 1.0,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " jusqu",
+     "start": 38.39333333333333,
+     "end": 38.57333333333333,
+     "probability": 0.9248046875,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": "'à",
+     "start": 38.57333333333333,
+     "end": 38.733333333333334,
+     "probability": 1.0,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": " aujourd",
+     "start": 38.733333333333334,
+     "end": 38.81333333333333,
+     "probability": 1.0,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    },
+    {
+     "word": "'hui.",
+     "start": 38.81333333333333,
+     "end": 39.053333333333335,
+     "probability": 1.0,
+     "sg": [
+      30.833333333333332,
+      39.33333333333333
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 2.66,
+   "text": " Donc tu prends toutes les tâches que tu aimerais faire dans les 7 prochains jours,",
+   "tokens": [
+    50365,
+    7477,
+    2604,
+    46750,
+    14437,
+    1512,
+    256,
+    3201,
+    3781,
+    631,
+    2604,
+    5939,
+    260,
+    1527,
+    4865,
+    2680,
+    1512,
+    1614,
+    31847,
+    2315,
+    20724,
+    11,
+    50502
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.17511333525180817,
+   "compression_ratio": 1.1808510638297873,
+   "no_speech_prob": 0.0014322055503726006,
+   "words": [
+    {
+     "word": " Donc",
+     "start": 39.333333333333336,
+     "end": 39.45333333333333,
+     "probability": 0.86279296875,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 39.45333333333333,
+     "end": 39.53333333333334,
+     "probability": 0.51513671875,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " prends",
+     "start": 39.53333333333334,
+     "end": 39.71333333333334,
+     "probability": 0.99267578125,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " toutes",
+     "start": 39.71333333333334,
+     "end": 39.873333333333335,
+     "probability": 0.99853515625,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " les",
+     "start": 39.873333333333335,
+     "end": 40.03333333333334,
+     "probability": 0.99951171875,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " tâches",
+     "start": 40.03333333333334,
+     "end": 40.193333333333335,
+     "probability": 0.99951171875,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " que",
+     "start": 40.193333333333335,
+     "end": 40.333333333333336,
+     "probability": 0.998046875,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 40.333333333333336,
+     "end": 40.373333333333335,
+     "probability": 0.650390625,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " aimerais",
+     "start": 40.373333333333335,
+     "end": 40.61333333333334,
+     "probability": 0.99951171875,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " faire",
+     "start": 40.61333333333334,
+     "end": 40.79333333333334,
+     "probability": 0.99951171875,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " dans",
+     "start": 40.79333333333334,
+     "end": 41.29333333333334,
+     "probability": 0.9921875,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " les",
+     "start": 41.29333333333334,
+     "end": 41.373333333333335,
+     "probability": 0.99951171875,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " 7",
+     "start": 41.373333333333335,
+     "end": 41.553333333333335,
+     "probability": 0.615234375,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " prochains",
+     "start": 41.553333333333335,
+     "end": 41.89333333333334,
+     "probability": 0.98681640625,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " jours,",
+     "start": 41.89333333333334,
+     "end": 41.99333333333334,
+     "probability": 1.0,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 2.68,
+   "end": 3.74,
+   "text": " dans la semaine qui arrive.",
+   "tokens": [
+    50507,
+    2680,
+    635,
+    28681,
+    1956,
+    8881,
+    13,
+    50561
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.17511333525180817,
+   "compression_ratio": 1.1808510638297873,
+   "no_speech_prob": 0.0014322055503726006,
+   "words": [
+    {
+     "word": " dans",
+     "start": 42.013333333333335,
+     "end": 42.21333333333334,
+     "probability": 0.87548828125,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " la",
+     "start": 42.21333333333334,
+     "end": 42.333333333333336,
+     "probability": 0.99951171875,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " semaine",
+     "start": 42.333333333333336,
+     "end": 42.653333333333336,
+     "probability": 1.0,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " qui",
+     "start": 42.653333333333336,
+     "end": 42.85333333333334,
+     "probability": 0.99951171875,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    },
+    {
+     "word": " arrive.",
+     "start": 42.85333333333334,
+     "end": 43.07333333333334,
+     "probability": 0.99951171875,
+     "sg": [
+      39.333333333333336,
+      43.766666666666666
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 2.66,
+   "text": " et tu réfléchis à quelles tâches, par exemple, toutes ces tâches sont les plus importantes,",
+   "tokens": [
+    50365,
+    1030,
+    2604,
+    48438,
+    30606,
+    271,
+    1531,
+    631,
+    19126,
+    256,
+    3201,
+    3781,
+    11,
+    971,
+    12223,
+    11,
+    14437,
+    7879,
+    256,
+    3201,
+    3781,
+    4900,
+    1512,
+    1804,
+    27963,
+    11,
+    50506
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13869830965995789,
+   "compression_ratio": 1.3384615384615384,
+   "no_speech_prob": 0.002630645176395774,
+   "words": [
+    {
+     "word": " et",
+     "start": 43.766666666666666,
+     "end": 43.846666666666664,
+     "probability": 0.5849609375,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 43.846666666666664,
+     "end": 43.86666666666667,
+     "probability": 0.92724609375,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " réfléchis",
+     "start": 43.86666666666667,
+     "end": 44.24666666666666,
+     "probability": 0.97265625,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " à",
+     "start": 44.24666666666666,
+     "end": 44.28666666666667,
+     "probability": 0.98828125,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " quelles",
+     "start": 44.28666666666667,
+     "end": 44.526666666666664,
+     "probability": 0.9765625,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " tâches,",
+     "start": 44.526666666666664,
+     "end": 44.74666666666666,
+     "probability": 0.99755859375,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " par",
+     "start": 44.766666666666666,
+     "end": 44.806666666666665,
+     "probability": 0.9208984375,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " exemple,",
+     "start": 44.806666666666665,
+     "end": 44.92666666666666,
+     "probability": 0.9814453125,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " toutes",
+     "start": 45.00666666666667,
+     "end": 45.126666666666665,
+     "probability": 0.97900390625,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " ces",
+     "start": 45.126666666666665,
+     "end": 45.22666666666667,
+     "probability": 0.9970703125,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " tâches",
+     "start": 45.22666666666667,
+     "end": 45.486666666666665,
+     "probability": 1.0,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " sont",
+     "start": 45.486666666666665,
+     "end": 45.60666666666667,
+     "probability": 0.98095703125,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " les",
+     "start": 45.60666666666667,
+     "end": 45.72666666666667,
+     "probability": 0.9990234375,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " plus",
+     "start": 45.72666666666667,
+     "end": 45.946666666666665,
+     "probability": 1.0,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " importantes,",
+     "start": 45.946666666666665,
+     "end": 46.42666666666666,
+     "probability": 0.9990234375,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 2.94,
+   "end": 5.9,
+   "text": " et comment est-ce que tu pourrais les faire le plus rapidement possible, ok ?",
+   "tokens": [
+    50524,
+    1030,
+    2871,
+    871,
+    12,
+    384,
+    631,
+    2604,
+    2016,
+    20769,
+    1512,
+    4865,
+    476,
+    1804,
+    37757,
+    1944,
+    11,
+    3133,
+    2506,
+    50680
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13869830965995789,
+   "compression_ratio": 1.3384615384615384,
+   "no_speech_prob": 0.002630645176395774,
+   "words": [
+    {
+     "word": " et",
+     "start": 46.70666666666666,
+     "end": 46.946666666666665,
+     "probability": 0.9990234375,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " comment",
+     "start": 46.946666666666665,
+     "end": 47.166666666666664,
+     "probability": 0.99951171875,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " est",
+     "start": 47.166666666666664,
+     "end": 47.18666666666667,
+     "probability": 0.9619140625,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": "-ce",
+     "start": 47.18666666666667,
+     "end": 47.28666666666667,
+     "probability": 0.99853515625,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " que",
+     "start": 47.28666666666667,
+     "end": 47.28666666666667,
+     "probability": 0.99951171875,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 47.28666666666667,
+     "end": 47.406666666666666,
+     "probability": 1.0,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " pourrais",
+     "start": 47.406666666666666,
+     "end": 47.526666666666664,
+     "probability": 1.0,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " les",
+     "start": 47.526666666666664,
+     "end": 47.68666666666667,
+     "probability": 0.99755859375,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " faire",
+     "start": 47.68666666666667,
+     "end": 48.266666666666666,
+     "probability": 1.0,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " le",
+     "start": 48.266666666666666,
+     "end": 48.446666666666665,
+     "probability": 0.93359375,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " plus",
+     "start": 48.446666666666665,
+     "end": 48.68666666666667,
+     "probability": 1.0,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " rapidement",
+     "start": 48.68666666666667,
+     "end": 48.96666666666667,
+     "probability": 1.0,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " possible,",
+     "start": 48.96666666666667,
+     "end": 49.28666666666666,
+     "probability": 1.0,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " ok",
+     "start": 49.406666666666666,
+     "end": 49.56666666666666,
+     "probability": 0.88916015625,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    },
+    {
+     "word": " ?",
+     "start": 49.56666666666666,
+     "end": 49.666666666666664,
+     "probability": 0.98779296875,
+     "sg": [
+      43.766666666666666,
+      50.13333333333333
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 2.5,
+   "text": " Ta journée commence ici et finit ici.",
+   "tokens": [
+    50365,
+    6551,
+    34277,
+    18137,
+    11575,
+    1030,
+    962,
+    270,
+    11575,
+    13,
+    50496
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.36423030495643616,
+   "compression_ratio": 0.8775510204081632,
+   "no_speech_prob": 0.0007319926517084241,
+   "words": [
+    {
+     "word": " Ta",
+     "start": 50.13333333333333,
+     "end": 50.21333333333333,
+     "probability": 0.833984375,
+     "sg": [
+      50.13333333333333,
+      53.36666666666667
+     ]
+    },
+    {
+     "word": " journée",
+     "start": 50.21333333333333,
+     "end": 50.413333333333334,
+     "probability": 0.99951171875,
+     "sg": [
+      50.13333333333333,
+      53.36666666666667
+     ]
+    },
+    {
+     "word": " commence",
+     "start": 50.413333333333334,
+     "end": 50.71333333333333,
+     "probability": 0.9970703125,
+     "sg": [
+      50.13333333333333,
+      53.36666666666667
+     ]
+    },
+    {
+     "word": " ici",
+     "start": 50.71333333333333,
+     "end": 51.093333333333334,
+     "probability": 0.99609375,
+     "sg": [
+      50.13333333333333,
+      53.36666666666667
+     ]
+    },
+    {
+     "word": " et",
+     "start": 51.093333333333334,
+     "end": 51.71333333333333,
+     "probability": 0.890625,
+     "sg": [
+      50.13333333333333,
+      53.36666666666667
+     ]
+    },
+    {
+     "word": " finit",
+     "start": 51.71333333333333,
+     "end": 52.21333333333333,
+     "probability": 0.8427734375,
+     "sg": [
+      50.13333333333333,
+      53.36666666666667
+     ]
+    },
+    {
+     "word": " ici.",
+     "start": 52.21333333333333,
+     "end": 52.63333333333333,
+     "probability": 0.99560546875,
+     "sg": [
+      50.13333333333333,
+      53.36666666666667
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 2.6,
+   "end": 2.92,
+   "text": " Ok ?",
+   "tokens": [
+    50504,
+    3477,
+    2506,
+    50525
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.36423030495643616,
+   "compression_ratio": 0.8775510204081632,
+   "no_speech_prob": 0.0007319926517084241,
+   "words": [
+    {
+     "word": " Ok",
+     "start": 52.733333333333334,
+     "end": 52.95333333333333,
+     "probability": 0.4033203125,
+     "sg": [
+      50.13333333333333,
+      53.36666666666667
+     ]
+    },
+    {
+     "word": " ?",
+     "start": 52.95333333333333,
+     "end": 53.053333333333335,
+     "probability": 0.87353515625,
+     "sg": [
+      50.13333333333333,
+      53.36666666666667
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 10.42,
+   "text": " Donc dans les quatre premières heures de ta journée, je veux que tu fasses les tâches les plus importantes.",
+   "tokens": [
+    50365,
+    7477,
+    2680,
+    1512,
+    31334,
+    11222,
+    13927,
+    28509,
+    368,
+    1846,
+    34277,
+    11,
+    1506,
+    16389,
+    631,
+    2604,
+    283,
+    26615,
+    1512,
+    256,
+    3201,
+    3781,
+    1512,
+    1804,
+    27963,
+    13,
+    50905
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.10677802562713623,
+   "compression_ratio": 1.1111111111111112,
+   "no_speech_prob": 0.002542950212955475,
+   "words": [
+    {
+     "word": " Donc",
+     "start": 53.36666666666667,
+     "end": 53.56666666666667,
+     "probability": 0.712890625,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " dans",
+     "start": 53.56666666666667,
+     "end": 53.74666666666667,
+     "probability": 0.72705078125,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " les",
+     "start": 53.74666666666667,
+     "end": 53.906666666666666,
+     "probability": 0.99951171875,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " quatre",
+     "start": 53.906666666666666,
+     "end": 54.166666666666664,
+     "probability": 0.59814453125,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " premières",
+     "start": 54.166666666666664,
+     "end": 54.666666666666664,
+     "probability": 0.99951171875,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " heures",
+     "start": 54.666666666666664,
+     "end": 54.86666666666667,
+     "probability": 0.9990234375,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " de",
+     "start": 54.86666666666667,
+     "end": 55.42666666666667,
+     "probability": 0.99658203125,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " ta",
+     "start": 55.42666666666667,
+     "end": 55.68666666666667,
+     "probability": 0.97265625,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " journée,",
+     "start": 55.68666666666667,
+     "end": 56.24666666666667,
+     "probability": 0.99951171875,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " je",
+     "start": 56.38666666666667,
+     "end": 57.766666666666666,
+     "probability": 0.9912109375,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " veux",
+     "start": 57.766666666666666,
+     "end": 58.00666666666667,
+     "probability": 0.99951171875,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " que",
+     "start": 58.00666666666667,
+     "end": 58.22666666666667,
+     "probability": 0.99951171875,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 58.22666666666667,
+     "end": 58.36666666666667,
+     "probability": 0.99951171875,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " fasses",
+     "start": 58.36666666666667,
+     "end": 58.766666666666666,
+     "probability": 0.994140625,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " les",
+     "start": 58.766666666666666,
+     "end": 59.70666666666666,
+     "probability": 0.9951171875,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " tâches",
+     "start": 59.70666666666666,
+     "end": 60.68666666666667,
+     "probability": 0.998046875,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " les",
+     "start": 60.68666666666667,
+     "end": 62.38666666666667,
+     "probability": 0.98876953125,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " plus",
+     "start": 62.38666666666667,
+     "end": 62.82666666666667,
+     "probability": 1.0,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    },
+    {
+     "word": " importantes.",
+     "start": 62.82666666666667,
+     "end": 63.78666666666667,
+     "probability": 0.9970703125,
+     "sg": [
+      53.36666666666667,
+      64.26666666666667
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 1.1,
+   "text": " et tu les fais le plus vite possible.",
+   "tokens": [
+    50365,
+    1030,
+    2604,
+    1512,
+    12153,
+    476,
+    1804,
+    24462,
+    1944,
+    13,
+    50427
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13865973872523155,
+   "compression_ratio": 1.2197802197802199,
+   "no_speech_prob": 0.016900453716516495,
+   "words": [
+    {
+     "word": " et",
+     "start": 64.26666666666667,
+     "end": 64.36666666666666,
+     "probability": 0.626953125,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 64.36666666666666,
+     "end": 64.44666666666667,
+     "probability": 0.9814453125,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " les",
+     "start": 64.44666666666667,
+     "end": 64.54666666666667,
+     "probability": 0.7880859375,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " fais",
+     "start": 64.54666666666667,
+     "end": 64.66666666666667,
+     "probability": 0.98876953125,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " le",
+     "start": 64.66666666666667,
+     "end": 64.76666666666667,
+     "probability": 0.99462890625,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " plus",
+     "start": 64.76666666666667,
+     "end": 64.90666666666667,
+     "probability": 0.99951171875,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " vite",
+     "start": 64.90666666666667,
+     "end": 65.08666666666666,
+     "probability": 0.99951171875,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " possible.",
+     "start": 65.08666666666666,
+     "end": 65.36666666666666,
+     "probability": 0.99951171875,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 1.28,
+   "end": 3.7,
+   "text": " Mais c'est surtout important que tu te donnes cette deadline de 4 heures.",
+   "tokens": [
+    50441,
+    6313,
+    269,
+    6,
+    377,
+    19903,
+    1021,
+    631,
+    2604,
+    535,
+    500,
+    4081,
+    5550,
+    20615,
+    368,
+    1017,
+    28509,
+    13,
+    50552
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13865973872523155,
+   "compression_ratio": 1.2197802197802199,
+   "no_speech_prob": 0.016900453716516495,
+   "words": [
+    {
+     "word": " Mais",
+     "start": 65.54666666666667,
+     "end": 65.82666666666667,
+     "probability": 0.9619140625,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " c",
+     "start": 65.82666666666667,
+     "end": 65.88666666666667,
+     "probability": 0.99560546875,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": "'est",
+     "start": 65.88666666666667,
+     "end": 65.98666666666666,
+     "probability": 1.0,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " surtout",
+     "start": 65.98666666666666,
+     "end": 66.12666666666667,
+     "probability": 0.99755859375,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " important",
+     "start": 66.12666666666667,
+     "end": 66.34666666666666,
+     "probability": 0.99951171875,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " que",
+     "start": 66.34666666666666,
+     "end": 66.56666666666666,
+     "probability": 0.99609375,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 66.56666666666666,
+     "end": 66.64666666666666,
+     "probability": 0.99951171875,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " te",
+     "start": 66.64666666666666,
+     "end": 66.72666666666666,
+     "probability": 0.998046875,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " donnes",
+     "start": 66.72666666666666,
+     "end": 66.96666666666667,
+     "probability": 0.9990234375,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " cette",
+     "start": 66.96666666666667,
+     "end": 67.08666666666666,
+     "probability": 0.9970703125,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " deadline",
+     "start": 67.08666666666666,
+     "end": 67.36666666666666,
+     "probability": 0.99609375,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " de",
+     "start": 67.36666666666666,
+     "end": 67.58666666666666,
+     "probability": 0.99951171875,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " 4",
+     "start": 67.58666666666666,
+     "end": 67.74666666666667,
+     "probability": 0.91259765625,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    },
+    {
+     "word": " heures.",
+     "start": 67.74666666666667,
+     "end": 67.96666666666667,
+     "probability": 0.7412109375,
+     "sg": [
+      64.26666666666667,
+      68.36666666666666
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 1.78,
+   "text": " Tout simplement parce que le temps que tu mets à faire une tâche,",
+   "tokens": [
+    50365,
+    20453,
+    24208,
+    6992,
+    631,
+    476,
+    8827,
+    631,
+    2604,
+    37231,
+    1531,
+    4865,
+    2251,
+    256,
+    3201,
+    1876,
+    11,
+    50455
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1763371331351144,
+   "compression_ratio": 1.2527472527472527,
+   "no_speech_prob": 0.0083090765401721,
+   "words": [
+    {
+     "word": " Tout",
+     "start": 68.36666666666666,
+     "end": 68.46666666666665,
+     "probability": 0.666015625,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " simplement",
+     "start": 68.46666666666665,
+     "end": 68.60666666666665,
+     "probability": 0.6875,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " parce",
+     "start": 68.60666666666665,
+     "end": 68.68666666666665,
+     "probability": 0.40869140625,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " que",
+     "start": 68.68666666666665,
+     "end": 68.84666666666666,
+     "probability": 0.98779296875,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " le",
+     "start": 68.84666666666666,
+     "end": 69.08666666666666,
+     "probability": 0.8466796875,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " temps",
+     "start": 69.08666666666666,
+     "end": 69.44666666666666,
+     "probability": 0.9921875,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " que",
+     "start": 69.44666666666666,
+     "end": 69.54666666666667,
+     "probability": 0.96923828125,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 69.54666666666667,
+     "end": 69.58666666666666,
+     "probability": 0.998046875,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " mets",
+     "start": 69.58666666666666,
+     "end": 69.70666666666666,
+     "probability": 0.84521484375,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " à",
+     "start": 69.70666666666666,
+     "end": 69.78666666666666,
+     "probability": 0.95068359375,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " faire",
+     "start": 69.78666666666666,
+     "end": 69.86666666666666,
+     "probability": 0.97900390625,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " une",
+     "start": 69.86666666666666,
+     "end": 69.98666666666666,
+     "probability": 0.95703125,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " tâche,",
+     "start": 69.98666666666666,
+     "end": 70.14666666666666,
+     "probability": 0.96435546875,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 1.78,
+   "end": 3.0,
+   "text": " c'est le temps que tu te donnes pour la faire.",
+   "tokens": [
+    50455,
+    269,
+    6,
+    377,
+    476,
+    8827,
+    631,
+    2604,
+    535,
+    500,
+    4081,
+    2016,
+    635,
+    4865,
+    13,
+    50551
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1763371331351144,
+   "compression_ratio": 1.2527472527472527,
+   "no_speech_prob": 0.0083090765401721,
+   "words": [
+    {
+     "word": " c",
+     "start": 70.14666666666666,
+     "end": 70.20666666666666,
+     "probability": 0.99072265625,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": "'est",
+     "start": 70.20666666666666,
+     "end": 70.24666666666666,
+     "probability": 1.0,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " le",
+     "start": 70.24666666666666,
+     "end": 70.28666666666666,
+     "probability": 0.9814453125,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " temps",
+     "start": 70.28666666666666,
+     "end": 70.42666666666666,
+     "probability": 0.99853515625,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " que",
+     "start": 70.42666666666666,
+     "end": 70.48666666666666,
+     "probability": 0.99267578125,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 70.48666666666666,
+     "end": 70.56666666666666,
+     "probability": 0.9990234375,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " te",
+     "start": 70.56666666666666,
+     "end": 70.68666666666665,
+     "probability": 0.99462890625,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " donnes",
+     "start": 70.68666666666665,
+     "end": 70.98666666666666,
+     "probability": 0.98046875,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " pour",
+     "start": 70.98666666666666,
+     "end": 71.08666666666666,
+     "probability": 0.99755859375,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " la",
+     "start": 71.08666666666666,
+     "end": 71.22666666666666,
+     "probability": 0.9873046875,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    },
+    {
+     "word": " faire.",
+     "start": 71.22666666666666,
+     "end": 71.36666666666666,
+     "probability": 0.9970703125,
+     "sg": [
+      68.36666666666666,
+      72.06666666666666
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 3.38,
+   "text": " Donc je veux que tu lises ces tâches précisément et que tu les fasses rentrer absolument dans ces 4 heures.",
+   "tokens": [
+    50365,
+    7477,
+    1506,
+    16389,
+    631,
+    2604,
+    287,
+    3598,
+    7879,
+    256,
+    3201,
+    3781,
+    49436,
+    17595,
+    1030,
+    631,
+    2604,
+    1512,
+    283,
+    26615,
+    6214,
+    9797,
+    34508,
+    2680,
+    7879,
+    1017,
+    28509,
+    13,
+    50536
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16433257367237505,
+   "compression_ratio": 1.4444444444444444,
+   "no_speech_prob": 0.005216088145971298,
+   "words": [
+    {
+     "word": " Donc",
+     "start": 72.06666666666666,
+     "end": 72.20666666666666,
+     "probability": 0.6103515625,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " je",
+     "start": 72.20666666666666,
+     "end": 72.26666666666667,
+     "probability": 0.83251953125,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " veux",
+     "start": 72.26666666666667,
+     "end": 72.36666666666666,
+     "probability": 0.99462890625,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " que",
+     "start": 72.36666666666666,
+     "end": 72.44666666666666,
+     "probability": 0.9931640625,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 72.44666666666666,
+     "end": 72.56666666666666,
+     "probability": 0.9990234375,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " lises",
+     "start": 72.56666666666666,
+     "end": 72.80666666666666,
+     "probability": 0.61474609375,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " ces",
+     "start": 72.80666666666666,
+     "end": 72.90666666666667,
+     "probability": 0.92138671875,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " tâches",
+     "start": 72.90666666666667,
+     "end": 73.10666666666667,
+     "probability": 0.9912109375,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " précisément",
+     "start": 73.10666666666667,
+     "end": 73.50666666666666,
+     "probability": 0.9775390625,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " et",
+     "start": 73.50666666666666,
+     "end": 74.00666666666666,
+     "probability": 0.6826171875,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " que",
+     "start": 74.00666666666666,
+     "end": 74.16666666666666,
+     "probability": 0.98779296875,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 74.16666666666666,
+     "end": 74.20666666666666,
+     "probability": 0.99853515625,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " les",
+     "start": 74.20666666666666,
+     "end": 74.26666666666667,
+     "probability": 0.99853515625,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " fasses",
+     "start": 74.26666666666667,
+     "end": 74.46666666666667,
+     "probability": 0.9921875,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " rentrer",
+     "start": 74.46666666666667,
+     "end": 74.66666666666666,
+     "probability": 0.9921875,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " absolument",
+     "start": 74.66666666666666,
+     "end": 74.92666666666666,
+     "probability": 0.91259765625,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " dans",
+     "start": 74.92666666666666,
+     "end": 75.06666666666666,
+     "probability": 0.998046875,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " ces",
+     "start": 75.06666666666666,
+     "end": 75.16666666666666,
+     "probability": 0.97900390625,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " 4",
+     "start": 75.16666666666666,
+     "end": 75.32666666666667,
+     "probability": 0.74365234375,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " heures.",
+     "start": 75.32666666666667,
+     "end": 75.44666666666666,
+     "probability": 0.84521484375,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 3.44,
+   "end": 5.98,
+   "text": " Si tu n'as pas de bout de 4 heures, tu passes à autre chose, ok ?",
+   "tokens": [
+    50540,
+    4909,
+    2604,
+    297,
+    6,
+    296,
+    1736,
+    368,
+    15738,
+    368,
+    1017,
+    28509,
+    11,
+    2604,
+    11335,
+    1531,
+    15081,
+    5111,
+    11,
+    3133,
+    2506,
+    50674
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16433257367237505,
+   "compression_ratio": 1.4444444444444444,
+   "no_speech_prob": 0.005216088145971298,
+   "words": [
+    {
+     "word": " Si",
+     "start": 75.50666666666666,
+     "end": 75.54666666666667,
+     "probability": 0.98486328125,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 75.54666666666667,
+     "end": 75.62666666666667,
+     "probability": 0.479248046875,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " n",
+     "start": 75.62666666666667,
+     "end": 75.68666666666667,
+     "probability": 0.99755859375,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": "'as",
+     "start": 75.68666666666667,
+     "end": 75.72666666666666,
+     "probability": 0.99951171875,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " pas",
+     "start": 75.72666666666666,
+     "end": 75.84666666666666,
+     "probability": 0.9990234375,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " de",
+     "start": 75.84666666666666,
+     "end": 75.92666666666666,
+     "probability": 0.2459716796875,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " bout",
+     "start": 75.92666666666666,
+     "end": 76.18666666666667,
+     "probability": 0.55322265625,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " de",
+     "start": 76.18666666666667,
+     "end": 76.32666666666667,
+     "probability": 0.98095703125,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " 4",
+     "start": 76.32666666666667,
+     "end": 76.42666666666666,
+     "probability": 0.95849609375,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " heures,",
+     "start": 76.42666666666666,
+     "end": 76.64666666666666,
+     "probability": 0.99658203125,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 76.66666666666666,
+     "end": 77.06666666666666,
+     "probability": 0.9990234375,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " passes",
+     "start": 77.06666666666666,
+     "end": 77.40666666666667,
+     "probability": 0.8798828125,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " à",
+     "start": 77.40666666666667,
+     "end": 77.48666666666666,
+     "probability": 0.986328125,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " autre",
+     "start": 77.48666666666666,
+     "end": 77.58666666666666,
+     "probability": 0.9990234375,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " chose,",
+     "start": 77.58666666666666,
+     "end": 77.76666666666667,
+     "probability": 1.0,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " ok",
+     "start": 77.82666666666667,
+     "end": 77.92666666666666,
+     "probability": 0.74267578125,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " ?",
+     "start": 77.92666666666666,
+     "end": 78.04666666666667,
+     "probability": 0.91845703125,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 5.98,
+   "end": 7.98,
+   "text": " Tu ne restes pas sur ces tâches, tu reprendras le lendemain.",
+   "tokens": [
+    50674,
+    7836,
+    408,
+    1472,
+    279,
+    1736,
+    1022,
+    7879,
+    256,
+    3201,
+    3781,
+    11,
+    2604,
+    1085,
+    4542,
+    3906,
+    476,
+    21774,
+    443,
+    491,
+    13,
+    50768
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16433257367237505,
+   "compression_ratio": 1.4444444444444444,
+   "no_speech_prob": 0.005216088145971298,
+   "words": [
+    {
+     "word": " Tu",
+     "start": 78.04666666666667,
+     "end": 78.34666666666666,
+     "probability": 0.99462890625,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " ne",
+     "start": 78.34666666666666,
+     "end": 78.40666666666667,
+     "probability": 0.99951171875,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " restes",
+     "start": 78.40666666666667,
+     "end": 78.68666666666667,
+     "probability": 0.998046875,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " pas",
+     "start": 78.68666666666667,
+     "end": 78.72666666666666,
+     "probability": 1.0,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " sur",
+     "start": 78.72666666666666,
+     "end": 78.82666666666667,
+     "probability": 0.99951171875,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " ces",
+     "start": 78.82666666666667,
+     "end": 78.92666666666666,
+     "probability": 0.9970703125,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " tâches,",
+     "start": 78.92666666666666,
+     "end": 79.14666666666666,
+     "probability": 0.99951171875,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 79.16666666666666,
+     "end": 79.24666666666667,
+     "probability": 0.99951171875,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " reprendras",
+     "start": 79.24666666666667,
+     "end": 79.60666666666667,
+     "probability": 0.97021484375,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " le",
+     "start": 79.60666666666667,
+     "end": 79.70666666666666,
+     "probability": 0.99853515625,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " lendemain.",
+     "start": 79.70666666666666,
+     "end": 80.04666666666667,
+     "probability": 0.99853515625,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 8.04,
+   "end": 9.02,
+   "text": " Ça c'est extrêmement important.",
+   "tokens": [
+    50776,
+    11527,
+    269,
+    6,
+    377,
+    38148,
+    1021,
+    13,
+    50825
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16433257367237505,
+   "compression_ratio": 1.4444444444444444,
+   "no_speech_prob": 0.005216088145971298,
+   "words": [
+    {
+     "word": " Ça",
+     "start": 80.10666666666665,
+     "end": 80.32666666666667,
+     "probability": 0.98828125,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " c",
+     "start": 80.32666666666667,
+     "end": 80.40666666666667,
+     "probability": 0.45703125,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": "'est",
+     "start": 80.40666666666667,
+     "end": 80.54666666666667,
+     "probability": 1.0,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " extrêmement",
+     "start": 80.54666666666667,
+     "end": 80.86666666666666,
+     "probability": 1.0,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    },
+    {
+     "word": " important.",
+     "start": 80.86666666666666,
+     "end": 81.08666666666666,
+     "probability": 1.0,
+     "sg": [
+      72.06666666666666,
+      81.39999999999999
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 2.2,
+   "text": " Ensuite, tu vas réunir à ce moment-là dans ta journée tout ce qui est annexe.",
+   "tokens": [
+    50365,
+    37366,
+    11,
+    2604,
+    11481,
+    3960,
+    409,
+    347,
+    1531,
+    1769,
+    1623,
+    12,
+    14972,
+    2680,
+    1846,
+    34277,
+    3486,
+    1769,
+    1956,
+    871,
+    22256,
+    36949,
+    13,
+    50477
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.10331085148979635,
+   "compression_ratio": 1.3727810650887573,
+   "no_speech_prob": 0.0007435620645992458,
+   "words": [
+    {
+     "word": " Ensuite,",
+     "start": 81.4,
+     "end": 81.56,
+     "probability": 0.9658203125,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 81.58000000000001,
+     "end": 81.66000000000001,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " vas",
+     "start": 81.66000000000001,
+     "end": 81.7,
+     "probability": 0.9990234375,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " réunir",
+     "start": 81.7,
+     "end": 81.98,
+     "probability": 0.990234375,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " à",
+     "start": 81.98,
+     "end": 82.06,
+     "probability": 0.95556640625,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " ce",
+     "start": 82.06,
+     "end": 82.14,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " moment",
+     "start": 82.14,
+     "end": 82.22,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": "-là",
+     "start": 82.22,
+     "end": 82.34,
+     "probability": 0.99609375,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " dans",
+     "start": 82.34,
+     "end": 82.42,
+     "probability": 0.966796875,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " ta",
+     "start": 82.42,
+     "end": 82.5,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " journée",
+     "start": 82.5,
+     "end": 82.72,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " tout",
+     "start": 82.72,
+     "end": 82.88000000000001,
+     "probability": 0.97607421875,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " ce",
+     "start": 82.88000000000001,
+     "end": 83.02000000000001,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " qui",
+     "start": 83.02000000000001,
+     "end": 83.10000000000001,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " est",
+     "start": 83.10000000000001,
+     "end": 83.18,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " annexe.",
+     "start": 83.18,
+     "end": 83.60000000000001,
+     "probability": 0.93701171875,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 2.64,
+   "end": 7.68,
+   "text": " Aller au sport, manger, faire tes courses, les petites missions que tu donnes à la pharmacie, etc.",
+   "tokens": [
+    50495,
+    1057,
+    260,
+    1609,
+    7282,
+    11,
+    34372,
+    11,
+    4865,
+    20018,
+    7712,
+    11,
+    1512,
+    34063,
+    13744,
+    631,
+    2604,
+    500,
+    4081,
+    1531,
+    635,
+    13105,
+    30805,
+    11,
+    5183,
+    13,
+    50754
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.10331085148979635,
+   "compression_ratio": 1.3727810650887573,
+   "no_speech_prob": 0.0007435620645992458,
+   "words": [
+    {
+     "word": " Aller",
+     "start": 84.04,
+     "end": 84.36,
+     "probability": 0.9970703125,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " au",
+     "start": 84.36,
+     "end": 84.36,
+     "probability": 0.99951171875,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " sport,",
+     "start": 84.36,
+     "end": 84.62,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " manger,",
+     "start": 84.82000000000001,
+     "end": 85.32000000000001,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " faire",
+     "start": 85.58000000000001,
+     "end": 86.42,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " tes",
+     "start": 86.42,
+     "end": 86.56,
+     "probability": 0.9990234375,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " courses,",
+     "start": 86.56,
+     "end": 86.88000000000001,
+     "probability": 0.9990234375,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " les",
+     "start": 87.04,
+     "end": 87.42,
+     "probability": 0.9912109375,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " petites",
+     "start": 87.42,
+     "end": 87.60000000000001,
+     "probability": 0.9990234375,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " missions",
+     "start": 87.60000000000001,
+     "end": 87.92,
+     "probability": 0.99755859375,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " que",
+     "start": 87.92,
+     "end": 88.08000000000001,
+     "probability": 0.83447265625,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 88.08000000000001,
+     "end": 88.2,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " donnes",
+     "start": 88.2,
+     "end": 88.32000000000001,
+     "probability": 0.9970703125,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " à",
+     "start": 88.32000000000001,
+     "end": 88.42,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " la",
+     "start": 88.42,
+     "end": 88.48,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " pharmacie,",
+     "start": 88.48,
+     "end": 88.88000000000001,
+     "probability": 0.9970703125,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " etc.",
+     "start": 88.92,
+     "end": 89.08000000000001,
+     "probability": 0.99853515625,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 8.1,
+   "end": 13.68,
+   "text": " Tu vas tout faire tenir dans les 2h30 qui suivent.",
+   "tokens": [
+    50770,
+    7836,
+    11481,
+    3486,
+    4865,
+    30593,
+    2680,
+    1512,
+    568,
+    71,
+    3446,
+    1956,
+    20751,
+    317,
+    13,
+    51052
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.10331085148979635,
+   "compression_ratio": 1.3727810650887573,
+   "no_speech_prob": 0.0007435620645992458,
+   "words": [
+    {
+     "word": " Tu",
+     "start": 89.5,
+     "end": 89.82000000000001,
+     "probability": 0.99755859375,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " vas",
+     "start": 89.82000000000001,
+     "end": 89.92,
+     "probability": 0.9990234375,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " tout",
+     "start": 89.92,
+     "end": 90.14,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " faire",
+     "start": 90.14,
+     "end": 90.38000000000001,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " tenir",
+     "start": 90.38000000000001,
+     "end": 90.78,
+     "probability": 0.99951171875,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " dans",
+     "start": 90.78,
+     "end": 91.52000000000001,
+     "probability": 0.99951171875,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " les",
+     "start": 91.52000000000001,
+     "end": 91.94,
+     "probability": 1.0,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " 2h30",
+     "start": 91.94,
+     "end": 94.10000000000001,
+     "probability": 0.970703125,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " qui",
+     "start": 94.10000000000001,
+     "end": 94.66000000000001,
+     "probability": 0.9521484375,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    },
+    {
+     "word": " suivent.",
+     "start": 94.66000000000001,
+     "end": 95.08000000000001,
+     "probability": 0.998046875,
+     "sg": [
+      81.4,
+      95.66666666666667
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 2.78,
+   "text": " Quand tu reviens au travail, tu vas faire des blocs de 1h30, ok ?",
+   "tokens": [
+    50365,
+    22015,
+    2604,
+    3698,
+    24594,
+    1609,
+    18047,
+    11,
+    2604,
+    11481,
+    4865,
+    730,
+    1749,
+    14368,
+    368,
+    502,
+    71,
+    3446,
+    11,
+    3133,
+    2506,
+    50515
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.12358422901319421,
+   "compression_ratio": 0.9420289855072463,
+   "no_speech_prob": 0.001454496174119413,
+   "words": [
+    {
+     "word": " Quand",
+     "start": 95.66666666666667,
+     "end": 95.72666666666667,
+     "probability": 0.6162109375,
+     "sg": [
+      95.66666666666667,
+      98.73333333333333
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 95.72666666666667,
+     "end": 95.84666666666668,
+     "probability": 0.99658203125,
+     "sg": [
+      95.66666666666667,
+      98.73333333333333
+     ]
+    },
+    {
+     "word": " reviens",
+     "start": 95.84666666666668,
+     "end": 96.12666666666667,
+     "probability": 0.9990234375,
+     "sg": [
+      95.66666666666667,
+      98.73333333333333
+     ]
+    },
+    {
+     "word": " au",
+     "start": 96.12666666666667,
+     "end": 96.16666666666667,
+     "probability": 0.99462890625,
+     "sg": [
+      95.66666666666667,
+      98.73333333333333
+     ]
+    },
+    {
+     "word": " travail,",
+     "start": 96.16666666666667,
+     "end": 96.38666666666667,
+     "probability": 0.99951171875,
+     "sg": [
+      95.66666666666667,
+      98.73333333333333
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 96.44666666666667,
+     "end": 96.54666666666667,
+     "probability": 0.99951171875,
+     "sg": [
+      95.66666666666667,
+      98.73333333333333
+     ]
+    },
+    {
+     "word": " vas",
+     "start": 96.54666666666667,
+     "end": 96.56666666666668,
+     "probability": 0.99853515625,
+     "sg": [
+      95.66666666666667,
+      98.73333333333333
+     ]
+    },
+    {
+     "word": " faire",
+     "start": 96.56666666666668,
+     "end": 96.72666666666667,
+     "probability": 0.99951171875,
+     "sg": [
+      95.66666666666667,
+      98.73333333333333
+     ]
+    },
+    {
+     "word": " des",
+     "start": 96.72666666666667,
+     "end": 96.84666666666668,
+     "probability": 0.99951171875,
+     "sg": [
+      95.66666666666667,
+      98.73333333333333
+     ]
+    },
+    {
+     "word": " blocs",
+     "start": 96.84666666666668,
+     "end": 97.14666666666668,
+     "probability": 0.99072265625,
+     "sg": [
+      95.66666666666667,
+      98.73333333333333
+     ]
+    },
+    {
+     "word": " de",
+     "start": 97.14666666666668,
+     "end": 97.28666666666668,
+     "probability": 0.97119140625,
+     "sg": [
+      95.66666666666667,
+      98.73333333333333
+     ]
+    },
+    {
+     "word": " 1h30,",
+     "start": 97.28666666666668,
+     "end": 97.90666666666667,
+     "probability": 0.9931640625,
+     "sg": [
+      95.66666666666667,
+      98.73333333333333
+     ]
+    },
+    {
+     "word": " ok",
+     "start": 98.08666666666667,
+     "end": 98.30666666666667,
+     "probability": 0.9189453125,
+     "sg": [
+      95.66666666666667,
+      98.73333333333333
+     ]
+    },
+    {
+     "word": " ?",
+     "start": 98.30666666666667,
+     "end": 98.44666666666667,
+     "probability": 0.95068359375,
+     "sg": [
+      95.66666666666667,
+      98.73333333333333
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 6.66,
+   "text": " Donc 1h30 avec 15 minutes de pause entre chaque bloc.",
+   "tokens": [
+    50365,
+    7477,
+    502,
+    71,
+    3446,
+    4163,
+    2119,
+    2077,
+    368,
+    10465,
+    3962,
+    18920,
+    1749,
+    66,
+    13,
+    50699
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.09860619376687442,
+   "compression_ratio": 0.8983050847457628,
+   "no_speech_prob": 0.009097269736230373,
+   "words": [
+    {
+     "word": " Donc",
+     "start": 98.73333333333333,
+     "end": 98.93333333333334,
+     "probability": 0.5556640625,
+     "sg": [
+      98.73333333333333,
+      105.56666666666666
+     ]
+    },
+    {
+     "word": " 1h30",
+     "start": 98.93333333333334,
+     "end": 100.09333333333333,
+     "probability": 0.9052734375,
+     "sg": [
+      98.73333333333333,
+      105.56666666666666
+     ]
+    },
+    {
+     "word": " avec",
+     "start": 100.09333333333333,
+     "end": 101.09333333333333,
+     "probability": 0.88330078125,
+     "sg": [
+      98.73333333333333,
+      105.56666666666666
+     ]
+    },
+    {
+     "word": " 15",
+     "start": 101.09333333333333,
+     "end": 103.05333333333334,
+     "probability": 0.98193359375,
+     "sg": [
+      98.73333333333333,
+      105.56666666666666
+     ]
+    },
+    {
+     "word": " minutes",
+     "start": 103.05333333333334,
+     "end": 103.53333333333333,
+     "probability": 0.98388671875,
+     "sg": [
+      98.73333333333333,
+      105.56666666666666
+     ]
+    },
+    {
+     "word": " de",
+     "start": 103.53333333333333,
+     "end": 103.87333333333333,
+     "probability": 0.99951171875,
+     "sg": [
+      98.73333333333333,
+      105.56666666666666
+     ]
+    },
+    {
+     "word": " pause",
+     "start": 103.87333333333333,
+     "end": 104.13333333333334,
+     "probability": 0.99072265625,
+     "sg": [
+      98.73333333333333,
+      105.56666666666666
+     ]
+    },
+    {
+     "word": " entre",
+     "start": 104.13333333333334,
+     "end": 104.41333333333333,
+     "probability": 0.998046875,
+     "sg": [
+      98.73333333333333,
+      105.56666666666666
+     ]
+    },
+    {
+     "word": " chaque",
+     "start": 104.41333333333333,
+     "end": 104.97333333333333,
+     "probability": 0.998046875,
+     "sg": [
+      98.73333333333333,
+      105.56666666666666
+     ]
+    },
+    {
+     "word": " bloc.",
+     "start": 104.97333333333333,
+     "end": 105.39333333333333,
+     "probability": 0.9951171875,
+     "sg": [
+      98.73333333333333,
+      105.56666666666666
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 1.94,
+   "text": " Et tu fais ça, jusqu'à ne plus en pouvoir.",
+   "tokens": [
+    50365,
+    3790,
+    2604,
+    12153,
+    2788,
+    11,
+    20340,
+    6,
+    1467,
+    408,
+    1804,
+    465,
+    14874,
+    13,
+    50468
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.17264395952224731,
+   "compression_ratio": 0.8461538461538461,
+   "no_speech_prob": 0.038220494985580444,
+   "words": [
+    {
+     "word": " Et",
+     "start": 105.56666666666666,
+     "end": 105.68666666666667,
+     "probability": 0.65625,
+     "sg": [
+      105.56666666666666,
+      107.93333333333332
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 105.68666666666667,
+     "end": 105.80666666666666,
+     "probability": 0.99755859375,
+     "sg": [
+      105.56666666666666,
+      107.93333333333332
+     ]
+    },
+    {
+     "word": " fais",
+     "start": 105.80666666666666,
+     "end": 105.98666666666666,
+     "probability": 0.99853515625,
+     "sg": [
+      105.56666666666666,
+      107.93333333333332
+     ]
+    },
+    {
+     "word": " ça,",
+     "start": 105.98666666666666,
+     "end": 106.16666666666666,
+     "probability": 0.99267578125,
+     "sg": [
+      105.56666666666666,
+      107.93333333333332
+     ]
+    },
+    {
+     "word": " jusqu",
+     "start": 106.22666666666666,
+     "end": 106.68666666666667,
+     "probability": 0.97998046875,
+     "sg": [
+      105.56666666666666,
+      107.93333333333332
+     ]
+    },
+    {
+     "word": "'à",
+     "start": 106.68666666666667,
+     "end": 106.92666666666666,
+     "probability": 0.9990234375,
+     "sg": [
+      105.56666666666666,
+      107.93333333333332
+     ]
+    },
+    {
+     "word": " ne",
+     "start": 106.92666666666666,
+     "end": 107.02666666666666,
+     "probability": 0.9990234375,
+     "sg": [
+      105.56666666666666,
+      107.93333333333332
+     ]
+    },
+    {
+     "word": " plus",
+     "start": 107.02666666666666,
+     "end": 107.16666666666666,
+     "probability": 1.0,
+     "sg": [
+      105.56666666666666,
+      107.93333333333332
+     ]
+    },
+    {
+     "word": " en",
+     "start": 107.16666666666666,
+     "end": 107.28666666666666,
+     "probability": 0.9814453125,
+     "sg": [
+      105.56666666666666,
+      107.93333333333332
+     ]
+    },
+    {
+     "word": " pouvoir.",
+     "start": 107.28666666666666,
+     "end": 107.50666666666666,
+     "probability": 0.99658203125,
+     "sg": [
+      105.56666666666666,
+      107.93333333333332
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 5.7,
+   "text": " Le soir, tu te recales une heure où tu vas faire toutes tes missions.",
+   "tokens": [
+    50365,
+    1456,
+    27105,
+    11,
+    2604,
+    535,
+    850,
+    4229,
+    2251,
+    30027,
+    9068,
+    2604,
+    11481,
+    4865,
+    14437,
+    20018,
+    13744,
+    13,
+    50656
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.14511316700985558,
+   "compression_ratio": 1.4550561797752808,
+   "no_speech_prob": 0.02915305644273758,
+   "words": [
+    {
+     "word": " Le",
+     "start": 107.93333333333334,
+     "end": 108.07333333333334,
+     "probability": 0.56298828125,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " soir,",
+     "start": 108.07333333333334,
+     "end": 108.37333333333333,
+     "probability": 0.9970703125,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 108.37333333333333,
+     "end": 108.47333333333334,
+     "probability": 0.998046875,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " te",
+     "start": 108.47333333333334,
+     "end": 108.67333333333333,
+     "probability": 0.9931640625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " recales",
+     "start": 108.67333333333333,
+     "end": 109.25333333333333,
+     "probability": 0.93994140625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " une",
+     "start": 109.25333333333333,
+     "end": 110.63333333333334,
+     "probability": 0.818359375,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " heure",
+     "start": 110.63333333333334,
+     "end": 110.89333333333333,
+     "probability": 0.9990234375,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " où",
+     "start": 110.89333333333333,
+     "end": 111.89333333333333,
+     "probability": 0.869140625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 111.89333333333333,
+     "end": 112.01333333333334,
+     "probability": 0.99853515625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " vas",
+     "start": 112.01333333333334,
+     "end": 112.11333333333334,
+     "probability": 0.5869140625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " faire",
+     "start": 112.11333333333334,
+     "end": 112.33333333333334,
+     "probability": 0.99853515625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " toutes",
+     "start": 112.33333333333334,
+     "end": 112.71333333333334,
+     "probability": 0.9912109375,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " tes",
+     "start": 112.71333333333334,
+     "end": 113.05333333333334,
+     "probability": 0.98828125,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " missions.",
+     "start": 113.05333333333334,
+     "end": 113.63333333333334,
+     "probability": 0.99853515625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 7.620000000000001,
+   "end": 12.16,
+   "text": " Comme je t'ai dit, tu vas manger, si tu dois aller récupérer quelqu'un, appeler quelqu'un, quoi que ce soit,",
+   "tokens": [
+    50761,
+    24308,
+    1506,
+    256,
+    6,
+    1301,
+    6176,
+    11,
+    2604,
+    11481,
+    34372,
+    11,
+    1511,
+    2604,
+    11854,
+    8722,
+    43113,
+    21824,
+    25283,
+    6,
+    409,
+    11,
+    724,
+    6185,
+    25283,
+    6,
+    409,
+    11,
+    11714,
+    631,
+    1769,
+    12703,
+    11,
+    50976
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.14511316700985558,
+   "compression_ratio": 1.4550561797752808,
+   "no_speech_prob": 0.02915305644273758,
+   "words": [
+    {
+     "word": " Comme",
+     "start": 115.55333333333334,
+     "end": 115.89333333333335,
+     "probability": 0.73046875,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " je",
+     "start": 115.89333333333335,
+     "end": 116.23333333333333,
+     "probability": 0.99072265625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " t",
+     "start": 116.23333333333333,
+     "end": 116.33333333333334,
+     "probability": 0.54052734375,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": "'ai",
+     "start": 116.33333333333334,
+     "end": 116.35333333333334,
+     "probability": 0.9931640625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " dit,",
+     "start": 116.35333333333334,
+     "end": 116.39333333333335,
+     "probability": 0.8984375,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 116.53333333333333,
+     "end": 116.81333333333333,
+     "probability": 0.98974609375,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " vas",
+     "start": 116.81333333333333,
+     "end": 116.95333333333333,
+     "probability": 0.998046875,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " manger,",
+     "start": 116.95333333333333,
+     "end": 117.25333333333333,
+     "probability": 0.9853515625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " si",
+     "start": 117.47333333333333,
+     "end": 117.85333333333334,
+     "probability": 0.88525390625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 117.85333333333334,
+     "end": 118.01333333333334,
+     "probability": 0.99951171875,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " dois",
+     "start": 118.01333333333334,
+     "end": 118.11333333333334,
+     "probability": 0.9970703125,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " aller",
+     "start": 118.11333333333334,
+     "end": 118.21333333333334,
+     "probability": 0.9873046875,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " récupérer",
+     "start": 118.21333333333334,
+     "end": 118.65333333333334,
+     "probability": 0.99853515625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " quelqu",
+     "start": 118.65333333333334,
+     "end": 118.81333333333333,
+     "probability": 0.99853515625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": "'un,",
+     "start": 118.81333333333333,
+     "end": 119.05333333333334,
+     "probability": 1.0,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " appeler",
+     "start": 119.07333333333334,
+     "end": 119.27333333333334,
+     "probability": 0.99609375,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " quelqu",
+     "start": 119.27333333333334,
+     "end": 119.43333333333334,
+     "probability": 0.9990234375,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": "'un,",
+     "start": 119.43333333333334,
+     "end": 119.63333333333334,
+     "probability": 1.0,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " quoi",
+     "start": 119.67333333333333,
+     "end": 119.75333333333333,
+     "probability": 0.97265625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " que",
+     "start": 119.75333333333333,
+     "end": 119.87333333333333,
+     "probability": 0.99951171875,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " ce",
+     "start": 119.87333333333333,
+     "end": 119.91333333333334,
+     "probability": 0.99951171875,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " soit,",
+     "start": 119.91333333333334,
+     "end": 120.09333333333333,
+     "probability": 1.0,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 12.24,
+   "end": 15.24,
+   "text": " tu le fais à ce moment-là, pendant une heure, et ensuite tu dors derrière.",
+   "tokens": [
+    50990,
+    2604,
+    476,
+    12153,
+    1531,
+    1769,
+    1623,
+    12,
+    14972,
+    11,
+    17338,
+    2251,
+    30027,
+    11,
+    1030,
+    25080,
+    2604,
+    274,
+    830,
+    31465,
+    13,
+    51133
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.14511316700985558,
+   "compression_ratio": 1.4550561797752808,
+   "no_speech_prob": 0.02915305644273758,
+   "words": [
+    {
+     "word": " tu",
+     "start": 120.17333333333333,
+     "end": 120.49333333333334,
+     "probability": 0.9990234375,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " le",
+     "start": 120.49333333333334,
+     "end": 120.63333333333334,
+     "probability": 0.99658203125,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " fais",
+     "start": 120.63333333333334,
+     "end": 120.69333333333334,
+     "probability": 0.97705078125,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " à",
+     "start": 120.69333333333334,
+     "end": 120.81333333333333,
+     "probability": 0.99609375,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " ce",
+     "start": 120.81333333333333,
+     "end": 120.83333333333334,
+     "probability": 0.99951171875,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " moment",
+     "start": 120.83333333333334,
+     "end": 120.97333333333333,
+     "probability": 0.99951171875,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": "-là,",
+     "start": 120.97333333333333,
+     "end": 121.11333333333334,
+     "probability": 0.9619140625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " pendant",
+     "start": 121.15333333333334,
+     "end": 121.55333333333334,
+     "probability": 0.99951171875,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " une",
+     "start": 121.55333333333334,
+     "end": 121.83333333333334,
+     "probability": 0.98681640625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " heure,",
+     "start": 121.83333333333334,
+     "end": 122.03333333333333,
+     "probability": 1.0,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " et",
+     "start": 122.07333333333334,
+     "end": 122.45333333333333,
+     "probability": 0.99951171875,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " ensuite",
+     "start": 122.45333333333333,
+     "end": 122.69333333333334,
+     "probability": 1.0,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 122.69333333333334,
+     "end": 122.81333333333333,
+     "probability": 0.654296875,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " dors",
+     "start": 122.81333333333333,
+     "end": 123.07333333333334,
+     "probability": 0.994140625,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    },
+    {
+     "word": " derrière.",
+     "start": 123.07333333333334,
+     "end": 123.17333333333333,
+     "probability": 0.99951171875,
+     "sg": [
+      107.93333333333334,
+      123.46666666666667
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 4.64,
+   "text": " Et donc le plus important c'est que tu aies juste tes 4 heures de deep work au début de ta journée",
+   "tokens": [
+    50365,
+    3790,
+    5926,
+    476,
+    1804,
+    1021,
+    269,
+    6,
+    377,
+    631,
+    2604,
+    257,
+    530,
+    13016,
+    20018,
+    1017,
+    28509,
+    368,
+    2452,
+    589,
+    1609,
+    22594,
+    368,
+    1846,
+    34277,
+    50602
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.15397887570517405,
+   "compression_ratio": 1.316546762589928,
+   "no_speech_prob": 0.012204688973724842,
+   "words": [
+    {
+     "word": " Et",
+     "start": 123.46666666666667,
+     "end": 123.56666666666666,
+     "probability": 0.53466796875,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " donc",
+     "start": 123.56666666666666,
+     "end": 123.64666666666668,
+     "probability": 0.99169921875,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " le",
+     "start": 123.64666666666668,
+     "end": 123.82666666666667,
+     "probability": 0.5693359375,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " plus",
+     "start": 123.82666666666667,
+     "end": 124.02666666666667,
+     "probability": 1.0,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " important",
+     "start": 124.02666666666667,
+     "end": 124.28666666666666,
+     "probability": 1.0,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " c",
+     "start": 124.28666666666666,
+     "end": 124.40666666666667,
+     "probability": 0.52978515625,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": "'est",
+     "start": 124.40666666666667,
+     "end": 124.54666666666667,
+     "probability": 1.0,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " que",
+     "start": 124.54666666666667,
+     "end": 124.56666666666666,
+     "probability": 0.90966796875,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 124.56666666666666,
+     "end": 124.66666666666667,
+     "probability": 0.71630859375,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " aies",
+     "start": 124.66666666666667,
+     "end": 124.96666666666667,
+     "probability": 0.9638671875,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " juste",
+     "start": 124.96666666666667,
+     "end": 125.16666666666667,
+     "probability": 0.96142578125,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " tes",
+     "start": 125.16666666666667,
+     "end": 125.34666666666666,
+     "probability": 0.97412109375,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " 4",
+     "start": 125.34666666666666,
+     "end": 125.54666666666667,
+     "probability": 0.93896484375,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " heures",
+     "start": 125.54666666666667,
+     "end": 125.80666666666667,
+     "probability": 0.68896484375,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " de",
+     "start": 125.80666666666667,
+     "end": 126.16666666666667,
+     "probability": 0.99072265625,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " deep",
+     "start": 126.16666666666667,
+     "end": 126.34666666666666,
+     "probability": 0.79736328125,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " work",
+     "start": 126.34666666666666,
+     "end": 126.56666666666666,
+     "probability": 0.97900390625,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " au",
+     "start": 126.56666666666666,
+     "end": 126.94666666666667,
+     "probability": 0.9716796875,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " début",
+     "start": 126.94666666666667,
+     "end": 127.78666666666666,
+     "probability": 1.0,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " de",
+     "start": 127.78666666666666,
+     "end": 127.88666666666667,
+     "probability": 0.9970703125,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " ta",
+     "start": 127.88666666666667,
+     "end": 127.92666666666666,
+     "probability": 0.99755859375,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " journée",
+     "start": 127.92666666666666,
+     "end": 128.10666666666665,
+     "probability": 1.0,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 4.64,
+   "end": 8.4,
+   "text": " et qu'ensuite tu aies tes blocs de 1h30 que tu répètes jusqu'à notre plan pour.",
+   "tokens": [
+    50602,
+    1030,
+    421,
+    6,
+    694,
+    21681,
+    2604,
+    257,
+    530,
+    20018,
+    1749,
+    14368,
+    368,
+    502,
+    71,
+    3446,
+    631,
+    2604,
+    14243,
+    1462,
+    7269,
+    20340,
+    6,
+    1467,
+    10349,
+    1393,
+    2016,
+    13,
+    50789
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.15397887570517405,
+   "compression_ratio": 1.316546762589928,
+   "no_speech_prob": 0.012204688973724842,
+   "words": [
+    {
+     "word": " et",
+     "start": 128.10666666666665,
+     "end": 128.70666666666668,
+     "probability": 0.666015625,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " qu",
+     "start": 128.70666666666668,
+     "end": 128.80666666666667,
+     "probability": 0.99609375,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": "'ensuite",
+     "start": 128.80666666666667,
+     "end": 129.08666666666667,
+     "probability": 0.99951171875,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 129.08666666666667,
+     "end": 129.20666666666668,
+     "probability": 0.6796875,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " aies",
+     "start": 129.20666666666668,
+     "end": 129.30666666666667,
+     "probability": 0.9541015625,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " tes",
+     "start": 129.30666666666667,
+     "end": 129.38666666666666,
+     "probability": 0.9990234375,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " blocs",
+     "start": 129.38666666666666,
+     "end": 129.80666666666667,
+     "probability": 0.98974609375,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " de",
+     "start": 129.80666666666667,
+     "end": 130.14666666666668,
+     "probability": 0.99462890625,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " 1h30",
+     "start": 130.14666666666668,
+     "end": 130.60666666666665,
+     "probability": 0.99658203125,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " que",
+     "start": 130.60666666666665,
+     "end": 130.76666666666668,
+     "probability": 0.99560546875,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 130.76666666666668,
+     "end": 130.88666666666666,
+     "probability": 1.0,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " répètes",
+     "start": 130.88666666666666,
+     "end": 131.20666666666668,
+     "probability": 0.99560546875,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " jusqu",
+     "start": 131.20666666666668,
+     "end": 131.32666666666668,
+     "probability": 0.99462890625,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": "'à",
+     "start": 131.32666666666668,
+     "end": 131.46666666666667,
+     "probability": 0.974609375,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " notre",
+     "start": 131.46666666666667,
+     "end": 131.56666666666666,
+     "probability": 0.41064453125,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " plan",
+     "start": 131.56666666666666,
+     "end": 131.72666666666666,
+     "probability": 0.65185546875,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    },
+    {
+     "word": " pour.",
+     "start": 131.72666666666666,
+     "end": 131.86666666666667,
+     "probability": 0.89111328125,
+     "sg": [
+      123.46666666666667,
+      132.13333333333333
+     ]
+    }
+   ]
+  },
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 2.2,
+   "text": " Si à ce moment-là, tu n'arrives pas à produire ce que tu as envie de produire dans la journée,",
+   "tokens": [
+    50365,
+    4909,
+    1531,
+    1769,
+    1623,
+    12,
+    14972,
+    11,
+    2604,
+    297,
+    6,
+    289,
+    470,
+    977,
+    1736,
+    1531,
+    1082,
+    621,
+    1769,
+    631,
+    2604,
+    382,
+    24149,
+    368,
+    1082,
+    621,
+    2680,
+    635,
+    34277,
+    11,
+    50476
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1038128604059634,
+   "compression_ratio": 1.2589285714285714,
+   "no_speech_prob": 0.0015005809254944324,
+   "words": [
+    {
+     "word": " Si",
+     "start": 132.13333333333333,
+     "end": 132.23333333333332,
+     "probability": 0.87060546875,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " à",
+     "start": 132.23333333333332,
+     "end": 132.33333333333331,
+     "probability": 0.8798828125,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " ce",
+     "start": 132.33333333333331,
+     "end": 132.33333333333331,
+     "probability": 0.99755859375,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " moment",
+     "start": 132.33333333333331,
+     "end": 132.47333333333333,
+     "probability": 0.99951171875,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": "-là,",
+     "start": 132.47333333333333,
+     "end": 132.61333333333332,
+     "probability": 0.814453125,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 132.63333333333333,
+     "end": 132.67333333333332,
+     "probability": 0.65966796875,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " n",
+     "start": 132.67333333333332,
+     "end": 132.71333333333334,
+     "probability": 0.9619140625,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": "'arrives",
+     "start": 132.71333333333334,
+     "end": 132.83333333333331,
+     "probability": 0.99755859375,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " pas",
+     "start": 132.83333333333331,
+     "end": 132.91333333333333,
+     "probability": 0.9990234375,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " à",
+     "start": 132.91333333333333,
+     "end": 132.99333333333334,
+     "probability": 0.99853515625,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " produire",
+     "start": 132.99333333333334,
+     "end": 133.33333333333331,
+     "probability": 0.9970703125,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " ce",
+     "start": 133.33333333333331,
+     "end": 133.37333333333333,
+     "probability": 0.9921875,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " que",
+     "start": 133.37333333333333,
+     "end": 133.45333333333332,
+     "probability": 0.998046875,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " tu",
+     "start": 133.45333333333332,
+     "end": 133.49333333333334,
+     "probability": 0.9931640625,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " as",
+     "start": 133.49333333333334,
+     "end": 133.5533333333333,
+     "probability": 0.87109375,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " envie",
+     "start": 133.5533333333333,
+     "end": 133.61333333333332,
+     "probability": 0.9951171875,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " de",
+     "start": 133.61333333333332,
+     "end": 133.69333333333333,
+     "probability": 0.9990234375,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " produire",
+     "start": 133.69333333333333,
+     "end": 133.97333333333333,
+     "probability": 0.9990234375,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " dans",
+     "start": 133.97333333333333,
+     "end": 134.0533333333333,
+     "probability": 0.9853515625,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " la",
+     "start": 134.0533333333333,
+     "end": 134.09333333333333,
+     "probability": 0.99853515625,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " journée,",
+     "start": 134.09333333333333,
+     "end": 134.33333333333331,
+     "probability": 1.0,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 2.24,
+   "end": 3.28,
+   "text": " c'est que le problème, il est autre part.",
+   "tokens": [
+    50481,
+    269,
+    6,
+    377,
+    631,
+    476,
+    21111,
+    11,
+    1930,
+    871,
+    15081,
+    644,
+    13,
+    50533
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1038128604059634,
+   "compression_ratio": 1.2589285714285714,
+   "no_speech_prob": 0.0015005809254944324,
+   "words": [
+    {
+     "word": " c",
+     "start": 134.37333333333333,
+     "end": 134.41333333333333,
+     "probability": 0.982421875,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": "'est",
+     "start": 134.41333333333333,
+     "end": 134.47333333333333,
+     "probability": 1.0,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " que",
+     "start": 134.47333333333333,
+     "end": 134.49333333333334,
+     "probability": 0.9970703125,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " le",
+     "start": 134.49333333333334,
+     "end": 134.61333333333332,
+     "probability": 0.99951171875,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " problème,",
+     "start": 134.61333333333332,
+     "end": 134.85333333333332,
+     "probability": 1.0,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " il",
+     "start": 134.87333333333333,
+     "end": 134.99333333333334,
+     "probability": 0.99853515625,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " est",
+     "start": 134.99333333333334,
+     "end": 135.03333333333333,
+     "probability": 0.7802734375,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " autre",
+     "start": 135.03333333333333,
+     "end": 135.21333333333334,
+     "probability": 0.98095703125,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    },
+    {
+     "word": " part.",
+     "start": 135.21333333333334,
+     "end": 135.41333333333333,
+     "probability": 0.97412109375,
+     "sg": [
+      132.13333333333333,
+      135.6
+     ]
+    }
+   ]
+  }
+ ]
+}

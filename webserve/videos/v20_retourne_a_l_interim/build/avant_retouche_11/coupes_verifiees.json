@@ -1,0 +1,76 @@
+[
+ {
+  "rush": "0064",
+  "cote": "DÉBUT",
+  "t": 59.53,
+  "note": "écoute auto : « Je me demande est-ce que je fais du business, est-ce que ça va ? » / avec le bout voisin « Est-ce que je suis bien ? Est-ce que je fais du business ? »"
+ },
+ {
+  "rush": "0064",
+  "cote": "DÉBUT",
+  "t": 92.07,
+  "note": "écoute auto : « Nous on est ferme, on est aussi du doux. » / avec le bout voisin « c'est pas c'est pas nous on est bien mais c'est un bon sens aussi du doudou »"
+ },
+ {
+  "rush": "0064",
+  "cote": "FIN",
+  "t": 7.56,
+  "note": "« …retourne à l'école, | là où » : coupe au point le plus bas (-43 dBFS, fond -45) entre « l'école » et le « là » abandonné (04/11)"
+ },
+ {
+  "rush": "0064",
+  "cote": "FIN",
+  "t": 71.13,
+  "note": "« pas dû faire ça ? » : « ça » entendu en écoute isolée de la voix montée (30,8-32,1 s) ; le faux départ « Est-ce… » attaque à 71,17 (04/11)"
+ },
+ {
+  "rush": "0064",
+  "cote": "FIN",
+  "t": 94.937,
+  "note": "fin du 1er « questions » : creux de la fermeture du « k » du 2e « questions » (retiré, répétition) (04/11)"
+ },
+ {
+  "rush": "0064",
+  "cote": "DÉBUT",
+  "t": 95.87,
+  "note": "silence -43/-49 dBFS de 95,70 à 95,94 ; « C'est pas fait pour toi » attaque à 95,96 (04/11)"
+ },
+ {
+  "rush": "0064",
+  "cote": "FIN",
+  "t": 98.937,
+  "note": "après « mets-toi à gauche » : silence -44/-51 dBFS jusqu'à 99,05 (pas de reprise de parole) (04/11)"
+ },
+ {
+  "rush": "0064",
+  "cote": "FIN",
+  "t": 7.793,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "« école » découpé au profil 10 ms : é 7,36-7,48, occlusion k 7,50-7,56, o 7,58-7,70, l 7,69-7,80 (F1 bas), le « là » abandonné commence à 7,81 (F1 qui monte) ; coupe en fin du l ; voix : « …retourne à l'école. Là où est ta vraie place » ; plus de « là » doublé"
+ },
+ {
+  "rush": "0064",
+  "cote": "FIN",
+  "t": 60.922,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "« business » découpé à 5 ms : bi 60,41-60,52, z 60,53-60,55, n 60,56-60,60, voyelle -ness 60,76-60,84, s 60,86+ ; coupe après 60 ms de s, fondu 30 ms (le s se fond dans « est-ce que ça va » retiré) ; voix livrée vs rush par syllabe : -ness +5,2 / +6,1 dB, s -0,3 / -1,5 ; l'utilisateur entendait « biz » avec la coupe à 60,755 (avant -ness)"
+ },
+ {
+  "rush": "0064",
+  "cote": "FIN",
+  "t": 94.937,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "fin du 1er « questions », coupe dans l'occlusion du « k » du 2e « questions » (répétition retirée) ; voix en 2 fenêtres : « …si tu doutes, si t'as des questions, c'est pas fait pour toi » (un seul « questions ») ; texte logique"
+ },
+ {
+  "rush": "0064",
+  "cote": "DÉBUT",
+  "t": 95.87,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "silence -43/-49 dBFS 95,70-95,94 ; « C'est pas fait pour toi » attaque à 95,96 ; voix en 2 fenêtres : « …si t'as des questions, c'est pas fait pour toi, mets-toi sur le côté »"
+ }
+]

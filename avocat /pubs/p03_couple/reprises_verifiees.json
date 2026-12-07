@@ -1,0 +1,5 @@
+[
+ {"t": 31.83, "verdict": "faux", "note": "relecture « Je vous explique » : Whisper ajoute « Je » sur l'attaque douce de « vous » ; voix entière (texte_attendu) et passage 34,1-37,6 du rush : « elle examine votre dossier, vous explique votre situation »"},
+ {"t": 25.56, "verdict": "faux", "note": "nom de l'avocate écrit « Siyem Chahib Idoussi » par Whisper : Maître Sihem Chaib Hidouci"},
+ {"t": 17.97, "verdict": "faux", "note": "« c'est un peu… / de leur vie » : pause au milieu de la phrase, gardée (phrase entière)"}
+]

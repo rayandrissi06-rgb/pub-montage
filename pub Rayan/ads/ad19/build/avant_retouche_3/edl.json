@@ -1,0 +1,652 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 4.05,
+   "frames": 73,
+   "text": "Artisans, patrons du BTP, écoutez-moi.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S2",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 8.04,
+   "frames": 67,
+   "text": "Moi, c'est Rayan, dirigeant de l'agence Signé.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S3",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 17.45,
+   "frames": 106,
+   "text": "Ce que je fais samedi, je ne le ferai qu'une seule fois. Et ça va m'attirer des ennemis.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S4",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 29.43,
+   "frames": 127,
+   "text": "Mon système de génération de chantiers pour le BTP, je le vends à partir de 3 000 euros.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S5",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 40.64,
+   "frames": 111,
+   "text": "Et samedi à 18h, je le donne gratuitement, en entier.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S6",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 70.88,
+   "frames": 126,
+   "text": "Pas un extrait, pas un direct qui s'arrête au moment où ça devient intéressant.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S7",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 114.79,
+   "frames": 146,
+   "text": "Le système complet : la pub, le tunnel, le tri des demandes, le suivi et le devis.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S8",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 122.76,
+   "frames": 108,
+   "text": "Tout ce qui fait qu'une entreprise peut signer trois chantiers par mois.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S9",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 131.79,
+   "frames": 103,
+   "text": "Et je n'ai jamais vu quelqu'un faire ça dans le monde francophone.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S10",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 146.92,
+   "frames": 123,
+   "text": "Et je sais pourquoi : parce que ça met toute la profession face à ses pratiques.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S11",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 154.29,
+   "frames": 105,
+   "text": "Quand tu montres comment ça marche vraiment, tu ne peux plus vendre du rêve.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S12",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 161.61,
+   "frames": 148,
+   "text": "Donc oui, je m'attire des ennemis. J'ai pesé le pour et le contre. Mais je vais le faire quand même.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S13",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 173.54,
+   "frames": 114,
+   "text": "Mes clients seront présents, des entreprises de rénovation et de construction neuve.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S14",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 182.73,
+   "frames": 95,
+   "text": "Ils diront ce que le système leur a vraiment apporté.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S15",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 193.37,
+   "frames": 54,
+   "text": "Et je limite à 10 entreprises. Pas 11, pas 50 : 10.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S15'",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 195.27,
+   "frames": 69,
+   "text": "Et je limite à 10 entreprises. Pas 11, pas 50 : 10.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S16",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 242.58,
+   "frames": 156,
+   "text": "Pourquoi ? Parce que je veux répondre à chacun en direct et regarder leur situation une par une.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S17",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 259.7,
+   "frames": 96,
+   "text": "C'est gratuit aujourd'hui, c'est la première fois, et c'est la dernière.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S18",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 266.17,
+   "frames": 63,
+   "text": "Pas de deuxième session, pas de rediffusion.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S19",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 278.93,
+   "frames": 159,
+   "text": "Donc si tu as une entreprise dans le BTP bien établie, avec de bons avis, candidate dès maintenant.",
+   "fondu_fin": 0.035
+  },
+  {
+   "id": "S20",
+   "src": "pub Rayan/Rush/webinaire/DJI_20261118002544_0034_D.MP4",
+   "in": 287.5,
+   "frames": 78,
+   "text": "Dès que j'ai mes 10 profils, c'est fermé.",
+   "fondu_fin": 0.035
+  }
+ ],
+ "grade": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+ "grades": {
+  "0078": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0079": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0080": "curves=all='0/0 0.15/0.06 0.35/0.27 0.55/0.53 0.78/0.80 0.93/0.95 1/1',eq=saturation=1.35:contrast=1.06,colorbalance=rs=0.03:bs=-0.04:rm=0.02:bm=-0.03:bh=-0.02,vignette=PI/5.6",
+  "0087": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0088": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0090": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0091": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0082": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+  "0081": "curves=all='0/0 0.17/0.02 0.33/0.23 0.50/0.52 0.74/0.82 0.93/0.98 1/1',eq=saturation=1.50,colorbalance=rs=0.04:bs=-0.05:rm=0.025:bm=-0.025:bh=-0.02,vignette=PI/5.4",
+  "0084": "curves=all='0/0 0.15/0.03 0.33/0.27 0.50/0.56 0.74/0.84 0.93/0.98 1/1',eq=saturation=1.18,colorbalance=rs=0.02:gs=-0.01:bs=-0.02:rm=0.01:gm=-0.03:bm=0.02:rh=-0.01:gh=-0.02:bh=0.01,vignette=PI/5.4",
+  "0085": "curves=all='0/0 0.15/0.03 0.33/0.27 0.50/0.56 0.74/0.84 0.93/0.98 1/1',eq=saturation=1.18,colorbalance=rs=0.02:gs=-0.01:bs=-0.02:rm=0.01:gm=-0.03:bm=0.02:rh=-0.01:gh=-0.02:bh=0.01,vignette=PI/5.4",
+  "0093": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0095": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0096": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0097": "curves=all='0/0 0.10/0.07 0.28/0.33 0.50/0.62 0.75/0.87 0.92/0.96 1/1',eq=saturation=1.38:contrast=1.05,colorbalance=rs=0.04:gs=0.005:bs=-0.05:rm=0.035:bm=-0.04:rh=0.015:bh=-0.035,vignette=PI/6.4",
+  "0033": "eq=contrast=1.05:saturation=1.03",
+  "0034": "eq=contrast=1.05:saturation=1.03",
+  "0035": "eq=contrast=1.05:saturation=1.03"
+ },
+ "shots": [
+  {
+   "type": "cam",
+   "f": [
+    0,
+    43
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    43,
+    79
+   ],
+   "zoom": 1.06
+  },
+  {
+   "type": "cam",
+   "f": [
+    79,
+    150
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    150,
+    211
+   ],
+   "zoom": 1.06
+  },
+  {
+   "type": "cam",
+   "f": [
+    211,
+    257
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    257,
+    391
+   ],
+   "zoom": 1.06
+  },
+  {
+   "type": "cam",
+   "f": [
+    391,
+    507
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    507,
+    559
+   ],
+   "zoom": 1.06
+  },
+  {
+   "type": "cam",
+   "f": [
+    559,
+    598
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    598,
+    637
+   ],
+   "zoom": 1.06
+  },
+  {
+   "type": "cam",
+   "f": [
+    637,
+    785
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    785,
+    852
+   ],
+   "zoom": 1.06
+  },
+  {
+   "type": "cam",
+   "f": [
+    852,
+    896
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    896,
+    1000
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    1000,
+    1071
+   ],
+   "zoom": 1.06
+  },
+  {
+   "type": "cam",
+   "f": [
+    1071,
+    1124
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    1124,
+    1171
+   ],
+   "zoom": 1.06
+  },
+  {
+   "type": "cam",
+   "f": [
+    1171,
+    1230
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    1230,
+    1381
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    1381,
+    1497
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    1497,
+    1554
+   ],
+   "zoom": 1.06
+  },
+  {
+   "type": "cam",
+   "f": [
+    1554,
+    1593
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    1593,
+    1614
+   ],
+   "zoom": 1.06
+  },
+  {
+   "type": "cam",
+   "f": [
+    1614,
+    1721
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    1721,
+    1793
+   ],
+   "zoom": 1.06
+  },
+  {
+   "type": "cam",
+   "f": [
+    1793,
+    1835
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    1835,
+    1883
+   ],
+   "zoom": 1.06
+  },
+  {
+   "type": "cam",
+   "f": [
+    1883,
+    1911
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    1911,
+    1983
+   ],
+   "zoom": 1.06
+  },
+  {
+   "type": "cam",
+   "f": [
+    1983,
+    2047
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    2047,
+    2209
+   ],
+   "zoom": 0.82
+  },
+  {
+   "type": "cam",
+   "f": [
+    2209,
+    2316
+   ],
+   "zoom": 0.82
+  }
+ ],
+ "timemap": [
+  [
+   0.0,
+   77.2,
+   0.0
+  ]
+ ],
+ "timemap_note": "kit/tighten.py : [début avant, fin avant, début après] de chaque morceau gardé ; f2t() de plan.py s'en sert",
+ "timemap_resserrage": [
+  [
+   0.01,
+   2.6433,
+   0.0
+  ],
+  [
+   2.8533,
+   5.22,
+   2.6333
+  ],
+  [
+   5.4533,
+   9.02,
+   5.0
+  ],
+  [
+   9.31,
+   13.7767,
+   8.5667
+  ],
+  [
+   13.92,
+   17.7867,
+   13.0333
+  ],
+  [
+   17.9433,
+   22.2767,
+   16.9
+  ],
+  [
+   22.4767,
+   27.41,
+   21.2333
+  ],
+  [
+   27.5767,
+   31.2767,
+   26.1667
+  ],
+  [
+   31.4433,
+   34.91,
+   29.8667
+  ],
+  [
+   35.0433,
+   39.1767,
+   33.3333
+  ],
+  [
+   39.31,
+   42.8433,
+   37.4667
+  ],
+  [
+   43.1767,
+   48.21,
+   41.0
+  ],
+  [
+   48.3767,
+   52.2433,
+   46.0333
+  ],
+  [
+   52.5533,
+   55.7533,
+   49.9
+  ],
+  [
+   55.9433,
+   60.21,
+   53.1
+  ],
+  [
+   60.31,
+   65.71,
+   57.3667
+  ],
+  [
+   65.8967,
+   69.23,
+   62.7667
+  ],
+  [
+   69.4767,
+   71.61,
+   66.1
+  ],
+  [
+   71.93,
+   77.33,
+   68.2333
+  ],
+  [
+   77.5767,
+   80.2433,
+   73.6333
+  ]
+ ],
+ "cut_eps": 0.004,
+ "face_y": 0.4,
+ "gel_fin": 32,
+ "coupes_regard": [
+  [
+   76.233,
+   77.2
+  ],
+  [
+   73.533,
+   73.633
+  ],
+  [
+   68.2,
+   68.233
+  ],
+  [
+   65.967,
+   66.1
+  ],
+  [
+   62.567,
+   62.767
+  ],
+  [
+   57.3,
+   57.367
+  ],
+  [
+   54.9,
+   55.0
+  ],
+  [
+   53.067,
+   53.1
+  ],
+  [
+   49.833,
+   49.9
+  ],
+  [
+   45.933,
+   46.033
+  ],
+  [
+   40.967,
+   41.0
+  ],
+  [
+   37.433,
+   37.467
+  ],
+  [
+   33.3,
+   33.333
+  ],
+  [
+   29.767,
+   29.867
+  ],
+  [
+   26.1,
+   26.167
+  ],
+  [
+   21.1,
+   21.233
+  ],
+  [
+   16.733,
+   16.9
+  ],
+  [
+   12.8,
+   13.033
+  ],
+  [
+   8.533,
+   8.567
+  ],
+  [
+   4.867,
+   5.0
+  ],
+  [
+   2.433,
+   2.633
+  ]
+ ],
+ "fin_voix": 73.502
+}

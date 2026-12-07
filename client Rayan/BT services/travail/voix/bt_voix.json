@@ -1,0 +1,1178 @@
+[
+{
+"a": 0.5,
+"b": 2.86,
+"t": "Rénovation dans l'aube, le plus dur n'est pas de trouver un artisan.",
+"peak": -8.8
+},
+{
+"a": 3.13,
+"b": 4.61,
+"t": "C'est d'en trouver un qui tient ses délais.",
+"peak": -14.4
+},
+{
+"a": 5.53,
+"b": 6.03,
+"t": "C'est d'en trouver.",
+"peak": -17.2
+},
+{
+"a": 6.59,
+"b": 7.4,
+"t": "C'est d'en trouver un.",
+"peak": -13.0
+},
+{
+"a": 7.6,
+"b": 8.16,
+"t": "Qui tient ses délais.",
+"peak": -18.7
+},
+{
+"a": 9.27,
+"b": 10.06,
+"t": "C'est d'en trouver un.",
+"peak": -14.5
+},
+{
+"a": 10.25,
+"b": 10.77,
+"t": "Qui tient ses délais ?",
+"peak": -19.6
+},
+{
+"a": 11.48,
+"b": 12.28,
+"t": "Vous connaissez le scénario.",
+"peak": -10.3
+},
+{
+"a": 12.62,
+"b": 14.35,
+"t": "On commence lundi, puis lundi suivant.",
+"peak": -12.5
+},
+{
+"a": 14.92,
+"b": 15.55,
+"t": "Puis plus de nouvelles.",
+"peak": -14.7
+},
+{
+"a": 16.16,
+"b": 18.02,
+"t": "Pendant ce temps, votre logement reste en travaux.",
+"peak": -11.1
+},
+{
+"a": 18.31,
+"b": 19.2,
+"t": "Et votre vie en pause.",
+"peak": -15.3
+},
+{
+"a": 19.67,
+"b": 20.49,
+"t": "Chez BT Service,",
+"peak": -12.2
+},
+{
+"a": 20.69,
+"b": 21.23,
+"t": "On répond vite.",
+"peak": -18.4
+},
+{
+"a": 21.65,
+"b": 23.74,
+"t": "On travaille proprement et on respecte les délais annoncés.",
+"peak": -12.4
+},
+{
+"a": 24.47,
+"b": 25.37,
+"t": "Vous savez, dès le départ...",
+"peak": -8.5
+},
+{
+"a": 26.03,
+"b": 27.24,
+"t": "Vous savez dès le départ ce qui soit.",
+"peak": -8.8
+},
+{
+"a": 27.66,
+"b": 29.07,
+"t": "Vous savez dès le départ ce qui sera fait.",
+"peak": -9.1
+},
+{
+"a": 29.87,
+"b": 31.25,
+"t": "Vous savez dès le départ ce qui sera fait.",
+"peak": -8.3
+},
+{
+"a": 31.96,
+"b": 32.16,
+"t": "Compte.",
+"peak": -14.3
+},
+{
+"a": 32.38,
+"b": 32.89,
+"t": "Et pour combien ?",
+"peak": -17.7
+},
+{
+"a": 34.17,
+"b": 35.06,
+"t": "Vous savez, dès le départ,",
+"peak": -9.2
+},
+{
+"a": 35.6,
+"b": 36.97,
+"t": "Vous savez dès le départ ce qui sera fait.",
+"peak": -8.5
+},
+{
+"a": 37.3,
+"b": 37.51,
+"t": "Compte.",
+"peak": -16.0
+},
+{
+"a": 37.81,
+"b": 38.29,
+"t": "Et pour combien ?",
+"peak": -17.0
+},
+{
+"a": 38.82,
+"b": 39.91,
+"t": "Grâce à un détaillé",
+"peak": -9.7
+},
+{
+"a": 42.19,
+"b": 42.53,
+"t": "Merci.",
+"peak": -20.2
+},
+{
+"a": 43.06,
+"b": 44.18,
+"t": "Grâce à un détaillé",
+"peak": -9.8
+},
+{
+"a": 44.39,
+"b": 45.51,
+"t": "Établi selon votre projet.",
+"peak": -13.8
+},
+{
+"a": 46.52,
+"b": 47.34,
+"t": "Un projet de rénovation ?",
+"peak": -9.8
+},
+{
+"a": 47.53,
+"b": 50.41,
+"t": "Cliquez sur « En savoir plus » et demandez votre devis sans engagement.",
+"peak": -13.4
+},
+{
+"a": 51.3,
+"b": 51.91,
+"t": "Et demandez votre avis.",
+"peak": -12.9
+},
+{
+"a": 52.98,
+"b": 54.1,
+"t": "Cliquez sur En savoir plus.",
+"peak": -14.1
+},
+{
+"a": 54.32,
+"b": 55.82,
+"t": "Et demandez votre devis sans engagement.",
+"peak": -14.7
+},
+{
+"a": 56.6,
+"b": 59.49,
+"t": "Cliquez sur « En savoir plus » et demandez votre devis sans engagement.",
+"peak": -13.4
+},
+{
+"a": 60.69,
+"b": 63.46,
+"t": "Cliquez sur « En savoir plus » et demandez votre devis sans engagement.",
+"peak": -13.1
+},
+{
+"a": 64.26,
+"b": 65.64,
+"t": "Les retards viennent souvent d'un devis flou.",
+"peak": -8.4
+},
+{
+"a": 66.11,
+"b": 67.47,
+"t": "Les retards viennent souvent d'un devis flou.",
+"peak": -8.2
+},
+{
+"a": 67.84,
+"b": 69.2,
+"t": "D'un planning jamais vraiment fixé.",
+"peak": -12.6
+},
+{
+"a": 69.46,
+"b": 69.9,
+"t": "Et d'en art.",
+"peak": -11.6
+},
+{
+"a": 70.28,
+"b": 70.89,
+"t": "Et d'un artisan.",
+"peak": -12.7
+},
+{
+"a": 71.07,
+"b": 71.49,
+"t": "Injoignable.",
+"peak": -13.6
+},
+{
+"a": 72.29,
+"b": 73.52,
+"t": "Les retards viennent souvent d'un devis flou.",
+"peak": -8.3
+},
+{
+"a": 73.95,
+"b": 75.25,
+"t": "Un planning jamais vraiment fixé.",
+"peak": -14.3
+},
+{
+"a": 75.56,
+"b": 76.83,
+"t": "Et d'un artisan injoignable.",
+"peak": -13.3
+},
+{
+"a": 77.24,
+"b": 77.71,
+"t": "Résultat ?",
+"peak": -8.1
+},
+{
+"a": 78.01,
+"b": 79.67,
+"t": "Le chantier s'étire et le budget aussi.",
+"peak": -12.1
+},
+{
+"a": 81.1,
+"b": 83.37,
+"t": "BT Service réalise vos travaux de rénovation dans l'aube.",
+"peak": -9.5
+},
+{
+"a": 83.7,
+"b": 84.27,
+"t": "Réactivité",
+"peak": -12.9
+},
+{
+"a": 84.52,
+"b": 85.18,
+"t": "On vous répond vite.",
+"peak": -17.3
+},
+{
+"a": 85.75,
+"b": 86.17,
+"t": "C'est fun.",
+"peak": -14.9
+},
+{
+"a": 86.87,
+"b": 88.89,
+"t": "En fait, on ne dit pas téléphone ou e-mail.",
+"peak": -17.5
+},
+{
+"a": 89.61,
+"b": 90.59,
+"t": "Respect des délais annoncés.",
+"peak": -10.7
+},
+{
+"a": 91.64,
+"b": 92.41,
+"t": "De vides détaillés,",
+"peak": -8.5
+},
+{
+"a": 92.61,
+"b": 93.52,
+"t": "Adaptez à votre projet.",
+"peak": -11.8
+},
+{
+"a": 94.25,
+"b": 94.75,
+"t": "Paiement clair.",
+"peak": -10.4
+},
+{
+"a": 94.98,
+"b": 96.4,
+"t": "Un account, puis des situations.",
+"peak": -10.3
+},
+{
+"a": 97.83,
+"b": 98.27,
+"t": "Un incompte ?",
+"peak": -11.9
+},
+{
+"a": 98.46,
+"b": 100.27,
+"t": "Puis des situations suivant l'avancement des travaux.",
+"peak": -12.3
+},
+{
+"a": 101.5,
+"b": 103.61,
+"t": "Un à compte, puis des situations suivant l'avancement des piques.",
+"peak": -12.2
+},
+{
+"a": 104.26,
+"b": 104.7,
+"t": "Un raconte ?",
+"peak": -10.3
+},
+{
+"a": 105.0,
+"b": 106.73,
+"t": "Puis les situations suivant l'avancement des travaux.",
+"peak": -13.4
+},
+{
+"a": 107.71,
+"b": 109.67,
+"t": "Particuliers dans l'aube avec un projet de rénovation,",
+"peak": -9.8
+},
+{
+"a": 110.03,
+"b": 111.52,
+"t": "Pas adapté aux très petites interventions.",
+"peak": -10.6
+},
+{
+"a": 112.71,
+"b": 114.31,
+"t": "Pas adapté aux très petites interventions.",
+"peak": -11.2
+},
+{
+"a": 115.08,
+"b": 117.41,
+"t": "Cliquez sur En savoir plus de Vies sans engagement.",
+"peak": -12.9
+},
+{
+"a": 117.84,
+"b": 118.94,
+"t": "Les planiques se remplissent à l'approche.",
+"peak": -10.4
+},
+{
+"a": 120.48,
+"b": 122.53,
+"t": "Cliquez sur En savoir plus de Vies sans Engagement.",
+"peak": -11.7
+},
+{
+"a": 123.78,
+"b": 124.44,
+"t": "Les devis seront posés.",
+"peak": -10.9
+},
+{
+"a": 124.88,
+"b": 126.8,
+"t": "Les devises se remplissent à l'approche de l'hiver.",
+"peak": -11.0
+},
+{
+"a": 127.19,
+"b": 127.7,
+"t": "Plus tôt vous...",
+"peak": -11.0
+},
+{
+"a": 128.94,
+"b": 129.47,
+"t": "Les planiques se déroulent.",
+"peak": -10.5
+},
+{
+"a": 129.87,
+"b": 131.44,
+"t": "Les plannings se remplissent à l'approche de l'hiver.",
+"peak": -11.1
+},
+{
+"a": 131.81,
+"b": 133.26,
+"t": "Plus tôt vous nous écrivez votre projet,",
+"peak": -11.4
+},
+{
+"a": 133.9,
+"b": 135.31,
+"t": "Plus tôt vous nous écrivez votre projet,",
+"peak": -9.0
+},
+{
+"a": 135.67,
+"b": 137.02,
+"t": "Plus tôt, on peut caler une date de démarrage.",
+"peak": -11.3
+},
+{
+"a": 137.99,
+"b": 139.74,
+"t": "Ok maintenant le script 2.",
+"peak": -9.6
+},
+{
+"a": 140.39,
+"b": 142.16,
+"t": "Sur l'industrie professionnelle, machin, ok ?",
+"peak": -15.0
+},
+{
+"a": 142.51,
+"b": 142.68,
+"t": "Merci.",
+"peak": -22.3
+},
+{
+"a": 143.66,
+"b": 145.85,
+"t": "Un local industriel ou professionnel à Renéveux-dans-l'eau ?",
+"peak": -8.7
+},
+{
+"a": 146.41,
+"b": 148.75,
+"t": "Un local industriel ou professionnel à rénover dans l'aube ?",
+"peak": -10.7
+},
+{
+"a": 149.66,
+"b": 150.07,
+"t": "Un local.",
+"peak": -14.6
+},
+{
+"a": 150.73,
+"b": 153.33,
+"t": "Un local industriel ou professionnel à rénover dans l'aube ?",
+"peak": -12.8
+},
+{
+"a": 154.45,
+"b": 157.08,
+"t": "Un local industriel ou professionnel à rénover dans l'aube ?",
+"peak": -11.5
+},
+{
+"a": 157.6,
+"b": 159.03,
+"t": "Chaque jour de retard sur le chantier,",
+"peak": -11.9
+},
+{
+"a": 159.21,
+"b": 160.1,
+"t": "C'est de l'activité peinture.",
+"peak": -10.9
+},
+{
+"a": 160.64,
+"b": 161.34,
+"t": "Sur un site pro,",
+"peak": -9.3
+},
+{
+"a": 161.57,
+"b": 163.21,
+"t": "Le vrai coup n'est pas seulement celui des travaux.",
+"peak": -11.2
+},
+{
+"a": 163.64,
+"b": 164.49,
+"t": "C'est le temps pendant le...",
+"peak": -14.5
+},
+{
+"a": 164.93,
+"b": 166.9,
+"t": "Salutons pendant lequel vos équipes ne peuvent pas.",
+"peak": -10.6
+},
+{
+"a": 168.02,
+"b": 168.7,
+"t": "Sur un site pro,",
+"peak": -11.5
+},
+{
+"a": 169.24,
+"b": 169.84,
+"t": "Sur un site pro.",
+"peak": -13.1
+},
+{
+"a": 170.09,
+"b": 171.81,
+"t": "Le vrai coup n'est pas seulement celui des travaux.",
+"peak": -10.1
+},
+{
+"a": 172.16,
+"b": 174.82,
+"t": "C'est le temps pendant lequel vos équipes ne peuvent pas travailler normalement.",
+"peak": -12.5
+},
+{
+"a": 175.78,
+"b": 178.72,
+"t": "BT Service intervient pour les entreprises avec trois engagements.",
+"peak": -11.3
+},
+{
+"a": 179.17,
+"b": 179.82,
+"t": "Réactivité",
+"peak": -13.1
+},
+{
+"a": 180.34,
+"b": 181.13,
+"t": "Professionnalisme",
+"peak": -14.2
+},
+{
+"a": 181.64,
+"b": 182.35,
+"t": "Respect des délais",
+"peak": -12.3
+},
+{
+"a": 182.96,
+"b": 183.1,
+"t": "...",
+"peak": -17.3
+},
+{
+"a": 184.76,
+"b": 185.5,
+"t": "Réactivité",
+"peak": -13.8
+},
+{
+"a": 186.08,
+"b": 186.88,
+"t": "Professionnalisme",
+"peak": -13.4
+},
+{
+"a": 187.14,
+"b": 187.81,
+"t": "Et respect des délais.",
+"peak": -16.2
+},
+{
+"a": 188.85,
+"b": 190.29,
+"t": "Votre devis est établi selon...",
+"peak": -9.9
+},
+{
+"a": 191.53,
+"b": 192.2,
+"t": "Votre debillette est terminée.",
+"peak": -12.6
+},
+{
+"a": 193.23,
+"b": 193.78,
+"t": "Votre débit.",
+"peak": -12.4
+},
+{
+"a": 194.52,
+"b": 195.11,
+"t": "Votre devis",
+"peak": -16.2
+},
+{
+"a": 196.67,
+"b": 198.94,
+"t": "Votre devis est établi selon votre cahier des charges.",
+"peak": -11.3
+},
+{
+"a": 199.12,
+"b": 199.88,
+"t": "Et le paiement suit.",
+"peak": -13.6
+},
+{
+"a": 201.03,
+"b": 204.34,
+"t": "Votre devis est établi selon votre cahier des charges et le paiement suit l'ordre.",
+"peak": -10.9
+},
+{
+"a": 206.49,
+"b": 208.74,
+"t": "Votre devis est établi selon votre cahier d'échange.",
+"peak": -10.8
+},
+{
+"a": 209.0,
+"b": 210.43,
+"t": "Et le paiement suit l'avancement des travaux.",
+"peak": -12.6
+},
+{
+"a": 211.32,
+"b": 212.29,
+"t": "Vous avez un cahier des charges ?",
+"peak": -11.4
+},
+{
+"a": 212.9,
+"b": 213.86,
+"t": "Vous avez un cahier d'échange ?",
+"peak": -12.6
+},
+{
+"a": 214.13,
+"b": 216.34,
+"t": "Cliquez sur En savoir plus et envoyez-nous votre besoin.",
+"peak": -13.8
+},
+{
+"a": 218.47,
+"b": 219.6,
+"t": "Cliquez sur En savoir plus et sur la vidéo.",
+"peak": -12.5
+},
+{
+"a": 219.87,
+"b": 220.81,
+"t": "Et envoyez-nous votre besoin.",
+"peak": -14.3
+},
+{
+"a": 221.53,
+"b": 223.35,
+"t": "Cliquez sur En savoir plus et envoyez-nous",
+"peak": -14.7
+},
+{
+"a": 224.22,
+"b": 226.41,
+"t": "Cliquez sur En savoir plus et envoyez-nous votre besoin.",
+"peak": -11.9
+},
+{
+"a": 227.43,
+"b": 228.63,
+"t": "Sur un chantier professionnel,",
+"peak": -11.5
+},
+{
+"a": 228.86,
+"b": 229.84,
+"t": "Les dérapages viennent d'un point.",
+"peak": -11.4
+},
+{
+"a": 230.5,
+"b": 231.57,
+"t": "Sur un chantier professionnel,",
+"peak": -11.5
+},
+{
+"a": 231.89,
+"b": 233.18,
+"t": "Les dérapages viennent d'un planning flou.",
+"peak": -11.2
+},
+{
+"a": 233.49,
+"b": 236.35,
+"t": "D'une mauvaise coordination et d'un prestataire qui ne répond pas quand il y a un...",
+"peak": -11.2
+},
+{
+"a": 238.23,
+"b": 241.49,
+"t": "D'une mauvaise coordination et d'un prestataire qui ne répond pas quand il y a un imprévu.",
+"peak": -10.5
+},
+{
+"a": 242.44,
+"b": 245.74,
+"t": "BT Service réalise la rénovation de vos locaux industriels et professionnels.",
+"peak": -9.9
+},
+{
+"a": 246.26,
+"b": 248.09,
+"t": "Devis établi selon votre cahier des charges.",
+"peak": -12.0
+},
+{
+"a": 248.64,
+"b": 250.17,
+"t": "Planning annoncé et respecté.",
+"peak": -10.6
+},
+{
+"a": 250.84,
+"b": 252.32,
+"t": "Interlocuteur joignable rapidement.",
+"peak": -11.9
+},
+{
+"a": 254.3,
+"b": 256.17,
+"t": "De vie établie selon votre cahier d'échange.",
+"peak": -10.0
+},
+{
+"a": 256.71,
+"b": 258.16,
+"t": "Planning annoncé et respecté.",
+"peak": -11.0
+},
+{
+"a": 260.74,
+"b": 262.09,
+"t": "Interlocuteur joignable rapidement.",
+"peak": -12.3
+},
+{
+"a": 263.08,
+"b": 265.26,
+"t": "Facturation par situation selon l'avancement.",
+"peak": -9.9
+},
+{
+"a": 266.15,
+"b": 267.98,
+"t": "Facturation par situation selon l'avancement.",
+"peak": -9.4
+},
+{
+"a": 268.67,
+"b": 271.49,
+"t": "Entreprise et site industriel dans l'aube avec un cahier des charges défini ?",
+"peak": -9.3
+},
+{
+"a": 271.92,
+"b": 273.71,
+"t": "Pas adapté si le besoin n'est pas encore précisé.",
+"peak": -10.5
+},
+{
+"a": 274.76,
+"b": 278.46,
+"t": "Cliquez sur En savoir plus, décrivez votre besoin et recevez un devis adapté.",
+"peak": -11.5
+},
+{
+"a": 279.31,
+"b": 280.4,
+"t": "Cliquez sur En savoir plus.",
+"peak": -12.6
+},
+{
+"a": 280.76,
+"b": 282.89,
+"t": "Décrivez votre besoin et recevez un devis adapté.",
+"peak": -12.6
+},
+{
+"a": 283.81,
+"b": 284.8,
+"t": "Plus le cahier des charges.",
+"peak": -10.6
+},
+{
+"a": 285.26,
+"b": 286.52,
+"t": "Plus le cahier des charges arrive tôt,",
+"peak": -11.7
+},
+{
+"a": 286.93,
+"b": 289.42,
+"t": "Plus on peut planifier l'intervention sans gêner votre activité.",
+"peak": -11.5
+},
+{
+"a": 290.43,
+"b": 291.7,
+"t": "Plus le cahier des charges arrive tôt,",
+"peak": -10.4
+},
+{
+"a": 292.09,
+"b": 294.74,
+"t": "Plus on peut planifier l'intervention sans gêner votre activité.",
+"peak": -11.5
+},
+{
+"a": 295.82,
+"b": 296.8,
+"t": "Ok, le script 3 maintenant.",
+"peak": -10.2
+},
+{
+"a": 298.87,
+"b": 301.29,
+"t": "Rénovation dans l'aube pour un particulier ou une entreprise ?",
+"peak": -10.8
+},
+{
+"a": 301.68,
+"b": 303.74,
+"t": "Voici comment éviter les retards et les mauvaises surprises.",
+"peak": -10.0
+},
+{
+"a": 304.53,
+"b": 305.53,
+"t": "Un artisan injoignable,",
+"peak": -8.3
+},
+{
+"a": 305.84,
+"b": 306.58,
+"t": "Un chantier qui traîne.",
+"peak": -11.7
+},
+{
+"a": 307.1,
+"b": 308.43,
+"t": "Un devis qui change en cours de route.",
+"peak": -9.7
+},
+{
+"a": 308.78,
+"b": 310.96,
+"t": "Ce sont les trois raisons pour lesquelles les rénovations...",
+"peak": -8.0
+},
+{
+"a": 311.37,
+"b": 313.08,
+"t": "Ce sont les trois raisons pour lesquelles les...",
+"peak": -7.8
+},
+{
+"a": 313.52,
+"b": 315.86,
+"t": "Ce sont les trois raisons pour lesquelles les rénovations tournent mal.",
+"peak": -7.3
+},
+{
+"a": 316.41,
+"b": 317.78,
+"t": "BT Service travaille autrement.",
+"peak": -10.5
+},
+{
+"a": 318.57,
+"b": 318.76,
+"t": "Et voilà.",
+"peak": -16.3
+},
+{
+"a": 319.48,
+"b": 320.23,
+"t": "Réponse rapide.",
+"peak": -10.4
+},
+{
+"a": 320.9,
+"b": 321.12,
+"t": "6.",
+"peak": -17.8
+},
+{
+"a": 321.75,
+"b": 322.5,
+"t": "Ton professionnel ?",
+"peak": -11.9
+},
+{
+"a": 323.2,
+"b": 323.95,
+"t": "Réponse rapide.",
+"peak": -12.2
+},
+{
+"a": 324.36,
+"b": 325.1,
+"t": "Ton professionnel ?",
+"peak": -12.3
+},
+{
+"a": 325.49,
+"b": 326.25,
+"t": "D'il est respecté.",
+"peak": -10.0
+},
+{
+"a": 328.62,
+"b": 329.33,
+"t": "Réponse rapide.",
+"peak": -12.6
+},
+{
+"a": 329.79,
+"b": 330.5,
+"t": "Ton professionnel ?",
+"peak": -12.4
+},
+{
+"a": 330.92,
+"b": 331.61,
+"t": "Délire respecté.",
+"peak": -11.5
+},
+{
+"a": 332.27,
+"b": 333.43,
+"t": "Que vous soyez particuliers !",
+"peak": -8.6
+},
+{
+"a": 333.63,
+"b": 334.3,
+"t": "ou industriel",
+"peak": -10.5
+},
+{
+"a": 334.61,
+"b": 335.53,
+"t": "Vous avez un devis clair.",
+"peak": -9.1
+},
+{
+"a": 336.25,
+"b": 337.36,
+"t": "Adaptez à votre projet.",
+"peak": -6.7
+},
+{
+"a": 337.61,
+"b": 338.51,
+"t": "Ou à votre cahier des charges.",
+"peak": -9.4
+},
+{
+"a": 339.45,
+"b": 340.37,
+"t": "Votre projet est défini ?",
+"peak": -11.2
+},
+{
+"a": 340.63,
+"b": 342.46,
+"t": "Cliquez sur En savoir plus et demandez.",
+"peak": -10.9
+},
+{
+"a": 343.07,
+"b": 345.24,
+"t": "Cliquez sur En savoir plus et demandez votre devise.",
+"peak": -10.1
+},
+{
+"a": 346.01,
+"b": 348.14,
+"t": "Cliquez sur en savoir plus et demandez votre denue.",
+"peak": -7.8
+},
+{
+"a": 349.32,
+"b": 351.43,
+"t": "Cliquez sur « En savoir plus » et demandez votre devis.",
+"peak": -8.2
+},
+{
+"a": 352.75,
+"b": 353.85,
+"t": "On verra ça en cours de chantier.",
+"peak": -10.1
+},
+{
+"a": 354.14,
+"b": 356.56,
+"t": "C'est la phrase qui fait exploser les délais et les budgets.",
+"peak": -9.5
+},
+{
+"a": 357.41,
+"b": 358.42,
+"t": "Un bon devis anticipé.",
+"peak": -10.4
+},
+{
+"a": 358.64,
+"b": 358.77,
+"t": "Tout.",
+"peak": -14.4
+},
+{
+"a": 358.99,
+"b": 359.38,
+"t": "Dès le départ.",
+"peak": -17.5
+},
+{
+"a": 360.21,
+"b": 360.88,
+"t": "Réactivité",
+"peak": -10.1
+},
+{
+"a": 361.3,
+"b": 361.47,
+"t": "Merci.",
+"peak": -16.2
+},
+{
+"a": 362.33,
+"b": 362.96,
+"t": "Réactivité",
+"peak": -10.5
+},
+{
+"a": 363.37,
+"b": 364.88,
+"t": "Réponse rapide par téléphone ou par téléphone.",
+"peak": -9.6
+},
+{
+"a": 365.07,
+"b": 365.43,
+"t": "Ou email.",
+"peak": -13.3
+},
+{
+"a": 366.78,
+"b": 369.01,
+"t": "Professionnalisme, du devis à la fin des travaux.",
+"peak": -11.2
+},
+{
+"a": 369.57,
+"b": 370.57,
+"t": "Respect des délais annoncés.",
+"peak": -9.6
+},
+{
+"a": 371.5,
+"b": 372.1,
+"t": "Particuliers",
+"peak": -10.9
+},
+{
+"a": 373.1,
+"b": 373.32,
+"t": "Partie 1",
+"peak": -12.7
+},
+{
+"a": 375.07,
+"b": 375.67,
+"t": "Particulier",
+"peak": -10.3
+},
+{
+"a": 375.94,
+"b": 376.5,
+"t": "Comme Industrie.",
+"peak": -11.2
+},
+{
+"a": 377.63,
+"b": 378.66,
+"t": "Projet défini dans l'aube ?",
+"peak": -11.1
+},
+{
+"a": 379.16,
+"b": 380.21,
+"t": "Pas pour vous si vous cherchez...",
+"peak": -10.4
+},
+{
+"a": 380.79,
+"b": 382.81,
+"t": "Pas pour vous si vous cherchez uniquement le prix le plus bas.",
+"peak": -7.9
+},
+{
+"a": 383.64,
+"b": 385.89,
+"t": "Cliquez sur En savoir plus de Visite sans engagement.",
+"peak": -11.7
+},
+{
+"a": 386.53,
+"b": 387.66,
+"t": "Les prix des matériaux évoluent.",
+"peak": -12.6
+},
+{
+"a": 388.27,
+"b": 389.28,
+"t": "Les prix des matériaux évoluent.",
+"peak": -10.1
+},
+{
+"a": 389.52,
+"b": 392.52,
+"t": "Et un devis chiffré aujourd'hui vous donne une base claire pour décider.",
+"peak": -10.5
+}
+]

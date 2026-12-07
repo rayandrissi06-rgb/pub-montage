@@ -1,0 +1,7 @@
+"""Jordan — script 4, accroche C « Des boutiques, il y en a déjà partout… ».
+   Lancer depuis la racine : work/.venv/bin/python "client jordan webserve/videos/s04c_une_place_pour_toi/plan.py" puis kit_jordan/bake.py, puis le rendu."""
+import os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "kit_jordan")); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from plan_pub import monter, MUSIQUES_VALEUR
+from s04_corps import CORPS_HL, CTA
+monter(__file__, accroche_hl=['une [place]'], corps_hl=CORPS_HL, cta=CTA, versions=MUSIQUES_VALEUR, corrections={"marques assurées.": "marques à_succès.", "Matisse": "Mathis", "lien en regardant ton": "lien, on regarde ton"})

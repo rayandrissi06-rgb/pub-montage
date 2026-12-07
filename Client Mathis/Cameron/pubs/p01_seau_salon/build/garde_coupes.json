@@ -1,0 +1,194 @@
+{
+ "Script Cameron.m4a|FIN|26.380": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.2,
+  "ecart": 0.12,
+  "elan": [
+   26.47,
+   28.03
+  ],
+  "pause": 0.25,
+  "garde": "Posez le saut avant d'aller vous coucher.",
+  "retire_seul": "En vous disant que vous regardez...",
+  "contexte": "Posez le saut avant d'aller vous coucher en vous disant que vous regardez...",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|DÉBUT|59.540": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": -4.3,
+  "ecart": 0.26,
+  "elan": [
+   58.26,
+   59.31
+  ],
+  "pause": 0.31,
+  "garde": "Puis demain devient la semaine prochaine.",
+  "retire_seul": "Tu...",
+  "contexte": "Et ça demain. Puis demain devient la semaine prochaine. | 2e : En vous disant que vous regarderez ça demain. Puis demain devient la semaine prochaine.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|61.370": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.6,
+  "ecart": 0.29,
+  "elan": [
+   61.63,
+   63.19
+  ],
+  "pause": 0.35,
+  "garde": "Demain devient la semaine prochaine.",
+  "retire_seul": "Pendant ce temps, l'eau passe dans le...",
+  "contexte": "Demain devient la semaine prochaine. Pendant ce temps, l'eau passe dans...",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|83.080": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 0.9,
+  "ecart": 0.04,
+  "elan": [
+   83.09,
+   84.58
+  ],
+  "pause": 0.21,
+  "garde": "atteint la charpente",
+  "retire_seul": "Et ce qui aurait été...",
+  "contexte": "atteint la charpente et ce qui aurait été",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|DÉBUT|90.530": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.9,
+  "ecart": 0.13,
+  "elan": [
+   89.39,
+   90.43
+  ],
+  "pause": 0.28,
+  "garde": "Et ce qui aurait été une réparation ?",
+  "retire_seul": "et si",
+  "contexte": "Et ce qui aurait été une réparation ? | 2e : La réparation devient une rénovation. Et ce qui aurait été une réparation ?",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|93.720": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 6.4,
+  "ecart": 0.04,
+  "elan": [
+   93.73,
+   95.29
+  ],
+  "pause": 0.44,
+  "garde": "devient une rénovation.",
+  "retire_seul": "Cameron, coureur chez Pro.",
+  "contexte": "devient une rénovation. Cameroun, coureur chez Pro.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|DÉBUT|110.610": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 5.3,
+  "ecart": 0.13,
+  "elan": [
+   108.95,
+   110.51
+  ],
+  "pause": 0.38,
+  "garde": "Chez lui, on ne vous voit pas",
+  "retire_seul": "On ne vous vend pas une toiture.",
+  "contexte": "Chez lui, on ne vous vend pas une toiture. Chez lui, on ne vous vend pas une toiture.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|112.990": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.7,
+  "ecart": 0.28,
+  "elan": [
+   113.24,
+   114.8
+  ],
+  "pause": 0.41,
+  "garde": "On ne vous voit pas une toiture neuve.",
+  "retire_seul": "On cherche d'abord d'où vient l'eau.",
+  "contexte": "On ne vous voit pas une toiture neuve. On cherche d'abord d'où vient l'eau.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|124.260": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.9,
+  "ecart": 0.04,
+  "elan": [
+   124.27,
+   125.56
+  ],
+  "pause": 0.47,
+  "garde": "Intervention rapide.",
+  "retire_seul": "A sur...",
+  "contexte": "Intervention rapide, assuré...",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|127.600": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.1,
+  "ecart": 0.04,
+  "elan": [
+   127.61,
+   129.17
+  ],
+  "pause": 0.41,
+  "garde": "Assurance décennale",
+  "retire_seul": "Déplacement et devis gratuit.",
+  "contexte": "Assurance décennale, déplacement et devis gratuit.",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|131.470": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 4.7,
+  "ecart": 0.05,
+  "elan": [
+   131.49,
+   133.05
+  ],
+  "pause": 0.49,
+  "garde": "Placement et devis gratuit.",
+  "retire_seul": "autour de saint",
+  "contexte": "...placement et de vie gratuite autour de saint...",
+  "verdict": "ok"
+ },
+ "Script Cameron.m4a|FIN|139.020": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.3,
+  "ecart": 0.12,
+  "elan": [
+   139.11,
+   140.67
+  ],
+  "pause": 0.18,
+  "garde": "Bourg et Isigny-sur-Mer",
+  "retire_seul": "Remplissez le formulaire ci-dessous.",
+  "contexte": "Bourg et Isigny-sur-Mer, remplissez le formulaire ci-dessous avant que le sonneau ne se déplace.",
+  "verdict": "ok"
+ }
+}

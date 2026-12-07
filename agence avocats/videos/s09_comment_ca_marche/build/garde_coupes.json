@@ -1,0 +1,58 @@
+{
+ "micro_cale.wav|DÉBUT|2314.877": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -22.2,
+  "ecart": 0.25,
+  "elan": [
+   2314.47,
+   2314.66
+  ],
+  "verdict": "ok"
+ },
+ "micro_cale.wav|FIN|2378.507": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 2.3,
+  "ecart": 0.28,
+  "elan": [
+   2378.76,
+   2379.28
+  ],
+  "pause": 0.407,
+  "garde": "Enfin, pour faire ce que vous faites le mieux.",
+  "retire_seul": "Et nous ?",
+  "contexte": "pour faire ce que vous faites le mieux. Et nous, nous nous engageons.",
+  "verdict": "ok"
+ },
+ "micro_cale.wav|FIN|2383.160": {
+  "v": 7,
+  "seek": false,
+  "nature": "souffle",
+  "crete_db": -25.6,
+  "ecart": 0.04,
+  "elan": [
+   2383.17,
+   2383.24
+  ],
+  "verdict": "ok"
+ },
+ "micro_cale.wav|DÉBUT|2379.327": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 3.8,
+  "ecart": 0.16,
+  "elan": [
+   2378.73,
+   2379.2
+  ],
+  "pause": 0.233,
+  "garde": "Nous nous engageons sur un nombre définitive.",
+  "retire_seul": "Et nous ?",
+  "contexte": "...le mieux. Et nous, nous nous engageons sur un nombre défini...",
+  "verdict": "ok"
+ }
+}

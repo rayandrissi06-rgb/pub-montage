@@ -1,0 +1,38 @@
+/* Style webserve — références « WNY » : bande 4:3 sur noir, un mot à la fois, filigrane gris, carton de fin. Mesures dans
+   webserve/analyse/style_reference.md (échelle 1080×1920). */
+@font-face { font-family: "Inter"; src: url("assets/Inter.ttf") format("truetype"); font-weight: 100 900; font-style: normal; }
+html, body { margin: 0; padding: 0; background: #000; width: 1080px; height: 1920px; overflow: hidden; }
+#root { position: relative; width: 1080px; height: 1920px; background: #000; overflow: hidden; }
+
+#band { position: absolute; left: 0; width: 1080px; overflow: hidden; background: #000; }
+#zoomin, #push { position: absolute; inset: 0; transform-origin: 50% 50%; }
+#cam { display: block; width: 1080px; height: 810px; object-fit: cover; }
+
+/* un mot à la fois : blanc, majuscules, ~31 px (capitale de 22,5 px comme les références), contour sombre pour rester lisible partout */
+#caps { position: absolute; left: 0; width: 1080px; height: 0; }
+#caps .w { position: absolute; left: 0; top: 0; width: 1080px; text-align: center; transform: translateY(-50%);
+           font-family: "Inter", sans-serif; font-weight: 600; font-size: 31px; line-height: 1; letter-spacing: 0.01em;
+           color: #fff; opacity: 0; white-space: nowrap;
+           /* contour sombre serré + halo (2026-10-22) : depuis que les mots sont au niveau du torse, ils tombent sur des vêtements clairs
+              (pull crème du reel de la v06, chemise blanche d'un plan de coupe) : l'ombre douce d'avant ne suffisait plus */
+           text-shadow: 0 0 2px rgba(0, 0, 0, 0.95), 0 0 3px rgba(0, 0, 0, 0.9), 0 1px 5px rgba(0, 0, 0, 0.85), 0 2px 12px rgba(0, 0, 0, 0.6); }
+
+/* marque en filigrane, gris translucide (références : y=1245, capitale ~25 px) */
+#mark { position: absolute; left: 0; width: 1080px; text-align: center; transform: translateY(-50%);
+        font-family: "Inter", sans-serif; font-weight: 700; font-size: 34px; line-height: 1; letter-spacing: -0.02em;
+        color: rgba(232, 232, 232, 0.58); }
+
+/* carton de fin : la marque en grand, gris clair, sur noir */
+#outro { position: absolute; inset: 0; background: #000; opacity: 0; display: flex; align-items: center; justify-content: center; }
+#outro .brand { font-family: "Inter", sans-serif; font-weight: 700; font-size: 104px; line-height: 1; letter-spacing: -0.03em;
+                color: #d6d6d6; margin-top: -5px; }
+
+#fontwarm { position: absolute; left: 0; top: 0; opacity: 0; font-family: "Inter", sans-serif; }
+
+/* mot-clé du lead magnet (« AGENDA ») : en gros et en couleur — demande de Reis, 2026-10-17 */
+#caps .w.cle { font-size: 76px; font-weight: 800; letter-spacing: 0.03em; color: #FFC83D;
+               text-shadow: 0 0 3px rgba(0, 0, 0, 0.95), 0 0 5px rgba(0, 0, 0, 0.85), 0 2px 12px rgba(0, 0, 0, 0.7); }
+
+/* vidéo fixe hors de la bande (compose_ws.panel : v08, le minuteur sous la bande) */
+.panel { position: absolute; overflow: hidden; background: #000; }
+.panel video { width: 100%; height: 100%; object-fit: cover; display: block; }

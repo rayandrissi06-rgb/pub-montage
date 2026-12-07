@@ -1,0 +1,5 @@
+dérush : dernière reprise (35:24-37:50, après les réels, « bien faite » selon Mathis) ; accroche 2e prise ; « c'est un problème de système. Sans méthode pour capter… » 5e départ (2186) ; « Je ne vends pas du rêve » 3e prise
+preuve : comme la pub 1 (Lenny 72 650 €, Steve sans le « pour » doublé, vidéo retournée, Ménard)
+reprises (prep) : 4 alertes fausses (réécoutes isolées, 2 fenêtres) — voir reprises_verifiees.json
+sous-titres : « remmené 24... » -> « emmené 24 clients » (Whisper avait perdu « clients » : fix_mots) ; CORRECTIONS communes
+regard : il ne regarde jamais la caméra 1 dans cette prise (outils/regard.py)

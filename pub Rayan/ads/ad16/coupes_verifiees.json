@@ -1,0 +1,14 @@
+[
+ {
+  "rush": "0017",
+  "cote": "FIN",
+  "t": 6.603,
+  "note": "07/11, blanc resserré après « …pour une maison, » (liste lue) : fins_de_mots demande +0,18 s, mais ce qui suit la coupe n'est pas la traîne du mot : palier RÉGULIER de souffle à -34/-38 dB sous la voix (33,37-33,53 de l'ancienne voix montée), puis silence < -40. Respiration ≠ traîne (règle fins de mots) ; masqué de ~20 dB par la musique (13 dB sous la voix). Rendre 0,18 s remettait le blanc de 0,33 s signalé par l'utilisateur."
+ },
+ {
+  "rush": "0011",
+  "cote": "FIN",
+  "t": 119.597,
+  "note": "07/11 v3 (retour « toujours l'erreur à 49 s ») : le verdict v2 (119,263) était FAUX : profil débruité + timbre = « pr » 119,19-119,27, « i » 119,28-119,38, « z » 119,39-119,51, traîne jusqu'à 119,55 ; ce que j'avais pris pour « il » était le « -ise ». La 1re prise « Il vous manque… » démarre à 119,655 (Whisper isolé 119,62-121,2). Fin à 119,597 (-50 dB, 33 dB sous la voix) + fondu 40 ms qui suit la décroissance du z : impossible de laisser 50 ms sous -40 dB sans prendre l'attaque suivante."
+ }
+]

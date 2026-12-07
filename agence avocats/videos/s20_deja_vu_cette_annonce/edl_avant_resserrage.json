@@ -1,0 +1,45 @@
+{
+ "fps": 30,
+ "segments": [
+  {
+   "id": "S1",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3710.12,
+   "frames": 123,
+   "text": "Avocat, vous avez déjà vu cette annonce plusieurs fois. Voici pourquoi."
+  },
+  {
+   "id": "S2",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3794.28,
+   "frames": 518,
+   "text": "Vous vous posez sûrement trois questions. Est-ce que ça marche vraiment ? Maître Daniel se l'est demandé aussi, et reçoit aujourd'hui des dossiers qualifiés chaque mois. Est-ce que c'est risqué ? Non, parce que nous nous engageons sur un nombre défini de dossiers, avec une garantie. Et est-ce que ça va me prendre du temps ?"
+  },
+  {
+   "id": "S3",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3815.92,
+   "frames": 307,
+   "text": "Non, parce que notre équipe s'occupe de tout : génération des prospects, contact, qualification, vérification du besoin et du budget. Il ne reste plus qu'une question."
+  },
+  {
+   "id": "S4",
+   "src": "/Users/timeomarcopoulos/Documents/Buisness/Buisness en cours/Rayan/pub montage/agence avocats/travail/voix/micro_cale.wav",
+   "in": 3829.32,
+   "frames": 245,
+   "text": "Y a-t-il encore une place pour vous ce trimestre ? Nous n'en ouvrons que 5. Donc cliquez ci-dessous pour voir si vous êtes éligible, et notre équipe vous contactera."
+  }
+ ],
+ "grade": "curves=all='0/0 0.25/0.24 0.5/0.505 0.75/0.765 1/0.995',eq=saturation=1.02:contrast=1.035,colorbalance=rm=0.008:bm=-0.008:rh=0.005:bh=-0.005,vignette=PI/7.5",
+ "shots": [
+  {
+   "f": [
+    0,
+    1193
+   ],
+   "type": "cam",
+   "cam": 2,
+   "zoom": 1.0
+  }
+ ]
+}

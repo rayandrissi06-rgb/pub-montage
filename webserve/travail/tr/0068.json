@@ -1,0 +1,3179 @@
+{
+ "text": " Il y a trois ans avec mon meilleur pote on avait rien, pas un euro, on était au bout du rouleau, on s'est associé sur... Il y a trois ans avec mon meilleur pote on était... Il y a trois ans, il y a exactement trois ans avec mon meilleur pote on avait rien, on était au bout du rouleau, on avait pas un euro, puis on s'est associé sur notre business de... Il y a 3 ans avec mon meilleur pote on avait rien, on n'avait pas 1€, on était au bout. Il y a 3 ans avec mon meilleur pote on avait rien, on était au bout du boulot, on n'avait pas 1€. Puis on s'est associé sur notre business et aujourd'hui on a une agence de service qui fait entre 90 et 120 000€ par mois de manière stable. Il y a 3 ans avec mon meilleur ami on n'avait rien, on avait 0€. Il y a trois ans avec mon meilleur ami, on n'avait rien, on n'avait pas un euro, on était au bout du boulot. On s'est associé justement sur notre business. Aujourd'hui, on a une agence de service qui fait entre 90 et 120 000 euros par mois. Et je vais te donner dans cette vidéo les trois signes qui vont te montrer que ça va être la pire décision de ta vie, de t'associer avec une personne. Le dernier va te surprendre. numéro 1 numéro 1 ne t'associe jamais avec un mec qui n'est pas un minimum fit pas besoin du tout que ton associé soit un athlète mais juste si c'est quelqu'un qui est gros qui prend pas soin de lui oublie directement ça va être une très mauvaise idée numéro 2 ne t'associe jamais avec un mec qui n'accepte pas la critique de manière générale et qui se remet jamais en question même dans sa vie de tous les jours et 3 enfin ne te Et trois, enfin ne t'associes jamais avec un associé qui trompe sa copine ou sa femme. Et trois, enfin ne t'associes jamais avec un gars qui trompe sa copine ou sa femme. A bon entendeur.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 8.38,
+   "text": " Il y a trois ans avec mon meilleur pote on avait rien, pas un euro, on était au bout du rouleau, on s'est associé sur...",
+   "tokens": [
+    50365,
+    4416,
+    288,
+    257,
+    19758,
+    1567,
+    4163,
+    1108,
+    41457,
+    280,
+    1370,
+    322,
+    11853,
+    13355,
+    11,
+    1736,
+    517,
+    14206,
+    11,
+    322,
+    11806,
+    1609,
+    15738,
+    1581,
+    18450,
+    306,
+    1459,
+    11,
+    322,
+    262,
+    6,
+    377,
+    4180,
+    526,
+    1022,
+    485,
+    50815
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18213167557349572,
+   "compression_ratio": 2.377483443708609,
+   "no_speech_prob": 0.005295888055115938,
+   "words": [
+    {
+     "word": " Il",
+     "start": 0.0,
+     "end": 0.36,
+     "probability": 0.6669921875
+    },
+    {
+     "word": " y",
+     "start": 0.36,
+     "end": 0.48,
+     "probability": 0.99609375
+    },
+    {
+     "word": " a",
+     "start": 0.48,
+     "end": 0.52,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " trois",
+     "start": 0.52,
+     "end": 0.64,
+     "probability": 0.63671875
+    },
+    {
+     "word": " ans",
+     "start": 0.64,
+     "end": 0.84,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " avec",
+     "start": 0.84,
+     "end": 0.98,
+     "probability": 0.6552734375
+    },
+    {
+     "word": " mon",
+     "start": 0.98,
+     "end": 1.12,
+     "probability": 0.9306640625
+    },
+    {
+     "word": " meilleur",
+     "start": 1.12,
+     "end": 1.32,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " pote",
+     "start": 1.32,
+     "end": 1.54,
+     "probability": 0.99609375
+    },
+    {
+     "word": " on",
+     "start": 1.54,
+     "end": 1.66,
+     "probability": 0.54345703125
+    },
+    {
+     "word": " avait",
+     "start": 1.66,
+     "end": 1.78,
+     "probability": 0.7939453125
+    },
+    {
+     "word": " rien,",
+     "start": 1.78,
+     "end": 4.88,
+     "probability": 0.51953125
+    },
+    {
+     "word": " pas",
+     "start": 5.12,
+     "end": 5.32,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " un",
+     "start": 5.32,
+     "end": 5.5,
+     "probability": 0.96826171875
+    },
+    {
+     "word": " euro,",
+     "start": 5.5,
+     "end": 5.74,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " on",
+     "start": 5.88,
+     "end": 5.98,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " était",
+     "start": 5.98,
+     "end": 6.12,
+     "probability": 0.9921875
+    },
+    {
+     "word": " au",
+     "start": 6.12,
+     "end": 6.28,
+     "probability": 0.998046875
+    },
+    {
+     "word": " bout",
+     "start": 6.28,
+     "end": 6.54,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " du",
+     "start": 6.54,
+     "end": 6.68,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " rouleau,",
+     "start": 6.68,
+     "end": 7.04,
+     "probability": 0.998046875
+    },
+    {
+     "word": " on",
+     "start": 7.12,
+     "end": 7.54,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " s",
+     "start": 7.54,
+     "end": 7.66,
+     "probability": 0.9521484375
+    },
+    {
+     "word": "'est",
+     "start": 7.66,
+     "end": 7.68,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " associé",
+     "start": 7.68,
+     "end": 8.08,
+     "probability": 0.908203125
+    },
+    {
+     "word": " sur...",
+     "start": 8.08,
+     "end": 8.38,
+     "probability": 0.7880859375
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 12.5,
+   "end": 15.38,
+   "text": " Il y a trois ans avec mon meilleur pote on était...",
+   "tokens": [
+    50815,
+    4416,
+    288,
+    257,
+    19758,
+    1567,
+    4163,
+    1108,
+    41457,
+    280,
+    1370,
+    322,
+    11806,
+    485,
+    51165
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18213167557349572,
+   "compression_ratio": 2.377483443708609,
+   "no_speech_prob": 0.005295888055115938,
+   "words": [
+    {
+     "word": " Il",
+     "start": 12.5,
+     "end": 12.82,
+     "probability": 0.98779296875
+    },
+    {
+     "word": " y",
+     "start": 12.82,
+     "end": 12.9,
+     "probability": 1.0
+    },
+    {
+     "word": " a",
+     "start": 12.9,
+     "end": 13.78,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " trois",
+     "start": 13.78,
+     "end": 13.92,
+     "probability": 0.96875
+    },
+    {
+     "word": " ans",
+     "start": 13.92,
+     "end": 14.12,
+     "probability": 1.0
+    },
+    {
+     "word": " avec",
+     "start": 14.12,
+     "end": 14.24,
+     "probability": 0.97509765625
+    },
+    {
+     "word": " mon",
+     "start": 14.24,
+     "end": 14.4,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " meilleur",
+     "start": 14.4,
+     "end": 14.6,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " pote",
+     "start": 14.6,
+     "end": 14.86,
+     "probability": 1.0
+    },
+    {
+     "word": " on",
+     "start": 14.86,
+     "end": 15.0,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " était...",
+     "start": 15.0,
+     "end": 15.38,
+     "probability": 0.98828125
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 16.02,
+   "end": 25.7,
+   "text": " Il y a trois ans, il y a exactement trois ans avec mon meilleur pote on avait rien, on était au bout du rouleau, on avait pas un euro, puis on s'est associé sur notre business de...",
+   "tokens": [
+    51165,
+    4416,
+    288,
+    257,
+    19758,
+    1567,
+    11,
+    1930,
+    288,
+    257,
+    38111,
+    19758,
+    1567,
+    4163,
+    1108,
+    41457,
+    280,
+    1370,
+    322,
+    11853,
+    13355,
+    11,
+    322,
+    11806,
+    1609,
+    15738,
+    1581,
+    18450,
+    306,
+    1459,
+    11,
+    322,
+    11853,
+    1736,
+    517,
+    14206,
+    11,
+    9093,
+    322,
+    262,
+    6,
+    377,
+    4180,
+    526,
+    1022,
+    10349,
+    1606,
+    368,
+    485,
+    51665
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18213167557349572,
+   "compression_ratio": 2.377483443708609,
+   "no_speech_prob": 0.005295888055115938,
+   "words": [
+    {
+     "word": " Il",
+     "start": 16.02,
+     "end": 16.34,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " y",
+     "start": 16.34,
+     "end": 16.38,
+     "probability": 1.0
+    },
+    {
+     "word": " a",
+     "start": 16.38,
+     "end": 16.44,
+     "probability": 0.998046875
+    },
+    {
+     "word": " trois",
+     "start": 16.44,
+     "end": 16.6,
+     "probability": 0.90185546875
+    },
+    {
+     "word": " ans,",
+     "start": 16.6,
+     "end": 17.96,
+     "probability": 0.990234375
+    },
+    {
+     "word": " il",
+     "start": 18.06,
+     "end": 18.42,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " y",
+     "start": 18.42,
+     "end": 18.54,
+     "probability": 1.0
+    },
+    {
+     "word": " a",
+     "start": 18.54,
+     "end": 18.9,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " exactement",
+     "start": 18.9,
+     "end": 19.06,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " trois",
+     "start": 19.06,
+     "end": 19.54,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " ans",
+     "start": 19.54,
+     "end": 19.76,
+     "probability": 1.0
+    },
+    {
+     "word": " avec",
+     "start": 19.76,
+     "end": 19.9,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " mon",
+     "start": 19.9,
+     "end": 20.02,
+     "probability": 1.0
+    },
+    {
+     "word": " meilleur",
+     "start": 20.02,
+     "end": 20.22,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " pote",
+     "start": 20.22,
+     "end": 20.42,
+     "probability": 1.0
+    },
+    {
+     "word": " on",
+     "start": 20.42,
+     "end": 20.54,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " avait",
+     "start": 20.54,
+     "end": 20.68,
+     "probability": 0.947265625
+    },
+    {
+     "word": " rien,",
+     "start": 20.68,
+     "end": 21.04,
+     "probability": 1.0
+    },
+    {
+     "word": " on",
+     "start": 21.08,
+     "end": 21.18,
+     "probability": 1.0
+    },
+    {
+     "word": " était",
+     "start": 21.18,
+     "end": 21.32,
+     "probability": 1.0
+    },
+    {
+     "word": " au",
+     "start": 21.32,
+     "end": 21.48,
+     "probability": 1.0
+    },
+    {
+     "word": " bout",
+     "start": 21.48,
+     "end": 21.64,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " du",
+     "start": 21.64,
+     "end": 21.76,
+     "probability": 1.0
+    },
+    {
+     "word": " rouleau,",
+     "start": 21.76,
+     "end": 22.02,
+     "probability": 1.0
+    },
+    {
+     "word": " on",
+     "start": 22.1,
+     "end": 22.14,
+     "probability": 1.0
+    },
+    {
+     "word": " avait",
+     "start": 22.14,
+     "end": 22.26,
+     "probability": 0.802734375
+    },
+    {
+     "word": " pas",
+     "start": 22.26,
+     "end": 22.5,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " un",
+     "start": 22.5,
+     "end": 22.6,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " euro,",
+     "start": 22.6,
+     "end": 22.82,
+     "probability": 1.0
+    },
+    {
+     "word": " puis",
+     "start": 22.94,
+     "end": 23.3,
+     "probability": 0.96728515625
+    },
+    {
+     "word": " on",
+     "start": 23.3,
+     "end": 23.42,
+     "probability": 1.0
+    },
+    {
+     "word": " s",
+     "start": 23.42,
+     "end": 23.56,
+     "probability": 1.0
+    },
+    {
+     "word": "'est",
+     "start": 23.56,
+     "end": 23.56,
+     "probability": 1.0
+    },
+    {
+     "word": " associé",
+     "start": 23.56,
+     "end": 23.98,
+     "probability": 1.0
+    },
+    {
+     "word": " sur",
+     "start": 23.98,
+     "end": 24.06,
+     "probability": 1.0
+    },
+    {
+     "word": " notre",
+     "start": 24.06,
+     "end": 24.2,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " business",
+     "start": 24.2,
+     "end": 24.48,
+     "probability": 1.0
+    },
+    {
+     "word": " de...",
+     "start": 24.48,
+     "end": 25.7,
+     "probability": 0.99853515625
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 2570,
+   "start": 27.5,
+   "end": 32.44,
+   "text": " Il y a 3 ans avec mon meilleur pote on avait rien, on n'avait pas 1€, on était au bout.",
+   "tokens": [
+    50365,
+    4416,
+    288,
+    257,
+    805,
+    1567,
+    4163,
+    1108,
+    41457,
+    280,
+    1370,
+    322,
+    11853,
+    13355,
+    11,
+    322,
+    297,
+    6,
+    38307,
+    1736,
+    502,
+    28197,
+    11,
+    322,
+    11806,
+    1609,
+    15738,
+    13,
+    50706
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1836913349182625,
+   "compression_ratio": 1.9099526066350712,
+   "no_speech_prob": 0.01637699455022812,
+   "words": [
+    {
+     "word": " Il",
+     "start": 27.5,
+     "end": 27.78,
+     "probability": 0.80908203125
+    },
+    {
+     "word": " y",
+     "start": 27.78,
+     "end": 27.84,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " a",
+     "start": 27.84,
+     "end": 27.9,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " 3",
+     "start": 27.9,
+     "end": 28.0,
+     "probability": 0.56103515625
+    },
+    {
+     "word": " ans",
+     "start": 28.0,
+     "end": 28.3,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " avec",
+     "start": 28.3,
+     "end": 28.44,
+     "probability": 0.50048828125
+    },
+    {
+     "word": " mon",
+     "start": 28.44,
+     "end": 29.84,
+     "probability": 0.8994140625
+    },
+    {
+     "word": " meilleur",
+     "start": 29.84,
+     "end": 30.04,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " pote",
+     "start": 30.04,
+     "end": 30.26,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " on",
+     "start": 30.26,
+     "end": 30.38,
+     "probability": 0.267822265625
+    },
+    {
+     "word": " avait",
+     "start": 30.38,
+     "end": 30.52,
+     "probability": 0.421630859375
+    },
+    {
+     "word": " rien,",
+     "start": 30.52,
+     "end": 30.88,
+     "probability": 0.994140625
+    },
+    {
+     "word": " on",
+     "start": 30.9,
+     "end": 31.0,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " n",
+     "start": 31.0,
+     "end": 31.06,
+     "probability": 0.576171875
+    },
+    {
+     "word": "'avait",
+     "start": 31.06,
+     "end": 31.1,
+     "probability": 0.98876953125
+    },
+    {
+     "word": " pas",
+     "start": 31.1,
+     "end": 31.34,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " 1€,",
+     "start": 31.34,
+     "end": 31.68,
+     "probability": 0.61181640625
+    },
+    {
+     "word": " on",
+     "start": 31.82,
+     "end": 31.94,
+     "probability": 0.998046875
+    },
+    {
+     "word": " était",
+     "start": 31.94,
+     "end": 32.02,
+     "probability": 0.97509765625
+    },
+    {
+     "word": " au",
+     "start": 32.02,
+     "end": 32.18,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " bout.",
+     "start": 32.18,
+     "end": 32.44,
+     "probability": 0.99169921875
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 2570,
+   "start": 33.58,
+   "end": 40.2,
+   "text": " Il y a 3 ans avec mon meilleur pote on avait rien, on était au bout du boulot, on n'avait pas 1€.",
+   "tokens": [
+    50762,
+    4416,
+    288,
+    257,
+    805,
+    1567,
+    4163,
+    1108,
+    41457,
+    280,
+    1370,
+    322,
+    11853,
+    13355,
+    11,
+    322,
+    11806,
+    1609,
+    15738,
+    1581,
+    272,
+    3298,
+    310,
+    11,
+    322,
+    297,
+    6,
+    38307,
+    1736,
+    502,
+    28197,
+    13,
+    51095
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1836913349182625,
+   "compression_ratio": 1.9099526066350712,
+   "no_speech_prob": 0.01637699455022812,
+   "words": [
+    {
+     "word": " Il",
+     "start": 33.58,
+     "end": 33.86,
+     "probability": 0.79296875
+    },
+    {
+     "word": " y",
+     "start": 33.86,
+     "end": 33.94,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " a",
+     "start": 33.94,
+     "end": 34.0,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " 3",
+     "start": 34.0,
+     "end": 34.14,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " ans",
+     "start": 34.14,
+     "end": 34.34,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " avec",
+     "start": 34.34,
+     "end": 34.48,
+     "probability": 0.98779296875
+    },
+    {
+     "word": " mon",
+     "start": 34.48,
+     "end": 34.62,
+     "probability": 0.9697265625
+    },
+    {
+     "word": " meilleur",
+     "start": 34.62,
+     "end": 37.52,
+     "probability": 0.95654296875
+    },
+    {
+     "word": " pote",
+     "start": 37.52,
+     "end": 37.76,
+     "probability": 0.994140625
+    },
+    {
+     "word": " on",
+     "start": 37.76,
+     "end": 37.88,
+     "probability": 0.97314453125
+    },
+    {
+     "word": " avait",
+     "start": 37.88,
+     "end": 38.0,
+     "probability": 0.9365234375
+    },
+    {
+     "word": " rien,",
+     "start": 38.0,
+     "end": 38.34,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " on",
+     "start": 38.36,
+     "end": 38.46,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " était",
+     "start": 38.46,
+     "end": 38.6,
+     "probability": 0.97265625
+    },
+    {
+     "word": " au",
+     "start": 38.6,
+     "end": 38.78,
+     "probability": 0.998046875
+    },
+    {
+     "word": " bout",
+     "start": 38.78,
+     "end": 38.94,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " du",
+     "start": 38.94,
+     "end": 39.06,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " boulot,",
+     "start": 39.06,
+     "end": 39.34,
+     "probability": 0.8857421875
+    },
+    {
+     "word": " on",
+     "start": 39.4,
+     "end": 39.5,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " n",
+     "start": 39.5,
+     "end": 39.54,
+     "probability": 0.86083984375
+    },
+    {
+     "word": "'avait",
+     "start": 39.54,
+     "end": 39.56,
+     "probability": 0.998046875
+    },
+    {
+     "word": " pas",
+     "start": 39.56,
+     "end": 39.8,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " 1€.",
+     "start": 39.8,
+     "end": 40.2,
+     "probability": 0.99365234375
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 2570,
+   "start": 40.56,
+   "end": 46.26,
+   "text": " Puis on s'est associé sur notre business et aujourd'hui on a une agence de service qui fait entre 90 et 120 000€ par mois de manière stable.",
+   "tokens": [
+    51117,
+    30033,
+    322,
+    262,
+    6,
+    377,
+    4180,
+    526,
+    1022,
+    10349,
+    1606,
+    1030,
+    14023,
+    6,
+    10556,
+    322,
+    257,
+    2251,
+    623,
+    655,
+    368,
+    2643,
+    1956,
+    3887,
+    3962,
+    4289,
+    1030,
+    10411,
+    13711,
+    28197,
+    971,
+    19230,
+    368,
+    22267,
+    8351,
+    13,
+    51401
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1836913349182625,
+   "compression_ratio": 1.9099526066350712,
+   "no_speech_prob": 0.01637699455022812,
+   "words": [
+    {
+     "word": " Puis",
+     "start": 40.56,
+     "end": 40.84,
+     "probability": 0.9296875
+    },
+    {
+     "word": " on",
+     "start": 40.84,
+     "end": 40.94,
+     "probability": 0.9755859375
+    },
+    {
+     "word": " s",
+     "start": 40.94,
+     "end": 41.06,
+     "probability": 0.99560546875
+    },
+    {
+     "word": "'est",
+     "start": 41.06,
+     "end": 41.12,
+     "probability": 1.0
+    },
+    {
+     "word": " associé",
+     "start": 41.12,
+     "end": 41.48,
+     "probability": 0.95458984375
+    },
+    {
+     "word": " sur",
+     "start": 41.48,
+     "end": 41.6,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " notre",
+     "start": 41.6,
+     "end": 41.74,
+     "probability": 0.97509765625
+    },
+    {
+     "word": " business",
+     "start": 41.74,
+     "end": 42.0,
+     "probability": 0.998046875
+    },
+    {
+     "word": " et",
+     "start": 42.0,
+     "end": 42.14,
+     "probability": 0.92626953125
+    },
+    {
+     "word": " aujourd",
+     "start": 42.14,
+     "end": 42.32,
+     "probability": 0.99853515625
+    },
+    {
+     "word": "'hui",
+     "start": 42.32,
+     "end": 42.44,
+     "probability": 1.0
+    },
+    {
+     "word": " on",
+     "start": 42.44,
+     "end": 42.52,
+     "probability": 0.9921875
+    },
+    {
+     "word": " a",
+     "start": 42.52,
+     "end": 42.6,
+     "probability": 0.982421875
+    },
+    {
+     "word": " une",
+     "start": 42.6,
+     "end": 42.68,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " agence",
+     "start": 42.68,
+     "end": 42.94,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " de",
+     "start": 42.94,
+     "end": 43.02,
+     "probability": 0.998046875
+    },
+    {
+     "word": " service",
+     "start": 43.02,
+     "end": 43.32,
+     "probability": 0.8662109375
+    },
+    {
+     "word": " qui",
+     "start": 43.32,
+     "end": 43.7,
+     "probability": 0.99169921875
+    },
+    {
+     "word": " fait",
+     "start": 43.7,
+     "end": 43.84,
+     "probability": 0.888671875
+    },
+    {
+     "word": " entre",
+     "start": 43.84,
+     "end": 43.96,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " 90",
+     "start": 43.96,
+     "end": 44.38,
+     "probability": 0.994140625
+    },
+    {
+     "word": " et",
+     "start": 44.38,
+     "end": 44.54,
+     "probability": 0.94921875
+    },
+    {
+     "word": " 120",
+     "start": 44.54,
+     "end": 44.78,
+     "probability": 0.98876953125
+    },
+    {
+     "word": " 000€",
+     "start": 44.78,
+     "end": 45.06,
+     "probability": 0.9072265625
+    },
+    {
+     "word": " par",
+     "start": 45.06,
+     "end": 45.3,
+     "probability": 0.99365234375
+    },
+    {
+     "word": " mois",
+     "start": 45.3,
+     "end": 45.56,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " de",
+     "start": 45.56,
+     "end": 45.84,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " manière",
+     "start": 45.84,
+     "end": 46.02,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " stable.",
+     "start": 46.02,
+     "end": 46.26,
+     "probability": 0.99853515625
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 2570,
+   "start": 49.56,
+   "end": 52.36,
+   "text": " Il y a 3 ans avec mon meilleur ami on n'avait rien, on avait 0€.",
+   "tokens": [
+    51562,
+    4416,
+    288,
+    257,
+    805,
+    1567,
+    4163,
+    1108,
+    41457,
+    33206,
+    322,
+    297,
+    6,
+    38307,
+    13355,
+    11,
+    322,
+    11853,
+    1958,
+    28197,
+    13,
+    51707
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1836913349182625,
+   "compression_ratio": 1.9099526066350712,
+   "no_speech_prob": 0.01637699455022812,
+   "words": [
+    {
+     "word": " Il",
+     "start": 49.56,
+     "end": 49.84,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " y",
+     "start": 49.84,
+     "end": 49.92,
+     "probability": 1.0
+    },
+    {
+     "word": " a",
+     "start": 49.92,
+     "end": 50.12,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " 3",
+     "start": 50.12,
+     "end": 50.22,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " ans",
+     "start": 50.22,
+     "end": 50.4,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " avec",
+     "start": 50.4,
+     "end": 50.5,
+     "probability": 1.0
+    },
+    {
+     "word": " mon",
+     "start": 50.5,
+     "end": 50.64,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " meilleur",
+     "start": 50.64,
+     "end": 50.82,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " ami",
+     "start": 50.82,
+     "end": 51.0,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " on",
+     "start": 51.0,
+     "end": 51.08,
+     "probability": 0.97802734375
+    },
+    {
+     "word": " n",
+     "start": 51.08,
+     "end": 51.22,
+     "probability": 0.36279296875
+    },
+    {
+     "word": "'avait",
+     "start": 51.22,
+     "end": 51.24,
+     "probability": 1.0
+    },
+    {
+     "word": " rien,",
+     "start": 51.24,
+     "end": 51.56,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " on",
+     "start": 51.6,
+     "end": 51.7,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " avait",
+     "start": 51.7,
+     "end": 51.84,
+     "probability": 0.64990234375
+    },
+    {
+     "word": " 0€.",
+     "start": 51.84,
+     "end": 52.36,
+     "probability": 0.99365234375
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 5236,
+   "start": 53.04,
+   "end": 56.62,
+   "text": " Il y a trois ans avec mon meilleur ami, on n'avait rien, on n'avait pas un euro, on était au bout du boulot.",
+   "tokens": [
+    50365,
+    4416,
+    288,
+    257,
+    19758,
+    1567,
+    4163,
+    1108,
+    41457,
+    33206,
+    11,
+    322,
+    297,
+    6,
+    38307,
+    13355,
+    11,
+    322,
+    297,
+    6,
+    38307,
+    1736,
+    517,
+    14206,
+    11,
+    322,
+    11806,
+    1609,
+    15738,
+    1581,
+    272,
+    3298,
+    310,
+    13,
+    50582
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13921783447265626,
+   "compression_ratio": 1.5547445255474452,
+   "no_speech_prob": 0.014497513882815838,
+   "words": [
+    {
+     "word": " Il",
+     "start": 53.04,
+     "end": 53.32,
+     "probability": 0.439453125
+    },
+    {
+     "word": " y",
+     "start": 53.32,
+     "end": 53.6,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " a",
+     "start": 53.6,
+     "end": 53.64,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " trois",
+     "start": 53.64,
+     "end": 53.76,
+     "probability": 0.66943359375
+    },
+    {
+     "word": " ans",
+     "start": 53.76,
+     "end": 53.9,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " avec",
+     "start": 53.9,
+     "end": 54.0,
+     "probability": 0.595703125
+    },
+    {
+     "word": " mon",
+     "start": 54.0,
+     "end": 54.1,
+     "probability": 0.96044921875
+    },
+    {
+     "word": " meilleur",
+     "start": 54.1,
+     "end": 54.28,
+     "probability": 0.97900390625
+    },
+    {
+     "word": " ami,",
+     "start": 54.28,
+     "end": 54.48,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " on",
+     "start": 54.54,
+     "end": 54.64,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " n",
+     "start": 54.64,
+     "end": 54.72,
+     "probability": 0.716796875
+    },
+    {
+     "word": "'avait",
+     "start": 54.72,
+     "end": 54.74,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " rien,",
+     "start": 54.74,
+     "end": 55.0,
+     "probability": 0.990234375
+    },
+    {
+     "word": " on",
+     "start": 55.04,
+     "end": 55.12,
+     "probability": 0.98876953125
+    },
+    {
+     "word": " n",
+     "start": 55.12,
+     "end": 55.16,
+     "probability": 0.98583984375
+    },
+    {
+     "word": "'avait",
+     "start": 55.16,
+     "end": 55.18,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " pas",
+     "start": 55.18,
+     "end": 55.36,
+     "probability": 0.9921875
+    },
+    {
+     "word": " un",
+     "start": 55.36,
+     "end": 55.46,
+     "probability": 0.74658203125
+    },
+    {
+     "word": " euro,",
+     "start": 55.46,
+     "end": 55.62,
+     "probability": 0.9814453125
+    },
+    {
+     "word": " on",
+     "start": 55.76,
+     "end": 55.82,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " était",
+     "start": 55.82,
+     "end": 55.94,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " au",
+     "start": 55.94,
+     "end": 56.06,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " bout",
+     "start": 56.06,
+     "end": 56.24,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " du",
+     "start": 56.24,
+     "end": 56.32,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " boulot.",
+     "start": 56.32,
+     "end": 56.62,
+     "probability": 0.99462890625
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "seek": 5236,
+   "start": 56.9,
+   "end": 58.64,
+   "text": " On s'est associé justement sur notre business.",
+   "tokens": [
+    50605,
+    1282,
+    262,
+    6,
+    377,
+    4180,
+    526,
+    27807,
+    1022,
+    10349,
+    1606,
+    13,
+    50682
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13921783447265626,
+   "compression_ratio": 1.5547445255474452,
+   "no_speech_prob": 0.014497513882815838,
+   "words": [
+    {
+     "word": " On",
+     "start": 56.9,
+     "end": 57.18,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " s",
+     "start": 57.18,
+     "end": 57.3,
+     "probability": 0.9990234375
+    },
+    {
+     "word": "'est",
+     "start": 57.3,
+     "end": 57.36,
+     "probability": 1.0
+    },
+    {
+     "word": " associé",
+     "start": 57.36,
+     "end": 57.82,
+     "probability": 0.9052734375
+    },
+    {
+     "word": " justement",
+     "start": 57.82,
+     "end": 58.02,
+     "probability": 0.98828125
+    },
+    {
+     "word": " sur",
+     "start": 58.02,
+     "end": 58.24,
+     "probability": 0.98779296875
+    },
+    {
+     "word": " notre",
+     "start": 58.24,
+     "end": 58.36,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " business.",
+     "start": 58.36,
+     "end": 58.64,
+     "probability": 0.99853515625
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "seek": 5236,
+   "start": 58.7,
+   "end": 62.26,
+   "text": " Aujourd'hui, on a une agence de service qui fait entre 90 et 120 000 euros par mois.",
+   "tokens": [
+    50689,
+    32650,
+    6,
+    10556,
+    11,
+    322,
+    257,
+    2251,
+    623,
+    655,
+    368,
+    2643,
+    1956,
+    3887,
+    3962,
+    4289,
+    1030,
+    10411,
+    13711,
+    14160,
+    971,
+    19230,
+    13,
+    50863
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13921783447265626,
+   "compression_ratio": 1.5547445255474452,
+   "no_speech_prob": 0.014497513882815838,
+   "words": [
+    {
+     "word": " Aujourd",
+     "start": 58.7,
+     "end": 58.88,
+     "probability": 0.9140625
+    },
+    {
+     "word": "'hui,",
+     "start": 58.88,
+     "end": 59.04,
+     "probability": 1.0
+    },
+    {
+     "word": " on",
+     "start": 59.06,
+     "end": 59.14,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " a",
+     "start": 59.14,
+     "end": 59.18,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " une",
+     "start": 59.18,
+     "end": 59.28,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " agence",
+     "start": 59.28,
+     "end": 59.46,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " de",
+     "start": 59.46,
+     "end": 59.54,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " service",
+     "start": 59.54,
+     "end": 59.86,
+     "probability": 0.8369140625
+    },
+    {
+     "word": " qui",
+     "start": 59.86,
+     "end": 60.22,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " fait",
+     "start": 60.22,
+     "end": 60.32,
+     "probability": 0.9296875
+    },
+    {
+     "word": " entre",
+     "start": 60.32,
+     "end": 60.44,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " 90",
+     "start": 60.44,
+     "end": 60.82,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " et",
+     "start": 60.82,
+     "end": 61.0,
+     "probability": 0.89697265625
+    },
+    {
+     "word": " 120",
+     "start": 61.0,
+     "end": 61.2,
+     "probability": 0.9267578125
+    },
+    {
+     "word": " 000",
+     "start": 61.2,
+     "end": 61.42,
+     "probability": 0.92236328125
+    },
+    {
+     "word": " euros",
+     "start": 61.42,
+     "end": 61.56,
+     "probability": 0.900390625
+    },
+    {
+     "word": " par",
+     "start": 61.56,
+     "end": 62.02,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " mois.",
+     "start": 62.02,
+     "end": 62.26,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "seek": 5236,
+   "start": 62.54,
+   "end": 67.54,
+   "text": " Et je vais te donner dans cette vidéo les trois signes qui vont te montrer que ça va être la pire décision de ta vie,",
+   "tokens": [
+    50880,
+    3790,
+    1506,
+    9369,
+    535,
+    20882,
+    2680,
+    5550,
+    11660,
+    1512,
+    19758,
+    1465,
+    279,
+    1956,
+    14362,
+    535,
+    33116,
+    631,
+    2788,
+    2773,
+    7418,
+    635,
+    280,
+    621,
+    9198,
+    1991,
+    368,
+    1846,
+    4941,
+    11,
+    51127
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13921783447265626,
+   "compression_ratio": 1.5547445255474452,
+   "no_speech_prob": 0.014497513882815838,
+   "words": [
+    {
+     "word": " Et",
+     "start": 62.54,
+     "end": 62.64,
+     "probability": 0.892578125
+    },
+    {
+     "word": " je",
+     "start": 62.64,
+     "end": 62.72,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " vais",
+     "start": 62.72,
+     "end": 62.84,
+     "probability": 1.0
+    },
+    {
+     "word": " te",
+     "start": 62.84,
+     "end": 62.92,
+     "probability": 1.0
+    },
+    {
+     "word": " donner",
+     "start": 62.92,
+     "end": 63.16,
+     "probability": 1.0
+    },
+    {
+     "word": " dans",
+     "start": 63.16,
+     "end": 63.28,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " cette",
+     "start": 63.28,
+     "end": 63.44,
+     "probability": 1.0
+    },
+    {
+     "word": " vidéo",
+     "start": 63.44,
+     "end": 63.72,
+     "probability": 1.0
+    },
+    {
+     "word": " les",
+     "start": 63.72,
+     "end": 64.12,
+     "probability": 0.9443359375
+    },
+    {
+     "word": " trois",
+     "start": 64.12,
+     "end": 64.36,
+     "probability": 0.96484375
+    },
+    {
+     "word": " signes",
+     "start": 64.36,
+     "end": 64.68,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " qui",
+     "start": 64.68,
+     "end": 64.94,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " vont",
+     "start": 64.94,
+     "end": 65.06,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " te",
+     "start": 65.06,
+     "end": 65.18,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " montrer",
+     "start": 65.18,
+     "end": 65.44,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " que",
+     "start": 65.44,
+     "end": 65.8,
+     "probability": 0.9892578125
+    },
+    {
+     "word": " ça",
+     "start": 65.8,
+     "end": 65.92,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " va",
+     "start": 65.92,
+     "end": 66.0,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " être",
+     "start": 66.0,
+     "end": 66.04,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " la",
+     "start": 66.04,
+     "end": 66.14,
+     "probability": 1.0
+    },
+    {
+     "word": " pire",
+     "start": 66.14,
+     "end": 66.5,
+     "probability": 1.0
+    },
+    {
+     "word": " décision",
+     "start": 66.5,
+     "end": 66.96,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " de",
+     "start": 66.96,
+     "end": 67.14,
+     "probability": 1.0
+    },
+    {
+     "word": " ta",
+     "start": 67.14,
+     "end": 67.28,
+     "probability": 1.0
+    },
+    {
+     "word": " vie,",
+     "start": 67.28,
+     "end": 67.54,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "seek": 5236,
+   "start": 67.58,
+   "end": 68.7,
+   "text": " de t'associer avec une personne.",
+   "tokens": [
+    51133,
+    368,
+    256,
+    6,
+    49146,
+    260,
+    4163,
+    2251,
+    17219,
+    13,
+    51188
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13921783447265626,
+   "compression_ratio": 1.5547445255474452,
+   "no_speech_prob": 0.014497513882815838,
+   "words": [
+    {
+     "word": " de",
+     "start": 67.58,
+     "end": 67.72,
+     "probability": 0.998046875
+    },
+    {
+     "word": " t",
+     "start": 67.72,
+     "end": 67.84,
+     "probability": 0.9990234375
+    },
+    {
+     "word": "'associer",
+     "start": 67.84,
+     "end": 68.18,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " avec",
+     "start": 68.18,
+     "end": 68.28,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " une",
+     "start": 68.28,
+     "end": 68.44,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " personne.",
+     "start": 68.44,
+     "end": 68.7,
+     "probability": 1.0
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "seek": 5236,
+   "start": 68.9,
+   "end": 70.12,
+   "text": " Le dernier va te surprendre.",
+   "tokens": [
+    51207,
+    1456,
+    29332,
+    2773,
+    535,
+    1022,
+    32725,
+    265,
+    13,
+    51256
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13921783447265626,
+   "compression_ratio": 1.5547445255474452,
+   "no_speech_prob": 0.014497513882815838,
+   "words": [
+    {
+     "word": " Le",
+     "start": 68.9,
+     "end": 69.18,
+     "probability": 0.8388671875
+    },
+    {
+     "word": " dernier",
+     "start": 69.18,
+     "end": 69.46,
+     "probability": 1.0
+    },
+    {
+     "word": " va",
+     "start": 69.46,
+     "end": 69.6,
+     "probability": 0.80224609375
+    },
+    {
+     "word": " te",
+     "start": 69.6,
+     "end": 69.68,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " surprendre.",
+     "start": 69.68,
+     "end": 70.12,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "seek": 8236,
+   "start": 82.36,
+   "end": 83.0,
+   "text": " numéro 1",
+   "tokens": [
+    50365,
+    49525,
+    502,
+    50449
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18993963094858024,
+   "compression_ratio": 1.782258064516129,
+   "no_speech_prob": 0.0014771983260288835,
+   "words": [
+    {
+     "word": " numéro",
+     "start": 82.36,
+     "end": 82.64,
+     "probability": 0.25927734375
+    },
+    {
+     "word": " 1",
+     "start": 82.64,
+     "end": 83.0,
+     "probability": 0.65087890625
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "seek": 8236,
+   "start": 84.04000000000002,
+   "end": 86.8,
+   "text": " numéro 1 ne t'associe jamais avec un mec qui n'est pas un minimum fit",
+   "tokens": [
+    50449,
+    49525,
+    502,
+    408,
+    256,
+    6,
+    296,
+    539,
+    4260,
+    14540,
+    4163,
+    517,
+    25186,
+    1956,
+    297,
+    6,
+    377,
+    1736,
+    517,
+    7285,
+    3318,
+    50603
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18993963094858024,
+   "compression_ratio": 1.782258064516129,
+   "no_speech_prob": 0.0014771983260288835,
+   "words": [
+    {
+     "word": " numéro",
+     "start": 84.04000000000002,
+     "end": 84.36000000000001,
+     "probability": 0.72412109375
+    },
+    {
+     "word": " 1",
+     "start": 84.36000000000001,
+     "end": 84.68,
+     "probability": 0.7822265625
+    },
+    {
+     "word": " ne",
+     "start": 84.68,
+     "end": 84.84,
+     "probability": 0.5341796875
+    },
+    {
+     "word": " t",
+     "start": 84.84,
+     "end": 84.96,
+     "probability": 0.80517578125
+    },
+    {
+     "word": "'associe",
+     "start": 84.96,
+     "end": 85.16,
+     "probability": 0.9775390625
+    },
+    {
+     "word": " jamais",
+     "start": 85.16,
+     "end": 85.48,
+     "probability": 0.9833984375
+    },
+    {
+     "word": " avec",
+     "start": 85.48,
+     "end": 85.7,
+     "probability": 0.92236328125
+    },
+    {
+     "word": " un",
+     "start": 85.7,
+     "end": 85.78,
+     "probability": 0.9833984375
+    },
+    {
+     "word": " mec",
+     "start": 85.78,
+     "end": 85.92,
+     "probability": 0.982421875
+    },
+    {
+     "word": " qui",
+     "start": 85.92,
+     "end": 86.04,
+     "probability": 0.9453125
+    },
+    {
+     "word": " n",
+     "start": 86.04,
+     "end": 86.1,
+     "probability": 0.4296875
+    },
+    {
+     "word": "'est",
+     "start": 86.1,
+     "end": 86.1,
+     "probability": 0.96630859375
+    },
+    {
+     "word": " pas",
+     "start": 86.1,
+     "end": 86.14,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " un",
+     "start": 86.14,
+     "end": 86.26,
+     "probability": 0.94970703125
+    },
+    {
+     "word": " minimum",
+     "start": 86.26,
+     "end": 86.48,
+     "probability": 0.990234375
+    },
+    {
+     "word": " fit",
+     "start": 86.48,
+     "end": 86.8,
+     "probability": 0.88427734375
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "seek": 8236,
+   "start": 86.8,
+   "end": 89.36,
+   "text": " pas besoin du tout que ton associé soit un athlète",
+   "tokens": [
+    50603,
+    1736,
+    19207,
+    1581,
+    3486,
+    631,
+    2952,
+    4180,
+    526,
+    12703,
+    517,
+    257,
+    392,
+    75,
+    22279,
+    50731
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18993963094858024,
+   "compression_ratio": 1.782258064516129,
+   "no_speech_prob": 0.0014771983260288835,
+   "words": [
+    {
+     "word": " pas",
+     "start": 86.8,
+     "end": 87.26,
+     "probability": 0.90771484375
+    },
+    {
+     "word": " besoin",
+     "start": 87.26,
+     "end": 87.62,
+     "probability": 0.96484375
+    },
+    {
+     "word": " du",
+     "start": 87.62,
+     "end": 87.92,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " tout",
+     "start": 87.92,
+     "end": 88.14,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " que",
+     "start": 88.14,
+     "end": 88.24,
+     "probability": 0.81201171875
+    },
+    {
+     "word": " ton",
+     "start": 88.24,
+     "end": 88.32,
+     "probability": 0.96142578125
+    },
+    {
+     "word": " associé",
+     "start": 88.32,
+     "end": 88.72,
+     "probability": 0.986328125
+    },
+    {
+     "word": " soit",
+     "start": 88.72,
+     "end": 88.86,
+     "probability": 0.859375
+    },
+    {
+     "word": " un",
+     "start": 88.86,
+     "end": 89.02,
+     "probability": 0.98974609375
+    },
+    {
+     "word": " athlète",
+     "start": 89.02,
+     "end": 89.36,
+     "probability": 0.998046875
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "seek": 8236,
+   "start": 89.36,
+   "end": 91.78,
+   "text": " mais juste si c'est quelqu'un qui est gros qui prend pas soin de lui",
+   "tokens": [
+    50731,
+    2420,
+    13016,
+    1511,
+    269,
+    6,
+    377,
+    25283,
+    6,
+    409,
+    1956,
+    871,
+    18638,
+    1956,
+    9866,
+    1736,
+    370,
+    259,
+    368,
+    8783,
+    50852
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18993963094858024,
+   "compression_ratio": 1.782258064516129,
+   "no_speech_prob": 0.0014771983260288835,
+   "words": [
+    {
+     "word": " mais",
+     "start": 89.36,
+     "end": 89.86,
+     "probability": 0.966796875
+    },
+    {
+     "word": " juste",
+     "start": 89.86,
+     "end": 90.04,
+     "probability": 0.97705078125
+    },
+    {
+     "word": " si",
+     "start": 90.04,
+     "end": 90.18,
+     "probability": 0.93994140625
+    },
+    {
+     "word": " c",
+     "start": 90.18,
+     "end": 90.26,
+     "probability": 0.9697265625
+    },
+    {
+     "word": "'est",
+     "start": 90.26,
+     "end": 90.3,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " quelqu",
+     "start": 90.3,
+     "end": 90.46,
+     "probability": 0.9990234375
+    },
+    {
+     "word": "'un",
+     "start": 90.46,
+     "end": 90.54,
+     "probability": 1.0
+    },
+    {
+     "word": " qui",
+     "start": 90.54,
+     "end": 90.72,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " est",
+     "start": 90.72,
+     "end": 90.76,
+     "probability": 0.9912109375
+    },
+    {
+     "word": " gros",
+     "start": 90.76,
+     "end": 91.02,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " qui",
+     "start": 91.02,
+     "end": 91.16,
+     "probability": 0.77392578125
+    },
+    {
+     "word": " prend",
+     "start": 91.16,
+     "end": 91.32,
+     "probability": 0.7509765625
+    },
+    {
+     "word": " pas",
+     "start": 91.32,
+     "end": 91.46,
+     "probability": 0.984375
+    },
+    {
+     "word": " soin",
+     "start": 91.46,
+     "end": 91.6,
+     "probability": 0.95654296875
+    },
+    {
+     "word": " de",
+     "start": 91.6,
+     "end": 91.68,
+     "probability": 0.994140625
+    },
+    {
+     "word": " lui",
+     "start": 91.68,
+     "end": 91.78,
+     "probability": 0.9990234375
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "seek": 8236,
+   "start": 92.5,
+   "end": 94.5,
+   "text": " oublie directement ça va être une très mauvaise idée",
+   "tokens": [
+    50852,
+    2820,
+    5199,
+    414,
+    37297,
+    2788,
+    2773,
+    7418,
+    2251,
+    5732,
+    22074,
+    2757,
+    908,
+    34832,
+    51002
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18993963094858024,
+   "compression_ratio": 1.782258064516129,
+   "no_speech_prob": 0.0014771983260288835,
+   "words": [
+    {
+     "word": " oublie",
+     "start": 92.5,
+     "end": 92.82,
+     "probability": 0.958984375
+    },
+    {
+     "word": " directement",
+     "start": 92.82,
+     "end": 93.14,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " ça",
+     "start": 93.14,
+     "end": 93.48,
+     "probability": 0.95654296875
+    },
+    {
+     "word": " va",
+     "start": 93.48,
+     "end": 93.6,
+     "probability": 0.9931640625
+    },
+    {
+     "word": " être",
+     "start": 93.6,
+     "end": 93.7,
+     "probability": 0.998046875
+    },
+    {
+     "word": " une",
+     "start": 93.7,
+     "end": 93.84,
+     "probability": 0.970703125
+    },
+    {
+     "word": " très",
+     "start": 93.84,
+     "end": 94.02,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " mauvaise",
+     "start": 94.02,
+     "end": 94.32,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " idée",
+     "start": 94.32,
+     "end": 94.5,
+     "probability": 0.99853515625
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "seek": 8236,
+   "start": 98.56,
+   "end": 102.04,
+   "text": " numéro 2 ne t'associe jamais avec un mec qui n'accepte pas la critique de manière générale",
+   "tokens": [
+    51177,
+    49525,
+    568,
+    408,
+    256,
+    6,
+    296,
+    539,
+    4260,
+    14540,
+    4163,
+    517,
+    25186,
+    1956,
+    297,
+    6,
+    24870,
+    68,
+    1736,
+    635,
+    25673,
+    368,
+    22267,
+    45622,
+    1220,
+    51337
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18993963094858024,
+   "compression_ratio": 1.782258064516129,
+   "no_speech_prob": 0.0014771983260288835,
+   "words": [
+    {
+     "word": " numéro",
+     "start": 98.56,
+     "end": 98.88,
+     "probability": 0.9267578125
+    },
+    {
+     "word": " 2",
+     "start": 98.88,
+     "end": 99.14,
+     "probability": 0.9150390625
+    },
+    {
+     "word": " ne",
+     "start": 99.14,
+     "end": 99.28,
+     "probability": 0.9794921875
+    },
+    {
+     "word": " t",
+     "start": 99.28,
+     "end": 99.4,
+     "probability": 0.9970703125
+    },
+    {
+     "word": "'associe",
+     "start": 99.4,
+     "end": 99.6,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " jamais",
+     "start": 99.6,
+     "end": 99.92,
+     "probability": 0.994140625
+    },
+    {
+     "word": " avec",
+     "start": 99.92,
+     "end": 100.16,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " un",
+     "start": 100.16,
+     "end": 100.3,
+     "probability": 0.99658203125
+    },
+    {
+     "word": " mec",
+     "start": 100.3,
+     "end": 100.44,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " qui",
+     "start": 100.44,
+     "end": 100.52,
+     "probability": 0.9765625
+    },
+    {
+     "word": " n",
+     "start": 100.52,
+     "end": 100.58,
+     "probability": 0.99853515625
+    },
+    {
+     "word": "'accepte",
+     "start": 100.58,
+     "end": 100.84,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " pas",
+     "start": 100.84,
+     "end": 101.02,
+     "probability": 0.998046875
+    },
+    {
+     "word": " la",
+     "start": 101.02,
+     "end": 101.12,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " critique",
+     "start": 101.12,
+     "end": 101.38,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " de",
+     "start": 101.38,
+     "end": 101.54,
+     "probability": 0.998046875
+    },
+    {
+     "word": " manière",
+     "start": 101.54,
+     "end": 101.66,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " générale",
+     "start": 101.66,
+     "end": 102.04,
+     "probability": 0.9990234375
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "seek": 8236,
+   "start": 102.04,
+   "end": 104.64,
+   "text": " et qui se remet jamais en question même dans sa vie de tous les jours",
+   "tokens": [
+    51337,
+    1030,
+    1956,
+    369,
+    890,
+    302,
+    14540,
+    465,
+    1168,
+    5698,
+    2680,
+    601,
+    4941,
+    368,
+    8317,
+    1512,
+    20724,
+    51487
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18993963094858024,
+   "compression_ratio": 1.782258064516129,
+   "no_speech_prob": 0.0014771983260288835,
+   "words": [
+    {
+     "word": " et",
+     "start": 102.04,
+     "end": 102.16,
+     "probability": 0.765625
+    },
+    {
+     "word": " qui",
+     "start": 102.16,
+     "end": 102.22,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " se",
+     "start": 102.22,
+     "end": 102.28,
+     "probability": 0.78564453125
+    },
+    {
+     "word": " remet",
+     "start": 102.28,
+     "end": 102.38,
+     "probability": 0.99609375
+    },
+    {
+     "word": " jamais",
+     "start": 102.38,
+     "end": 102.6,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " en",
+     "start": 102.6,
+     "end": 103.06,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " question",
+     "start": 103.06,
+     "end": 103.4,
+     "probability": 0.99609375
+    },
+    {
+     "word": " même",
+     "start": 103.4,
+     "end": 103.72,
+     "probability": 0.9609375
+    },
+    {
+     "word": " dans",
+     "start": 103.72,
+     "end": 104.0,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " sa",
+     "start": 104.0,
+     "end": 104.12,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " vie",
+     "start": 104.12,
+     "end": 104.22,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " de",
+     "start": 104.22,
+     "end": 104.32,
+     "probability": 0.97021484375
+    },
+    {
+     "word": " tous",
+     "start": 104.32,
+     "end": 104.38,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " les",
+     "start": 104.38,
+     "end": 104.48,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " jours",
+     "start": 104.48,
+     "end": 104.64,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "seek": 8236,
+   "start": 109.44,
+   "end": 110.98,
+   "text": " et 3 enfin ne te",
+   "tokens": [
+    51727,
+    1030,
+    805,
+    25059,
+    408,
+    535,
+    51827
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.18993963094858024,
+   "compression_ratio": 1.782258064516129,
+   "no_speech_prob": 0.0014771983260288835,
+   "words": [
+    {
+     "word": " et",
+     "start": 109.44,
+     "end": 109.76,
+     "probability": 0.966796875
+    },
+    {
+     "word": " 3",
+     "start": 109.76,
+     "end": 110.06,
+     "probability": 0.94921875
+    },
+    {
+     "word": " enfin",
+     "start": 110.06,
+     "end": 110.56,
+     "probability": 0.97021484375
+    },
+    {
+     "word": " ne",
+     "start": 110.56,
+     "end": 110.88,
+     "probability": 0.76318359375
+    },
+    {
+     "word": " te",
+     "start": 110.88,
+     "end": 110.98,
+     "probability": 0.97216796875
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "seek": 11236,
+   "start": 114.33999999999999,
+   "end": 120.06,
+   "text": " Et trois, enfin ne t'associes jamais avec un associé qui trompe sa copine ou sa femme.",
+   "tokens": [
+    50365,
+    3790,
+    19758,
+    11,
+    25059,
+    408,
+    256,
+    6,
+    296,
+    539,
+    4629,
+    14540,
+    4163,
+    517,
+    4180,
+    526,
+    1956,
+    504,
+    298,
+    494,
+    601,
+    2971,
+    533,
+    2820,
+    601,
+    27427,
+    13,
+    50754
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16575151681900024,
+   "compression_ratio": 1.7735849056603774,
+   "no_speech_prob": 0.07144831866025925,
+   "words": [
+    {
+     "word": " Et",
+     "start": 114.33999999999999,
+     "end": 114.82,
+     "probability": 0.52099609375
+    },
+    {
+     "word": " trois,",
+     "start": 114.82,
+     "end": 115.0,
+     "probability": 0.43310546875
+    },
+    {
+     "word": " enfin",
+     "start": 115.14,
+     "end": 115.38,
+     "probability": 0.90185546875
+    },
+    {
+     "word": " ne",
+     "start": 115.38,
+     "end": 115.6,
+     "probability": 0.76220703125
+    },
+    {
+     "word": " t",
+     "start": 115.6,
+     "end": 115.72,
+     "probability": 0.9794921875
+    },
+    {
+     "word": "'associes",
+     "start": 115.72,
+     "end": 117.46,
+     "probability": 0.83349609375
+    },
+    {
+     "word": " jamais",
+     "start": 117.46,
+     "end": 117.78,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " avec",
+     "start": 117.78,
+     "end": 118.02,
+     "probability": 0.97802734375
+    },
+    {
+     "word": " un",
+     "start": 118.02,
+     "end": 118.18,
+     "probability": 0.99560546875
+    },
+    {
+     "word": " associé",
+     "start": 118.18,
+     "end": 118.56,
+     "probability": 0.625
+    },
+    {
+     "word": " qui",
+     "start": 118.56,
+     "end": 118.66,
+     "probability": 0.99609375
+    },
+    {
+     "word": " trompe",
+     "start": 118.66,
+     "end": 118.92,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " sa",
+     "start": 118.92,
+     "end": 119.02,
+     "probability": 0.998046875
+    },
+    {
+     "word": " copine",
+     "start": 119.02,
+     "end": 119.44,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " ou",
+     "start": 119.44,
+     "end": 119.58,
+     "probability": 0.9921875
+    },
+    {
+     "word": " sa",
+     "start": 119.58,
+     "end": 119.76,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " femme.",
+     "start": 119.76,
+     "end": 120.06,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "seek": 11236,
+   "start": 120.66,
+   "end": 132.56,
+   "text": " Et trois, enfin ne t'associes jamais avec un gars qui trompe sa copine ou sa femme.",
+   "tokens": [
+    50804,
+    3790,
+    19758,
+    11,
+    25059,
+    408,
+    256,
+    6,
+    296,
+    539,
+    4629,
+    14540,
+    4163,
+    517,
+    35542,
+    1956,
+    504,
+    298,
+    494,
+    601,
+    2971,
+    533,
+    2820,
+    601,
+    27427,
+    13,
+    51378
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16575151681900024,
+   "compression_ratio": 1.7735849056603774,
+   "no_speech_prob": 0.07144831866025925,
+   "words": [
+    {
+     "word": " Et",
+     "start": 120.66,
+     "end": 121.14,
+     "probability": 0.422119140625
+    },
+    {
+     "word": " trois,",
+     "start": 121.14,
+     "end": 121.44,
+     "probability": 0.9970703125
+    },
+    {
+     "word": " enfin",
+     "start": 121.56,
+     "end": 124.36,
+     "probability": 0.8388671875
+    },
+    {
+     "word": " ne",
+     "start": 124.36,
+     "end": 126.2,
+     "probability": 0.994140625
+    },
+    {
+     "word": " t",
+     "start": 126.2,
+     "end": 126.34,
+     "probability": 1.0
+    },
+    {
+     "word": "'associes",
+     "start": 126.34,
+     "end": 126.62,
+     "probability": 0.9990234375
+    },
+    {
+     "word": " jamais",
+     "start": 126.62,
+     "end": 127.0,
+     "probability": 1.0
+    },
+    {
+     "word": " avec",
+     "start": 127.0,
+     "end": 127.52,
+     "probability": 0.994140625
+    },
+    {
+     "word": " un",
+     "start": 127.52,
+     "end": 128.66,
+     "probability": 0.724609375
+    },
+    {
+     "word": " gars",
+     "start": 128.66,
+     "end": 131.0,
+     "probability": 0.80078125
+    },
+    {
+     "word": " qui",
+     "start": 131.0,
+     "end": 131.14,
+     "probability": 1.0
+    },
+    {
+     "word": " trompe",
+     "start": 131.14,
+     "end": 131.36,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " sa",
+     "start": 131.36,
+     "end": 131.48,
+     "probability": 0.99951171875
+    },
+    {
+     "word": " copine",
+     "start": 131.48,
+     "end": 131.98,
+     "probability": 1.0
+    },
+    {
+     "word": " ou",
+     "start": 131.98,
+     "end": 132.14,
+     "probability": 0.99853515625
+    },
+    {
+     "word": " sa",
+     "start": 132.14,
+     "end": 132.28,
+     "probability": 1.0
+    },
+    {
+     "word": " femme.",
+     "start": 132.28,
+     "end": 132.56,
+     "probability": 0.99951171875
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "seek": 11236,
+   "start": 132.64,
+   "end": 133.48,
+   "text": " A bon entendeur.",
+   "tokens": [
+    51392,
+    316,
+    4428,
+    948,
+    5445,
+    374,
+    13,
+    51425
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16575151681900024,
+   "compression_ratio": 1.7735849056603774,
+   "no_speech_prob": 0.07144831866025925,
+   "words": [
+    {
+     "word": " A",
+     "start": 132.64,
+     "end": 132.9,
+     "probability": 0.5693359375
+    },
+    {
+     "word": " bon",
+     "start": 132.9,
+     "end": 133.06,
+     "probability": 0.9873046875
+    },
+    {
+     "word": " entendeur.",
+     "start": 133.06,
+     "end": 133.48,
+     "probability": 0.98486328125
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

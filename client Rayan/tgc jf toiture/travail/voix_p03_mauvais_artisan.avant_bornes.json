@@ -1,0 +1,21 @@
+{"src": "client Rayan/tgc jf toiture/voix off/jf_voix_scripts_2-4.m4a", "morceaux": "client Rayan/tgc jf toiture/travail/voix/jf_voix_scripts_2-4.json", "tempo": 1.0, "son": "client Rayan/tgc jf toiture/travail/jf_voix_scripts_2-4_sansreverb.wav", "_son": "17/11 : réverb de la pièce retirée (work/outils/dereverb/sans_reverb.py, Roformer mono) ; bornes et contrôles toujours sur src", "_note": "voix enregistrée par l'utilisateur (06/11 02:18, Téléchargements « The Wabi 6.m4a » -> voix off/jf_voix_scripts_2-4.m4a : scripts 2, 3, 4 à la suite) ; script 3 « La peur du mauvais artisan » ; dernière bonne prise de chaque phrase ; doutes : travail/ecoute_doutes.txt", "keep": [
+  [41, "Vous avez peur de tomber sur un couvreur qui disparaît en plein chantier ?"],
+  [47, "Vous avez peut-être déjà entendu l'histoire d'un voisin :", {"gap": 0.42}],
+  [48, "des retards,"],
+  [49, "un chantier laissé sale,"],
+  [50, "des appels sans réponse. Alors vous hésitez à lancer vos travaux."],
+  [51, "Et c'est normal.", {"gap": 0.42}],
+  [53, "Une toiture, c'est un gros investissement,"],
+  [54, "et c'est ce qui protège toute votre famille."],
+  [55, "Chez TGC JF Toiture,", {"gap": 0.42}],
+  [56, "voilà comment ça se passe."],
+  [57, "Un diagnostic sur place."],
+  [58, "Un devis écrit sous 24 à 48 heures."],
+  [59, "Des travaux réalisés avec du matériel professionnel."],
+  [61, "Un chantier nettoyé avant qu'on vous le rende."],
+  [64, "Et surtout, quelqu'un qui décroche son téléphone quand vous appelez."],
+  [66, "Vous nous posez toutes vos questions avant de vous engager.", {"gap": 0.42}],
+  [68, "On préfère que vous soyez serein plutôt que pressé."],
+  [71, "Parlez-nous de votre toiture via le formulaire ci-dessous.", {"gap": 0.42}],
+  [72, "Devis gratuit et sans engagement."]
+]}

@@ -1,0 +1,16 @@
+[
+ {
+  "rush": "0069",
+  "cote": "DÉBUT",
+  "t": 31.29,
+  "note": "« je vais t'expliquer comment trouver… » : le faux départ « Donc je vais t'ex… » s'éteint à 31,28 (résidu grave -20 dB, pas de sifflement 4-10 kHz) ; « je » attaque à 31,37 (spectre, 04/11)"
+ },
+ {
+  "rush": "0069",
+  "cote": "DÉBUT",
+  "t": 31.29,
+  "valide_par": "claude_preuves",
+  "date": "2026-11-09",
+  "preuve": "voix (fenêtre décalée) : « Donc je vais t'expliquer comment trouver l'associé… » ; début entier, rien de redit ; texte logique après « …plusieurs millions de personnes. »"
+ }
+]

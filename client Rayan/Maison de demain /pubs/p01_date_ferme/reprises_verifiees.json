@@ -1,0 +1,7 @@
+[
+ {"t": 15.2, "verdict": "faux", "note": "« Merci. » = inspiration de la voix générée (35-43 dB sous la voix), effacée par voix_ia.py ; le contexte transcrit seul : « Résultat, le projet reste en attente d'un créneau »"},
+ {"t": 59.0, "verdict": "faux", "note": "« Plus de cas » / « Plus de quilles » : Whisper sur le bout « Plus de » seul ; en contexte « plus de 40 ans d'expérience dans les Bouches-du-Rhône »"},
+ {"t": 24.3, "verdict": "faux", "note": "« Cliquez sur « Faire » » et « plus » doublé (reprises_fines) : spectre 23,5-25,4 s = « Cli-quez / sur / en sa-voir / plus / pour », un seul « plus » ; en contexte « Cliquez sur « En savoir plus » pour recevoir votre devis gratuit »"},
+ {"t": 67.9, "verdict": "faux", "note": "même motif au 2e appel (« Cliquez sur « Faire » ») : bout coupé avant « en savoir plus »"},
+ {"t": 43.0, "verdict": "faux", "note": "« Devis » entendu « Deux vies » : homophone, déjà constaté sur Diagonales (« De vie claire ») ; « Éguilles » écrit « Aiguille » par Whisper (même prononciation)"}
+]

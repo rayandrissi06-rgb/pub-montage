@@ -1,0 +1,233 @@
+{
+ "dur": 41.146,
+ "segments": [
+  {
+   "k": 41,
+   "text": "Vous avez peur de tomber sur un couvreur qui disparaît en plein chantier ?",
+   "t0": 0.25,
+   "t1": 3.328,
+   "raw": [
+    106.28,
+    109.39
+   ],
+   "gain": -0.6,
+   "gap": 0.25
+  },
+  {
+   "k": 47,
+   "text": "Vous avez peut-être déjà entendu l'histoire d'un voisin :",
+   "t0": 3.748,
+   "t1": 5.668,
+   "raw": [
+    120.59,
+    122.54
+   ],
+   "gain": 0.1,
+   "gap": 0.42
+  },
+  {
+   "k": 48,
+   "text": "des retards,",
+   "t0": 5.888,
+   "t1": 6.586,
+   "raw": [
+    122.79,
+    123.52
+   ],
+   "gain": -0.9,
+   "gap": 0.22
+  },
+  {
+   "k": 49,
+   "text": "un chantier laissé sale,",
+   "t0": 6.686,
+   "t1": 7.873,
+   "raw": [
+    123.62,
+    124.84
+   ],
+   "gain": 0.9,
+   "gap": 0.1
+  },
+  {
+   "k": 50,
+   "text": "des appels sans réponse. Alors vous hésitez à lancer vos travaux.",
+   "t0": 8.013,
+   "t1": 10.763,
+   "raw": [
+    125.0,
+    127.79
+   ],
+   "gain": -0.7,
+   "gap": 0.14
+  },
+  {
+   "k": 51,
+   "text": "Et c'est normal.",
+   "t0": 11.183,
+   "t1": 11.859,
+   "raw": [
+    128.29,
+    129.0
+   ],
+   "gain": -1.4,
+   "gap": 0.42
+  },
+  {
+   "k": 53,
+   "text": "Une toiture, c'est un gros investissement,",
+   "t0": 12.139,
+   "t1": 13.726,
+   "raw": [
+    132.69,
+    134.31
+   ],
+   "gain": -0.4,
+   "gap": 0.28
+  },
+  {
+   "k": 54,
+   "text": "et c'est ce qui protège toute votre famille.",
+   "t0": 13.866,
+   "t1": 15.372,
+   "raw": [
+    134.84,
+    136.38
+   ],
+   "gain": 2.5,
+   "gap": 0.14
+  },
+  {
+   "k": 55,
+   "text": "Chez TGC JF Toiture,",
+   "t0": 15.792,
+   "t1": 17.395,
+   "raw": [
+    136.77,
+    138.42
+   ],
+   "gain": -0.9,
+   "gap": 0.42
+  },
+  {
+   "k": 56,
+   "text": "voilà comment ça se passe.",
+   "t0": 17.455,
+   "t1": 18.507,
+   "raw": [
+    138.42,
+    139.51
+   ],
+   "gain": 0.7,
+   "gap": 0.06
+  },
+  {
+   "k": 57,
+   "text": "Un diagnostic sur place.",
+   "t0": 18.787,
+   "t1": 20.079,
+   "raw": [
+    139.79,
+    141.12
+   ],
+   "gain": -1.1,
+   "gap": 0.28
+  },
+  {
+   "k": 58,
+   "text": "Un devis écrit sous 24 à 48 heures.",
+   "t0": 20.269,
+   "t1": 22.871,
+   "raw": [
+    141.31,
+    143.94
+   ],
+   "gain": 0.9,
+   "gap": 0.19
+  },
+  {
+   "k": 59,
+   "text": "Des travaux réalisés avec du matériel professionnel.",
+   "t0": 23.051,
+   "t1": 25.906,
+   "raw": [
+    143.94,
+    146.84
+   ],
+   "gain": 0.0,
+   "gap": 0.18
+  },
+  {
+   "k": 61,
+   "text": "Un chantier nettoyé avant qu'on vous le rende.",
+   "t0": 26.186,
+   "t1": 28.114,
+   "raw": [
+    148.38,
+    150.35
+   ],
+   "gain": -0.8,
+   "gap": 0.28
+  },
+  {
+   "k": 64,
+   "text": "Et surtout, quelqu'un qui décroche son téléphone quand vous appelez.",
+   "t0": 28.394,
+   "t1": 30.626,
+   "raw": [
+    155.43,
+    157.69
+   ],
+   "gain": 1.8,
+   "gap": 0.28
+  },
+  {
+   "k": 66,
+   "text": "Vous nous posez toutes vos questions avant de vous engager.",
+   "t0": 31.046,
+   "t1": 33.221,
+   "raw": [
+    160.27,
+    162.48
+   ],
+   "gain": 0.1,
+   "gap": 0.42
+  },
+  {
+   "k": 68,
+   "text": "On préfère que vous soyez serein plutôt que pressé.",
+   "t0": 33.501,
+   "t1": 35.783,
+   "raw": [
+    165.75,
+    168.07
+   ],
+   "gain": 1.7,
+   "gap": 0.28
+  },
+  {
+   "k": 71,
+   "text": "Parlez-nous de votre toiture via le formulaire ci-dessous.",
+   "t0": 36.203,
+   "t1": 38.286,
+   "raw": [
+    172.04,
+    174.16
+   ],
+   "gain": -0.8,
+   "gap": 0.42
+  },
+  {
+   "k": 72,
+   "text": "Devis gratuit et sans engagement.",
+   "t0": 38.486,
+   "t1": 40.04,
+   "raw": [
+    174.36,
+    175.96
+   ],
+   "gain": 1.0,
+   "gap": 0.2
+  }
+ ]
+}

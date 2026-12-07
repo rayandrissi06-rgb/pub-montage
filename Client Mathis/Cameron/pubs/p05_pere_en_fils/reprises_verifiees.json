@@ -1,0 +1,12 @@
+[
+ {
+  "t": 21.66,
+  "verdict": "faux",
+  "note": "reprises_fines m212 « écrite et réalisée par » : 2 fenêtres « Des garanties écrites. » | « Et une assurance décennale. » (14/11)"
+ },
+ {
+  "t": 40.0,
+  "verdict": "faux",
+  "note": "relecture m225 fin « et » : après « ci-dessous » (éteint 413,58) respiration -46 dB puis silence ; le « Et » raté (226) attaque à 413,91 > borne 413,88 ; texte attendu 128/129, aucun EN PLUS (14/11)"
+ }
+]

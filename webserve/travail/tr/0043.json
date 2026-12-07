@@ -1,0 +1,30 @@
+{
+ "text": " ...",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 1.24,
+   "text": " ...",
+   "tokens": [
+    50364,
+    1097,
+    50604
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -1.1260658502578735,
+   "compression_ratio": 0.2727272727272727,
+   "no_speech_prob": 0.5098748207092285,
+   "words": [
+    {
+     "word": " ...",
+     "start": 0.0,
+     "end": 1.24,
+     "probability": 0.05859375
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}

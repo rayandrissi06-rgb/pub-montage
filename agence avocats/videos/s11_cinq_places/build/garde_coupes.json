@@ -1,0 +1,34 @@
+{
+ "micro_cale.wav|FIN|2501.873": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.9,
+  "ecart": 0.07,
+  "elan": [
+   2501.91,
+   2503.47
+  ],
+  "pause": 0.163,
+  "garde": "Avocat indépendant.",
+  "retire_seul": "Il ne reste plus que 5 places.",
+  "contexte": "... | 2e : Avocats indépendants, il ne reste plus que 5 places ce trimestre.",
+  "verdict": "ok"
+ },
+ "micro_cale.wav|DÉBUT|2564.183": {
+  "v": 7,
+  "seek": false,
+  "nature": "voix",
+  "crete_db": 1.8,
+  "ecart": 0.24,
+  "elan": [
+   2563.32,
+   2563.97
+  ],
+  "pause": 0.357,
+  "garde": "notre équipe vous contacte.",
+  "retire_seul": "Notre équipe.",
+  "contexte": "Notre équipe vous contacte.",
+  "verdict": "ok"
+ }
+}

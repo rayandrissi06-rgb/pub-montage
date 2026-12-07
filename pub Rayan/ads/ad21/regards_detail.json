@@ -1,0 +1,102 @@
+[
+ {
+  "t0": 4.7,
+  "t1": 5.1,
+  "morceau": "S1",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Alors comment",
+  "i0": 15,
+  "i1": 16
+ },
+ {
+  "t0": 24.8,
+  "t1": 25.1,
+  "morceau": "S6",
+  "sens": "droite",
+  "silence": false,
+  "mots": "d'autres termes,",
+  "i0": 81,
+  "i1": 82
+ },
+ {
+  "t0": 25.3,
+  "t1": 25.4,
+  "morceau": "S6",
+  "sens": "droite",
+  "silence": false,
+  "mots": "termes, plus",
+  "i0": 82,
+  "i1": 83
+ },
+ {
+  "t0": 26.4,
+  "t1": 26.6,
+  "morceau": "S6",
+  "sens": "droite",
+  "silence": false,
+  "mots": "plus",
+  "i0": 87,
+  "i1": 87
+ },
+ {
+  "t0": 27.9,
+  "t1": 28.4,
+  "morceau": "S6",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Le but est",
+  "i0": 91,
+  "i1": 93
+ },
+ {
+  "t0": 29.6,
+  "t1": 29.9,
+  "morceau": "S7",
+  "sens": "droite",
+  "silence": false,
+  "mots": "vous faites de",
+  "i0": 101,
+  "i1": 103
+ },
+ {
+  "t0": 30.4,
+  "t1": 30.8,
+  "morceau": "S7",
+  "sens": "gauche",
+  "silence": false,
+  "mots": "c'est-à-dire convaincre",
+  "i0": 105,
+  "i1": 106
+ },
+ {
+  "t0": 36.9,
+  "t1": 37.5,
+  "morceau": "S8",
+  "sens": "droite",
+  "silence": false,
+  "mots": "Cliquez sur en",
+  "i0": 127,
+  "i1": 129
+ },
+ {
+  "t0": 41.6,
+  "t1": 41.9,
+  "morceau": "S10",
+  "sens": "bas",
+  "silence": false,
+  "mots": "Je vous",
+  "i0": 145,
+  "i1": 146
+ },
+ {
+  "t0": 44.8,
+  "t1": 45.0,
+  "morceau": "S10",
+  "sens": "droite",
+  "silence": false,
+  "mots": "dans votre",
+  "i0": 159,
+  "i1": 160
+ }
+]

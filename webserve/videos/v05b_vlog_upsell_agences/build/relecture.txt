@@ -1,0 +1,14 @@
+Relecture de la voix — vidéo 05b (2026-10-20), voix finale 128,57 s
+reprises_fines.py : 0 alerte. reprises.py : 0 REPRISE ; raccords « mot rogné ? » réécoutés : mots présents (Kalim au téléphone : fenêtre
+trop courte ; « comment tu vas » -> « comme tu vois », « Client content » -> « en comptant », « chantier signé » -> « je suis en
+Tchétchénie » : déformations de Whisper). « …comme ça. [Mais] en fait » : 1 écoute sur 3 entend « Mais », le profil montre un son de
+40 ms (souffle ?) — sous-titre laissé.
+controle_coupes.py : toutes les coupes au vrai silence, sauf « Allô ? | Oui ? » et la fin de « Magnifique » (1-2 dB au-dessus du fond
+du restaurant) et 2 mots collés sans autre creux possible (« … faire fuir » retiré en entier ; « Magnifique » / bruit de caméra).
+Mots étirés (12) écoutés un par un : pauses ou « voilà » avalés, aucune reprise.
+
+v2 (2026-10-21, accroche) : reprises.py 0 alerte REPRISE. reprises_fines : 2 « merci » (119,9 et 123,7 s) = inventions de Whisper dans
+le bruit du restaurant (passage identique à la v1). texte_attendu : écarts = bruits de Whisper déjà présents en v1 ; « mais » avant
+« en fait » (108,1 s) NON dit (écoute isolée 646,00-646,45 « Comme ça. », 646,03-648,60 « Comme ça. En fait, quand… ») ; « donc »
+après « 1397 euros » NON dit (649,80-651,24 « 1397 euros. », profil : fond après 651,02) ; « moi » dans « Bon, je vais le faire » :
+même morceau qu'en v1.

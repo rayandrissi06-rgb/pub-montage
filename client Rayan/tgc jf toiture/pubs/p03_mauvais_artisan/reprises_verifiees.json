@@ -1,0 +1,16 @@
+[
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "reprises_fines : 8 morceaux (m41, m47, m54, m61, m64, m66, m68, m71)",
+  "note": "OK : inventions de Whisper sur les bouts coupés (« sous-titres par Jérémy Diaz », « abonnez-vous », « applaudissements ») ; aucune moitié ne redonne le début de l'autre ; m47 = DERNIÈRE des 5 prises de « Vous avez peut-être déjà entendu… »",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/jf_voix_scripts_2-4.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt, BT services/outils/ecoute_alertes.py)"
+ },
+ {
+  "t": -1.0,
+  "verdict": "OK",
+  "cas": "texte_attendu : « TGC JF » / « tgcjf », « que pressé » / « qu'oppressé », « devis gratuit » / « de vie gratuite »",
+  "note": "homophones (écriture de Whisper) : texte du script gardé à l'écran",
+  "methode": "écoute isolée (06/11) : morceaux transcrits seuls sur le brut (travail/voix/jf_voix_scripts_2-4.txt), vote large-v3 / medium / large « mot à mot » (travail/ecoute_doutes.txt), puis sur la voix montée : passage entier / 1re moitié / 2de moitié de chaque morceau signalé (build/ecoute_alertes.txt, BT services/outils/ecoute_alertes.py)"
+ }
+]

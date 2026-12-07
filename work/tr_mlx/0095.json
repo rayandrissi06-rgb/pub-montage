@@ -1,0 +1,157 @@
+{
+ "text": " du BTP combien de chantiers pourrez vous signer chaque mois si votre flux ne dépendait pas du bouchon.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 4.7,
+   "text": " du BTP combien de chantiers pourrez vous signer chaque mois si votre flux ne dépendait pas du bouchon.",
+   "tokens": [
+    50364,
+    1581,
+    363,
+    16804,
+    48975,
+    368,
+    28280,
+    4890,
+    2016,
+    17693,
+    2630,
+    1465,
+    260,
+    18920,
+    19230,
+    1511,
+    10087,
+    19298,
+    408,
+    45768,
+    1001,
+    1736,
+    1581,
+    272,
+    2220,
+    266,
+    13,
+    50599
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.38984999163397427,
+   "compression_ratio": 1.0618556701030928,
+   "no_speech_prob": 0.9422749876976013,
+   "words": [
+    {
+     "word": " du",
+     "start": 0.0,
+     "end": 0.24,
+     "probability": 0.1741943359375
+    },
+    {
+     "word": " BTP",
+     "start": 0.24,
+     "end": 0.72,
+     "probability": 0.87109375
+    },
+    {
+     "word": " combien",
+     "start": 0.72,
+     "end": 1.22,
+     "probability": 0.1888427734375
+    },
+    {
+     "word": " de",
+     "start": 1.22,
+     "end": 1.42,
+     "probability": 0.99267578125
+    },
+    {
+     "word": " chantiers",
+     "start": 1.42,
+     "end": 1.76,
+     "probability": 0.84228515625
+    },
+    {
+     "word": " pourrez",
+     "start": 1.76,
+     "end": 2.04,
+     "probability": 0.61962890625
+    },
+    {
+     "word": " vous",
+     "start": 2.04,
+     "end": 2.24,
+     "probability": 0.779296875
+    },
+    {
+     "word": " signer",
+     "start": 2.24,
+     "end": 2.68,
+     "probability": 0.931640625
+    },
+    {
+     "word": " chaque",
+     "start": 2.68,
+     "end": 2.88,
+     "probability": 0.99072265625
+    },
+    {
+     "word": " mois",
+     "start": 2.88,
+     "end": 3.18,
+     "probability": 0.998046875
+    },
+    {
+     "word": " si",
+     "start": 3.18,
+     "end": 3.5,
+     "probability": 0.939453125
+    },
+    {
+     "word": " votre",
+     "start": 3.5,
+     "end": 3.84,
+     "probability": 0.99462890625
+    },
+    {
+     "word": " flux",
+     "start": 3.84,
+     "end": 4.06,
+     "probability": 0.84716796875
+    },
+    {
+     "word": " ne",
+     "start": 4.06,
+     "end": 4.12,
+     "probability": 0.5595703125
+    },
+    {
+     "word": " dépendait",
+     "start": 4.12,
+     "end": 4.4,
+     "probability": 0.966796875
+    },
+    {
+     "word": " pas",
+     "start": 4.4,
+     "end": 4.48,
+     "probability": 0.99755859375
+    },
+    {
+     "word": " du",
+     "start": 4.48,
+     "end": 4.6,
+     "probability": 0.95947265625
+    },
+    {
+     "word": " bouchon.",
+     "start": 4.6,
+     "end": 4.7,
+     "probability": 0.685546875
+    }
+   ]
+  }
+ ],
+ "language": "fr"
+}
